@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-11-24';
+export const globalNewsUpdatedAt = '2026-11-30';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,48 @@ export const globalNewsUpdatedAt = '2026-11-24';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'search-search-services-history-controls',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google, 검색 서비스 기록에 생성형 AI 학습 제외 설정 추가',
+    summary:
+      'Google이 검색 서비스 기록을 켜 둔 채로 앞으로의 Search·Maps·Shopping 활동이 생성형 AI 모델 학습에 쓰이지 않게 하는 설정을 내놓았다. ' +
+      '몇 달에 걸쳐 전 세계에 순차 배포한다.',
+    publishedAt: '2026-11-30',
+    collectedAt: '2026-12-01',
+    category: 'Product',
+    signal: '학습 사용 거부 설정',
+    url: 'https://blog.google/products-and-platforms/products/search/search-services-history-controls/',
+  },
+  {
+    id: 'customer-stories-netomi-2026',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'Netomi, OpenAI 모델로 웹·앱 화면을 실시간으로 바꾸는 ADX Studio 구축',
+    summary:
+      'OpenAI가 Netomi의 Agentic Digital Experience(ADX) Studio를 소개했다. ' +
+      '방문자의 신호를 받아 브랜드 정책 안에서 콘텐츠·제안·배치를 실시간으로 바꾸며, OpenAI 모델과 GPT-Live·Intelligent UI를 쓴다.',
+    publishedAt: '2026-11-30',
+    collectedAt: '2026-12-01',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/netomi-2026',
+  },
+  {
+    id: 'customer-stories-smart-biz-it-dots',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'Smart Biz iT, dots를 비서실장처럼 써서 보안 코치 SecuriNav 베타 출시',
+    summary:
+      'OpenAI가 디트로이트의 보안 서비스 기업 Smart Biz iT가 dots로 고객 업무와 제품 개발을 조율하는 방식을 소개했다. ' +
+      '창업자의 dot이 출시 전 결제 흐름의 버그를 찾아냈다고 한다.',
+    publishedAt: '2026-11-30',
+    collectedAt: '2026-12-01',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/smart-biz-it-dots',
+  },
   {
     id: 'blog-interpreting-mass-spectra-with-google-antigravity',
     source: 'Google DeepMind',
