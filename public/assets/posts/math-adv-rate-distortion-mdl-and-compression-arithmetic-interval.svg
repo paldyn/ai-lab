@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect x="0" y="0" width="880" height="520" rx="12" fill="#0a0a0a"/>
+<text x="440" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">산술부호화: 0, 0, 1, 0을 구간으로 좁히기</text>
+<text x="440" y="68" text-anchor="middle" font-size="14" fill="#888">p(1) = 0.25 고정,  0은 아래 3/4,  1은 위 1/4를 받는다</text>
+<text x="180.0" y="130.0" font-size="14" fill="#e8e8e8" text-anchor="end" font-weight="600">시작</text>
+<line x1="200" y1="125" x2="760" y2="125" stroke="#444" stroke-width="1.5"/>
+<rect x="200.0" y="115" width="560.0" height="20" fill="#7ec8e3" fill-opacity="0.3" stroke="#7ec8e3"/>
+<text x="200.0" y="154.0" font-size="12" fill="#888" text-anchor="start">[0, 1)   폭 1</text>
+<text x="180.0" y="192.0" font-size="14" fill="#e8e8e8" text-anchor="end" font-weight="600">기호 0</text>
+<line x1="200" y1="187" x2="760" y2="187" stroke="#444" stroke-width="1.5"/>
+<rect x="200.0" y="177" width="420.0" height="20" fill="#7ec8e3" fill-opacity="0.3" stroke="#7ec8e3"/>
+<text x="200.0" y="216.0" font-size="12" fill="#888" text-anchor="start">[0, 0.75)   폭 0.75</text>
+<text x="180.0" y="254.0" font-size="14" fill="#e8e8e8" text-anchor="end" font-weight="600">기호 0</text>
+<line x1="200" y1="249" x2="760" y2="249" stroke="#444" stroke-width="1.5"/>
+<rect x="200.0" y="239" width="315.0" height="20" fill="#7ec8e3" fill-opacity="0.3" stroke="#7ec8e3"/>
+<text x="200.0" y="278.0" font-size="12" fill="#888" text-anchor="start">[0, 0.5625)   폭 0.5625</text>
+<text x="180.0" y="316.0" font-size="14" fill="#e8e8e8" text-anchor="end" font-weight="600">기호 1</text>
+<line x1="200" y1="311" x2="760" y2="311" stroke="#444" stroke-width="1.5"/>
+<rect x="436.2" y="301" width="78.8" height="20" fill="#7ec8e3" fill-opacity="0.3" stroke="#7ec8e3"/>
+<text x="200.0" y="340.0" font-size="12" fill="#888" text-anchor="start">[0.421875, 0.5625)   폭 0.140625</text>
+<text x="180.0" y="378.0" font-size="14" fill="#e8e8e8" text-anchor="end" font-weight="600">기호 0</text>
+<line x1="200" y1="373" x2="760" y2="373" stroke="#444" stroke-width="1.5"/>
+<rect x="436.2" y="363" width="59.1" height="20" fill="#7ec8e3" fill-opacity="0.3" stroke="#7ec8e3"/>
+<text x="200.0" y="402.0" font-size="12" fill="#888" text-anchor="start">[0.421875, 0.527344)   폭 0.105469</text>
+<text x="180.0" y="440.0" font-size="14" fill="#55c555" text-anchor="end" font-weight="600">부호어 01110</text>
+<line x1="200" y1="435" x2="760" y2="435" stroke="#444" stroke-width="1.5"/>
+<rect x="445.0" y="425" width="17.5" height="20" fill="#55c555" fill-opacity="0.3" stroke="#55c555"/>
+<text x="200.0" y="464.0" font-size="12" fill="#888" text-anchor="start">[0.4375, 0.46875)   폭 0.03125</text>
+<text x="200.0" y="490.0" font-size="12" fill="#888" text-anchor="middle">0</text>
+<text x="340.0" y="490.0" font-size="12" fill="#888" text-anchor="middle">0.25</text>
+<text x="480.0" y="490.0" font-size="12" fill="#888" text-anchor="middle">0.5</text>
+<text x="620.0" y="490.0" font-size="12" fill="#888" text-anchor="middle">0.75</text>
+<text x="760.0" y="490.0" font-size="12" fill="#888" text-anchor="middle">1</text>
+</svg>

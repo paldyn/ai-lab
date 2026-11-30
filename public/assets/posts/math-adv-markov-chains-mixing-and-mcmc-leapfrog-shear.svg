@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs>
+<marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker>
+<marker id="arrg" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker>
+<marker id="arrp" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7777cc"/></marker>
+</defs>
+<rect x="0" y="0" width="880" height="470" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="44.0" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">립프로그 한 걸음은 전단 세 번</text>
+<text x="440.0" y="70.0" font-size="13" fill="#888" text-anchor="middle">U(q) = q²/2, ε = 0.5 — 넓이는 매번 1</text>
+<path d="M 70 270 L 240 270" stroke="#888" stroke-width="1.5" fill="none" marker-end="url(#arrg)"/>
+<path d="M 80 340 L 80 140" stroke="#888" stroke-width="1.5" fill="none" marker-end="url(#arrg)"/>
+<text x="246.0" y="288.0" font-size="13" fill="#888" text-anchor="middle">q</text>
+<text x="66.0" y="148.0" font-size="13" fill="#888" text-anchor="middle">p</text>
+<path d="M 80.0 270.0 L 175.0 270.0 L 175.0 175.0 L 80.0 175.0 Z" fill="#7ec8e3" fill-opacity="0.18" stroke="#7ec8e3" stroke-width="2.5"/>
+<text x="150.0" y="118.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">처음</text>
+<text x="150.0" y="370.0" font-size="13" fill="#55c555" text-anchor="middle">넓이 1</text>
+<path d="M 232 205 L 272 205" stroke="#7777cc" stroke-width="2" fill="none" marker-end="url(#arrp)"/>
+<path d="M 275 270 L 445 270" stroke="#888" stroke-width="1.5" fill="none" marker-end="url(#arrg)"/>
+<path d="M 285 340 L 285 140" stroke="#888" stroke-width="1.5" fill="none" marker-end="url(#arrg)"/>
+<text x="451.0" y="288.0" font-size="13" fill="#888" text-anchor="middle">q</text>
+<text x="271.0" y="148.0" font-size="13" fill="#888" text-anchor="middle">p</text>
+<path d="M 285.0 270.0 L 380.0 293.8 L 380.0 198.8 L 285.0 175.0 Z" fill="#7ec8e3" fill-opacity="0.18" stroke="#7ec8e3" stroke-width="2.5"/>
+<text x="355.0" y="118.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">p ← p − (ε/2)q</text>
+<text x="355.0" y="370.0" font-size="13" fill="#55c555" text-anchor="middle">넓이 1</text>
+<path d="M 437 205 L 477 205" stroke="#7777cc" stroke-width="2" fill="none" marker-end="url(#arrp)"/>
+<path d="M 480 270 L 650 270" stroke="#888" stroke-width="1.5" fill="none" marker-end="url(#arrg)"/>
+<path d="M 490 340 L 490 140" stroke="#888" stroke-width="1.5" fill="none" marker-end="url(#arrg)"/>
+<text x="656.0" y="288.0" font-size="13" fill="#888" text-anchor="middle">q</text>
+<text x="476.0" y="148.0" font-size="13" fill="#888" text-anchor="middle">p</text>
+<path d="M 490.0 270.0 L 573.1 293.8 L 620.6 198.8 L 537.5 175.0 Z" fill="#7ec8e3" fill-opacity="0.18" stroke="#7ec8e3" stroke-width="2.5"/>
+<text x="560.0" y="118.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">q ← q + εp</text>
+<text x="560.0" y="370.0" font-size="13" fill="#55c555" text-anchor="middle">넓이 1</text>
+<path d="M 642 205 L 682 205" stroke="#7777cc" stroke-width="2" fill="none" marker-end="url(#arrp)"/>
+<path d="M 685 270 L 855 270" stroke="#888" stroke-width="1.5" fill="none" marker-end="url(#arrg)"/>
+<path d="M 695 340 L 695 140" stroke="#888" stroke-width="1.5" fill="none" marker-end="url(#arrg)"/>
+<text x="861.0" y="288.0" font-size="13" fill="#888" text-anchor="middle">q</text>
+<text x="681.0" y="148.0" font-size="13" fill="#888" text-anchor="middle">p</text>
+<path d="M 695.0 270.0 L 778.1 314.5 L 825.6 231.4 L 742.5 186.9 Z" fill="#7ec8e3" fill-opacity="0.18" stroke="#7ec8e3" stroke-width="2.5"/>
+<text x="765.0" y="118.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">p ← p − (ε/2)q</text>
+<text x="765.0" y="370.0" font-size="13" fill="#55c555" text-anchor="middle">넓이 1</text>
+<text x="440.0" y="412.0" font-size="13" fill="#e8e8e8" text-anchor="middle">세 행렬의 곱:  [[0.875, 0.5], [−0.46875, 0.875]]   행렬식 0.765625 + 0.234375 = 1</text>
+<text x="440.0" y="436.0" font-size="13" fill="#888" text-anchor="middle">각 단계는 한 좌표를 다른 좌표의 함수만큼 미는 사상이라 야코비 행렬식이 1이다</text>
+</svg>

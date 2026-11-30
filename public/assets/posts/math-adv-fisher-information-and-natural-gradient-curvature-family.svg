@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="560" viewBox="0 0 880 560" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs>
+<marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker>
+<marker id="arrg" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker>
+<marker id="arrw" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker>
+</defs>
+<rect x="0" y="0" width="880" height="560" rx="12" fill="#0a0a0a"/>
+<text x="440" y="44" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">곡률 행렬의 가계도와 쓰는 곳</text>
+<rect x="60" y="80" width="220" height="90" rx="8" fill="#111" stroke="#888" stroke-width="1.5"/>
+<text x="170.0" y="121.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">헤세 H</text>
+<text x="170.0" y="145.0" font-size="13" fill="#888" text-anchor="middle">GGN + 잔차 × 출력의 굽음</text>
+<rect x="330" y="80" width="220" height="90" rx="8" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="440.0" y="121.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">GGN = 피셔 F</text>
+<text x="440.0" y="145.0" font-size="13" fill="#888" text-anchor="middle">y를 모델에서 뽑는다</text>
+<rect x="600" y="80" width="220" height="90" rx="8" fill="#111" stroke="#7777cc" stroke-width="1.5"/>
+<text x="710.0" y="121.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">경험적 피셔</text>
+<text x="710.0" y="145.0" font-size="13" fill="#888" text-anchor="middle">y에 데이터 정답을 넣는다</text>
+<path d="M 280.0 125.0 L 330.0 125.0" stroke="#888" stroke-width="2" fill="none" marker-end="url(#arrg)"/>
+<text x="305.0" y="108.0" font-size="13" fill="#888" text-anchor="middle"></text>
+<path d="M 550.0 125.0 L 600.0 125.0" stroke="#888" stroke-width="2" fill="none" marker-end="url(#arrg)"/>
+<rect x="60" y="300" width="220" height="90" rx="8" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="170.0" y="341.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">TRPO · 자연 그래디언트</text>
+<text x="170.0" y="365.0" font-size="13" fill="#888" text-anchor="middle">F의 2차형 = KL 근사</text>
+<rect x="330" y="300" width="220" height="90" rx="8" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="440.0" y="341.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">K-FAC</text>
+<text x="440.0" y="365.0" font-size="13" fill="#888" text-anchor="middle">F의 층 블록 ≈ A ⊗ G</text>
+<rect x="600" y="300" width="220" height="90" rx="8" fill="#111" stroke="#7777cc" stroke-width="1.5"/>
+<text x="710.0" y="341.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">Adam · Shampoo</text>
+<text x="710.0" y="365.0" font-size="13" fill="#888" text-anchor="middle">경험적 피셔의 대각 · 누적</text>
+<rect x="330" y="440" width="220" height="90" rx="8" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="440.0" y="481.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">EWC</text>
+<text x="440.0" y="505.0" font-size="13" fill="#888" text-anchor="middle">옛 과제 최적점의 F 대각</text>
+<path d="M 440.0 170.0 L 170.0 300.0" stroke="#7ec8e3" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M 440.0 170.0 L 440.0 300.0" stroke="#7ec8e3" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M 710.0 170.0 L 710.0 300.0" stroke="#888" stroke-width="2" fill="none" marker-end="url(#arrg)"/>
+<path d="M 550.0 160.0 L 575.0 160.0 L 575.0 485.0 L 550.0 485.0" stroke="#7ec8e3" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="710.0" y="440.0" font-size="13" fill="#888" text-anchor="middle">잘 맞는 모델의 학습 끝에서는</text>
+<text x="710.0" y="460.0" font-size="13" fill="#888" text-anchor="middle">진짜 피셔와 가깝다</text>
+</svg>

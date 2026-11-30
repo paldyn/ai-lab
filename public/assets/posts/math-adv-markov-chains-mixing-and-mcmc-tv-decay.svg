@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs>
+<marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker>
+<marker id="arrg" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker>
+<marker id="arrp" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7777cc"/></marker>
+</defs>
+<rect x="0" y="0" width="880" height="500" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="44.0" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">상태 1에서 출발한 전변동 거리</text>
+<text x="440.0" y="70.0" font-size="13" fill="#888" text-anchor="middle">세로축은 로그 눈금</text>
+<path d="M 130 420 L 820 420" stroke="#888" stroke-width="1.5" fill="none" marker-end="url(#arrg)"/>
+<path d="M 130 420 L 130 90" stroke="#888" stroke-width="1.5" fill="none" marker-end="url(#arrg)"/>
+<text x="824.0" y="444.0" font-size="13" fill="#888" text-anchor="middle">t</text>
+<path d="M 140.0 416.0 L 140.0 424.0" stroke="#444" stroke-width="1.5" fill="none"/>
+<text x="140.0" y="442.0" font-size="13" fill="#888" text-anchor="middle">0</text>
+<path d="M 268.0 416.0 L 268.0 424.0" stroke="#444" stroke-width="1.5" fill="none"/>
+<text x="268.0" y="442.0" font-size="13" fill="#888" text-anchor="middle">1</text>
+<path d="M 396.0 416.0 L 396.0 424.0" stroke="#444" stroke-width="1.5" fill="none"/>
+<text x="396.0" y="442.0" font-size="13" fill="#888" text-anchor="middle">2</text>
+<path d="M 524.0 416.0 L 524.0 424.0" stroke="#444" stroke-width="1.5" fill="none"/>
+<text x="524.0" y="442.0" font-size="13" fill="#888" text-anchor="middle">3</text>
+<path d="M 652.0 416.0 L 652.0 424.0" stroke="#444" stroke-width="1.5" fill="none"/>
+<text x="652.0" y="442.0" font-size="13" fill="#888" text-anchor="middle">4</text>
+<path d="M 780.0 416.0 L 780.0 424.0" stroke="#444" stroke-width="1.5" fill="none"/>
+<text x="780.0" y="442.0" font-size="13" fill="#888" text-anchor="middle">5</text>
+<path d="M 126.0 110.0 L 134.0 110.0" stroke="#444" stroke-width="1.5" fill="none"/>
+<text x="120.0" y="114.0" font-size="13" fill="#888" text-anchor="end">1</text>
+<path d="M 134.0 110.0 L 800.0 110.0" stroke="#222" stroke-width="1" fill="none"/>
+<path d="M 126.0 206.7 L 134.0 206.7" stroke="#444" stroke-width="1.5" fill="none"/>
+<text x="120.0" y="210.7" font-size="13" fill="#888" text-anchor="end">0.1</text>
+<path d="M 134.0 206.7 L 800.0 206.7" stroke="#222" stroke-width="1" fill="none"/>
+<path d="M 126.0 303.3 L 134.0 303.3" stroke="#444" stroke-width="1.5" fill="none"/>
+<text x="120.0" y="307.3" font-size="13" fill="#888" text-anchor="end">0.01</text>
+<path d="M 134.0 303.3 L 800.0 303.3" stroke="#222" stroke-width="1" fill="none"/>
+<path d="M 126.0 400.0 L 134.0 400.0" stroke="#444" stroke-width="1.5" fill="none"/>
+<text x="120.0" y="404.0" font-size="13" fill="#888" text-anchor="end">0.001</text>
+<path d="M 134.0 400.0 L 800.0 400.0" stroke="#222" stroke-width="1" fill="none"/>
+<path d="M 140.0 110.0 L 268.0 156.1 L 396.0 202.2 L 524.0 248.4 L 652.0 294.5 L 780.0 340.6" stroke="#7777cc" stroke-width="2" fill="none" stroke-dasharray="5,3"/>
+<path d="M 140.0 119.4 L 268.0 177.6 L 396.0 223.7 L 524.0 269.8 L 652.0 315.9 L 780.0 362.1" stroke="#7ec8e3" stroke-width="2.5" fill="none"/>
+<circle cx="140.0" cy="119.4" r="5" fill="#e8e8e8"/>
+<text x="154.0" y="143.4" font-size="13" fill="#e8e8e8" text-anchor="start">0.8</text>
+<circle cx="268.0" cy="177.6" r="5" fill="#e8e8e8"/>
+<text x="268.0" y="201.6" font-size="13" fill="#e8e8e8" text-anchor="middle">0.2</text>
+<circle cx="396.0" cy="223.7" r="5" fill="#e8e8e8"/>
+<text x="396.0" y="247.7" font-size="13" fill="#e8e8e8" text-anchor="middle">0.0667</text>
+<circle cx="524.0" cy="269.8" r="5" fill="#e8e8e8"/>
+<text x="524.0" y="293.8" font-size="13" fill="#e8e8e8" text-anchor="middle">0.0222</text>
+<circle cx="652.0" cy="315.9" r="5" fill="#e8e8e8"/>
+<text x="652.0" y="339.9" font-size="13" fill="#e8e8e8" text-anchor="middle">0.0074</text>
+<circle cx="780.0" cy="362.1" r="5" fill="#e8e8e8"/>
+<text x="780.0" y="386.1" font-size="13" fill="#e8e8e8" text-anchor="middle">0.0025</text>
+<path d="M 520.0 120.0 L 556.0 120.0" stroke="#7ec8e3" stroke-width="2.5" fill="none"/>
+<text x="566.0" y="124.0" font-size="13" fill="#7ec8e3" text-anchor="start">실제 거리 0.6 · (1/3)^t (t ≥ 1)</text>
+<path d="M 520.0 144.0 L 556.0 144.0" stroke="#7777cc" stroke-width="2" fill="none" stroke-dasharray="5,3"/>
+<text x="566.0" y="148.0" font-size="13" fill="#7777cc" text-anchor="start">스펙트럼 상계 = 되블린 상계 (1/3)^t</text>
+</svg>

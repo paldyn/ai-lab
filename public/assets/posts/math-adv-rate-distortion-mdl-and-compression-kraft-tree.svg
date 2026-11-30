@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect x="0" y="0" width="880" height="500" rx="12" fill="#0a0a0a"/>
+<text x="440" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">무접두 부호 {0, 10, 110, 111}과 크래프트 합</text>
+<text x="440" y="68" text-anchor="middle" font-size="14" fill="#888">잎 하나가 [0, 1)의 2⁻ˡ 구간 하나를 차지한다:  1/2 + 1/4 + 1/8 + 1/8 = 1</text>
+<line x1="440" y1="110" x2="250" y2="190" stroke="#888" stroke-width="1.5"/>
+<text x="329.0" y="146.0" font-size="13" fill="#888" text-anchor="end">0</text>
+<line x1="440" y1="110" x2="630" y2="190" stroke="#888" stroke-width="1.5"/>
+<text x="545.0" y="146.0" font-size="13" fill="#888" text-anchor="start">1</text>
+<line x1="630" y1="190" x2="530" y2="270" stroke="#888" stroke-width="1.5"/>
+<text x="564.0" y="226.0" font-size="13" fill="#888" text-anchor="end">0</text>
+<line x1="630" y1="190" x2="730" y2="270" stroke="#888" stroke-width="1.5"/>
+<text x="690.0" y="226.0" font-size="13" fill="#888" text-anchor="start">1</text>
+<line x1="730" y1="270" x2="670" y2="350" stroke="#888" stroke-width="1.5"/>
+<text x="684.0" y="306.0" font-size="13" fill="#888" text-anchor="end">0</text>
+<line x1="730" y1="270" x2="790" y2="350" stroke="#888" stroke-width="1.5"/>
+<text x="770.0" y="306.0" font-size="13" fill="#888" text-anchor="start">1</text>
+<circle cx="440" cy="110" r="6" fill="#444"/>
+<circle cx="250" cy="190" r="9" fill="#7ec8e3"/>
+<text x="250.0" y="220.0" font-size="13" fill="#e8e8e8" text-anchor="middle">0  (길이 1)</text>
+<circle cx="630" cy="190" r="6" fill="#444"/>
+<circle cx="530" cy="270" r="9" fill="#7ec8e3"/>
+<text x="530.0" y="300.0" font-size="13" fill="#e8e8e8" text-anchor="middle">10  (길이 2)</text>
+<circle cx="730" cy="270" r="6" fill="#444"/>
+<circle cx="670" cy="350" r="9" fill="#7ec8e3"/>
+<text x="670.0" y="380.0" font-size="13" fill="#e8e8e8" text-anchor="middle">110  (길이 3)</text>
+<circle cx="790" cy="350" r="9" fill="#7ec8e3"/>
+<text x="790.0" y="380.0" font-size="13" fill="#e8e8e8" text-anchor="middle">111  (길이 3)</text>
+<rect x="120.0" y="430" width="320.0" height="30" fill="#7ec8e3" fill-opacity="0.18" stroke="#7ec8e3"/>
+<text x="280.0" y="450.0" font-size="13" fill="#e8e8e8" text-anchor="middle">0</text>
+<rect x="440.0" y="430" width="160.0" height="30" fill="#7ec8e3" fill-opacity="0.18" stroke="#7ec8e3"/>
+<text x="520.0" y="450.0" font-size="13" fill="#e8e8e8" text-anchor="middle">10</text>
+<rect x="600.0" y="430" width="80.0" height="30" fill="#7ec8e3" fill-opacity="0.18" stroke="#7ec8e3"/>
+<text x="640.0" y="450.0" font-size="13" fill="#e8e8e8" text-anchor="middle">110</text>
+<rect x="680.0" y="430" width="80.0" height="30" fill="#7ec8e3" fill-opacity="0.18" stroke="#7ec8e3"/>
+<text x="720.0" y="450.0" font-size="13" fill="#e8e8e8" text-anchor="middle">111</text>
+<text x="120.0" y="482.0" font-size="12" fill="#888" text-anchor="middle">0</text>
+<text x="440.0" y="482.0" font-size="12" fill="#888" text-anchor="middle">1/2</text>
+<text x="600.0" y="482.0" font-size="12" fill="#888" text-anchor="middle">3/4</text>
+<text x="680.0" y="482.0" font-size="12" fill="#888" text-anchor="middle">7/8</text>
+<text x="760.0" y="482.0" font-size="12" fill="#888" text-anchor="middle">1</text>
+</svg>
