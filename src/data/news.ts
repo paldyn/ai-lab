@@ -172,6 +172,20 @@ export const globalNewsUpdatedAt = '2026-11-30';
  */
 const entries: NewsItem[] = [
   {
+    id: 'people-must-remain-in-control-of-the-future',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 초지능 능력 한계와 공동 안전 기준 원칙 두 가지 제안',
+    summary:
+      'Sam Altman과 Greg Brockman이 OpenAI 명의로 초지능 개발 원칙 두 가지를 내놓았다. ' +
+      '초지능이 사람보다 얼마나 똑똑해질지에 한계를 두고, 능력 문턱을 넘을 때마다 충분한 안전장치를 입증하게 하자는 것이다.',
+    publishedAt: '2026-11-30',
+    collectedAt: '2026-12-01',
+    category: 'Safety',
+    signal: 'AI 거버넌스',
+    url: 'https://openai.com/index/people-must-remain-in-control-of-the-future',
+  },
+  {
     id: 'search-search-services-history-controls',
     source: 'Google DeepMind',
     kind: 'company',
