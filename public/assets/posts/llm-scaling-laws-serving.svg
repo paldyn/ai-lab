@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400">
+  <rect width="880" height="400" fill="#0a0a0a" rx="12"/>
+  <text x="440" y="46" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8">학습 연산과 서빙 연산 — 10조 토큰을 서빙할 때</text>
+  <text x="440" y="72" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#888">단위: 10^23 FLOPs · 학습 6ND · 서빙 2NT</text>
+
+  <!-- row 1: 70B -->
+  <text x="60" y="140" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">70B · 1.4T 토큰</text>
+  <rect x="240" y="118" width="118" height="34" fill="#7ec8e3"/>
+  <rect x="358" y="118" width="280" height="34" fill="#e05555"/>
+  <text x="299" y="140" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#0a0a0a">학습 5.9</text>
+  <text x="498" y="140" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#0a0a0a">서빙 14</text>
+  <text x="656" y="140" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#e8e8e8">합계 19.9</text>
+
+  <!-- row 2: 35B -->
+  <text x="60" y="220" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">35B · 2.8T 토큰</text>
+  <rect x="240" y="198" width="118" height="34" fill="#7ec8e3"/>
+  <rect x="358" y="198" width="140" height="34" fill="#e05555"/>
+  <text x="299" y="220" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#0a0a0a">학습 5.9</text>
+  <text x="428" y="220" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#0a0a0a">서빙 7</text>
+  <text x="516" y="220" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#e8e8e8">합계 12.9</text>
+
+  <rect x="60" y="272" width="760" height="88" rx="8" fill="#111827" stroke="#3a4a6e" stroke-width="1"/>
+  <text x="440" y="306" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#e8e8e8">학습 예산은 같다. 크기를 반으로 줄이고 토큰을 두 배로 읽혔다</text>
+  <text x="440" y="332" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#888">학습만 보면 20배 규칙의 70B가 최적이지만, 서빙이 클수록 전체 비용은 작은 모델이 이긴다</text>
+</svg>

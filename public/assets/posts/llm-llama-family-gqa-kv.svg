@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440">
+  <rect width="880" height="440" fill="#0a0a0a" rx="12"/>
+  <text x="440" y="46" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8">GQA가 줄이는 KV 캐시 — Llama 3 70B</text>
+  <text x="440" y="72" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#888">층 80 · 헤드 차원 128 · 16비트(2바이트) 기준</text>
+
+  <!-- MHA -->
+  <text x="60" y="118" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">헤드마다 K·V (KV 헤드 64)</text>
+  <g fill="#e05555" opacity="0.85">
+    <rect x="60" y="132" width="40" height="28" rx="4"/><rect x="104" y="132" width="40" height="28" rx="4"/><rect x="148" y="132" width="40" height="28" rx="4"/><rect x="192" y="132" width="40" height="28" rx="4"/>
+    <rect x="236" y="132" width="40" height="28" rx="4"/><rect x="280" y="132" width="40" height="28" rx="4"/><rect x="324" y="132" width="40" height="28" rx="4"/><rect x="368" y="132" width="40" height="28" rx="4"/>
+  </g>
+  <text x="424" y="151" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">× 8 묶음 = 64벌</text>
+  <text x="60" y="186" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#e8e8e8">토큰당 약 2.5MB → 128K 문맥이면 약 320GB</text>
+
+  <!-- GQA -->
+  <text x="60" y="236" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">쿼리 헤드 8개가 K·V 한 벌을 나눠 씀 (KV 헤드 8)</text>
+  <g fill="#7ec8e3" opacity="0.35">
+    <rect x="60" y="250" width="40" height="28" rx="4"/><rect x="104" y="250" width="40" height="28" rx="4"/><rect x="148" y="250" width="40" height="28" rx="4"/><rect x="192" y="250" width="40" height="28" rx="4"/>
+    <rect x="236" y="250" width="40" height="28" rx="4"/><rect x="280" y="250" width="40" height="28" rx="4"/><rect x="324" y="250" width="40" height="28" rx="4"/><rect x="368" y="250" width="40" height="28" rx="4"/>
+  </g>
+  <rect x="60" y="290" width="348" height="28" rx="4" fill="#55c555" opacity="0.85"/>
+  <text x="234" y="309" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#0a0a0a" font-weight="600">K·V 한 벌</text>
+  <text x="424" y="269" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">쿼리 헤드 8개</text>
+  <text x="424" y="309" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">× 8 묶음 = 8벌</text>
+  <text x="60" y="346" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#e8e8e8">토큰당 약 320KB → 128K 문맥이면 약 40GB</text>
+
+  <!-- bar comparison -->
+  <text x="600" y="118" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8">128K 문맥의 KV 캐시</text>
+  <rect x="600" y="132" width="200" height="200" fill="none" stroke="#3a4a6e" stroke-width="1" rx="4"/>
+  <rect x="620" y="152" width="60" height="180" fill="#e05555" opacity="0.85"/>
+  <rect x="720" y="309.5" width="60" height="22.5" fill="#55c555" opacity="0.85"/>
+  <text x="650" y="360" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e05555">320GB</text>
+  <text x="750" y="360" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555">40GB</text>
+  <text x="700" y="396" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">8분의 1</text>
+</svg>

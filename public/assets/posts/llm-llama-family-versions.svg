@@ -3,7 +3,7 @@
 
   <!-- Title -->
   <text x="440" y="44" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8">LLaMA 패밀리 버전 진화</text>
-  <text x="440" y="68" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#888">오픈소스 LLM의 판도를 바꾼 Meta의 선택</text>
+  <text x="440" y="68" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#888">오픈 웨이트 LLM의 판도를 바꾼 Meta의 선택</text>
 
   <!-- LLaMA 1 -->
   <rect x="60" y="96" width="230" height="140" rx="8" fill="#111827" stroke="#7ec8e3" stroke-width="1.5"/>
@@ -12,7 +12,7 @@
   <line x1="76" y1="154" x2="274" y2="154" stroke="#3a4a6e" stroke-width="1"/>
   <text x="80" y="174" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e8e8e8">• 7B / 13B / 33B / 65B</text>
   <text x="80" y="192" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e8e8e8">• 비상업용 라이선스</text>
-  <text x="80" y="210" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e8e8e8">• 유출 후 오픈소스화</text>
+  <text x="80" y="210" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e8e8e8">• 유출로 널리 퍼짐</text>
 
   <!-- LLaMA 2 -->
   <rect x="320" y="96" width="230" height="140" rx="8" fill="#111827" stroke="#55c555" stroke-width="2"/>
@@ -20,7 +20,7 @@
   <text x="435" y="142" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">2023년 7월</text>
   <line x1="336" y1="154" x2="534" y2="154" stroke="#3a4a6e" stroke-width="1"/>
   <text x="340" y="174" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e8e8e8">• 7B / 13B / 70B</text>
-  <text x="340" y="192" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555">• 상업용 무료 라이선스</text>
+  <text x="340" y="192" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555">• 조건부 상업 이용 허용</text>
   <text x="340" y="210" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e8e8e8">• Chat 버전 포함 (RLHF)</text>
 
   <!-- LLaMA 3 -->

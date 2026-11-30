@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="880" height="480">
+  <defs>
+    <marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+      <path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/>
+    </marker>
+  </defs>
+  <rect width="880" height="480" fill="#0a0a0a" rx="12"/>
+  <text x="440" y="44" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8">운영점 고르기</text>
+  <text x="440" y="70" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#888">설정을 바꿀 때마다 두 평가 묶음을 돌려 점 하나를 찍는다</text>
+
+  <!-- axes -->
+  <line x1="120" y1="400" x2="560" y2="400" stroke="#888" stroke-width="1.5"/>
+  <line x1="120" y1="400" x2="120" y2="100" stroke="#888" stroke-width="1.5"/>
+  <text x="340" y="436" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#e8e8e8">과잉 거절률 →</text>
+  <text x="80" y="250" text-anchor="middle" transform="rotate(-90 80 250)" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#e8e8e8">유해 응답률 →</text>
+
+  <!-- curve: current -->
+  <path d="M 150 130 Q 190 340 520 370" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+  <!-- improved curve -->
+  <path d="M 140 220 Q 165 370 470 385" fill="none" stroke="#55c555" stroke-width="2" stroke-dasharray="4,4"/>
+
+  <!-- limit line -->
+  <line x1="120" y1="300" x2="560" y2="300" stroke="#e05555" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="556" y="290" text-anchor="end" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e05555">감당할 수 있는 유해 응답률</text>
+
+  <!-- points -->
+  <circle cx="178" cy="207" r="6" fill="#7ec8e3"/>
+  <circle cx="270" cy="300" r="8" fill="#ffffff" stroke="#7ec8e3" stroke-width="3"/>
+  <circle cx="373" cy="344" r="6" fill="#7ec8e3"/>
+  <circle cx="457" cy="362" r="6" fill="#7ec8e3"/>
+
+  <!-- arrow to improved -->
+  <line x1="366" y1="350" x2="326" y2="362" stroke="#55c555" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- legend -->
+  <rect x="600" y="120" width="230" height="230" rx="8" fill="#111827" stroke="#3a4a6e" stroke-width="1"/>
+  <line x1="624" y1="156" x2="660" y2="156" stroke="#7ec8e3" stroke-width="2.5"/>
+  <text x="672" y="161" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">지금의 곡선</text>
+  <line x1="624" y1="196" x2="660" y2="196" stroke="#55c555" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="672" y="201" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">원칙·학습을 고친 뒤</text>
+  <circle cx="642" cy="236" r="7" fill="#ffffff" stroke="#7ec8e3" stroke-width="3"/>
+  <text x="672" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">고른 운영점</text>
+  <text x="624" y="284" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">상한선 아래에서</text>
+  <text x="624" y="304" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">과잉 거절률이</text>
+  <text x="624" y="324" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">가장 낮은 점</text>
+</svg>
