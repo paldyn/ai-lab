@@ -1707,8 +1707,9 @@ export const playbookClaims: Claim[] = [
     subject: { kind: 'model', id: 'gemini-4-carbon' },
     topic: 'price',
     statement: '100만 토큰당 입력 / 출력 단가',
-    /* Argon과 같은 도입가다 — 2026-12-01부터 두 배(「$4.00 starting December 1, 2026.」 · 「$20.00 starting December 1, 2026.」). */
-    value: '$2 / $10 (2026-12-01부터 $4 / $20)',
+    /* 2026-11-30에 도입가가 끝나 표준가가 됐다(Argon과 같다) — Gemini API 변경 기록 2026-12-01
+       「The introductory pricing period … ended on November 30, 2026.」 */
+    value: '$4 / $20',
     tier: 'vendor',
     volatility: 'price',
     source: {
@@ -1735,8 +1736,9 @@ export const playbookClaims: Claim[] = [
     subject: { kind: 'model', id: 'gemini-4-argon' },
     topic: 'price',
     statement: '100만 토큰당 입력 / 출력 단가',
-    /* 도입가다 — 2026-12-01부터 두 배(「$4.00 starting December 1, 2026.」 · 「$20.00 starting December 1, 2026.」). */
-    value: '$2 / $10 (2026-12-01부터 $4 / $20)',
+    /* 2026-11-30에 도입가가 끝나 표준가가 됐다 — Gemini API 변경 기록 2026-12-01 「Standard paid-tier rates are
+       now $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens)」. */
+    value: '$4 / $20',
     tier: 'vendor',
     volatility: 'price',
     source: {
@@ -1835,7 +1837,8 @@ export const playbookClaims: Claim[] = [
     subject: { kind: 'model', id: 'gemini-2-5-pro' },
     topic: 'price',
     statement: '100만 토큰당 입력 / 출력 단가',
-    value: '$1.25 / $10 (200K 초과 시 $2.50 / $15)',
+    /* 2026-12-01에 폐기돼 단가 페이지에서 절이 빠졌다(3.8 Flash로 자동 라우팅). */
+    value: null,
     tier: 'vendor',
     volatility: 'price',
     source: {
@@ -1848,7 +1851,8 @@ export const playbookClaims: Claim[] = [
     subject: { kind: 'model', id: 'gemini-2-5-flash' },
     topic: 'price',
     statement: '100만 토큰당 입력 / 출력 단가',
-    value: '$0.30 / $2.50 (오디오 입력 $1)',
+    /* 2026-12-01에 폐기돼 단가 페이지에서 절이 빠졌다(3.5 Flash-Lite로 자동 라우팅). */
+    value: null,
     tier: 'vendor',
     volatility: 'price',
     source: {
@@ -2001,7 +2005,8 @@ export const playbookClaims: Claim[] = [
     subject: { kind: 'model', id: 'gpt-5-6-sol' },
     topic: 'price',
     statement: '100만 토큰당 입력 / 출력 단가',
-    value: '$4 / $20 (272K 초과 시 $8 / $30)',
+    /* 2026-12-02에 단가 표가 「$5.00 | $30.00」(272K 초과 「$10.00 | $45.00」)로 올랐다 — 변경 기록에는 안 실렸다. */
+    value: '$5 / $30 (272K 초과 시 $10 / $45)',
     tier: 'vendor',
     volatility: 'price',
     source: {
