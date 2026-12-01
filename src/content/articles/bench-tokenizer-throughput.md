@@ -379,3 +379,5 @@ e5-small     sentencepiece    문단당   43.8µs = 임베딩의 0.064%  로드 
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [모델 카드는 학습 데이터를 밝히는가: 평가셋 겹침을 배제할 수 있는 모델 — SciFact 점수를 내건 아홉 중 데이터를 다 적은 둘은 SciFact의 원천 말뭉치로 학습했다](/articles/spec-embedding-model-cards)
+
+**다음 글:** [torch 없이 임베딩 돌리기: sentence-transformers·fastembed·model2vec — fastembed는 순위를 하나도 안 바꾸고 설치를 25분의 1로 줄였고, model2vec은 영어에서만 공짜였다](/articles/bench-lightweight-embedding-runtimes)
