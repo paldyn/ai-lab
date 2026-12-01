@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460">
+<rect x="0" y="0" width="880" height="460" rx="12" fill="#0a0a0a"/>
+<text x="60" y="50" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8">10턴 대화가 읽는 입력 토큰</text>
+<text x="60" y="76" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">한 턴: 사용자 입력 300 · 사고 3,000 · 답변 400 (CoT는 과정 400이 답변에 섞임)</text>
+<text x="60" y="140" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">사고까지 다시 넣음</text>
+<text x="60" y="162" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">턴당 기록 3,700</text>
+<rect x="60" y="176" width="560" height="26" rx="4" fill="#e05555" opacity="0.85"/>
+<text x="634" y="194" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e05555">169,500</text>
+<text x="60" y="236" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">CoT · 과정이 답변에 섞임</text>
+<text x="60" y="258" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">턴당 기록 1,100</text>
+<rect x="60" y="272" width="173" height="26" rx="4" fill="#7777cc" opacity="0.85"/>
+<text x="247" y="290" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#7777cc">52,500</text>
+<text x="60" y="332" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">사고를 빼고 넣음</text>
+<text x="60" y="354" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">턴당 기록 700</text>
+<rect x="60" y="368" width="114" height="26" rx="4" fill="#55c555" opacity="0.85"/>
+<text x="188" y="386" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#55c555">34,500</text>
+<text x="60" y="420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">k번째 턴 입력 = 앞선 k−1턴의 기록 + 이번 입력 300 → 기록 × 45 + 3,000</text>
+</svg>

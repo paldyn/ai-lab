@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470">
+  <defs>
+    <marker id="lrArr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+      <path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/>
+    </marker>
+    <marker id="lrArrG" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+      <path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="470" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8">좌재귀를 반복과 층으로 바꾸기</text>
+  <text x="60" y="72" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">만들어 내는 문자열은 같고, 규칙이 자기 이름으로 시작하지 않게 된다</text>
+
+  <text x="60" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e05555">좌재귀 — 글자 없이 스택만 쌓인다</text>
+  <rect x="60" y="126" width="350" height="56" rx="6" fill="#000000" stroke="#3a4a6e" stroke-width="1"/>
+  <text x="76" y="159" xml:space="preserve" font-family="'JetBrains Mono','Menlo','Consolas',monospace" font-size="13" fill="#ffffff"><tspan fill="#7ec8e3" font-weight="600">expr</tspan> ::= <tspan fill="#e05555">expr</tspan> <tspan fill="#ce9178">" + "</tspan> term | term</text>
+
+  <path d="M 410 154 L 468 154" stroke="#7ec8e3" stroke-width="2" fill="none" marker-end="url(#lrArr)"/>
+
+  <text x="470" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#55c555">반복 — term 하나 뒤에 + term이 0번 이상</text>
+  <rect x="470" y="126" width="350" height="56" rx="6" fill="#000000" stroke="#3a4a6e" stroke-width="1"/>
+  <text x="486" y="159" xml:space="preserve" font-family="'JetBrains Mono','Menlo','Consolas',monospace" font-size="13" fill="#ffffff"><tspan fill="#7ec8e3" font-weight="600">expr</tspan> ::= term (<tspan fill="#ce9178">" + "</tspan> term)*</text>
+
+  <text x="60" y="226" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">우선순위는 층으로 — 아래 층이 먼저 묶인다</text>
+
+  <rect x="60" y="244" width="350" height="56" rx="8" fill="#111821" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="80" y="268" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e8e8e8">expr 층 · 덧셈과 뺄셈</text>
+  <text x="80" y="288" font-family="'JetBrains Mono','Menlo','Consolas',monospace" font-size="13" fill="#ffffff">term (("+"|"-") term)*</text>
+
+  <rect x="60" y="320" width="350" height="56" rx="8" fill="#111821" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="80" y="344" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e8e8e8">term 층 · 곱셈과 나눗셈</text>
+  <text x="80" y="364" font-family="'JetBrains Mono','Menlo','Consolas',monospace" font-size="13" fill="#ffffff">factor (("*"|"/") factor)*</text>
+
+  <rect x="60" y="396" width="350" height="56" rx="8" fill="#111821" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="80" y="420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e8e8e8">factor 층 · 숫자 또는 괄호</text>
+  <text x="80" y="440" font-family="'JetBrains Mono','Menlo','Consolas',monospace" font-size="13" fill="#ffffff">num | "(" expr ")"</text>
+
+  <path d="M 235 300 L 235 318" stroke="#7ec8e3" stroke-width="2" fill="none" marker-end="url(#lrArr)"/>
+  <path d="M 235 376 L 235 394" stroke="#7ec8e3" stroke-width="2" fill="none" marker-end="url(#lrArr)"/>
+
+  <text x="470" y="268" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e8e8e8">2+3*4 를 따라가면</text>
+  <rect x="470" y="282" width="350" height="56" rx="8" fill="#111821" stroke="#555" stroke-width="1"/>
+  <text x="490" y="306" font-family="'JetBrains Mono','Menlo','Consolas',monospace" font-size="13" fill="#ffffff">expr → term(2) + term(3*4)</text>
+  <text x="490" y="326" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">3*4는 term 층 안에서 한 덩어리가 된다</text>
+
+  <rect x="470" y="358" width="350" height="56" rx="8" fill="#111821" stroke="#555" stroke-width="1"/>
+  <text x="490" y="382" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">괄호의 재귀는 "(" 를 먼저 소비한다</text>
+  <text x="490" y="402" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555">그래서 좌재귀가 아니다</text>
+
+  <path d="M 410 424 C 440 424 440 386 468 386" stroke="#55c555" stroke-width="2" stroke-dasharray="4,4" fill="none" marker-end="url(#lrArrG)"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420">
+  <defs>
+    <marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+      <path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/>
+    </marker>
+  </defs>
+  <rect width="880" height="420" fill="#0a0a0a" rx="12"/>
+  <text x="440" y="48" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8">같은 모델, 두 경로</text>
+  <text x="440" y="74" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">google-genai 클라이언트 한 줄이 경로를 가른다</text>
+
+  <rect x="320" y="98" width="240" height="56" rx="8" fill="#111" stroke="#888"/>
+  <text x="440" y="122" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e8e8e8">genai.Client()</text>
+  <text x="440" y="142" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">우리 코드</text>
+
+  <path d="M 380 154 L 230 190" stroke="#888" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+  <path d="M 500 154 L 650 190" stroke="#888" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+
+  <rect x="60" y="190" width="340" height="170" rx="10" fill="#0f1e24" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="230" y="220" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="700" fill="#7ec8e3">Google AI Studio</text>
+  <text x="84" y="252" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">인증: API 키 하나</text>
+  <text x="84" y="278" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">무료 티어 있음 — 데이터 조항 확인</text>
+  <text x="84" y="304" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">할당량: API 키 단위</text>
+  <text x="84" y="330" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">프로토타입·개인 프로젝트</text>
+
+  <rect x="480" y="190" width="340" height="170" rx="10" fill="#0f1f0f" stroke="#55c555" stroke-width="1.5"/>
+  <text x="650" y="220" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="700" fill="#55c555">Vertex AI</text>
+  <text x="504" y="252" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">인증: 클라우드 프로젝트 권한</text>
+  <text x="504" y="278" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">지역 선택 · 감사 로그</text>
+  <text x="504" y="304" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">할당량·약정: 클라우드 계약</text>
+  <text x="504" y="330" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">운영·기업 배포</text>
+
+  <text x="440" y="394" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">vertexai=True, project, location 세 인자가 오른쪽으로 옮긴다</text>
+</svg>
