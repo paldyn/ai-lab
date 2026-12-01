@@ -470,3 +470,5 @@ hmc  스텝 0.25  수용률 0.454  최대 R̂ 1.021  최소 ESS    367
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [율–왜곡·정보 병목·MDL: 압축으로서의 학습](/articles/math-adv-rate-distortion-mdl-and-compression)
+
+**다음 글:** [브라운 운동과 이토 미적분: dW²=dt가 뜻하는 것](/articles/math-adv-brownian-motion-and-ito)

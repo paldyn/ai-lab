@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="485" viewBox="0 0 880 485" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs>
+<marker id="arrg" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker>
+</defs>
+<rect x="0" y="0" width="880" height="485" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="44.0" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">∫₀¹ W dW를 어느 점에서 재느냐</text>
+<text x="440.0" y="70.0" font-size="13" fill="#888" text-anchor="middle">같은 경로(W₁ = 0.6240), 칸마다 W를 왼쪽 끝 · 가운데 점 · 오른쪽 끝에서 읽은 리만 합</text>
+<path d="M 110.0 372.5 L 620.0 372.5" stroke="#2a2a2a" stroke-width="1" fill="none"/>
+<text x="102.0" y="376.5" font-size="13" fill="#888" text-anchor="end">−0.5</text>
+<path d="M 110.0 285.0 L 620.0 285.0" stroke="#2a2a2a" stroke-width="1" fill="none"/>
+<text x="102.0" y="289.0" font-size="13" fill="#888" text-anchor="end">0</text>
+<path d="M 110.0 197.5 L 620.0 197.5" stroke="#2a2a2a" stroke-width="1" fill="none"/>
+<text x="102.0" y="201.5" font-size="13" fill="#888" text-anchor="end">0.5</text>
+<path d="M 110.0 110.0 L 620.0 110.0" stroke="#2a2a2a" stroke-width="1" fill="none"/>
+<text x="102.0" y="114.0" font-size="13" fill="#888" text-anchor="end">1.0</text>
+<path d="M 110.0 390.0 L 110.0 396.0" stroke="#666" stroke-width="1.5" fill="none"/>
+<text x="110.0" y="412.0" font-size="13" fill="#888" text-anchor="middle">4</text>
+<path d="M 156.4 390.0 L 156.4 396.0" stroke="#666" stroke-width="1.5" fill="none"/>
+<text x="156.4" y="412.0" font-size="13" fill="#888" text-anchor="middle">5</text>
+<path d="M 202.7 390.0 L 202.7 396.0" stroke="#666" stroke-width="1.5" fill="none"/>
+<text x="202.7" y="412.0" font-size="13" fill="#888" text-anchor="middle">6</text>
+<path d="M 249.1 390.0 L 249.1 396.0" stroke="#666" stroke-width="1.5" fill="none"/>
+<text x="249.1" y="412.0" font-size="13" fill="#888" text-anchor="middle">7</text>
+<path d="M 295.5 390.0 L 295.5 396.0" stroke="#666" stroke-width="1.5" fill="none"/>
+<text x="295.5" y="412.0" font-size="13" fill="#888" text-anchor="middle">8</text>
+<path d="M 341.8 390.0 L 341.8 396.0" stroke="#666" stroke-width="1.5" fill="none"/>
+<text x="341.8" y="412.0" font-size="13" fill="#888" text-anchor="middle">9</text>
+<path d="M 388.2 390.0 L 388.2 396.0" stroke="#666" stroke-width="1.5" fill="none"/>
+<text x="388.2" y="412.0" font-size="13" fill="#888" text-anchor="middle">10</text>
+<path d="M 434.5 390.0 L 434.5 396.0" stroke="#666" stroke-width="1.5" fill="none"/>
+<text x="434.5" y="412.0" font-size="13" fill="#888" text-anchor="middle">11</text>
+<path d="M 480.9 390.0 L 480.9 396.0" stroke="#666" stroke-width="1.5" fill="none"/>
+<text x="480.9" y="412.0" font-size="13" fill="#888" text-anchor="middle">12</text>
+<path d="M 527.3 390.0 L 527.3 396.0" stroke="#666" stroke-width="1.5" fill="none"/>
+<text x="527.3" y="412.0" font-size="13" fill="#888" text-anchor="middle">13</text>
+<path d="M 573.6 390.0 L 573.6 396.0" stroke="#666" stroke-width="1.5" fill="none"/>
+<text x="573.6" y="412.0" font-size="13" fill="#888" text-anchor="middle">14</text>
+<path d="M 620.0 390.0 L 620.0 396.0" stroke="#666" stroke-width="1.5" fill="none"/>
+<text x="620.0" y="412.0" font-size="13" fill="#888" text-anchor="middle">15</text>
+<path d="M 110.0 390.0 L 620.0 390.0" stroke="#666" stroke-width="1.5" fill="none"/>
+<path d="M 110.0 110.0 L 110.0 390.0" stroke="#666" stroke-width="1.5" fill="none"/>
+<text x="365.0" y="434.0" font-size="13" fill="#888" text-anchor="middle">k  (칸 수 n = 2^k)</text>
+<text x="110.0" y="98.0" font-size="13" fill="#888" text-anchor="start">Σ W(점) · ΔW</text>
+<path d="M 110.0 338.4 L 620.0 338.4" stroke="#7ec8e3" stroke-width="1.5" fill="none" stroke-dasharray="5,3"/>
+<path d="M 110.0 250.9 L 620.0 250.9" stroke="#55c555" stroke-width="1.5" fill="none" stroke-dasharray="5,3"/>
+<path d="M 110.0 163.4 L 620.0 163.4" stroke="#e05555" stroke-width="1.5" fill="none" stroke-dasharray="5,3"/>
+<path d="M 110.0 301.9 L 156.4 322.1 L 202.7 333.3 L 249.1 337.1 L 295.5 343.3 L 341.8 348.1 L 388.2 345.2 L 434.5 340.6 L 480.9 338.4 L 527.3 337.2 L 573.6 338.5 L 620.0 337.6" stroke="#7ec8e3" stroke-width="2" fill="none"/>
+<circle cx="110.0" cy="301.9" r="3.5" fill="#7ec8e3"/>
+<circle cx="156.4" cy="322.1" r="3.5" fill="#7ec8e3"/>
+<circle cx="202.7" cy="333.3" r="3.5" fill="#7ec8e3"/>
+<circle cx="249.1" cy="337.1" r="3.5" fill="#7ec8e3"/>
+<circle cx="295.5" cy="343.3" r="3.5" fill="#7ec8e3"/>
+<circle cx="341.8" cy="348.1" r="3.5" fill="#7ec8e3"/>
+<circle cx="388.2" cy="345.2" r="3.5" fill="#7ec8e3"/>
+<circle cx="434.5" cy="340.6" r="3.5" fill="#7ec8e3"/>
+<circle cx="480.9" cy="338.4" r="3.5" fill="#7ec8e3"/>
+<circle cx="527.3" cy="337.2" r="3.5" fill="#7ec8e3"/>
+<circle cx="573.6" cy="338.5" r="3.5" fill="#7ec8e3"/>
+<circle cx="620.0" cy="337.6" r="3.5" fill="#7ec8e3"/>
+<path d="M 110.0 273.5 L 156.4 272.0 L 202.7 246.1 L 249.1 248.8 L 295.5 257.6 L 341.8 254.8 L 388.2 249.1 L 434.5 251.3 L 480.9 249.0 L 527.3 251.6 L 573.6 250.9 L 620.0 250.7" stroke="#55c555" stroke-width="2" fill="none"/>
+<circle cx="110.0" cy="273.5" r="3.5" fill="#55c555"/>
+<circle cx="156.4" cy="272.0" r="3.5" fill="#55c555"/>
+<circle cx="202.7" cy="246.1" r="3.5" fill="#55c555"/>
+<circle cx="249.1" cy="248.8" r="3.5" fill="#55c555"/>
+<circle cx="295.5" cy="257.6" r="3.5" fill="#55c555"/>
+<circle cx="341.8" cy="254.8" r="3.5" fill="#55c555"/>
+<circle cx="388.2" cy="249.1" r="3.5" fill="#55c555"/>
+<circle cx="434.5" cy="251.3" r="3.5" fill="#55c555"/>
+<circle cx="480.9" cy="249.0" r="3.5" fill="#55c555"/>
+<circle cx="527.3" cy="251.6" r="3.5" fill="#55c555"/>
+<circle cx="573.6" cy="250.9" r="3.5" fill="#55c555"/>
+<circle cx="620.0" cy="250.7" r="3.5" fill="#55c555"/>
+<path d="M 110.0 200.0 L 156.4 179.7 L 202.7 168.6 L 249.1 164.7 L 295.5 158.6 L 341.8 153.7 L 388.2 156.7 L 434.5 161.3 L 480.9 163.5 L 527.3 164.7 L 573.6 163.4 L 620.0 164.2" stroke="#e05555" stroke-width="2" fill="none"/>
+<circle cx="110.0" cy="200.0" r="3.5" fill="#e05555"/>
+<circle cx="156.4" cy="179.7" r="3.5" fill="#e05555"/>
+<circle cx="202.7" cy="168.6" r="3.5" fill="#e05555"/>
+<circle cx="249.1" cy="164.7" r="3.5" fill="#e05555"/>
+<circle cx="295.5" cy="158.6" r="3.5" fill="#e05555"/>
+<circle cx="341.8" cy="153.7" r="3.5" fill="#e05555"/>
+<circle cx="388.2" cy="156.7" r="3.5" fill="#e05555"/>
+<circle cx="434.5" cy="161.3" r="3.5" fill="#e05555"/>
+<circle cx="480.9" cy="163.5" r="3.5" fill="#e05555"/>
+<circle cx="527.3" cy="164.7" r="3.5" fill="#e05555"/>
+<circle cx="573.6" cy="163.4" r="3.5" fill="#e05555"/>
+<circle cx="620.0" cy="164.2" r="3.5" fill="#e05555"/>
+<text x="650.0" y="159.4" font-size="13" fill="#e05555" text-anchor="start" font-weight="600">오른쪽 끝</text>
+<text x="650.0" y="178.4" font-size="13" fill="#e05555" text-anchor="start">(W₁² + 1)/2 = 0.6947</text>
+<text x="650.0" y="246.9" font-size="13" fill="#55c555" text-anchor="start" font-weight="600">가운데 점</text>
+<text x="650.0" y="265.9" font-size="13" fill="#55c555" text-anchor="start">W₁²/2 = 0.1947</text>
+<text x="650.0" y="334.4" font-size="13" fill="#7ec8e3" text-anchor="start" font-weight="600">왼쪽 끝 (이토)</text>
+<text x="650.0" y="353.4" font-size="13" fill="#7ec8e3" text-anchor="start">(W₁² − 1)/2 = −0.3053</text>
+<text x="440.0" y="465.0" font-size="13" fill="#e8e8e8" text-anchor="middle">세 합은 칸을 늘려도 서로 가까워지지 않는다 — 셋 사이의 간격 1/2이 이차변동 [W]₁ = 1의 절반이다</text>
+</svg>
