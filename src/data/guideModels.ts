@@ -666,12 +666,13 @@ const models: ModelInfo[] = [
     vendorId: 'google',
     name: 'Gemini 2.5 Pro',
     apiId: 'gemini-2.5-pro',
-    useWhen: {
-      text: '깊은 추론과 코딩이 필요한 복잡한 작업에',
-      url: 'https://ai.google.dev/gemini-api/docs/models?hl=en',
-    },
-    rating: { kind: 'phrase', text: '2.5 계열에서 가장 앞선 모델', url: 'https://ai.google.dev/gemini-api/docs/models' },
-    current: true,
+    /*
+      2026-12-01에 폐기됐다 — 모델 목록의 「`gemini-2.5-pro` is deprecated and no longer available to select in Google
+      AI Studio. API requests to `gemini-2.5-pro` automatically route to its replacement,」(3.8 Flash). 카드가 빠져
+      쓰임 문장과 최상급 구절도 함께 사라졌다.
+    */
+    useWhen: null,
+    current: false,
     sourceUrl: 'https://ai.google.dev/gemini-api/docs/models',
   },
   {
@@ -679,12 +680,12 @@ const models: ModelInfo[] = [
     vendorId: 'google',
     name: 'Gemini 2.5 Flash',
     apiId: 'gemini-2.5-flash',
-    useWhen: {
-      text: '추론이 필요한 저지연·대량 작업에',
-      url: 'https://ai.google.dev/gemini-api/docs/models?hl=en',
-    },
-    rating: { kind: 'phrase', text: '가격 대비 성능이 가장 좋은 모델', url: 'https://ai.google.dev/gemini-api/docs/models' },
-    current: true,
+    /*
+      2026-12-01에 폐기됐다 — 모델 목록의 「`gemini-2.5-flash` is [deprecated](/docs/deprecations#gemini-2.5-flash-models)」
+      (3.5 Flash-Lite로 자동 라우팅). 카드가 빠져 쓰임 문장과 최상급 구절도 함께 사라졌다.
+    */
+    useWhen: null,
+    current: false,
     sourceUrl: 'https://ai.google.dev/gemini-api/docs/models',
   },
   /*

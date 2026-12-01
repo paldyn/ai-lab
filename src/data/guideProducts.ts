@@ -460,6 +460,11 @@ export const guideProducts: Product[] = [
       아닙니다.** 대화상자에서 실제로 누르는 것은 Auto (Gemini 3)·Auto (Gemini 2.5)·
       Manual 셋입니다 — 이 셋은 「이 CLI가 돌리는 모델」이지 「메뉴에 뜨는 이름」이
       아닙니다. 그 구별이 중요해지면 다시 봅니다.
+
+      2026-12-01에 Gemini 2.5 Pro·Flash가 API에서 폐기돼 요청이 3.8 Flash · 3.5 Flash-Lite로 자동
+      라우팅됩니다. CLI 문서 표는 아직 「Auto (Gemini 2.5)」를 싣고 있어 목록에서 빼지 않고 등록부에서
+      `current: false`로만 내렸습니다(그래서 이 화면에서는 3 Flash만 섭니다). 고르면 무엇이 도는지는
+      사람이 다시 볼 자리입니다.
     */
     oneLine: '터미널에서 쓰는 오픈소스 코딩 에이전트.',
     officialUrl: 'https://github.com/google-gemini/gemini-cli',
@@ -496,10 +501,7 @@ export const guideProducts: Product[] = [
       'gemini-3-6-flash',
       'gemini-3-1-pro',
       'claude-opus-5-5',
-      'claude-opus-4-6',
       'claude-sonnet-5-5',
-      'claude-sonnet-4-6',
-      'gpt-oss-120b',
     ],
     /*
       **셋 중 유일하게 모델 선택기 목록 자체로 확인한 것입니다.**
@@ -517,6 +519,11 @@ export const guideProducts: Product[] = [
       위에도 있습니다. 차례는 「Our strongest reasoning model」인 Carbon 뒤입니다. 같은 날 표의 「*」 각주가
       「Will be removed on November 30, 2026.」으로 다시 밀렸고, Argon · 3.8 Flash에도 붙었습니다(Claude 4.6
       둘 · GPT-OSS와 함께) — 아직 고를 수 있어 목록에 둡니다. 3.7 · 3.6 Flash와 3.1 Pro는 Enterprise만 ✅입니다.
+
+      2026-12-02 — 예고대로 Claude Opus 4.6 · Claude Sonnet 4.6 · GPT-OSS 120B가 표와 선택기에서 빠져 목록에서
+      뺐습니다. 표의 Claude 줄은 「Claude Sonnet 5.5 (thinking)」·「Claude Opus 5.5 (thinking)」 둘입니다. 같은 「*」를
+      달고 있던 Argon · 3.8 Flash는 표에 남되 각주가 걷히고 Enterprise만 ✅라 목록에 둡니다. 세 모델의 등록부
+      항목과 주장은 지난 확인 로그가 가리켜 걷지 않습니다.
 
       Gemini 4 Argon은 2026-10-14에 더했습니다 — 표 맨 위에 서고 드롭다운에도 있습니다. 표에서는
       Ultra · Enterprise만 ✅이고, 각주가 「Not available in Antigravity IDE. Available in the
