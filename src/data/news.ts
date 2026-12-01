@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-11-30';
+export const globalNewsUpdatedAt = '2026-12-01';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,76 @@ export const globalNewsUpdatedAt = '2026-11-30';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'blog-cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research',
+    source: 'Google DeepMind',
+    kind: 'model',
+    title: 'Google DeepMind, 세포의 약물 반응을 예측하는 오픈 모델 CellGemma',
+    summary:
+      'Google DeepMind가 후보 치료법에 사람 세포가 어떻게 반응할지 예측하는 오픈 모델 CellGemma를 Apache 2.0으로 냈다. ' +
+      'Gemma 4 E4B 구조라 워크스테이션 GPU 하나에서 돌고, 연구진과 CAR T 치료에 내성인 종양 세포를 민감하게 만드는 약물을 실험으로 확인했다.',
+    publishedAt: '2026-12-01',
+    collectedAt: '2026-12-02',
+    category: 'Open',
+    signal: '생명과학 모델',
+    url: 'https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research',
+  },
+  {
+    id: 'blog-scientific-data-curation-citation-verification-with-google-antigravity',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google Antigravity에 논문 데이터 추출·인용 검증 스킬 추가',
+    summary:
+      'Google DeepMind가 Google Antigravity의 Scientific Literature 플러그인에 Dataset Curator와 Citation Checker를 더했다. ' +
+      '논문·그림·보충 자료에서 출처가 붙은 데이터를 뽑고, 참고문헌의 실재와 인용 문장의 근거를 점검하며, 오픈 액세스 원문을 찾는 Paper Finder도 함께 나왔다.',
+    publishedAt: '2026-12-01',
+    collectedAt: '2026-12-02',
+    category: 'Product',
+    signal: '과학 에이전트',
+    url: 'https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity',
+  },
+  {
+    id: 'openai-aws-reinvent-2026',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI·AWS 협력 확대 — Bedrock 사이버 모델, 크레딧, 공동 엔지니어링',
+    summary:
+      'OpenAI가 re:Invent에서 AWS와 협력을 넓혀 GPT-6 Cyber 등 Daybreak 모델을 Amazon Bedrock에 열고 필수 서비스 업종에 최대 2,500만 달러 크레딧을 내놓았다. ' +
+      'AWS Continuum의 취약점 분석을 Daybreak와 잇고, 고객 환경 안에서 일하는 공동 FDE 프로그램도 시작한다.',
+    publishedAt: '2026-12-01',
+    collectedAt: '2026-12-02',
+    category: 'Product',
+    signal: '기업 공급 확대',
+    url: 'https://openai.com/index/openai-aws-reinvent-2026',
+  },
+  {
+    id: 'claude-platform-november-30-2026',
+    source: 'Anthropic',
+    kind: 'model',
+    title: 'Claude Sonnet 4.5, Claude API에서 퇴역 — Opus 4.8 fast mode도 제거',
+    summary:
+      'Anthropic이 Claude API에서 Claude Sonnet 4.5를 퇴역시켜 이 모델로 가는 요청이 오류를 돌려준다. ' +
+      '같은 날 Claude Opus 4.8의 fast mode를 없앴고, Enterprise Analytics·Compliance API가 새 프로젝트 경험을 다루게 했다.',
+    publishedAt: '2026-11-30',
+    collectedAt: '2026-12-02',
+    category: 'Frontier',
+    signal: '플랫폼 변경',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview#november-30-2026',
+  },
+  {
+    id: 'developers-tools-google-antigravity-varun-mohan',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Antigravity 총괄 Varun Mohan, 여러 모델을 한 작업에 엮는 법 설명',
+    summary:
+      'Google Antigravity를 이끄는 Varun Mohan이 인터뷰에서 Orchestrator·/swarm·Remote Agents를 어떻게 쓰고 만들었는지 설명했다. ' +
+      'Orchestrator는 Terminal-Bench 4.0에서 Carbon에 가까운 성공률로 19% 빨리 끝냈고, 구글 직원 10만 명 넘게 Antigravity를 매일 쓴다고 밝혔다.',
+    publishedAt: '2026-11-30',
+    collectedAt: '2026-12-02',
+    category: 'Product',
+    signal: '에이전틱 코딩',
+    url: 'https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan',
+  },
   {
     id: 'people-must-remain-in-control-of-the-future',
     source: 'OpenAI',

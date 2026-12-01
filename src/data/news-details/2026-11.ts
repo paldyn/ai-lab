@@ -2,6 +2,32 @@ import type { NewsDetail } from '../news';
 
 /** 2026-11 발표의 모달 본문. 목록은 news.ts에 있습니다. */
 export const details: Record<string, NewsDetail> = {
+  'claude-platform-november-30-2026': {
+    points: [
+      'Claude API에서 Claude Sonnet 4.5(claude-sonnet-4-5-20250929, claude-sonnet-4-5)를 퇴역시켜 요청이 오류를 돌려준다',
+      'Claude Sonnet 5.5로 옮기라고 권하며, 다른 플랫폼의 날짜는 모델 지원 종료 문서에서 따로 본다',
+      'Claude Opus 4.8의 fast mode를 없애 speed: "fast" 요청이 오류를 낸다. 모델 자체는 계속 쓸 수 있다',
+      'fast mode를 계속 쓰려면 Claude Opus 5.5로 옮겨 speed: "fast"를 유지하라고 안내했다',
+      'Claude Managed Agents에서 Opus 4.8에 fast를 건 에이전트는 speed를 뺀 모델 객체로 고쳐야 하고, 고치면 새 에이전트 버전이 생긴다',
+      'Enterprise Analytics API가 베타인 새 프로젝트 경험의 일별 사용량을 GET /v1/organizations/analytics/projects로 보고한다',
+      'Compliance API도 새 프로젝트를 다루며, 원격 세션 목록에 프로젝트 id로 거르는 project_ids[] 필터가 생겼다',
+    ],
+    commentary:
+      '지난주 Opus 4.5 퇴역 예고에 이어 Sonnet 4.5가 실제로 API에서 내려가 4.5 세대 정리가 빨라지고 있다. fast mode 제거는 모델을 남겨 두고 기능만 거둔 경우라, speed 값을 그대로 보내던 코드가 모델 퇴역 없이도 깨질 수 있다는 점이 운영자에게 더 까다롭다. Managed Agents는 설정 변경이 새 버전을 만들어 배포 절차까지 다시 밟아야 한다.',
+  },
+  'developers-tools-google-antigravity-varun-mohan': {
+    points: [
+      '최근 몇 주 사이 Antigravity에 Gemini 4 Neon·Hydrogen·Carbon과 Orchestrator·/swarm·Remote Agents를 차례로 넣었다고 정리했다',
+      'Neon은 일상 작업, Carbon은 가장 무거운 추론과 검증, Hydrogen은 네 단계 사고 수준을 고르는 빠른 실행을 맡는다',
+      'Orchestrator는 한 작업 안에서 Carbon과 Hydrogen을 오가며, Terminal-Bench 4.0에서 Carbon에 가까운 성공률로 19% 빨리 끝내고 할당량을 24% 덜 썼다',
+      'Remote Agents는 클라우드 VM에서 따로 돌고, 모바일·데스크톱 브라우저로 진행을 확인할 수 있다',
+      'Plugin Marketplace로 에이전트가 50개가 넘는 개발 도구·클라우드 서비스·MCP 서버의 맥락을 가져온다',
+      '구글 직원 10만 명 넘게 Antigravity와 Gemini 4를 매일 쓰며, 5주간의 사내 시험이 /swarm 설계를 정했다',
+      '/swarm에는 메시지 보드·에이전트 명단·궤적 그래프를 보여 주는 Swarm UI가 들어 있다',
+    ],
+    commentary:
+      '새 기능 발표가 아니라 지난 몇 주의 출시를 총괄 인터뷰로 묶은 글이다. 눈여겨볼 것은 첫 턴에 모델을 고정하는 라우터를 대놓고 비판하며 작업 도중 모델을 바꾸는 방식을 내세운 점이고, 테스트가 빠르고 결정적인 저장소일수록 에이전트가 잘 듣는다는 말은 도구보다 코드베이스 쪽 투자를 요구한다.',
+  },
   'search-search-services-history-controls': {
     points: [
       '검색 서비스 기록(Search Services History)에 생성형 AI 모델 학습용 제어 설정을 새로 넣었다',
