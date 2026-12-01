@@ -172,6 +172,20 @@ export const globalNewsUpdatedAt = '2026-12-01';
  */
 const entries: NewsItem[] = [
   {
+    id: 'learn-deploying-daybreak-red',
+    source: 'OpenAI',
+    kind: 'model',
+    title: 'OpenAI, Daybreak Red를 격리 환경에서 감독하며 쓰는 배포 가이드',
+    summary:
+      'OpenAI가 Daybreak Red 모델로 보안 조사를 할 때 쓸 참조 아키텍처를 PDF 가이드로 냈다. ' +
+      '분석가의 Codex가 격리된 에이전트 VM의 Codex를 원격으로 부리고, 네트워크 제한과 외부 로그 저장소로 범위를 지키는 구성이다.',
+    publishedAt: '2026-11-19',
+    collectedAt: '2026-12-02',
+    category: 'Domain',
+    signal: 'AI 사이버 방어',
+    url: 'https://openai.com/business/learn/deploying-daybreak-red',
+  },
+  {
     id: 'blog-cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research',
     source: 'Google DeepMind',
     kind: 'model',

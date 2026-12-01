@@ -2,6 +2,20 @@ import type { NewsDetail } from '../news';
 
 /** 2026-11 발표의 모달 본문. 목록은 news.ts에 있습니다. */
 export const details: Record<string, NewsDetail> = {
+  'learn-deploying-daybreak-red': {
+    points: [
+      '분석가 워크스테이션의 Codex가 코디네이터가 되어, 격리된 VPC 안 에이전트 VM에서 비관리자 계정으로 도는 Codex를 SSH로 부린다',
+      '조사 범위에 대상·허용 행동·조사 시간·멈출 지점을 정하고, 로그인이 필요하면 전용 테스트 계정에 필요한 권한만 준다',
+      'VM에서는 bubblewrap 기반 Codex 샌드박스로 읽고 쓸 경로를 묶고, 개인 키와 배포 자격 증명은 계정 밖에 둔다',
+      'Codex 네트워크 프록시의 허용 목록과 별도로 방화벽·보안 그룹으로 접근 가능한 곳을 승인된 대상으로 좁힌다',
+      '승인이 필요한 동작은 Auto-review가 따로 판정하고, 필수 설정은 관리자가 requirements.toml에 넣어 VM 계정이 못 바꾸게 한다',
+      'Codex 도구 활동과 대상 앱의 요청·로그인 기록을 OpenTelemetry로 Codex 계정이 손댈 수 없는 외부 저장소에 보낸다',
+      '본 조사 전에 작업 공간 밖 쓰기와 허용 목록 밖 요청이 막히는지 확인하는 사전 점검 프롬프트를 돌린다',
+      '선택 예제로 일회용 Gitea 28.1.0에서 CVE-2026-117649를 재현하고 개념 증명 스크립트를 만드는 과정을 싣는다',
+    ],
+    commentary:
+      '사이버 모델을 승인 고객에게 여는 것만으로는 끝나지 않고, 실제로 어떤 울타리 안에서 돌려야 하는지를 OpenAI가 구성도로 처음 못 박은 셈이다. 모델 자체의 범위 준수보다 샌드박스·네트워크·외부 로그라는 겹겹의 통제에 무게를 둔 점이 눈에 띄며, 도입하려는 보안팀에게는 이 체크리스트가 사실상 내부 승인 문서의 뼈대가 될 것이다.',
+  },
   'claude-platform-november-30-2026': {
     points: [
       'Claude API에서 Claude Sonnet 4.5(claude-sonnet-4-5-20250929, claude-sonnet-4-5)를 퇴역시켜 요청이 오류를 돌려준다',
