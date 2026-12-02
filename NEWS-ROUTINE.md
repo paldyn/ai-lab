@@ -15,7 +15,8 @@
 `job_config`를 통째로 다시 올린다. 이 루틴은 `created_via: http_api`라 그게 된다 —
 클라우드에서 도는 루틴 자신은 그 도구가 없어 스스로 못 고친다.
 
-마지막 갱신: 2026-09-25 (Anthropic 목록을 `/news/` 밖 링크까지 읽는다 — Opus 5.5 출시를 이틀 놓쳤다)
+마지막 갱신: 2026-12-02 (Claude 플랫폼 피드가 변경마다 `<item>`이 됐다 — id를 `pubDate`의 날짜 앵커로 만든다. 완료 보고를 한국어로 쓴다)
+이전 갱신: 2026-09-25 (Anthropic 목록을 `/news/` 밖 링크까지 읽는다 — Opus 5.5 출시를 이틀 놓쳤다)
 이전 갱신: 2026-09-01 (STEP 1 첫 줄에서 원격 main에 맞춘다)
 이전 갱신: 2026-08-23 (완료 보고에 읽은 파일 목록 추가)
 이전 갱신: 2026-08-19 (`web.archive.org` 접속이 뚫린 것을 반영 — 웨이백 확인 절차)
@@ -109,14 +110,21 @@ TZ='Asia/Seoul' date +%Y-%m-%d
 
 ### Claude 플랫폼 노트는 하루 한 항목으로 담는다
 
-`platform.claude.com/docs/en/release-notes/feed.xml`은 날짜별 묶음이다. 하루치가 한
-`<item>`이고 그 안에 그날 바뀐 것이 여럿 들어 있다. 다른 출처와 다르게 다뤄야 한다.
+`platform.claude.com/docs/en/release-notes/feed.xml`은 **변경 하나가 `<item>` 하나**다
+(2026-11-30 무렵 바뀌었다 — 그 전에는 하루치가 한 `<item>`이었다). 같은 날 바뀐 것이
+넷이면 `<item>`도 넷이고, 넷 다 `pubDate`·제목(「Claude Platform release notes — November 30,
+2026」)이 같으며 링크 앵커만 변경 이름이다(`…/overview#claude-sonnet-4-5-retirement`).
+다른 출처와 다르게 다뤄야 한다.
 
-- **하루치를 한 항목으로 담는다.** 그날 바뀐 것이 셋이어도 항목은 하나다. 나누면
-  URL이 같아 id가 겹친다.
-- **`id`는 `claude-platform-<앵커>`다.** 링크가
-  `…/release-notes/overview#august-11-2026`이므로 id는 `claude-platform-august-11-2026`.
-  URL은 앵커까지 그대로 적는다 — 그래야 모달의 「공식 원문」이 그날 자리로 간다.
+- **하루치를 한 항목으로 담는다.** `pubDate`가 같은 `<item>`을 묶어 한 항목으로 쓴다.
+  그날 바뀐 것이 셋이어도 항목은 하나다.
+- **`id`는 `claude-platform-<날짜 앵커>`다.** 날짜 앵커는 링크가 아니라 **`pubDate`에서
+  만든다** — `Mon, 30 Nov 2026` → `november-30-2026`(영문 달 이름 소문자, 날은 앞 0 없이).
+  id는 `claude-platform-november-30-2026`. **링크의 변경 앵커로 id를 만들지 마라** —
+  하루가 여러 항목으로 갈리고, 이미 실린 날짜 id와 대조가 안 돼 같은 날을 「NEW」로 읽는다.
+- **URL은 `…/release-notes/overview#<날짜 앵커>`로 적는다.** 개요 페이지에 날짜 앵커
+  (`id="november-30-2026"`)가 그대로 있어 모달의 「공식 원문」이 그날 자리로 간다
+  (2026-12-02에 확인했다).
 - **`source`는 `Anthropic`,** `signal`은 「플랫폼 변경」처럼 이 출처임이 드러나게 적는다.
 - **`title`은 그날 가장 큰 변경을 적는다.** 「Claude 플랫폼 8월 11일 변경」처럼 날짜만
   적으면 목록에서 무슨 일이 있었는지 안 보인다.
@@ -197,6 +205,11 @@ for path in ("/tmp/news/openai.xml", "/tmp/news/deepmind.xml", "/tmp/news/google
         dt = parsedate_to_datetime(it.findtext("pubDate"))
         if dt >= cutoff:
             link = it.findtext("link").rstrip("/")
+            if path.endswith("claude-platform.xml"):
+                # 변경 하나가 <item> 하나라 하루가 여러 줄이다. id는 pubDate의 날짜 앵커로 만든다.
+                iid = "claude-platform-" + f"{dt:%B}-{dt.day}-{dt.year}".lower()
+                print(dt.date(), "있음" if iid in existing else "NEW", iid, link)
+                continue
             parts = link.split("/")
             # 고객 사례는 /index/<회사>/<제품> 꼴이라 마지막 조각이 회사마다 같다.
             # 마지막 조각만 쓰면 서로 덮이고, 이미 실린 항목을 "NEW"로 잘못 읽는다.
@@ -658,6 +671,9 @@ git update-ref refs/remotes/origin/main FETCH_HEAD
 안 되면 상황을 보고하고 멈춘다.
 
 ## 완료 보고
+**보고는 한국어로 쓴다.** 받는 사람이 영어를 못 읽는다. 하위 에이전트의 보고가 영어로 와도
+그대로 옮기지 말고 한국어로 다시 쓴다(2026-12-02에 수학·AI·시험 노트 보고가 영어로 나왔다).
+
 - **시작할 때 읽은 파일의 목록.** 파일 이름과 못 읽은 것이 있으면 그 이유를 적는다.
   실행 로그는 축약본이라 `Read` 이벤트가 빠질 수 있어, 무엇을 근거로 썼는지는
   보고에 적힌 것만이 확실하다. 접두사 표·사슬 규칙처럼 `CLAUDE.md`에만 있는
