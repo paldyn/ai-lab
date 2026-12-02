@@ -281,3 +281,5 @@ torch는 PyPI 휠(2.15.0)을 썼고 GPU 없이 CPU로만 돌았습니다.
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [같은 한글이 다른 바이트일 때: NFC·NFD가 어긋나면 세 검색기 모두 R@1의 8할 안팎을 잃었고, dense는 양쪽이 다 NFD여도 무너졌다](/articles/lab-unicode-normalization-korean)
+
+**다음 글:** [재순위를 걸 질의는 무엇으로 고르는가: 상위 다섯의 퍼짐은 점수 차와 같은 자리였고, 1위 점수와 질의 길이는 이득을 지키지 못했다](/articles/lab-rerank-confidence-signals)
