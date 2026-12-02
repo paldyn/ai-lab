@@ -1,11 +1,11 @@
 ---
 title: "Gemini 패밀리 완전 해부: Google의 멀티모달 LLM 전략"
-description: "Google Gemini의 탄생 배경, 멀티모달 네이티브 설계, Ultra·Pro·Flash·Nano에서 지금 세대까지 이어진 티어 구조, 1M 토큰 컨텍스트의 값어치, AI Studio와 Vertex AI 두 경로, 그리고 생태계 결합의 득실을 한국어로 해설한다."
+description: "Google Gemini의 탄생 배경, 멀티모달 네이티브 설계, Ultra·Pro·Flash·Nano에서 지금 세대까지 이어진 티어 구조, 1M 토큰 컨텍스트의 값어치, AI Studio와 Google Cloud 두 경로, 그리고 생태계 결합의 득실을 한국어로 해설한다."
 author: "PALDYN Team"
 pubDate: "2026-05-12"
 category: "llm-core"
 level: "중급"
-tags: ["Gemini", "Google", "LLM", "멀티모달", "1M컨텍스트", "VertexAI", "GoogleAI"]
+tags: ["Gemini", "Google", "LLM", "멀티모달", "1M컨텍스트", "GeminiEnterprise", "GoogleAI"]
 featured: false
 draft: false
 ---
@@ -140,11 +140,11 @@ resp = client.models.generate_content(
 print(resp.text)
 ```
 
-### Vertex AI
+### Gemini Enterprise Agent Platform
 
-**Vertex AI**는 Google Cloud 안의 경로다. 같은 모델을 부르지만 인증이 API 키가 아니라 클라우드 프로젝트의 권한 체계를 따르고, 데이터를 처리하는 지역을 고를 수 있으며, 할당량과 서비스 수준 약정이 클라우드 계약을 따른다. 감사 로그와 네트워크 경계도 클라우드의 다른 서비스와 같은 방식으로 묶인다.
+**Gemini Enterprise Agent Platform**은 Google Cloud 안의 경로다. 예전에는 Vertex AI라는 이름으로 열렸고, 2026년 4월 Google Cloud Next에서 Vertex AI의 모델 구축·튜닝 서비스 위에 에이전트 기능을 얹은 이 플랫폼이 공개된 뒤로 SDK 문서도 이 이름을 쓴다. 같은 모델을 부르지만 인증이 API 키가 아니라 클라우드 프로젝트의 권한 체계를 따르고, 데이터를 처리하는 지역을 고를 수 있으며, 할당량과 서비스 수준 약정이 클라우드 계약을 따른다. 감사 로그와 네트워크 경계도 클라우드의 다른 서비스와 같은 방식으로 묶인다.
 
-![AI Studio와 Vertex AI 두 경로](/assets/posts/llm-gemini-family-paths.svg)
+![AI Studio와 Gemini Enterprise Agent Platform 두 경로](/assets/posts/llm-gemini-family-paths.svg)
 
 ### 운영 이관
 
@@ -152,7 +152,7 @@ print(resp.text)
 
 ```python
 client = genai.Client(
-    vertexai=True,
+    enterprise=True,
     project="my-project",
     location="us-central1",
 )

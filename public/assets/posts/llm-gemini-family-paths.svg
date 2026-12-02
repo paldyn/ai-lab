@@ -23,11 +23,11 @@
   <text x="84" y="330" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">프로토타입·개인 프로젝트</text>
 
   <rect x="480" y="190" width="340" height="170" rx="10" fill="#0f1f0f" stroke="#55c555" stroke-width="1.5"/>
-  <text x="650" y="220" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="700" fill="#55c555">Vertex AI</text>
+  <text x="650" y="220" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="700" fill="#55c555">Enterprise Agent Platform</text>
   <text x="504" y="252" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">인증: 클라우드 프로젝트 권한</text>
   <text x="504" y="278" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">지역 선택 · 감사 로그</text>
   <text x="504" y="304" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">할당량·약정: 클라우드 계약</text>
   <text x="504" y="330" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">운영·기업 배포</text>
 
-  <text x="440" y="394" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">vertexai=True, project, location 세 인자가 오른쪽으로 옮긴다</text>
+  <text x="440" y="394" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">enterprise=True, project, location 세 인자가 오른쪽으로 옮긴다</text>
 </svg>
