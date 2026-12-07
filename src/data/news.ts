@@ -172,6 +172,48 @@ export const globalNewsUpdatedAt = '2026-12-01';
  */
 const entries: NewsItem[] = [
   {
+    id: 'measuring-capabilities-pacing-frontier',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Anthropic, 사전학습 손실 곡선 공개하며 손실 기반 속도 제한의 한계 지적',
+    summary:
+      'Jared Kaplan이 OpenAI의 사전학습 손실 추세 공개에 답해 Anthropic의 손실 곡선을 내놓았다. ' +
+      '손실은 강화학습의 향상을 못 잡고 쉽게 나빠 보이게 만들 수 있으며, 손실만 제한하면 연구소가 강화학습으로 몰린다며 여러 지표를 함께 쓰자고 제안했다.',
+    publishedAt: '2026-12-04',
+    collectedAt: '2026-12-08',
+    category: 'Safety',
+    signal: '학습 속도 조절',
+    url: 'https://www.anthropic.com/research/measuring-capabilities-pacing-frontier',
+  },
+  {
+    id: 'expanding-ai-access-california-government',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 캘리포니아 주·지방정부 공무원에 ChatGPT Enterprise 할인 공급',
+    summary:
+      'OpenAI for Government가 캘리포니아주와 주 전체 계약을 맺어 주·지방정부 기관이 ChatGPT Enterprise를 쓸 수 있게 했다. ' +
+      '사용자당 월 플랫폼 요금 없이 사용량 50% 할인이며 최소 좌석 수나 지출 약정이 없다.',
+    publishedAt: '2026-12-04',
+    collectedAt: '2026-12-08',
+    category: 'Corporate',
+    signal: '공공부문 AI',
+    url: 'https://openai.com/index/expanding-ai-access-california-government',
+  },
+  {
+    id: 'customer-stories-sierra-internal-ai-codex',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'Sierra, Codex 앱 서버로 사내 AI 플랫폼을 일주일 만에 구동',
+    summary:
+      'OpenAI가 고객 서비스 에이전트 기업 Sierra의 사내 플랫폼 Pinecone 사례를 소개했다. ' +
+      'Codex 앱 서버로 클라우드 에이전트를 일주일 만에 돌렸고, 석 달 걸릴 역할 기반 접근 제어 개편을 Codex로 이틀에 마쳤다고 한다.',
+    publishedAt: '2026-12-04',
+    collectedAt: '2026-12-08',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/sierra-internal-ai-codex',
+  },
+  {
     id: 'claude-platform-december-3-2026',
     source: 'Anthropic',
     kind: 'company',
