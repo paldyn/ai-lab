@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker><marker id="arrb" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="arrr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker></defs>
+<rect x="0" y="0" width="880" height="460" rx="12" fill="#0a0a0a"/>
+<text x="440" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">허친슨 추정의 표준편차</text>
+<text x="440" y="72" text-anchor="middle" font-size="16" font-weight="600" fill="#e8e8e8">d = 3072,  정확한 대각합 −1535.07</text>
+<line x1="100" y1="390" x2="760" y2="390" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="100" y1="390" x2="100" y2="100" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="770.0" y="394.0" text-anchor="start" font-size="13" fill="#888">탐침 수 m</text>
+<text x="100.0" y="92.0" text-anchor="middle" font-size="13" fill="#888">표준편차</text>
+<line x1="120.0" y1="390" x2="120.0" y2="396" stroke="#444"/>
+<text x="120.0" y="414.0" text-anchor="middle" font-size="13" fill="#888">1</text>
+<line x1="220.0" y1="390" x2="220.0" y2="396" stroke="#444"/>
+<text x="220.0" y="414.0" text-anchor="middle" font-size="13" fill="#888">2</text>
+<line x1="320.0" y1="390" x2="320.0" y2="396" stroke="#444"/>
+<text x="320.0" y="414.0" text-anchor="middle" font-size="13" fill="#888">4</text>
+<line x1="420.0" y1="390" x2="420.0" y2="396" stroke="#444"/>
+<text x="420.0" y="414.0" text-anchor="middle" font-size="13" fill="#888">8</text>
+<line x1="520.0" y1="390" x2="520.0" y2="396" stroke="#444"/>
+<text x="520.0" y="414.0" text-anchor="middle" font-size="13" fill="#888">16</text>
+<line x1="620.0" y1="390" x2="620.0" y2="396" stroke="#444"/>
+<text x="620.0" y="414.0" text-anchor="middle" font-size="13" fill="#888">32</text>
+<line x1="720.0" y1="390" x2="720.0" y2="396" stroke="#444"/>
+<text x="720.0" y="414.0" text-anchor="middle" font-size="13" fill="#888">64</text>
+<line x1="94" y1="390.0" x2="100" y2="390.0" stroke="#444"/>
+<text x="86.0" y="394.0" text-anchor="end" font-size="13" fill="#888">0</text>
+<line x1="94" y1="340.0" x2="100" y2="340.0" stroke="#444"/>
+<text x="86.0" y="344.0" text-anchor="end" font-size="13" fill="#888">10</text>
+<line x1="94" y1="290.0" x2="100" y2="290.0" stroke="#444"/>
+<text x="86.0" y="294.0" text-anchor="end" font-size="13" fill="#888">20</text>
+<line x1="94" y1="240.0" x2="100" y2="240.0" stroke="#444"/>
+<text x="86.0" y="244.0" text-anchor="end" font-size="13" fill="#888">30</text>
+<line x1="94" y1="190.0" x2="100" y2="190.0" stroke="#444"/>
+<text x="86.0" y="194.0" text-anchor="end" font-size="13" fill="#888">40</text>
+<line x1="94" y1="140.0" x2="100" y2="140.0" stroke="#444"/>
+<text x="86.0" y="144.0" text-anchor="end" font-size="13" fill="#888">50</text>
+<path d="M 120.0 124.5 L 127.6 131.4 L 135.2 138.1 L 142.8 144.7 L 150.4 151.0 L 158.0 157.2 L 165.6 163.3 L 173.2 169.2 L 180.8 174.9 L 188.4 180.5 L 195.9 185.9 L 203.5 191.2 L 211.1 196.4 L 218.7 201.4 L 226.3 206.3 L 233.9 211.1 L 241.5 215.8 L 249.1 220.3 L 256.7 224.7 L 264.3 229.0 L 271.9 233.2 L 279.5 237.2 L 287.1 241.2 L 294.7 245.1 L 302.3 248.8 L 309.9 252.5 L 317.5 256.1 L 325.1 259.6 L 332.7 262.9 L 340.3 266.2 L 347.8 269.5 L 355.4 272.6 L 363.0 275.6 L 370.6 278.6 L 378.2 281.5 L 385.8 284.3 L 393.4 287.1 L 401.0 289.7 L 408.6 292.4 L 416.2 294.9 L 423.8 297.4 L 431.4 299.8 L 439.0 302.1 L 446.6 304.4 L 454.2 306.6 L 461.8 308.8 L 469.4 310.9 L 477.0 312.9 L 484.6 314.9 L 492.2 316.9 L 499.7 318.8 L 507.3 320.6 L 514.9 322.4 L 522.5 324.2 L 530.1 325.9 L 537.7 327.6 L 545.3 329.2 L 552.9 330.8 L 560.5 332.3 L 568.1 333.8 L 575.7 335.3 L 583.3 336.7 L 590.9 338.1 L 598.5 339.4 L 606.1 340.7 L 613.7 342.0 L 621.3 343.3 L 628.9 344.5 L 636.5 345.7 L 644.1 346.8 L 651.6 347.9 L 659.2 349.0 L 666.8 350.1 L 674.4 351.1 L 682.0 352.1 L 689.6 353.1 L 697.2 354.1 L 704.8 355.0 L 712.4 355.9 L 720.0 356.8" stroke="#7777cc" stroke-width="2.5" fill="none"/>
+<path d="M 120.0 211.0 L 127.6 215.7 L 135.2 220.2 L 142.8 224.6 L 150.4 228.9 L 158.0 233.1 L 165.6 237.2 L 173.2 241.1 L 180.8 245.0 L 188.4 248.8 L 195.9 252.4 L 203.5 256.0 L 211.1 259.5 L 218.7 262.9 L 226.3 266.2 L 233.9 269.4 L 241.5 272.5 L 249.1 275.6 L 256.7 278.5 L 264.3 281.4 L 271.9 284.3 L 279.5 287.0 L 287.1 289.7 L 294.7 292.3 L 302.3 294.8 L 309.9 297.3 L 317.5 299.7 L 325.1 302.1 L 332.7 304.3 L 340.3 306.6 L 347.8 308.7 L 355.4 310.8 L 363.0 312.9 L 370.6 314.9 L 378.2 316.9 L 385.8 318.8 L 393.4 320.6 L 401.0 322.4 L 408.6 324.2 L 416.2 325.9 L 423.8 327.5 L 431.4 329.2 L 439.0 330.7 L 446.6 332.3 L 454.2 333.8 L 461.8 335.2 L 469.4 336.7 L 477.0 338.1 L 484.6 339.4 L 492.2 340.7 L 499.7 342.0 L 507.3 343.2 L 514.9 344.5 L 522.5 345.6 L 530.1 346.8 L 537.7 347.9 L 545.3 349.0 L 552.9 350.1 L 560.5 351.1 L 568.1 352.1 L 575.7 353.1 L 583.3 354.1 L 590.9 355.0 L 598.5 355.9 L 606.1 356.8 L 613.7 357.7 L 621.3 358.5 L 628.9 359.3 L 636.5 360.1 L 644.1 360.9 L 651.6 361.6 L 659.2 362.4 L 666.8 363.1 L 674.4 363.8 L 682.0 364.5 L 689.6 365.1 L 697.2 365.8 L 704.8 366.4 L 712.4 367.0 L 720.0 367.6" stroke="#7ec8e3" stroke-width="2.5" fill="none"/>
+<text x="230.0" y="165.0" text-anchor="start" font-size="13" fill="#7777cc">가우스  53.1 / √m</text>
+<text x="140.0" y="315.0" text-anchor="start" font-size="13" fill="#7ec8e3">라데마허  35.8 / √m</text>
+<circle cx="120.0" cy="123.5" r="5" fill="#e8e8e8" stroke="#7777cc" stroke-width="2"/>
+<circle cx="520.0" cy="328.0" r="5" fill="#e8e8e8" stroke="#7777cc" stroke-width="2"/>
+<circle cx="120.0" cy="210.5" r="5" fill="#e8e8e8" stroke="#7ec8e3" stroke-width="2"/>
+<circle cx="520.0" cy="344.0" r="5" fill="#e8e8e8" stroke="#7ec8e3" stroke-width="2"/>
+<text x="534.0" y="318.0" text-anchor="start" font-size="13" fill="#7777cc">실측 12.4</text>
+<text x="534.0" y="364.0" text-anchor="start" font-size="13" fill="#7ec8e3">실측 9.2</text>
+<text x="440.0" y="446.0" text-anchor="middle" font-size="13" fill="#888">점: 2,000번 반복 실측 · 선: 이론값. 탐침 하나가 역전파 한 번이다</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect width="880" height="500" rx="12" fill="#0a0a0a"/>
+<text x="440" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">강볼록에서 혼합 속도까지</text>
+<rect x="60" y="90" width="220" height="110" rx="8" fill="#111a22" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="170.0" y="128.6" text-anchor="middle" font-size="16" fill="#e8e8e8" font-weight="600">강볼록 퍼텐셜</text>
+<text x="170.0" y="149.9" text-anchor="middle" font-size="14" fill="#7ec8e3">∇²U ⪰ κ I</text>
+<text x="170.0" y="171.6" text-anchor="middle" font-size="13" fill="#888">예: N(0, σ²)에서 κ = 1/σ²</text>
+<rect x="330" y="90" width="220" height="110" rx="8" fill="#111a22" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="440.0" y="128.6" text-anchor="middle" font-size="16" fill="#e8e8e8" font-weight="600">로그–소볼레프 LSI(α)</text>
+<text x="440.0" y="149.9" text-anchor="middle" font-size="14" fill="#7ec8e3">KL ≤ I / (2α)</text>
+<text x="440.0" y="171.6" text-anchor="middle" font-size="13" fill="#888">⇒ KL(p_t‖π) ≤ e^(−2αt) KL(p_0‖π)</text>
+<rect x="600" y="90" width="220" height="110" rx="8" fill="#111a22" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="710.0" y="128.6" text-anchor="middle" font-size="16" fill="#e8e8e8" font-weight="600">푸앵카레 PI(λ)</text>
+<text x="710.0" y="149.9" text-anchor="middle" font-size="14" fill="#7ec8e3">Var(f) ≤ E|∇f|² / λ</text>
+<text x="710.0" y="171.6" text-anchor="middle" font-size="13" fill="#888">⇒ χ²(p_t‖π) ≤ e^(−2λt) χ²(p_0‖π)</text>
+<line x1="280" y1="145" x2="330" y2="145" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+<text x="305.0" y="128.0" text-anchor="middle" font-size="13" fill="#e8e8e8">α ≥ κ</text>
+<line x1="550" y1="145" x2="600" y2="145" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+<text x="575.0" y="128.0" text-anchor="middle" font-size="13" fill="#e8e8e8">λ ≥ α</text>
+<rect x="60" y="260" width="220" height="110" rx="8" fill="#111a22" stroke="#7777cc" stroke-width="1.5"/>
+<text x="170.0" y="298.6" text-anchor="middle" font-size="16" fill="#e8e8e8" font-weight="600">유계 섭동 U + V</text>
+<text x="170.0" y="319.9" text-anchor="middle" font-size="14" fill="#7777cc">α' ≥ α · e^(−osc V)</text>
+<text x="170.0" y="341.6" text-anchor="middle" font-size="13" fill="#888">볼록하지 않아도 LSI는 남는다</text>
+<path d="M 280 315 C 300 315, 400 260, 420 200" fill="none" stroke="#7777cc" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="600" y="260" width="220" height="110" rx="8" fill="#111a22" stroke="#e05555" stroke-width="1.5"/>
+<text x="710.0" y="298.6" text-anchor="middle" font-size="16" fill="#e8e8e8" font-weight="600">거꾸로는 안 된다</text>
+<text x="710.0" y="319.9" text-anchor="middle" font-size="14" fill="#e05555">π ∝ e^(−|x|): λ = 1/4</text>
+<text x="710.0" y="341.6" text-anchor="middle" font-size="13" fill="#888">LSI 상수는 없다(꼬리가 두껍다)</text>
+<line x1="710.0" y1="260" x2="710.0" y2="200" stroke="#e05555" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="722.0" y="236.0" text-anchor="start" font-size="13" fill="#e05555">⇏ LSI</text>
+<text x="440.0" y="420.0" text-anchor="middle" font-size="14" fill="#7ec8e3">한 봉우리 N(0, 1): κ = α = λ = 1</text>
+<text x="440.0" y="446.0" text-anchor="middle" font-size="14" fill="#7777cc">두 봉우리 ½N(−4, 1) + ½N(4, 1): λ = 6.2 × 10⁻⁴, 그러니 α ≤ 6.2 × 10⁻⁴</text>
+<text x="440.0" y="472.0" text-anchor="middle" font-size="13" fill="#888">화살표 방향으로만 성립한다. 상수가 클수록 빨리 섞인다</text>
+</svg>

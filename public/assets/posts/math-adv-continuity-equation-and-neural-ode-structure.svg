@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker><marker id="arrb" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="arrr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker></defs>
+<rect x="0" y="0" width="880" height="430" rx="12" fill="#0a0a0a"/>
+<text x="440" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">로그행렬식과 대각합이 읽는 칸</text>
+<text x="440" y="72" text-anchor="middle" font-size="16" font-weight="600" fill="#e8e8e8">d = 6으로 줄여 그린 야코비안</text>
+<text x="150.0" y="116.0" text-anchor="middle" font-size="16" fill="#e8e8e8" font-weight="600">일반 층</text>
+<rect x="78.0" y="134" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="102.0" y="134" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="126.0" y="134" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="150.0" y="134" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="174.0" y="134" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="198.0" y="134" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="78.0" y="158" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="102.0" y="158" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="126.0" y="158" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="150.0" y="158" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="174.0" y="158" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="198.0" y="158" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="78.0" y="182" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="102.0" y="182" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="126.0" y="182" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="150.0" y="182" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="174.0" y="182" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="198.0" y="182" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="78.0" y="206" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="102.0" y="206" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="126.0" y="206" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="150.0" y="206" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="174.0" y="206" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="198.0" y="206" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="78.0" y="230" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="102.0" y="230" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="126.0" y="230" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="150.0" y="230" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="174.0" y="230" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="198.0" y="230" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="78.0" y="254" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="102.0" y="254" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="126.0" y="254" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="150.0" y="254" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="174.0" y="254" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<rect x="198.0" y="254" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.55" stroke="#7777cc"/>
+<text x="150.0" y="310.0" text-anchor="middle" font-size="13" fill="#e8e8e8">행렬식에 36칸 전부</text>
+<text x="150.0" y="334.0" text-anchor="middle" font-size="13" fill="#888">LU 분해 ~ d³</text>
+<text x="440.0" y="116.0" text-anchor="middle" font-size="16" fill="#e8e8e8" font-weight="600">결합층</text>
+<rect x="368.0" y="134" width="22" height="22" rx="2" fill="#7ec8e3" fill-opacity="0.85" stroke="#7ec8e3"/>
+<rect x="392.0" y="134" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="416.0" y="134" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="440.0" y="134" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="464.0" y="134" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="488.0" y="134" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="368.0" y="158" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="392.0" y="158" width="22" height="22" rx="2" fill="#7ec8e3" fill-opacity="0.85" stroke="#7ec8e3"/>
+<rect x="416.0" y="158" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="440.0" y="158" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="464.0" y="158" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="488.0" y="158" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="368.0" y="182" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="392.0" y="182" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="416.0" y="182" width="22" height="22" rx="2" fill="#7ec8e3" fill-opacity="0.85" stroke="#7ec8e3"/>
+<rect x="440.0" y="182" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="464.0" y="182" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="488.0" y="182" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="368.0" y="206" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="392.0" y="206" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="416.0" y="206" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="440.0" y="206" width="22" height="22" rx="2" fill="#7ec8e3" fill-opacity="0.85" stroke="#7ec8e3"/>
+<rect x="464.0" y="206" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="488.0" y="206" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="368.0" y="230" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="392.0" y="230" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="416.0" y="230" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="440.0" y="230" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="464.0" y="230" width="22" height="22" rx="2" fill="#7ec8e3" fill-opacity="0.85" stroke="#7ec8e3"/>
+<rect x="488.0" y="230" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="368.0" y="254" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="392.0" y="254" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="416.0" y="254" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="440.0" y="254" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="464.0" y="254" width="22" height="22" rx="2" fill="#0a0a0a" fill-opacity="1" stroke="#2a2a2a"/>
+<rect x="488.0" y="254" width="22" height="22" rx="2" fill="#7ec8e3" fill-opacity="0.85" stroke="#7ec8e3"/>
+<text x="440.0" y="310.0" text-anchor="middle" font-size="13" fill="#e8e8e8">삼각: 대각 6칸의 곱</text>
+<text x="440.0" y="334.0" text-anchor="middle" font-size="13" fill="#888">비용 ~ d, 구조를 제약</text>
+<text x="730.0" y="116.0" text-anchor="middle" font-size="16" fill="#e8e8e8" font-weight="600">연속 시간</text>
+<rect x="658.0" y="134" width="22" height="22" rx="2" fill="#7ec8e3" fill-opacity="0.85" stroke="#7ec8e3"/>
+<rect x="682.0" y="134" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="706.0" y="134" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="730.0" y="134" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="754.0" y="134" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="778.0" y="134" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="658.0" y="158" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="682.0" y="158" width="22" height="22" rx="2" fill="#7ec8e3" fill-opacity="0.85" stroke="#7ec8e3"/>
+<rect x="706.0" y="158" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="730.0" y="158" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="754.0" y="158" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="778.0" y="158" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="658.0" y="182" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="682.0" y="182" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="706.0" y="182" width="22" height="22" rx="2" fill="#7ec8e3" fill-opacity="0.85" stroke="#7ec8e3"/>
+<rect x="730.0" y="182" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="754.0" y="182" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="778.0" y="182" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="658.0" y="206" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="682.0" y="206" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="706.0" y="206" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="730.0" y="206" width="22" height="22" rx="2" fill="#7ec8e3" fill-opacity="0.85" stroke="#7ec8e3"/>
+<rect x="754.0" y="206" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="778.0" y="206" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="658.0" y="230" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="682.0" y="230" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="706.0" y="230" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="730.0" y="230" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="754.0" y="230" width="22" height="22" rx="2" fill="#7ec8e3" fill-opacity="0.85" stroke="#7ec8e3"/>
+<rect x="778.0" y="230" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="658.0" y="254" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="682.0" y="254" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="706.0" y="254" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="730.0" y="254" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="754.0" y="254" width="22" height="22" rx="2" fill="#7777cc" fill-opacity="0.3" stroke="#555"/>
+<rect x="778.0" y="254" width="22" height="22" rx="2" fill="#7ec8e3" fill-opacity="0.85" stroke="#7ec8e3"/>
+<text x="730.0" y="310.0" text-anchor="middle" font-size="13" fill="#e8e8e8">대각합: 대각 6칸의 합</text>
+<text x="730.0" y="334.0" text-anchor="middle" font-size="13" fill="#888">구조 제약 없음</text>
+<text x="440.0" y="390.0" text-anchor="middle" font-size="13" fill="#888">결합층의 빈 칸은 0이다. 연속 시간은 칸이 다 차 있어도 대각만 읽는다</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs>
+<marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker>
+<marker id="arrb" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker>
+<marker id="arrr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker>
+<marker id="arrg" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker>
+</defs>
+<rect width="880" height="470" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="44.0" text-anchor="middle" font-size="21" font-weight="700" fill="#e8e8e8">지지집합이 갈린 두 분포: 발산은 멈추고 W₁은 θ를 따라간다</text>
+<line x1="90.0" y1="380.0" x2="440.0" y2="380.0" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="110.0" y1="400.0" x2="110.0" y2="90.0" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="440.0" y="404.0" text-anchor="middle" font-size="13" fill="#888">x</text>
+<text x="96.0" y="98.0" text-anchor="middle" font-size="13" fill="#888">y</text>
+<line x1="110.0" y1="380.0" x2="110.0" y2="140.0" stroke="#55c555" stroke-width="5"/>
+<line x1="230.0" y1="380.0" x2="230.0" y2="140.0" stroke="#7ec8e3" stroke-width="5"/>
+<line x1="226.0" y1="344.0" x2="118.0" y2="344.0" stroke="#e05555" stroke-width="2" marker-end="url(#arrr)"/>
+<line x1="226.0" y1="260.0" x2="118.0" y2="260.0" stroke="#e05555" stroke-width="2" marker-end="url(#arrr)"/>
+<line x1="226.0" y1="176.0" x2="118.0" y2="176.0" stroke="#e05555" stroke-width="2" marker-end="url(#arrr)"/>
+<text x="230.0" y="402.0" text-anchor="middle" font-size="13" fill="#7ec8e3">θ = 0.5</text>
+<text x="110.0" y="402.0" text-anchor="middle" font-size="13" fill="#55c555">0</text>
+<text x="98.0" y="144.0" text-anchor="end" font-size="13" fill="#888">1</text>
+<text x="244.0" y="154.0" text-anchor="start" font-size="13" fill="#7ec8e3">생성 Pθ</text>
+<text x="126.0" y="124.0" text-anchor="start" font-size="13" fill="#55c555">데이터 P₀</text>
+<text x="244.0" y="265.0" text-anchor="start" font-size="13" fill="#e05555">수평으로 θ만큼</text>
+<line x1="480.0" y1="380.0" x2="820.0" y2="380.0" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="650.0" y1="400.0" x2="650.0" y2="105.0" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="818.0" y="404.0" text-anchor="middle" font-size="13" fill="#888">θ</text>
+<text x="500.0" y="400.0" text-anchor="middle" font-size="13" fill="#888">-1</text>
+<text x="575.0" y="400.0" text-anchor="middle" font-size="13" fill="#888">-0.5</text>
+<text x="725.0" y="400.0" text-anchor="middle" font-size="13" fill="#888">0.5</text>
+<text x="800.0" y="400.0" text-anchor="middle" font-size="13" fill="#888">1</text>
+<line x1="500.0" y1="255.0" x2="800.0" y2="255.0" stroke="#444" stroke-width="0.6" stroke-dasharray="2,4"/>
+<text x="642.0" y="251.0" text-anchor="end" font-size="13" fill="#888">0.5</text>
+<line x1="500.0" y1="130.0" x2="800.0" y2="130.0" stroke="#444" stroke-width="0.6" stroke-dasharray="2,4"/>
+<text x="642.0" y="126.0" text-anchor="end" font-size="13" fill="#888">1.0</text>
+<polyline points="500.0,130.0 650.0,380.0 800.0,130.0" stroke="#7ec8e3" stroke-width="2.5" fill="none"/>
+<polyline points="500.0,206.7 647.0,206.7" stroke="#7777cc" stroke-width="2.5" fill="none"/>
+<polyline points="653.0,206.7 800.0,206.7" stroke="#7777cc" stroke-width="2.5" fill="none"/>
+<circle cx="650.0" cy="206.7" r="5" fill="#0a0a0a" stroke="#7777cc" stroke-width="2"/>
+<circle cx="650.0" cy="380.0" r="5" fill="#7777cc"/>
+<text x="796.0" y="116.0" text-anchor="end" font-size="13" fill="#7ec8e3">W₁ = |θ|</text>
+<text x="660.5" y="194.7" text-anchor="start" font-size="13" fill="#7777cc">JS = log 2</text>
+<text x="650.0" y="93.0" text-anchor="middle" font-size="13" fill="#e05555">KL = ∞ (θ ≠ 0)</text>
+<text x="440.0" y="440.0" text-anchor="middle" font-size="15" fill="#e8e8e8">θ = 1 → 0.5 → 0.1 동안 JS는 0.6931 그대로, W₁은 1 → 0.5 → 0.1</text>
+</svg>

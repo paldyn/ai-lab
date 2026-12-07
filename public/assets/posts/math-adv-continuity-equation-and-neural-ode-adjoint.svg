@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker><marker id="arrb" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="arrr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker></defs>
+<rect x="0" y="0" width="880" height="520" rx="12" fill="#0a0a0a"/>
+<text x="440" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">두 가지 역전파</text>
+<text x="440" y="72" text-anchor="middle" font-size="16" font-weight="600" fill="#e8e8e8">dx/dt = −θ₁x + θ₂ sin x,  x(0) = 1,  T = 2,  L = ½ x(T)²</text>
+<text x="70.0" y="112.0" text-anchor="start" font-size="13" fill="#e8e8e8" font-weight="600">정방향</text>
+<rect x="70" y="124" width="170" height="56" rx="8" fill="#111" stroke="#333"/>
+<text x="155.0" y="157.0" text-anchor="middle" font-size="13" fill="#e8e8e8" font-weight="600">x(0) = 1</text>
+<rect x="640" y="124" width="170" height="56" rx="8" fill="#111" stroke="#333"/>
+<text x="725.0" y="148.0" text-anchor="middle" font-size="13" fill="#e8e8e8" font-weight="600">x(T) = 2.1316</text>
+<text x="725.0" y="168.0" text-anchor="middle" font-size="13" fill="#888">L = 2.2719</text>
+<line x1="240" y1="152" x2="640" y2="152" stroke="#e8e8e8" stroke-width="2" marker-end="url(#arr)"/>
+<text x="440.0" y="140.0" text-anchor="middle" font-size="13" fill="#888">RK4 400걸음</text>
+<text x="70.0" y="232.0" text-anchor="start" font-size="13" fill="#e05555" font-weight="600">솔버를 그대로 역전파</text>
+<rect x="70" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="107" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="144" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="181" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="218" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="255" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="292" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="329" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="366" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="403" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="440" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="477" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="514" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="551" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="588" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="625" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="662" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="699" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="736" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<rect x="773" y="246" width="30" height="34" rx="4" fill="#e05555" fill-opacity="0.25" stroke="#e05555"/>
+<text x="440.0" y="306.0" text-anchor="middle" font-size="13" fill="#888">중간 상태 1,600개를 메모리에 쥐고 거꾸로 곱한다 — 걸음 수에 비례</text>
+<text x="70.0" y="356.0" text-anchor="start" font-size="13" fill="#7ec8e3" font-weight="600">수반 방법</text>
+<rect x="70" y="370" width="250" height="76" rx="8" fill="#111" stroke="#3a4a6e"/>
+<text x="195.0" y="404.0" text-anchor="middle" font-size="13" fill="#7ec8e3" font-weight="600">[x, a, g₁, g₂] 시각 0</text>
+<text x="195.0" y="424.0" text-anchor="middle" font-size="13" fill="#888">[1.0000, 0.5717, −3.3285, 1.6905]</text>
+<rect x="560" y="370" width="250" height="76" rx="8" fill="#111" stroke="#3a4a6e"/>
+<text x="685.0" y="404.0" text-anchor="middle" font-size="13" fill="#7ec8e3" font-weight="600">[x, a, g₁, g₂] 시각 T</text>
+<text x="685.0" y="424.0" text-anchor="middle" font-size="13" fill="#888">[2.1316, 2.1316, 0, 0]</text>
+<line x1="560" y1="408" x2="320" y2="408" stroke="#7ec8e3" stroke-width="2" marker-end="url(#arrb)"/>
+<text x="440.0" y="396.0" text-anchor="middle" font-size="13" fill="#888">시각을 거꾸로 함께 푼다</text>
+<text x="440.0" y="476.0" text-anchor="middle" font-size="13" fill="#888">든 것은 수 넷뿐 — 걸음 수와 무관.  g = dL/dθ, a(0) = dL/dx(0)</text>
+<text x="440.0" y="500.0" text-anchor="middle" font-size="13" fill="#55c555">유한 차분 (−3.328511, 1.690547)과 소수 여섯째 자리까지 같다</text>
+</svg>

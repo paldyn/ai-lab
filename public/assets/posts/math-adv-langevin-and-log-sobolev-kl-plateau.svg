@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect width="880" height="470" rx="12" fill="#0a0a0a"/>
+<text x="440" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">같은 랑주뱅 동역학, 두 목표의 KL(p_t ‖ π)</text>
+<line x1="110.0" y1="80" x2="110.0" y2="380" stroke="#444" stroke-width="1"/>
+<text x="110.0" y="400.0" text-anchor="middle" font-size="12" fill="#888">0.1</text>
+<line x1="246.0" y1="80" x2="246.0" y2="380" stroke="#444" stroke-width="1"/>
+<text x="246.0" y="400.0" text-anchor="middle" font-size="12" fill="#888">1</text>
+<line x1="382.0" y1="80" x2="382.0" y2="380" stroke="#444" stroke-width="1"/>
+<text x="382.0" y="400.0" text-anchor="middle" font-size="12" fill="#888">10</text>
+<line x1="518.0" y1="80" x2="518.0" y2="380" stroke="#444" stroke-width="1"/>
+<text x="518.0" y="400.0" text-anchor="middle" font-size="12" fill="#888">100</text>
+<line x1="654.0" y1="80" x2="654.0" y2="380" stroke="#444" stroke-width="1"/>
+<text x="654.0" y="400.0" text-anchor="middle" font-size="12" fill="#888">1000</text>
+<line x1="790.0" y1="80" x2="790.0" y2="380" stroke="#444" stroke-width="1"/>
+<text x="790.0" y="400.0" text-anchor="middle" font-size="12" fill="#888">10000</text>
+<line x1="110" y1="380.0" x2="790" y2="380.0" stroke="#444" stroke-width="1"/>
+<text x="100.0" y="384.0" text-anchor="end" font-size="12" fill="#888">0.0001</text>
+<line x1="110" y1="320.0" x2="790" y2="320.0" stroke="#444" stroke-width="1"/>
+<text x="100.0" y="324.0" text-anchor="end" font-size="12" fill="#888">0.001</text>
+<line x1="110" y1="260.0" x2="790" y2="260.0" stroke="#444" stroke-width="1"/>
+<text x="100.0" y="264.0" text-anchor="end" font-size="12" fill="#888">0.01</text>
+<line x1="110" y1="200.0" x2="790" y2="200.0" stroke="#444" stroke-width="1"/>
+<text x="100.0" y="204.0" text-anchor="end" font-size="12" fill="#888">0.1</text>
+<line x1="110" y1="140.0" x2="790" y2="140.0" stroke="#444" stroke-width="1"/>
+<text x="100.0" y="144.0" text-anchor="end" font-size="12" fill="#888">1</text>
+<line x1="110" y1="80.0" x2="790" y2="80.0" stroke="#444" stroke-width="1"/>
+<text x="100.0" y="84.0" text-anchor="end" font-size="12" fill="#888">10</text>
+<line x1="110" y1="380" x2="790" y2="380" stroke="#888" stroke-width="1.5"/>
+<line x1="110" y1="80" x2="110" y2="380" stroke="#888" stroke-width="1.5"/>
+<text x="790.0" y="422.0" text-anchor="end" font-size="13" fill="#888">시간 t (로그 눈금)</text>
+<text x="110.0" y="68.0" text-anchor="middle" font-size="13" fill="#888">KL</text>
+<polyline fill="none" stroke="#7ec8e3" stroke-width="2.5" points="110.0,90.4 114.0,90.7 117.9,91.1 121.9,91.6 125.9,92.0 129.9,92.5 133.8,93.1 137.8,93.6 141.8,94.2 145.7,94.9 149.7,95.5 153.7,96.3 157.6,97.1 161.6,97.9 165.6,98.8 169.6,99.7 173.5,100.7 177.5,101.8 181.5,103.0 185.4,104.2 189.4,105.5 193.4,106.9 197.4,108.4 201.3,110.1 205.3,111.8 209.3,113.6 213.2,115.6 217.2,117.7 221.2,119.9 225.2,122.3 229.1,124.9 233.1,127.6 237.1,130.5 241.0,133.7 245.0,137.0 249.0,140.6 252.9,144.4 256.9,148.5 260.9,152.8 264.9,157.5 268.8,162.5 272.8,167.8 276.8,173.5 280.7,179.7 284.7,186.2 288.7,193.2 292.7,200.6 296.6,208.6 300.6,217.2 304.6,226.3 308.5,236.1 312.5,246.5 316.5,257.7 320.5,269.6 324.4,282.4 328.4,296.1 332.4,310.7 336.3,326.4 340.3,343.1 344.3,361.0"/>
+<polyline fill="none" stroke="#7777cc" stroke-width="2.5" points="110.0,143.9 137.2,145.3 164.4,146.9 191.6,148.2 218.8,149.1 246.0,149.5 273.2,149.6 300.4,149.7 327.6,149.8 354.8,150.0 382.0,150.3 409.2,150.7 436.4,151.2 463.6,152.1 490.8,153.3 518.0,155.1 545.2,157.8 572.4,161.7 599.6,167.5 626.8,176.1 654.0,189.0 681.2,208.6 708.4,239.0 735.6,286.7 762.8,362.0"/>
+<line x1="110" y1="149.6" x2="790" y2="149.6" stroke="#e05555" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="785.0" y="139.6" text-anchor="end" font-size="13" fill="#e05555">log 2 = 0.693</text>
+<line x1="422.9" y1="120" x2="422.9" y2="380" stroke="#e8e8e8" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="422.9" y="112.0" text-anchor="middle" font-size="13" fill="#e8e8e8">t = 20</text>
+<line x1="682.2" y1="120" x2="682.2" y2="380" stroke="#e8e8e8" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="682.2" y="112.0" text-anchor="middle" font-size="13" fill="#e8e8e8">1/λ = 1612</text>
+<text x="412.9" y="136.9" text-anchor="end" font-size="13" fill="#7777cc">0.658</text>
+<circle cx="422.9" cy="150.9" r="5" fill="#e8e8e8"/>
+<text x="269.9" y="100.8" text-anchor="start" font-size="13" fill="#7ec8e3" font-weight="600">한 봉우리 N(0, 1)</text>
+<text x="281.8" y="186.4" text-anchor="start" font-size="13" fill="#7ec8e3">KL ≈ 8.32·e^(−2t)</text>
+<text x="541.9" y="231.4" text-anchor="middle" font-size="13" fill="#7777cc" font-weight="600">두 봉우리 ½N(−4, 1) + ½N(4, 1)</text>
+<text x="440.0" y="448.0" text-anchor="middle" font-size="13" fill="#888">출발 N(−4, 0.5²), dX = −∇U(X)dt + √2 dW. 두 봉우리는 격자 위 포커–플랑크의 정확한 풀이</text>
+</svg>

@@ -423,3 +423,5 @@ N=10000  Σ(ΔX)²: g=1 → 0.9902, g=1.2 → 1.4246   이산 경로 KL 376.78
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [포커–플랑크와 시간 역전: 역과정에 스코어가 나타나는 이유](/articles/math-adv-fokker-planck-and-time-reversal)
+
+**다음 글:** [랑주뱅 동역학의 수렴: 로그–소볼레프 부등식과 혼합 속도](/articles/math-adv-langevin-and-log-sobolev)
