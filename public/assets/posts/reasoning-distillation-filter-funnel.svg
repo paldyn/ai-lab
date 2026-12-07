@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
+<rect x="0" y="0" width="880" height="420" rx="12" fill="#0a0a0a"/>
+<text x="60" y="48" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8">필터를 지나며 줄어드는 궤적 수</text>
+<text x="60" y="74" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">가정한 예 — 문항 5,000개, 문항당 8회 샘플링</text>
+<text x="60" y="128" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8">생성</text>
+<text x="60" y="148" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">문항 5,000 × k=8</text>
+<rect x="200" y="110" width="520" height="44" rx="6" fill="#7777cc" opacity="0.35" stroke="#7777cc" stroke-width="1"/>
+<text x="734" y="137" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="700" fill="#e8e8e8">40,000</text>
+<text x="60" y="200" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8">정답 일치</text>
+<text x="60" y="220" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">55% 통과</text>
+<rect x="200" y="182" width="286" height="44" rx="6" fill="#7ec8e3" opacity="0.35" stroke="#7ec8e3" stroke-width="1"/>
+<text x="500" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="700" fill="#e8e8e8">22,000</text>
+<text x="566" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e05555">오답 궤적 18,000 폐기</text>
+<text x="60" y="272" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8">길이 상하한</text>
+<text x="60" y="292" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">15% 더 제외</text>
+<rect x="200" y="254" width="243" height="44" rx="6" fill="#7ec8e3" opacity="0.35" stroke="#7ec8e3" stroke-width="1"/>
+<text x="457" y="281" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="700" fill="#e8e8e8">18,700</text>
+<text x="523" y="281" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#9aa4b8">문항 3,900개에 몰림</text>
+<text x="60" y="344" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8">문항당 상한 2</text>
+<text x="60" y="364" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">최대 7,800</text>
+<rect x="200" y="326" width="96" height="44" rx="6" fill="#55c555" opacity="0.35" stroke="#55c555" stroke-width="1"/>
+<text x="310" y="353" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="700" fill="#e8e8e8">7,400</text>
+<text x="376" y="353" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#9aa4b8">학습에 쓰는 몫 18%</text>
+</svg>

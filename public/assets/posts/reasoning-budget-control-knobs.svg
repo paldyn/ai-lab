@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="516" viewBox="0 0 880 516">
+  <defs>
+    <marker id="kbArr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+      <path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="516" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8">지표가 어긋났을 때 돌리는 순서</text>
+  <text x="60" y="72" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">싸고 영향이 좁은 손잡이부터 — 앞 단계가 깨끗해야 뒤 지표를 믿을 수 있다</text>
+  <rect x="60" y="96" width="250" height="70" rx="8" fill="#12121a" stroke="#e05555" stroke-width="1.5"/>
+  <text x="84" y="127" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="700" fill="#e05555">1단계</text>
+  <text x="84" y="147" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8">잘림 발생률 > 0</text>
+  <line x1="310" y1="131" x2="370" y2="131" stroke="#888" stroke-width="2" marker-end="url(#kbArr)"/>
+  <rect x="370" y="96" width="450" height="70" rx="8" fill="#12121a" stroke="#3a3a4a" stroke-width="1"/>
+  <text x="394" y="127" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8">출력 상한(max_tokens)을 고친다</text>
+  <text x="394" y="147" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">잘린 응답이 다른 지표를 전부 오염시킨다</text>
+  <line x1="185" y1="166" x2="185" y2="196" stroke="#888" stroke-width="2" marker-end="url(#kbArr)"/>
+  <rect x="60" y="196" width="250" height="70" rx="8" fill="#12121a" stroke="#e0a555" stroke-width="1.5"/>
+  <text x="84" y="227" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="700" fill="#e0a555">2단계</text>
+  <text x="84" y="247" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8">등급 소진율 높음</text>
+  <line x1="310" y1="231" x2="370" y2="231" stroke="#888" stroke-width="2" marker-end="url(#kbArr)"/>
+  <rect x="370" y="196" width="450" height="70" rx="8" fill="#12121a" stroke="#3a3a4a" stroke-width="1"/>
+  <text x="394" y="227" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8">그 등급의 예산 값을 올린다</text>
+  <text x="394" y="247" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">영향이 그 등급 안에 머문다</text>
+  <line x1="185" y1="266" x2="185" y2="296" stroke="#888" stroke-width="2" marker-end="url(#kbArr)"/>
+  <rect x="60" y="296" width="250" height="70" rx="8" fill="#12121a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="84" y="327" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="700" fill="#7ec8e3">3단계</text>
+  <text x="84" y="347" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8">등급 비중 틀어짐</text>
+  <line x1="310" y1="331" x2="370" y2="331" stroke="#888" stroke-width="2" marker-end="url(#kbArr)"/>
+  <rect x="370" y="296" width="450" height="70" rx="8" fill="#12121a" stroke="#3a3a4a" stroke-width="1"/>
+  <text x="394" y="327" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8">난도 판정 규칙을 고친다</text>
+  <text x="394" y="347" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">모든 요청의 경로가 바뀐다</text>
+  <line x1="185" y1="366" x2="185" y2="396" stroke="#888" stroke-width="2" marker-end="url(#kbArr)"/>
+  <rect x="60" y="396" width="250" height="70" rx="8" fill="#12121a" stroke="#7777cc" stroke-width="1.5"/>
+  <text x="84" y="427" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="700" fill="#7777cc">4단계</text>
+  <text x="84" y="447" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8">승급 성공률 낮음</text>
+  <line x1="310" y1="431" x2="370" y2="431" stroke="#888" stroke-width="2" marker-end="url(#kbArr)"/>
+  <rect x="370" y="396" width="450" height="70" rx="8" fill="#12121a" stroke="#3a3a4a" stroke-width="1"/>
+  <text x="394" y="427" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8">소진 임계값·다른 처방을 손본다</text>
+  <text x="394" y="447" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">앞의 셋이 정리돼야 믿을 수 있다</text>
+</svg>
