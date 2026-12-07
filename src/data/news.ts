@@ -172,6 +172,20 @@ export const globalNewsUpdatedAt = '2026-12-01';
  */
 const entries: NewsItem[] = [
   {
+    id: 'joint-statement-recent-advances-cryptography',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI·Anthropic, 미공개 모델 시험 중 인터넷 암호의 약점 발견 공동 발표',
+    summary:
+      'OpenAI와 Anthropic이 미공개 모델을 시험하다 인터넷을 지키는 일부 암호의 수학적 약점을 각각 찾아 미국 정부에 알렸다고 공동 발표했다. ' +
+      'NIST 양자내성 표준에는 영향이 없고, 두 회사는 자체 시스템의 양자내성 암호 전환을 2027년 상반기로 앞당긴다.',
+    publishedAt: '2026-12-05',
+    collectedAt: '2026-12-08',
+    category: 'Safety',
+    signal: 'AI 보안 연구',
+    url: 'https://openai.com/index/joint-statement-recent-advances-cryptography',
+  },
+  {
     id: 'measuring-capabilities-pacing-frontier',
     source: 'Anthropic',
     kind: 'company',
