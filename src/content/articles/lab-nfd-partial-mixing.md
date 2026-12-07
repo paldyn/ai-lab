@@ -331,3 +331,5 @@ torch는 PyPI 휠(2.15.0)을 GPU 없이 CPU로만 썼습니다. Qwen3은 저장�
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [재순위를 걸 질의는 무엇으로 고르는가: 상위 다섯의 퍼짐은 점수 차와 같은 자리였고, 1위 점수와 질의 길이는 이득을 지키지 못했다](/articles/lab-rerank-confidence-signals)
+
+**다음 글:** [뜻만 같은 중복을 임베딩 유사도로 거를 때: 뉴스에서는 같은 발표 쌍보다 다른 발표 쌍이 더 닮았고, 문장을 섞은 사본은 MinHash가 더 잘 갈랐다](/articles/lab-paraphrase-duplicates)
