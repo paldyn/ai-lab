@@ -172,6 +172,76 @@ export const globalNewsUpdatedAt = '2026-12-01';
  */
 const entries: NewsItem[] = [
   {
+    id: 'claude-platform-december-3-2026',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Claude 플랫폼 리소스를 코드로 관리하는 Terraform provider 베타',
+    summary:
+      'Anthropic이 Claude Platform 리소스를 코드로 관리하는 Terraform provider를 베타로 냈다. ' +
+      '워크스페이스·서비스 계정 같은 조직 리소스와 Claude Managed Agents의 에이전트·환경·볼트·스킬을 다루며, Terraform Registry에서 anthropics/anthropic으로 설치한다.',
+    publishedAt: '2026-12-03',
+    collectedAt: '2026-12-08',
+    category: 'Product',
+    signal: '플랫폼 변경',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview#december-3-2026',
+  },
+  {
+    id: 'developers-tools-gemini-api-mid-conversation-updates',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Gemini API, 캐시를 유지한 채 대화 중 시스템 지시·도구 변경',
+    summary:
+      'Google이 Gemini API의 Interactions API에 system_input 단계를 프리뷰로 더했다. ' +
+      '대화 도중 시스템 지시와 함수 도구를 바꿔도 앞선 턴의 프롬프트 캐시가 유지되며, 모든 Gemini 4 모델에서 별도 요금 없이 쓴다.',
+    publishedAt: '2026-12-03',
+    collectedAt: '2026-12-08',
+    category: 'Product',
+    signal: '에이전트 도구',
+    url: 'https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates',
+  },
+  {
+    id: 'ai-google-ai-updates-november-2026',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google이 정리한 11월 AI 발표 — Gemini 4 Neon·Carbon·Hydrogen',
+    summary:
+      'Google이 11월에 내놓은 AI 발표를 한데 정리했다. ' +
+      'Gemini 4 Neon·Carbon·Hydrogen 출시, Genie 4 접근 확대, Gemini Omni 1.2 Flash 일반 공개, 검색의 Hydrogen 적용, 스마트 안경 사전 주문, TPU 8tx·8i Max, AlphaGenome 2가 들어갔다.',
+    publishedAt: '2026-12-03',
+    collectedAt: '2026-12-08',
+    category: 'Product',
+    signal: '월간 발표 정리',
+    url: 'https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026',
+  },
+  {
+    id: 'how-we-measure-alignment',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 정렬을 재는 세 가지 방법과 각각의 한계 공개',
+    summary:
+      'OpenAI가 모델 정렬을 측정하는 세 접근 — 정적 평가, 학습·배포 중 관찰, 감사 에이전트의 적대적 탐색 — 을 설명했다. ' +
+      '세대가 바뀔수록 모델이 평가 상황을 알아채는 비율이 높아져 평가의 현실성을 함께 올려야 한다고 적었다.',
+    publishedAt: '2026-12-03',
+    collectedAt: '2026-12-08',
+    category: 'Safety',
+    signal: '모델 정렬',
+    url: 'https://openai.com/index/how-we-measure-alignment',
+  },
+  {
+    id: 'customer-stories-intuit',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'Intuit·OpenAI, 서비스를 가로지르는 보안 검토 시스템 NightFalcon 공개',
+    summary:
+      'Intuit과 OpenAI가 Daybreak Red·Blue 모델로 여러 서비스·저장소에 걸친 업무 흐름의 보안 결함을 찾는 NightFalcon을 만들어 오픈소스로 냈다. ' +
+      'Intuit 사용에서 발견의 87%가 실제 취약점으로 확인돼 수정됐다.',
+    publishedAt: '2026-12-03',
+    collectedAt: '2026-12-08',
+    category: 'Product',
+    signal: 'AI 사이버 방어',
+    url: 'https://openai.com/business/customer-stories/intuit',
+  },
+  {
     id: 'expanding-our-salesforce-partnership',
     source: 'OpenAI',
     kind: 'company',

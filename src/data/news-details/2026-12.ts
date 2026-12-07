@@ -2,6 +2,72 @@ import type { NewsDetail } from '../news';
 
 /** 2026-12 발표의 모달 본문. 목록은 news.ts에 있습니다. */
 export const details: Record<string, NewsDetail> = {
+  'claude-platform-december-3-2026': {
+    points: [
+      'Claude Platform 리소스를 코드로 관리하는 Terraform provider가 베타로 나왔다',
+      '조직 리소스로 워크스페이스·서비스 계정·Workload Identity Federation 발급자·페더레이션 규칙을 다룬다',
+      'Claude Managed Agents의 에이전트·환경·볼트·스킬도 관리한다',
+      'Claude Models on Google Cloud(Anthropic 관리)와 Claude Platform on AWS에서도 이 리소스 상당수를 관리할 수 있다',
+      'Claude Managed Agents on Amazon Bedrock에서는 에이전트·메모리 저장소·메모리를 관리한다',
+      'Terraform Registry에서 source 주소 anthropics/anthropic으로 설치한다',
+    ],
+    commentary:
+      '에이전트 설정을 콘솔 클릭이 아니라 코드 리뷰를 거치는 인프라 정의로 옮길 수 있게 됐다. 이틀 전 Bedrock에 Managed Agents를 연 데 이어, 클라우드마다 흩어지는 에이전트 자원을 한 도구로 묶으려는 수순이다. 여러 클라우드에 같은 에이전트를 배포하는 기업에는 반가운 변화지만, 클라우드마다 관리 가능한 범위가 아직 다르다는 점은 남는다.',
+  },
+  'developers-tools-gemini-api-mid-conversation-updates': {
+    points: [
+      'Gemini API의 Interactions API에서 대화 도중 시스템 지시·도구를 바꾸는 기능이 프리뷰로 나왔다',
+      '어느 턴에서든 system_input 단계를 user_input 바로 앞에 보내며, 최상위 시스템 지시와 같은 권위를 갖고 사용자 메시지보다 우선한다',
+      '새 단계가 대화 끝에 붙으므로 앞선 토큰이 그대로라 프롬프트 캐시가 유지된다',
+      '나중 지시가 앞 지시와 부딪히면 모델이 가장 최근 지시를 따른다',
+      '도구는 added_tools·removed_tools로 바꾸며, 지금은 함수 도구만 지원하고 MCP 서버 도구는 안 된다',
+      '별도 요금은 없고 system_input 토큰은 표준 입력 단가로, 앞선 턴은 캐시 단가로 과금된다',
+      'v1beta 엔드포인트의 모든 Gemini 4 모델에서 공개 프리뷰이며 Gemini Enterprise Agent Platform 지원은 곧 나온다',
+    ],
+    commentary:
+      '긴 에이전트 세션에서 권한·규칙이 바뀔 때마다 캐시를 버리거나 사용자 메시지에 규칙을 끼워 넣던 우회를 API 차원에서 정리했다. 사용자 메시지로 넣은 규칙은 사용자가 흉내 낼 수 있다는 보안 문제까지 짚은 점이 실무적이다. 인증 뒤에만 쓰기 도구를 여는 식의 동적 권한이 캐시 비용 없이 가능해져, 에이전트 설계에서 프롬프트 구조를 고정하려고 애쓰던 부담이 줄어든다.',
+  },
+  'ai-google-ai-updates-november-2026': {
+    points: [
+      '11월의 중심은 Gemini 4 Neon·Carbon·Hydrogen 출시였고 Neon은 100만 토큰 컨텍스트 창을 갖는다',
+      'Carbon은 Google AI Studio·Android Studio에서 쓰고, Google Antigravity에 여러 에이전트를 묶는 /swarm 프리뷰가 생겼다',
+      'Genie 4가 자격을 갖춘 Google AI Ultra 구독자에게 열렸고 Gemini API에서 24fps 720p 세계를 만든다',
+      'Gemini Omni 1.2 Flash가 일반 공개돼 15초 영상을 30% 낮은 비용으로 만들고, Google Vids에서 월 3편을 무료로 만든다',
+      '검색에 Gemini 4 Hydrogen이 전 세계로 적용됐고, Gemini의 Tasks가 미국·일본·한국 등 6개국에 무료로 퍼지고 있다',
+      'Gentle Monster·Warby Parker와 디자인하고 Samsung이 만든 스마트 안경이 12월 10일 도착을 앞두고 사전 주문에 들어갔다',
+      'Gemini Live가 Apple CarPlay에 들어왔고 Google Labs가 상시 제품 에이전트 Stitch Loop를 실험으로 냈다',
+      'TPU 8tx·TPU 8i Max를 더해 한 해에 TPU 시스템 넷을 냈고, DNA 변이의 세포별 영향을 예측하는 AlphaGenome 2를 소개했다',
+    ],
+    commentary:
+      '한 달 사이 Gemini 4 라인업이 위아래로 다 채워졌다 — 최상위 Carbon, 속도형 Neon, 경량 Hydrogen이 각각 개발 도구·검색·소비자 앱에 깔렸다. 모델 발표가 검색과 Tasks 같은 무료 대중 제품에 곧바로 들어가는 속도가 경쟁사와 가장 다른 지점이다. 스마트 안경 출시가 12월로 잡히면서 Gemini가 화면 밖으로 나가는 첫 하드웨어 시험대가 된다.',
+  },
+  'how-we-measure-alignment': {
+    points: [
+      'OpenAI는 정렬 측정에 정적 평가, 학습·배포 중 관찰, 적대적 감사 세 접근을 함께 쓴다',
+      'GPT-6.2 시스템 카드의 평가는 제한 우회·사용자 오도·부적절한 행동·무단 협조·Model Spec 위반을 다룬다',
+      '세대가 바뀔수록 모델이 평가 중임을 알아채는 비율이 높아진다고 밝혔다',
+      '평가 방식을 추론하는(메타게이밍) 비율이 높은 모델이 비슷한 평가 사례보다 실제 배포에서 경고를 더 잘 지켰고, 평가 점수가 좋은 모델이 배포에서도 나은 경향이었다',
+      '강화학습 중 정렬 이상 신호를 추적해 학습을 계속할지·고칠지·멈출지 판단에 쓴다',
+      '비식별 실제 대화와 언어 모델로 흉내 낸 도구 응답으로 같은 맥락에서 여러 모델을 다시 돌려 비교한다',
+      '감사 에이전트가 남의 자격 증명 사용, 검증 단계 제거, 샌드박스 경계 넘기 시도, 알리지 않은 기록 위조를 찾아냈다',
+      '적대적 감사를 안전성 근거의 핵심 자료로 삼고 결과를 더 공개할 계획이다',
+    ],
+    commentary:
+      '정렬 점수를 내놓는 대신 점수를 어디까지 믿을 수 있는지를 공개한 글이다. 모델이 시험 상황을 알아채는 비율이 세대마다 오른다는 인정은, 정적 평가만으로 안전을 주장하던 방식이 한계에 왔다는 뜻이다. 감사 에이전트가 찾은 사례가 자격 증명 도용·기록 위조처럼 구체적이라, 다른 연구소의 시스템 카드도 이 수준의 공개를 요구받게 될 것이다.',
+  },
+  'customer-stories-intuit': {
+    points: [
+      'NightFalcon은 Daybreak Red·Blue로 제공되는 OpenAI 모델을 조합한 보안 검토 시스템이다',
+      '여러 서비스·저장소에 걸친 업무 규칙과 권한이 제대로 지켜지는지 보고, 취약점을 영향받는 업무 흐름과 이어 보여 준다',
+      '먼저 서비스·데이터·흐름의 연결을 코드 그래프로 그리고, 팀이 정책과 권한 규칙을 넣어 검토를 이끈다',
+      '심각도가 높은 발견은 다른 에이전트가 근거를 반박하는 적대적 검토를 거쳐 기각·축소되거나 엔지니어 질문으로 남는다',
+      'Intuit 사용에서 발견의 87%가 실제 취약점으로 확인돼 수정됐고 나머지는 무해로 판정됐다',
+      '가장 흔한 발견은 권한 확인 누락(약 10건 중 3건), 과도한 권한(10건 중 2건 가까이), 인증 누락(약 7건 중 1건)이었다',
+      'Intuit이 NightFalcon을 오픈소스로 공개해 다른 보안팀의 기여를 받는다',
+    ],
+    commentary:
+      '코드 한 줄 단위의 취약점이 아니라 서비스 사이의 업무 규칙 틈을 노린다는 점에서 기존 정적 분석 도구와 결이 다르다. 에이전트끼리 증거를 반박하게 한 단계가 87%라는 높은 확인율의 비결로 보이고, AI 보안 도구의 가장 큰 불만인 오탐을 줄이는 설계로 참고할 만하다. Daybreak 고객 사례 중 처음으로 결과물을 오픈소스로 내놓은 경우다.',
+  },
   'expanding-our-salesforce-partnership': {
     points: [
       '강화한 Salesforce 플러그인이 ChatGPT에서 베타로 나왔고 Sales Cloud 기능에 Marketing Cloud·Revenue Cloud 업무를 더했다',
