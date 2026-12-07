@@ -172,6 +172,76 @@ export const globalNewsUpdatedAt = '2026-12-01';
  */
 const entries: NewsItem[] = [
   {
+    id: 'expanding-our-salesforce-partnership',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI·Salesforce 협력 확대 — ChatGPT·dots에 Salesforce 업무 연결',
+    summary:
+      'OpenAI가 Salesforce 플러그인을 강화해 Sales·Marketing·Revenue Cloud 업무를 ChatGPT와 dots에서 다루게 했다(베타). ' +
+      'Salesforce는 전 개발자·지식 노동자에게 ChatGPT Enterprise와 Codex를 열고, Slack Voice에 GPT-Live 모델을 쓴다.',
+    publishedAt: '2026-12-02',
+    collectedAt: '2026-12-08',
+    category: 'Product',
+    signal: '기업용 에이전트',
+    url: 'https://openai.com/index/expanding-our-salesforce-partnership',
+  },
+  {
+    id: 'bringing-dots-to-more-people-in-chatgpt',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, dots를 ChatGPT Plus로 넓히고 유럽·영국·스위스에 출시',
+    summary:
+      'OpenAI가 상시 에이전트 dots를 전 세계 ChatGPT Plus와 EEA·영국·스위스로 넓혔다. ' +
+      '1Password·비밀번호 관리자 로그인, ChatGPT Wallet 결제, CarPlay·문자 호출, 진행 상황 보기와 dots 개인정보 센터가 함께 나왔다.',
+    publishedAt: '2026-12-02',
+    collectedAt: '2026-12-08',
+    category: 'Product',
+    signal: '상시 에이전트',
+    url: 'https://openai.com/index/bringing-dots-to-more-people-in-chatgpt',
+  },
+  {
+    id: 'the-demand-for-frontier-intelligence',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 기업 사용자의 대형 추론 모델 요청이 7개월 새 3.5배',
+    summary:
+      'OpenAI Economic Research가 ChatGPT Business·Enterprise 사용자의 대형 추론 모델 사용을 분석했다. ' +
+      '4월 20일~11월 22일 활성 사용자당 주간 프런티어 모델 요청이 3.5배 늘어 전체 요청 증가(1.4배)를 앞섰고, 기술 직군이 더 많이 썼다.',
+    publishedAt: '2026-12-02',
+    collectedAt: '2026-12-08',
+    category: 'Research',
+    signal: '경제 연구',
+    url: 'https://openai.com/index/the-demand-for-frontier-intelligence',
+  },
+  {
+    id: 'customer-stories-godaddy',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'GoDaddy, Daybreak로 신제품마다 침투 테스트를 자동화',
+    summary:
+      'OpenAI가 GoDaddy의 보안 활용 사례를 소개했다. Daybreak 기반 AI 침투 테스트 플랫폼이 신제품과 주요 개선마다 보안 점검을 자동으로 돌리고, ' +
+      'Daybreak Blue는 코드 리뷰·취약점 분류에, Red는 레드팀에 쓴다.',
+    publishedAt: '2026-12-02',
+    collectedAt: '2026-12-08',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/godaddy',
+  },
+  {
+    id: 'customer-stories-momentic',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'Momentic, GPT-6.2 Sol·GPT-6 Luna로 스스로 고쳐지는 테스트 구축',
+    summary:
+      'OpenAI가 테스트 자동화 스타트업 Momentic의 사례를 소개했다. GPT-6.2 Sol이 테스트를 계획하고 GPT-6 Luna가 조작을 맡아, ' +
+      '제품이 바뀌면 테스트를 고치고 AI QA 엔지니어 Mo가 앱을 직접 써 보며 버그를 재현해 보고한다.',
+    publishedAt: '2026-12-02',
+    collectedAt: '2026-12-08',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/momentic',
+  },
+  {
     id: 'learn-deploying-daybreak-red',
     source: 'OpenAI',
     kind: 'model',

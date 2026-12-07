@@ -2,6 +2,72 @@ import type { NewsDetail } from '../news';
 
 /** 2026-12 발표의 모달 본문. 목록은 news.ts에 있습니다. */
 export const details: Record<string, NewsDetail> = {
+  'expanding-our-salesforce-partnership': {
+    points: [
+      '강화한 Salesforce 플러그인이 ChatGPT에서 베타로 나왔고 Sales Cloud 기능에 Marketing Cloud·Revenue Cloud 업무를 더했다',
+      '음성으로 고객 정보를 짚고, dots에게 브리핑 갱신·후속 연락 같은 지속 업무를 맡기며 ChatGPT나 Slack에서 지시할 수 있다',
+      'Revenue Cloud의 제품·가격 데이터로 견적을 만들고 Salesforce 승인 절차로 보내는 흐름도 포함된다',
+      '워크스페이스 관리자가 플러그인 접근과 쓰기 동작 허용을 정하고, Salesforce는 연결 계정의 권한·승인 규칙을 그대로 적용한다',
+      'Salesforce는 모든 개발자·지식 노동자에게 ChatGPT Enterprise와 Codex를 제공한다',
+      'Slack Voice가 OpenAI GPT-Live 모델로 Slackbot과 음성 대화를 지원하고, GovSlack에도 Bedrock 정부용 제공 뒤 OpenAI 모델을 선택지로 둘 계획이다',
+      'Salesforce는 Daybreak 프로그램에 파트너이자 고객으로 합류한다',
+      '광고주는 Salesforce Data 360으로 ChatGPT Ads 전환을 측정할 수 있고, Tableau 플러그인도 별도로 쓸 수 있다',
+    ],
+    commentary:
+      '전날 AWS와의 발표에 이어 기업 업무 시스템 쪽 동맹을 하나 더 굳혔다. 핵심은 Salesforce 데이터를 ChatGPT로 끌어오는 것보다 dots에게 계정 관리 같은 지속 업무를 맡기는 구조다 — 권한과 승인을 Salesforce 쪽에 그대로 두어, 기업이 가장 걱정하는 쓰기 권한 문제를 기존 체계로 넘긴 설계다. Salesforce가 자체 Agentforce를 키우면서도 OpenAI 쪽 에이전트에 문을 연 점이 눈에 띈다.',
+  },
+  'bringing-dots-to-more-people-in-chatgpt': {
+    points: [
+      'dots가 전 세계 ChatGPT Plus로 열리고 EEA·영국·스위스에서도 쓸 수 있게 됐다',
+      '이제 Plus·Pro·Business Standard·Business Premium에서 쓰고, ChatGPT Enterprise에서는 기본으로 켜진다',
+      '승인을 받으면 개인 1Password 금고나 ChatGPT 비밀번호 관리자의 로그인을 dot의 클라우드 컴퓨터에서 채운다',
+      'American Express·Chase·Mastercard·Visa와 만든 ChatGPT Wallet으로 결제까지 맡길 수 있고, 미국의 Plus·Pro 사용자에게 열렸다',
+      'ChatGPT·Slack 외에 ChatGPT 통화·Apple CarPlay로 부르고, 자격을 갖춘 Pro 사용자는 iMessage·RCS 문자로도 부른다',
+      'dot 전용 이메일 주소와 회의 참여 기능은 준비 중이라고 밝혔다',
+      'ChatGPT 앱의 dot 프로필에서 진행 중인 일과 백그라운드 감시 항목을 보고 지울 수 있다',
+      '새 dots 개인정보 센터를 열었고, Plus·Pro·Business에 탭 고정과 More 탭이 있는 새 모바일 화면을 배포한다',
+    ],
+    commentary:
+      '9월 Pro·Business Premium으로 시작한 dots가 두 달 만에 Plus까지 내려왔다. 상시 에이전트를 대중 요금제에 여는 순간 비용과 안전이 함께 커지는데, OpenAI는 결제·로그인처럼 위험이 큰 동작을 매번 승인받는 쪽으로 풀었다. 카드사 넷과 만든 Wallet은 에이전트가 사람 대신 결제하는 표준 경쟁의 첫 수로 볼 만하고, 유럽 출시는 규제 검토를 통과했다는 뜻이기도 하다.',
+  },
+  'the-demand-for-frontier-intelligence': {
+    points: [
+      'ChatGPT Business·Enterprise 사용자를 GPT-5.5(4월)·GPT-5.6(7월)·GPT-6(9월 초) 출시 전후로 분석했다',
+      '여기서 프런티어는 GPT-5.5-Thinking·GPT-6-Astra 같은 대형 추론 모델을 뜻하고, Instant·Luna는 제외했다',
+      '4월 20일~11월 22일 활성 기업 사용자당 주간 프런티어 모델 요청은 3.5배, 전체 요청은 1.4배 늘었다',
+      '엔지니어링·IT 같은 기술 직군이 행정·영업보다 대형 추론 모델을 더 자주 썼다',
+      '연구 부서 평균 사용자가 프런티어 모델로 보내는 메시지 비중은 기업 사용자 평균의 1.18배였다',
+      'GDPval에서 GPT-5.6의 개선 폭이 큰 부서일수록 프런티어 모델 사용 비중이 빨리 늘었고, 19개 부서의 상관계수는 0.34였다',
+      '벤치마크가 사용 예측에 쓸모가 있지만 사용을 좌우하는 요인을 다 설명하지는 못한다고 적었다',
+    ],
+    commentary:
+      '모델 회사가 자기 고객 데이터로 「비싼 모델을 실제로 더 쓰는가」를 내놓은 드문 자료다. 요청이 3.5배 늘었다는 수치는 추론 모델 수요가 공급을 끌고 있다는 OpenAI의 컴퓨트 증설 논리를 받쳐 준다. 다만 상관계수 0.34는 벤치마크 향상이 사용 증가를 설명하는 몫이 크지 않다는 뜻이기도 해, 벤치마크 점수로 도입을 정하는 기업에게는 참고할 만한 경고다.',
+  },
+  'customer-stories-godaddy': {
+    points: [
+      'GoDaddy가 OpenAI Daybreak 기반 AI 침투 테스트 플랫폼을 만들었다',
+      '이 플랫폼은 신제품이나 주요 개선이 나올 때마다 보안 테스트를 자동으로 돌려 출시 과정에 넣는다',
+      'Daybreak Blue는 개발자의 코드 리뷰와 취약점 분류를, Daybreak Red는 보안팀의 공격자 관점 테스트를 맡는다',
+      '설계 검토·위협 모델링·코드 리뷰까지 잇는 AI 보조 보안 흐름 안에 침투 테스트 플랫폼을 둔다',
+      '자동화가 직접 실행할 범위와 사람 판단이 필요한 결정은 결과·되돌릴 수 있는지·고객 영향을 따져 팀이 정한다',
+      '같은 능력을 레거시 시스템과 코드 밖의 네트워크·시스템 의존 관계로 넓히는 중이다',
+    ],
+    commentary:
+      'Daybreak 고객 사례가 대부분 보안 회사였던 데 비해 GoDaddy는 수백만 소상공인 사이트를 떠안은 일반 플랫폼이다. 출시 속도를 보안 점검이 못 따라가는 문제를 사람을 늘리지 않고 출시 파이프라인 자체에 공격 테스트를 넣어 푼 사례라, AI 코딩으로 출시량이 늘어난 회사들이 다음에 부딪힐 자리를 보여 준다.',
+  },
+  'customer-stories-momentic': {
+    points: [
+      'Momentic은 GPT-6.2 Sol과 GPT-6 Luna로 브라우저 자동화와 스스로 유지되는 테스트 묶음을 돌린다',
+      '2026년 9~11월에 커밋 120만 개를 시험했고 고객용 테스트를 360만 회 넘게 돌렸다',
+      'AI QA 엔지니어 Mo는 웹·모바일·데스크톱 앱을 직접 써 보며 버그를 찾고, 재현 절차·네트워크·콘솔 로그·영상과 함께 보고한다',
+      'Mo는 GPT-6.2 Sol로 테스트를 계획해 병렬로 돌리고 GPT-6 Luna가 조작을 맡으며, 같은 기간 2,400여 조직에서 1만 5,000회 넘게 쓰였다',
+      '자체 공개 벤치마크 QA Bench에서 Mo가 사람이 표시한 버그를 Claude Code 최적 구성보다 4.6배 많이 찾았다고 밝혔다',
+      '제품은 시각 이해·기능 판정·요소 찾기·영상 추론 등을 맡는 하위 에이전트 20여 개로 이뤄진다',
+      '실패 원인 분류 에이전트와 자동 복구 에이전트가 UI 변경과 실제 버그를 가려 테스트를 고친다',
+    ],
+    commentary:
+      'AI 코딩 도구로 코드 생산이 빨라지면서 병목이 검증으로 옮겨 가고 있다는 점을 잘 보여 주는 사례다. 계획에는 큰 모델, 클릭 같은 반복 조작에는 작은 모델을 나눠 쓰는 구성은 비용을 맞추는 전형이 됐다. 다만 Claude Code 대비 4.6배라는 수치는 Momentic이 만든 벤치마크에서 나온 것이라 독립 검증이 필요하다.',
+  },
   'blog-cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research': {
     points: [
       '후보 약물·면역 신호·유전자 교란에 세포가 어떻게 반응할지 예측하는 오픈 파운데이션 모델이다',
