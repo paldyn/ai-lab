@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-01';
+export const globalNewsUpdatedAt = '2026-12-03';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -284,6 +284,20 @@ const entries: NewsItem[] = [
     url: 'https://openai.com/index/how-we-measure-alignment',
   },
   {
+    id: 'customer-stories-pillsbury',
+    source: 'OpenAI',
+    kind: 'company',
+    title: '로펌 Pillsbury, ChatGPT Enterprise로 쌓아 온 법률 지식 활용 구상',
+    summary:
+      'OpenAI가 로펌 Pillsbury의 최고AI책임자 Oz Benamram 인터뷰를 실었다. ChatGPT Enterprise를 쓰는 이 로펌은 과거 M&A 거래의 조항 문구를 찾아 비교해 ' +
+      '변호사가 새 사건에 참고하게 하는 쓰임을 그리고, 모든 답을 출처에 묶어 판단은 변호사에게 남긴다고 밝혔다.',
+    publishedAt: '2026-12-03',
+    collectedAt: '2026-12-08',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/pillsbury',
+  },
+  {
     id: 'customer-stories-intuit',
     source: 'OpenAI',
     kind: 'company',
@@ -296,6 +310,34 @@ const entries: NewsItem[] = [
     category: 'Product',
     signal: 'AI 사이버 방어',
     url: 'https://openai.com/business/customer-stories/intuit',
+  },
+  {
+    id: 'joint-statement-post-quantum-cryptography',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI·Anthropic·Google 등 9개사, 양자내성 암호 전환 지지 공동 성명',
+    summary:
+      'Amazon·Anthropic·Apple·Cloudflare·Google·Meta·Microsoft·OpenAI·Oracle이 공동 성명을 냈다. ' +
+      'NIST 양자내성 암호 표준 알고리즘으로 옮기고 전환을 서두르라는 미국 정부 지침을 지지하며, 인터넷 전반의 전환을 돕겠다고 밝혔다.',
+    publishedAt: '2026-12-02',
+    collectedAt: '2026-12-08',
+    category: 'Safety',
+    signal: '양자내성 암호 전환',
+    url: 'https://openai.com/index/joint-statement-post-quantum-cryptography',
+  },
+  {
+    id: 'customer-stories-leave-a-nest',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'Leave a Nest CIO, dots로 발표 자료 오류 잡고 사용 한도 요청 처리',
+    summary:
+      'OpenAI가 일본 Leave a Nest의 CIO George Yoshida의 dots·Codex 활용 사례를 소개했다. 묻지 않아도 dot이 발표 자료의 낡은 설명을 찾아 고칠 문구를 냈고, ' +
+      '직원의 ChatGPT 사용 한도 요청·검토·변경을 Slack 스레드 하나에서 처리한다. 11월 10일 기준 그룹 안 dots는 44개다.',
+    publishedAt: '2026-12-02',
+    collectedAt: '2026-12-08',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/leave-a-nest',
   },
   {
     id: 'expanding-our-salesforce-partnership',
