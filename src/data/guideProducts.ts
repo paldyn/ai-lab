@@ -285,6 +285,11 @@ export const guideProducts: Product[] = [
       **다만 표를 그대로 옮긴 것이 아닙니다.** 같은 표에서 GPT-5.4와 GPT-5.4 mini도
       ChatGPT web이 true인데 은퇴일로 걸러 뺐습니다 — 페이지가 말한 사실이 아니라
       우리가 내린 판단이라 여기 적어 둡니다. 되살릴지 말지는 다시 훑을 때 정합니다.
+
+      **GPT-5.6 Sol · Terra는 2026-12-23에 빠질 예정입니다**(2026-12-08 확인). 모델 릴리스 노트(9624314)
+      「We’re targeting December 23 to retire GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in ChatGPT Work and
+      Codex. GPT-5.6 Luna will remain available in Work and Codex.」 Codex 선택기에서는 12-02에 이미 빠져 거기서만
+      뺐고, Work는 그날까지 둡니다 — 12-23 뒤에 다시 열어 뺍니다.
     */
     oneLine: '목표를 넘기면 계획을 세우고 실행까지 하는 업무 에이전트.',
     officialUrl: 'https://learn.chatgpt.com/docs/get-started-with-work',
@@ -314,11 +319,14 @@ export const guideProducts: Product[] = [
       'gpt-6-1-terra',
       'gpt-6-astra',
       'gpt-6-sol',
-      'gpt-5-6-sol',
-      'gpt-5-6-terra',
       'gpt-6-luna',
       'gpt-5-6-luna',
     ],
+    /*
+      **2026-12-08에 GPT-5.6 Sol · Terra를 뺐습니다.** 변경 기록과 모델 페이지 「On December 2, 2026, Codex removed
+      GPT-5.6 Sol and GPT-5.6 Terra from the model picker for most users.」(대체: Sol → GPT-6.2 Sol, Terra → GPT-6.1
+      Terra). 모델 릴리스 노트 「GPT-5.6 Luna will remain available in Work and Codex.」라 Luna는 남깁니다.
+    */
     /*
       **2026-09-29에 고쳤습니다.** GPT-6 Sol·Luna가 들어오고(Codex 변경 기록 2026-09-22 「GPT-6
       Sol and GPT-6 Luna are rolling out to Codex and ChatGPT Work」, 모델 페이지 「In ChatGPT,

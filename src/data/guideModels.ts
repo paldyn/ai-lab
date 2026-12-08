@@ -743,12 +743,14 @@ const models: ModelInfo[] = [
       model. It delivers Gemini 4 intelligence with faster responses and lower token spend per turn compared
       to Gemini 4 Carbon across complex coding, agentic, math, and science tasks.」로 바뀌었습니다. 카드 차례는
       Carbon · Neon · Hydrogen 뒤로 밀렸지만 legacy · previous-generation이라는 말은 없어 `current`는 그대로입니다.
+
+      **2026-12-08에 구세대로 내렸습니다.** 변경 기록 2026-12-01 「**Gemini 4 Argon deprecation**」, 모델 페이지
+      「Gemini 4 Argon (`gemini-4-argon`) is a deprecated Gemini 4 frontier reasoning model. Starting December 15, 2026,
+      API requests automatically route to [Gemini 4 Carbon](/docs/models/gemini-4-carbon).」 위의 쓰임 문장이 그
+      문장으로 바뀌어 쓰임도 `null`로 내렸습니다. Antigravity 표에는 아직 Enterprise ✅로 서서 제품 목록에는 둡니다.
     */
-    useWhen: {
-      text: '복잡한 코딩·에이전트·수학·과학 작업에(Carbon보다 빠르고 토큰을 덜 쓴다)',
-      url: 'https://ai.google.dev/gemini-api/docs/models/gemini-4-argon',
-    },
-    current: true,
+    useWhen: null,
+    current: false,
     sourceUrl: 'https://ai.google.dev/gemini-api/docs/models/gemini-4-argon',
   },
   /*
