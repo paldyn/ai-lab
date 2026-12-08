@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="540" viewBox="0 0 880 540" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="am" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker></defs>
+<rect width="880" height="540" rx="12" fill="#0a0a0a"/>
+<text x="460" y="40" text-anchor="middle" font-size="18" font-weight="700" fill="#e8e8e8">한 정리 아래의 지도</text>
+<text x="270" y="78" text-anchor="middle" font-size="14" font-weight="600" fill="#7ec8e3">초기값 문제: 에너지를 내려가는 흐름</text>
+<text x="650" y="78" text-anchor="middle" font-size="14" font-weight="600" fill="#e8a75a">경계값 문제: 두 끝을 잇는 다리</text>
+<text x="54" y="170" text-anchor="middle" font-size="13" fill="#888">잡음</text>
+<text x="54" y="190" text-anchor="middle" font-size="13" fill="#888">없음</text>
+<text x="54" y="210" text-anchor="middle" font-size="12" fill="#888">ε = 0</text>
+<text x="54" y="370" text-anchor="middle" font-size="13" fill="#888">엔트로피</text>
+<text x="54" y="390" text-anchor="middle" font-size="13" fill="#888">있음</text>
+<text x="54" y="410" text-anchor="middle" font-size="12" fill="#888">ε &gt; 0</text>
+<rect x="100" y="100" width="340" height="160" rx="10" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="270" y="138" text-anchor="middle" font-size="15" font-weight="600" fill="#e8e8e8">손실 R의 경사흐름</text>
+<text x="270" y="176" text-anchor="middle" font-size="13" fill="#bbb">잡음 없는 평균장 학습</text>
+<text x="270" y="204" text-anchor="middle" font-size="13" fill="#bbb">첫머리의 뉴런 구름 (1/m)</text>
+<text x="270" y="232" text-anchor="middle" font-size="13" fill="#bbb">전역 수렴: 시자–바흐</text>
+<rect x="100" y="300" width="340" height="160" rx="10" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="270" y="338" text-anchor="middle" font-size="15" font-weight="600" fill="#e8e8e8">KL의 경사흐름 = 포커–플랑크</text>
+<text x="270" y="376" text-anchor="middle" font-size="13" fill="#bbb">랑주뱅 입자 · JKO 반복</text>
+<text x="270" y="404" text-anchor="middle" font-size="13" fill="#bbb">확산 모델의 정방향 잡음</text>
+<text x="270" y="432" text-anchor="middle" font-size="13" fill="#bbb">잡음 있는 평균장 (R + β⁻¹ 엔트로피)</text>
+<rect x="480" y="100" width="340" height="160" rx="10" fill="#111" stroke="#e8a75a" stroke-width="1.5"/>
+<text x="650" y="138" text-anchor="middle" font-size="15" font-weight="600" fill="#e8e8e8">벤아무–브레니에 측지선</text>
+<text x="650" y="176" text-anchor="middle" font-size="13" fill="#bbb">변위 보간 · 비용 W₂²</text>
+<text x="650" y="204" text-anchor="middle" font-size="13" fill="#bbb">OT 결합의 흐름 매칭</text>
+<text x="650" y="232" text-anchor="middle" font-size="13" fill="#bbb">정류 흐름이 다가가는 곳</text>
+<rect x="480" y="300" width="340" height="160" rx="10" fill="#111" stroke="#e8a75a" stroke-width="1.5"/>
+<text x="650" y="338" text-anchor="middle" font-size="15" font-weight="600" fill="#e8e8e8">슈뢰딩거 다리</text>
+<text x="650" y="376" text-anchor="middle" font-size="13" fill="#bbb">엔트로피 OT + 브라운 다리</text>
+<text x="650" y="404" text-anchor="middle" font-size="13" fill="#bbb">IPF · 확산 슈뢰딩거 다리</text>
+<text x="650" y="432" text-anchor="middle" font-size="13" fill="#bbb">확률적 보간자 (γ, ε로 조절)</text>
+<line x1="650" y1="300" x2="650" y2="262" stroke="#e8e8e8" stroke-width="2" marker-end="url(#am)"/>
+<text x="664" y="286" font-size="13" fill="#e8e8e8">ε → 0</text>
+<line x1="270" y1="300" x2="270" y2="262" stroke="#e8e8e8" stroke-width="2" marker-end="url(#am)"/>
+<text x="284" y="286" font-size="13" fill="#e8e8e8">β → ∞</text>
+<rect x="100" y="476" width="720" height="44" rx="8" fill="#111" stroke="#555"/>
+<text x="460" y="503" text-anchor="middle" font-size="13" fill="#e8e8e8">두 열을 잇는 것: JKO 한 걸음마다 W₂² 수송 문제가 하나씩 들어 있다 (정리 2)</text>
+</svg>

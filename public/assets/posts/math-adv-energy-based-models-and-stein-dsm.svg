@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="450" rx="12" fill="#0a0a0a"/>
+<defs><marker id="a3r" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker><marker id="a3b" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker></defs>
+<text x="440" y="40" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">디노이징 점수 매칭: 한 표본의 목표를 평균내면 주변 스코어</text>
+<line x1="120" y1="220" x2="760" y2="220" stroke="#444" stroke-width="1.5"/>
+<text x="770" y="224" font-size="13" fill="#888" text-anchor="start">데이터</text>
+<line x1="470" y1="110" x2="180" y2="220" stroke="#444" stroke-width="1" stroke-dasharray="4,4"/>
+<line x1="470" y1="110" x2="300" y2="220" stroke="#444" stroke-width="1" stroke-dasharray="4,4"/>
+<line x1="470" y1="110" x2="520" y2="220" stroke="#444" stroke-width="1" stroke-dasharray="4,4"/>
+<line x1="470" y1="110" x2="640" y2="220" stroke="#444" stroke-width="1" stroke-dasharray="4,4"/>
+<circle cx="180" cy="220" r="5" fill="#e8e8e8"/>
+<circle cx="300" cy="220" r="5" fill="#e8e8e8"/>
+<circle cx="400" cy="220" r="5" fill="#e8e8e8"/>
+<circle cx="520" cy="220" r="5" fill="#e8e8e8"/>
+<circle cx="640" cy="220" r="5" fill="#e8e8e8"/>
+<text x="400" y="246" font-size="13" fill="#e8e8e8" text-anchor="middle">x</text>
+<line x1="470" y1="110" x2="404" y2="212" stroke="#e05555" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#a3r)"/>
+<line x1="470" y1="110" x2="452" y2="212" stroke="#7ec8e3" stroke-width="2.5" marker-end="url(#a3b)"/>
+<circle cx="470" cy="110" r="5" fill="#e0a040"/>
+<text x="484" y="102" font-size="13" fill="#e0a040" text-anchor="start">x̃ = x + σε</text>
+<text x="120" y="120" font-size="13" fill="#e05555" text-anchor="start">한 표본의 목표</text>
+<text x="120" y="140" font-size="13" fill="#e05555" text-anchor="start">∇log q(x̃ | x) = −(x̃ − x)/σ²</text>
+<text x="560" y="150" font-size="13" fill="#7ec8e3" text-anchor="start">평균낸 목표 = 주변 스코어</text>
+<text x="560" y="170" font-size="13" fill="#7ec8e3" text-anchor="start">∇log q_σ(x̃) = (E[x | x̃] − x̃)/σ²</text>
+<rect x="60" y="290" width="360" height="120" rx="8" fill="#111" stroke="#7777cc" stroke-width="1.5"/>
+<text x="84" y="320" font-size="16" fill="#7777cc" text-anchor="start" font-weight="600">원형 점수 매칭</text>
+<text x="84" y="345" font-size="13" fill="#c8c8c8" text-anchor="start">½|s(x)|² + ∇·s(x),  ∇·s = −tr ∇²E</text>
+<text x="84" y="367" font-size="13" fill="#c8c8c8" text-anchor="start">대각합에 역전파 d번</text>
+<text x="84" y="389" font-size="13" fill="#c8c8c8" text-anchor="start">2차원 예의 해: Σ̂⁻¹ = [1, −1; −1, 2]</text>
+<rect x="460" y="290" width="360" height="120" rx="8" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="484" y="320" font-size="16" fill="#7ec8e3" text-anchor="start" font-weight="600">디노이징 점수 매칭</text>
+<text x="484" y="345" font-size="13" fill="#c8c8c8" text-anchor="start">½|s(x̃) + (x̃ − x)/σ²|²</text>
+<text x="484" y="367" font-size="13" fill="#c8c8c8" text-anchor="start">미분 없음: 역전파 한 번</text>
+<text x="484" y="389" font-size="13" fill="#c8c8c8" text-anchor="start">σ = 0.5의 해: (Σ + σ²I)⁻¹ = [0.69, −0.55; −0.55, 1.24]</text>
+</svg>

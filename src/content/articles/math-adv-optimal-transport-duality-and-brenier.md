@@ -531,3 +531,5 @@ t=0.75: 변위 W(μ0,μt)=3.0233 W(μt,μ1)=1.0078 | 혼합 W(μ0,mt)=3.3462 W(m
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [연속성 방정식과 뉴럴 ODE: 속도장이 밀도를 옮기는 법](/articles/math-adv-continuity-equation-and-neural-ode)
+
+**다음 글:** [엔트로피 정규화와 Sinkhorn: 미분 가능한 매칭](/articles/math-adv-entropic-ot-and-sinkhorn)

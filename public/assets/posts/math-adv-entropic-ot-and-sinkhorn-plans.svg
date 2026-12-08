@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="380" viewBox="0 0 880 380" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs>
+<marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker>
+</defs>
+<rect width="880" height="380" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="44.0" text-anchor="middle" font-size="22" fill="#e8e8e8" font-weight="700">ε가 줄면 계획이 선형계획의 꼭짓점으로 모인다</text>
+<text x="440.0" y="72.0" text-anchor="middle" font-size="13" fill="#888">a = (0.5, 0.3, 0.2), b = (0.4, 0.4, 0.2), 지난 글의 단가 행렬 C. 칸의 진하기가 옮기는 질량</text>
+<rect x="60.0" y="120" width="50" height="50" fill="#7ec8e3" fill-opacity="0.575" stroke="#444" stroke-width="1"/>
+<text x="85.0" y="149.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.203</text>
+<rect x="110.0" y="120" width="50" height="50" fill="#7ec8e3" fill-opacity="0.577" stroke="#444" stroke-width="1"/>
+<text x="135.0" y="149.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.204</text>
+<rect x="160.0" y="120" width="50" height="50" fill="#7ec8e3" fill-opacity="0.265" stroke="#444" stroke-width="1"/>
+<text x="185.0" y="149.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.094</text>
+<rect x="60.0" y="170" width="50" height="50" fill="#7ec8e3" fill-opacity="0.292" stroke="#444" stroke-width="1"/>
+<text x="85.0" y="199.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.103</text>
+<rect x="110.0" y="170" width="50" height="50" fill="#7ec8e3" fill-opacity="0.358" stroke="#444" stroke-width="1"/>
+<text x="135.0" y="199.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.126</text>
+<rect x="160.0" y="170" width="50" height="50" fill="#7ec8e3" fill-opacity="0.201" stroke="#444" stroke-width="1"/>
+<text x="185.0" y="199.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.071</text>
+<rect x="60.0" y="220" width="50" height="50" fill="#7ec8e3" fill-opacity="0.267" stroke="#444" stroke-width="1"/>
+<text x="85.0" y="249.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.094</text>
+<rect x="110.0" y="220" width="50" height="50" fill="#7ec8e3" fill-opacity="0.199" stroke="#444" stroke-width="1"/>
+<text x="135.0" y="249.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.070</text>
+<rect x="160.0" y="220" width="50" height="50" fill="#7ec8e3" fill-opacity="0.101" stroke="#444" stroke-width="1"/>
+<text x="185.0" y="249.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.036</text>
+<text x="135.0" y="304.0" text-anchor="middle" font-size="16" fill="#e8e8e8" font-weight="600">ε = 10</text>
+<text x="135.0" y="328.0" text-anchor="middle" font-size="13" fill="#888">비용 2.446</text>
+<rect x="263.33333333333337" y="120" width="50" height="50" fill="#7ec8e3" fill-opacity="0.574" stroke="#444" stroke-width="1"/>
+<text x="288.3" y="149.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.203</text>
+<rect x="313.33333333333337" y="120" width="50" height="50" fill="#7ec8e3" fill-opacity="0.728" stroke="#444" stroke-width="1"/>
+<text x="338.3" y="149.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.257</text>
+<rect x="363.33333333333337" y="120" width="50" height="50" fill="#7ec8e3" fill-opacity="0.115" stroke="#444" stroke-width="1"/>
+<text x="388.3" y="149.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.041</text>
+<rect x="263.33333333333337" y="170" width="50" height="50" fill="#7ec8e3" fill-opacity="0.040" stroke="#444" stroke-width="1"/>
+<text x="288.3" y="199.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.014</text>
+<rect x="313.33333333333337" y="170" width="50" height="50" fill="#7ec8e3" fill-opacity="0.373" stroke="#444" stroke-width="1"/>
+<text x="338.3" y="199.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.132</text>
+<rect x="363.33333333333337" y="170" width="50" height="50" fill="#7ec8e3" fill-opacity="0.437" stroke="#444" stroke-width="1"/>
+<text x="388.3" y="199.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.154</text>
+<rect x="263.33333333333337" y="220" width="50" height="50" fill="#7ec8e3" fill-opacity="0.520" stroke="#444" stroke-width="1"/>
+<text x="288.3" y="249.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.183</text>
+<rect x="313.33333333333337" y="220" width="50" height="50" fill="#7ec8e3" fill-opacity="0.033" stroke="#444" stroke-width="1"/>
+<text x="338.3" y="249.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.012</text>
+<rect x="363.33333333333337" y="220" width="50" height="50" fill="#7ec8e3" fill-opacity="0.014" stroke="#444" stroke-width="1"/>
+<text x="388.3" y="249.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.005</text>
+<text x="338.3" y="304.0" text-anchor="middle" font-size="16" fill="#e8e8e8" font-weight="600">ε = 1</text>
+<text x="338.3" y="328.0" text-anchor="middle" font-size="13" fill="#888">비용 1.864</text>
+<rect x="466.6666666666667" y="120" width="50" height="50" fill="#7ec8e3" fill-opacity="0.565" stroke="#444" stroke-width="1"/>
+<text x="491.7" y="149.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.200</text>
+<rect x="516.6666666666667" y="120" width="50" height="50" fill="#7ec8e3" fill-opacity="0.825" stroke="#444" stroke-width="1"/>
+<text x="541.7" y="149.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.291</text>
+<rect x="566.6666666666667" y="120" width="50" height="50" fill="#7ec8e3" fill-opacity="0.027" stroke="#444" stroke-width="1"/>
+<text x="591.7" y="149.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.009</text>
+<rect x="466.6666666666667" y="170" width="50" height="50" fill="#7ec8e3" fill-opacity="0.004" stroke="#444" stroke-width="1"/>
+<text x="491.7" y="199.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.001</text>
+<rect x="516.6666666666667" y="170" width="50" height="50" fill="#7ec8e3" fill-opacity="0.307" stroke="#444" stroke-width="1"/>
+<text x="541.7" y="199.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.108</text>
+<rect x="566.6666666666667" y="170" width="50" height="50" fill="#7ec8e3" fill-opacity="0.539" stroke="#444" stroke-width="1"/>
+<text x="591.7" y="199.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.190</text>
+<rect x="466.6666666666667" y="220" width="50" height="50" fill="#7ec8e3" fill-opacity="0.564" stroke="#444" stroke-width="1"/>
+<text x="491.7" y="249.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.199</text>
+<rect x="516.6666666666667" y="220" width="50" height="50" fill="#7ec8e3" fill-opacity="0.002" stroke="#444" stroke-width="1"/>
+<text x="541.7" y="249.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.001</text>
+<rect x="566.6666666666667" y="220" width="50" height="50" fill="#7ec8e3" fill-opacity="0.001" stroke="#444" stroke-width="1"/>
+<text x="591.7" y="249.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.000</text>
+<text x="541.7" y="304.0" text-anchor="middle" font-size="16" fill="#e8e8e8" font-weight="600">ε = 0.5</text>
+<text x="541.7" y="328.0" text-anchor="middle" font-size="13" fill="#888">비용 1.724</text>
+<rect x="670.0" y="120" width="50" height="50" fill="#7ec8e3" fill-opacity="0.567" stroke="#444" stroke-width="1"/>
+<text x="695.0" y="149.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.200</text>
+<rect x="720.0" y="120" width="50" height="50" fill="#7ec8e3" fill-opacity="0.850" stroke="#444" stroke-width="1"/>
+<text x="745.0" y="149.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.300</text>
+<rect x="770.0" y="120" width="50" height="50" fill="#7ec8e3" fill-opacity="0.000" stroke="#444" stroke-width="1"/>
+<text x="795.0" y="149.0" text-anchor="middle" font-size="12" fill="#e8e8e8">0</text>
+<rect x="670.0" y="170" width="50" height="50" fill="#7ec8e3" fill-opacity="0.000" stroke="#444" stroke-width="1"/>
+<text x="695.0" y="199.0" text-anchor="middle" font-size="12" fill="#e8e8e8">0</text>
+<rect x="720.0" y="170" width="50" height="50" fill="#7ec8e3" fill-opacity="0.283" stroke="#444" stroke-width="1"/>
+<text x="745.0" y="199.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.100</text>
+<rect x="770.0" y="170" width="50" height="50" fill="#7ec8e3" fill-opacity="0.567" stroke="#444" stroke-width="1"/>
+<text x="795.0" y="199.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.200</text>
+<rect x="670.0" y="220" width="50" height="50" fill="#7ec8e3" fill-opacity="0.567" stroke="#444" stroke-width="1"/>
+<text x="695.0" y="249.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.200</text>
+<rect x="720.0" y="220" width="50" height="50" fill="#7ec8e3" fill-opacity="0.000" stroke="#444" stroke-width="1"/>
+<text x="745.0" y="249.0" text-anchor="middle" font-size="12" fill="#e8e8e8">0</text>
+<rect x="770.0" y="220" width="50" height="50" fill="#7ec8e3" fill-opacity="0.000" stroke="#444" stroke-width="1"/>
+<text x="795.0" y="249.0" text-anchor="middle" font-size="12" fill="#e8e8e8">0</text>
+<text x="745.0" y="304.0" text-anchor="middle" font-size="16" fill="#e8e8e8" font-weight="600">ε = 0.1</text>
+<text x="745.0" y="328.0" text-anchor="middle" font-size="13" fill="#888">비용 1.700</text>
+<text x="440.0" y="350.0" text-anchor="middle" font-size="13" fill="#888">ε = 10은 독립 결합(비용 2.54)에 가깝고, ε = 0.1은 비용 1.7인 최적 계획과 소수 셋째 자리까지 같다</text>
+</svg>

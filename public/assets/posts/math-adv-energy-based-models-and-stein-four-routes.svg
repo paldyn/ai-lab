@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="500" rx="12" fill="#0a0a0a"/>
+<defs><marker id="a1" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<text x="440" y="42" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">정규화 상수 Z를 피하는 네 갈래</text>
+<rect x="60" y="70" width="360" height="120" rx="8" fill="#111" stroke="#7777cc" stroke-width="1.5"/>
+<text x="84" y="100" font-size="16" fill="#7777cc" text-anchor="start" font-weight="600">대조 발산</text>
+<text x="84" y="125" font-size="13" fill="#c8c8c8" text-anchor="start">∇log Z = −E_p[∇E]: 모형 아래 기댓값</text>
+<text x="84" y="147" font-size="13" fill="#c8c8c8" text-anchor="start">데이터에서 출발한 MCMC k걸음으로 어림</text>
+<text x="84" y="169" font-size="13" fill="#c8c8c8" text-anchor="start">대가: 봉우리 비율을 못 보고 고정점이 휜다</text>
+<rect x="460" y="70" width="360" height="120" rx="8" fill="#111" stroke="#e0a040" stroke-width="1.5"/>
+<text x="484" y="100" font-size="16" fill="#e0a040" text-anchor="start" font-weight="600">노이즈 대조 추정</text>
+<text x="484" y="125" font-size="13" fill="#c8c8c8" text-anchor="start">−log Z를 파라미터 c 하나로 둔다</text>
+<text x="484" y="147" font-size="13" fill="#c8c8c8" text-anchor="start">데이터와 잡음 q를 가르는 로지스틱 회귀</text>
+<text x="484" y="169" font-size="13" fill="#c8c8c8" text-anchor="start">대가: q가 데이터에서 멀면 분산이 커진다</text>
+<rect x="60" y="350" width="360" height="120" rx="8" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="84" y="380" font-size="16" fill="#7ec8e3" text-anchor="start" font-weight="600">점수 매칭</text>
+<text x="84" y="405" font-size="13" fill="#c8c8c8" text-anchor="start">∇ₓ log p = −∇ₓE: 미분하면 Z가 지워진다</text>
+<text x="84" y="427" font-size="13" fill="#c8c8c8" text-anchor="start">원형은 헤세 대각합 tr ∇²E가 필요하다</text>
+<text x="84" y="449" font-size="13" fill="#c8c8c8" text-anchor="start">디노이징은 잡음 σ를 섞어 대각합을 피한다</text>
+<rect x="460" y="350" width="360" height="120" rx="8" fill="#111" stroke="#55c555" stroke-width="1.5"/>
+<text x="484" y="380" font-size="16" fill="#55c555" text-anchor="start" font-weight="600">스타인 방법</text>
+<text x="484" y="405" font-size="13" fill="#c8c8c8" text-anchor="start">E_p[sᵀf + ∇·f] = 0: 스코어만 쓴다</text>
+<text x="484" y="427" font-size="13" fill="#c8c8c8" text-anchor="start">커널 스타인 불일치로 적합도를 검정한다</text>
+<text x="484" y="449" font-size="13" fill="#c8c8c8" text-anchor="start">SVGD는 입자를 p 쪽으로 옮긴다</text>
+<rect x="220" y="230" width="440" height="80" rx="8" fill="#111" stroke="#888" stroke-width="1.5"/>
+<text x="440" y="263" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">p(x) = exp(−E(x)) / Z</text>
+<text x="440" y="288" font-size="13" fill="#c8c8c8" text-anchor="middle">Z = ∫ exp(−E(x)) dx 는 고차원에서 계산할 수 없다</text>
+<line x1="330" y1="230" x2="240" y2="190" stroke="#888" stroke-width="2" marker-end="url(#a1)"/>
+<line x1="550" y1="230" x2="640" y2="190" stroke="#888" stroke-width="2" marker-end="url(#a1)"/>
+<line x1="330" y1="310" x2="240" y2="350" stroke="#888" stroke-width="2" marker-end="url(#a1)"/>
+<line x1="550" y1="310" x2="640" y2="350" stroke="#888" stroke-width="2" marker-end="url(#a1)"/>
+</svg>

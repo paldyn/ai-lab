@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs>
+<marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker>
+</defs>
+<rect width="880" height="420" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="44.0" text-anchor="middle" font-size="20" fill="#e8e8e8" font-weight="700">Sinkhorn 한 바퀴: 행 합을 맞추면 열 합이 어긋나고, 열을 맞추면 행이 어긋난다</text>
+<text x="161.0" y="100.0" text-anchor="middle" font-size="14" fill="#e8e8e8" font-weight="600">K = exp(−C/ε), ε = 1</text>
+<rect x="60.0" y="130" width="50" height="50" fill="#7ec8e3" fill-opacity="0.795" stroke="#444" stroke-width="1"/>
+<text x="85.0" y="159.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.368</text>
+<rect x="110.0" y="130" width="50" height="50" fill="#7ec8e3" fill-opacity="0.293" stroke="#444" stroke-width="1"/>
+<text x="135.0" y="159.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.135</text>
+<rect x="160.0" y="130" width="50" height="50" fill="#7ec8e3" fill-opacity="0.108" stroke="#444" stroke-width="1"/>
+<text x="185.0" y="159.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.050</text>
+<text x="238.0" y="159.0" text-anchor="middle" font-size="12" fill="#e05555" font-weight="600">.553</text>
+<rect x="60.0" y="180" width="50" height="50" fill="#7ec8e3" fill-opacity="0.040" stroke="#444" stroke-width="1"/>
+<text x="85.0" y="209.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.018</text>
+<rect x="110.0" y="180" width="50" height="50" fill="#7ec8e3" fill-opacity="0.108" stroke="#444" stroke-width="1"/>
+<text x="135.0" y="209.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.050</text>
+<rect x="160.0" y="180" width="50" height="50" fill="#7ec8e3" fill-opacity="0.293" stroke="#444" stroke-width="1"/>
+<text x="185.0" y="209.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.135</text>
+<text x="238.0" y="209.0" text-anchor="middle" font-size="12" fill="#e05555" font-weight="600">.203</text>
+<rect x="60.0" y="230" width="50" height="50" fill="#7ec8e3" fill-opacity="0.795" stroke="#444" stroke-width="1"/>
+<text x="85.0" y="259.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.368</text>
+<rect x="110.0" y="230" width="50" height="50" fill="#7ec8e3" fill-opacity="0.015" stroke="#444" stroke-width="1"/>
+<text x="135.0" y="259.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.007</text>
+<rect x="160.0" y="230" width="50" height="50" fill="#7ec8e3" fill-opacity="0.015" stroke="#444" stroke-width="1"/>
+<text x="185.0" y="259.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.007</text>
+<text x="238.0" y="259.0" text-anchor="middle" font-size="12" fill="#e05555" font-weight="600">.381</text>
+<text x="85.0" y="302.0" text-anchor="middle" font-size="12" fill="#e05555" font-weight="600">.754</text>
+<text x="135.0" y="302.0" text-anchor="middle" font-size="12" fill="#e05555" font-weight="600">.192</text>
+<text x="185.0" y="302.0" text-anchor="middle" font-size="12" fill="#e05555" font-weight="600">.192</text>
+<text x="238.0" y="122.0" text-anchor="middle" font-size="11" fill="#888">행 합</text>
+<text x="52.0" y="302.0" text-anchor="end" font-size="11" fill="#888">열 합</text>
+<line x1="270.0" y1="205.0" x2="331.0" y2="205.0" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+<text x="300.5" y="189.0" text-anchor="middle" font-size="13" fill="#e8e8e8">× u</text>
+<text x="440.0" y="100.0" text-anchor="middle" font-size="14" fill="#e8e8e8" font-weight="600">행 맞추기: diag(u)K</text>
+<rect x="339.0" y="130" width="50" height="50" fill="#7ec8e3" fill-opacity="0.719" stroke="#444" stroke-width="1"/>
+<text x="364.0" y="159.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.333</text>
+<rect x="389.0" y="130" width="50" height="50" fill="#7ec8e3" fill-opacity="0.265" stroke="#444" stroke-width="1"/>
+<text x="414.0" y="159.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.122</text>
+<rect x="439.0" y="130" width="50" height="50" fill="#7ec8e3" fill-opacity="0.097" stroke="#444" stroke-width="1"/>
+<text x="464.0" y="159.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.045</text>
+<text x="517.0" y="159.0" text-anchor="middle" font-size="12" fill="#55c555" font-weight="600">.500</text>
+<rect x="339.0" y="180" width="50" height="50" fill="#7ec8e3" fill-opacity="0.058" stroke="#444" stroke-width="1"/>
+<text x="364.0" y="209.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.027</text>
+<rect x="389.0" y="180" width="50" height="50" fill="#7ec8e3" fill-opacity="0.159" stroke="#444" stroke-width="1"/>
+<text x="414.0" y="209.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.073</text>
+<rect x="439.0" y="180" width="50" height="50" fill="#7ec8e3" fill-opacity="0.432" stroke="#444" stroke-width="1"/>
+<text x="464.0" y="209.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.200</text>
+<text x="517.0" y="209.0" text-anchor="middle" font-size="12" fill="#55c555" font-weight="600">.300</text>
+<rect x="339.0" y="230" width="50" height="50" fill="#7ec8e3" fill-opacity="0.417" stroke="#444" stroke-width="1"/>
+<text x="364.0" y="259.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.193</text>
+<rect x="389.0" y="230" width="50" height="50" fill="#7ec8e3" fill-opacity="0.008" stroke="#444" stroke-width="1"/>
+<text x="414.0" y="259.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.004</text>
+<rect x="439.0" y="230" width="50" height="50" fill="#7ec8e3" fill-opacity="0.008" stroke="#444" stroke-width="1"/>
+<text x="464.0" y="259.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.004</text>
+<text x="517.0" y="259.0" text-anchor="middle" font-size="12" fill="#55c555" font-weight="600">.200</text>
+<text x="364.0" y="302.0" text-anchor="middle" font-size="12" fill="#e05555" font-weight="600">.553</text>
+<text x="414.0" y="302.0" text-anchor="middle" font-size="12" fill="#e05555" font-weight="600">.199</text>
+<text x="464.0" y="302.0" text-anchor="middle" font-size="12" fill="#e05555" font-weight="600">.248</text>
+<text x="517.0" y="122.0" text-anchor="middle" font-size="11" fill="#888">행 합</text>
+<line x1="549.0" y1="205.0" x2="610.0" y2="205.0" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+<text x="579.5" y="189.0" text-anchor="middle" font-size="13" fill="#e8e8e8">× v</text>
+<text x="719.0" y="100.0" text-anchor="middle" font-size="14" fill="#e8e8e8" font-weight="600">열 맞추기: diag(u)K diag(v)</text>
+<rect x="618.0" y="130" width="50" height="50" fill="#7ec8e3" fill-opacity="0.521" stroke="#444" stroke-width="1"/>
+<text x="643.0" y="159.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.241</text>
+<rect x="668.0" y="130" width="50" height="50" fill="#7ec8e3" fill-opacity="0.531" stroke="#444" stroke-width="1"/>
+<text x="693.0" y="159.0" text-anchor="middle" font-size="12" fill="#0a0a0a">.246</text>
+<rect x="718.0" y="130" width="50" height="50" fill="#7ec8e3" fill-opacity="0.078" stroke="#444" stroke-width="1"/>
+<text x="743.0" y="159.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.036</text>
+<text x="796.0" y="159.0" text-anchor="middle" font-size="12" fill="#e05555" font-weight="600">.523</text>
+<rect x="618.0" y="180" width="50" height="50" fill="#7ec8e3" fill-opacity="0.042" stroke="#444" stroke-width="1"/>
+<text x="643.0" y="209.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.020</text>
+<rect x="668.0" y="180" width="50" height="50" fill="#7ec8e3" fill-opacity="0.319" stroke="#444" stroke-width="1"/>
+<text x="693.0" y="209.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.147</text>
+<rect x="718.0" y="180" width="50" height="50" fill="#7ec8e3" fill-opacity="0.348" stroke="#444" stroke-width="1"/>
+<text x="743.0" y="209.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.161</text>
+<text x="796.0" y="209.0" text-anchor="middle" font-size="12" fill="#e05555" font-weight="600">.328</text>
+<rect x="618.0" y="230" width="50" height="50" fill="#7ec8e3" fill-opacity="0.302" stroke="#444" stroke-width="1"/>
+<text x="643.0" y="259.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.140</text>
+<rect x="668.0" y="230" width="50" height="50" fill="#7ec8e3" fill-opacity="0.015" stroke="#444" stroke-width="1"/>
+<text x="693.0" y="259.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.007</text>
+<rect x="718.0" y="230" width="50" height="50" fill="#7ec8e3" fill-opacity="0.006" stroke="#444" stroke-width="1"/>
+<text x="743.0" y="259.0" text-anchor="middle" font-size="12" fill="#e8e8e8">.003</text>
+<text x="796.0" y="259.0" text-anchor="middle" font-size="12" fill="#e05555" font-weight="600">.150</text>
+<text x="643.0" y="302.0" text-anchor="middle" font-size="12" fill="#55c555" font-weight="600">.400</text>
+<text x="693.0" y="302.0" text-anchor="middle" font-size="12" fill="#55c555" font-weight="600">.400</text>
+<text x="743.0" y="302.0" text-anchor="middle" font-size="12" fill="#55c555" font-weight="600">.200</text>
+<text x="796.0" y="122.0" text-anchor="middle" font-size="11" fill="#888">행 합</text>
+<text x="440.0" y="342.0" text-anchor="middle" font-size="13" fill="#888">목표: 행 합 a = (0.5, 0.3, 0.2), 열 합 b = (0.4, 0.4, 0.2). 초록은 맞은 합, 빨강은 어긋난 합</text>
+<text x="440.0" y="370.0" text-anchor="middle" font-size="13" fill="#888">행 합의 L1 오차: 한 바퀴 뒤 0.1008 → 두 바퀴 0.0344 → 세 바퀴 0.0153</text>
+<text x="440.0" y="398.0" text-anchor="middle" font-size="13" fill="#888">곱하는 것은 언제나 행 전체 또는 열 전체이므로 diag(u)K diag(v) 모양은 끝까지 유지된다</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs>
+<marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker>
+</defs>
+<rect width="880" height="440" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="44.0" text-anchor="middle" font-size="22" fill="#e8e8e8" font-weight="700">힐베르트 거리로 잰 오차: v와 고정점 v* 사이</text>
+<text x="440.0" y="72.0" text-anchor="middle" font-size="13" fill="#888">세로축은 로그 눈금. 점선은 ε = 1의 버코프 상한 κ²ⁿ·d₀ (κ² = tanh²(1.5) = 0.8193)</text>
+<line x1="110" y1="370" x2="640" y2="370" stroke="#888" stroke-width="1.5"/>
+<line x1="110" y1="100" x2="110" y2="370" stroke="#888" stroke-width="1.5"/>
+<line x1="110" y1="100.0" x2="640" y2="100.0" stroke="#444" stroke-width="1"/>
+<text x="100.0" y="104.0" text-anchor="end" font-size="12" fill="#888">10²</text>
+<line x1="110" y1="138.6" x2="640" y2="138.6" stroke="#444" stroke-width="1"/>
+<text x="100.0" y="142.6" text-anchor="end" font-size="12" fill="#888">1</text>
+<line x1="110" y1="177.1" x2="640" y2="177.1" stroke="#444" stroke-width="1"/>
+<text x="100.0" y="181.1" text-anchor="end" font-size="12" fill="#888">10⁻²</text>
+<line x1="110" y1="215.7" x2="640" y2="215.7" stroke="#444" stroke-width="1"/>
+<text x="100.0" y="219.7" text-anchor="end" font-size="12" fill="#888">10⁻⁴</text>
+<line x1="110" y1="254.3" x2="640" y2="254.3" stroke="#444" stroke-width="1"/>
+<text x="100.0" y="258.3" text-anchor="end" font-size="12" fill="#888">10⁻⁶</text>
+<line x1="110" y1="292.9" x2="640" y2="292.9" stroke="#444" stroke-width="1"/>
+<text x="100.0" y="296.9" text-anchor="end" font-size="12" fill="#888">10⁻⁸</text>
+<line x1="110" y1="331.4" x2="640" y2="331.4" stroke="#444" stroke-width="1"/>
+<text x="100.0" y="335.4" text-anchor="end" font-size="12" fill="#888">10⁻¹⁰</text>
+<line x1="110" y1="370.0" x2="640" y2="370.0" stroke="#444" stroke-width="1"/>
+<text x="100.0" y="374.0" text-anchor="end" font-size="12" fill="#888">10⁻¹²</text>
+<text x="110.0" y="390.0" text-anchor="middle" font-size="12" fill="#888">0</text>
+<text x="198.3" y="390.0" text-anchor="middle" font-size="12" fill="#888">5</text>
+<text x="286.7" y="390.0" text-anchor="middle" font-size="12" fill="#888">10</text>
+<text x="375.0" y="390.0" text-anchor="middle" font-size="12" fill="#888">15</text>
+<text x="463.3" y="390.0" text-anchor="middle" font-size="12" fill="#888">20</text>
+<text x="551.7" y="390.0" text-anchor="middle" font-size="12" fill="#888">25</text>
+<text x="640.0" y="390.0" text-anchor="middle" font-size="12" fill="#888">30</text>
+<text x="375.0" y="416.0" text-anchor="middle" font-size="13" fill="#888">반복 횟수 n</text>
+<polyline points="110.0,136.8 127.7,149.0 145.3,155.6 163.0,162.7 180.7,169.8 198.3,176.9 216.0,184.0 233.7,191.1 251.3,198.2 269.0,205.3 286.7,212.4 304.3,219.5 322.0,226.6 339.7,233.7 357.3,240.8 375.0,247.9 392.7,255.0 410.3,262.1 428.0,269.2 445.7,276.3 463.3,283.4 481.0,290.5 498.7,297.6 516.3,304.7 534.0,311.9 551.7,319.0 569.3,326.1 587.0,333.2 604.7,340.3 622.3,347.4 640.0,354.5" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<polyline points="110.0,131.3 127.7,140.8 145.3,144.6 163.0,148.6 180.7,152.6 198.3,156.5 216.0,160.5 233.7,164.4 251.3,168.3 269.0,172.2 286.7,176.2 304.3,180.1 322.0,184.0 339.7,187.9 357.3,191.8 375.0,195.7 392.7,199.6 410.3,203.5 428.0,207.4 445.7,211.4 463.3,215.3 481.0,219.2 498.7,223.1 516.3,227.0 534.0,230.9 551.7,234.8 569.3,238.7 587.0,242.6 604.7,246.5 622.3,250.5 640.0,254.4" fill="none" stroke="#55c555" stroke-width="2.5"/>
+<polyline points="110.0,119.0 127.7,139.1 145.3,142.4 163.0,145.8 180.7,149.2 198.3,152.6 216.0,155.9 233.7,159.2 251.3,162.5 269.0,165.8 286.7,169.0 304.3,172.3 322.0,175.5 339.7,178.8 357.3,182.0 375.0,185.3 392.7,188.5 410.3,191.7 428.0,195.0 445.7,198.2 463.3,201.5 481.0,204.7 498.7,207.9 516.3,211.2 534.0,214.4 551.7,217.7 569.3,220.9 587.0,224.2 604.7,227.4 622.3,230.6 640.0,233.9" fill="none" stroke="#7777cc" stroke-width="2.5"/>
+<polyline points="110.0,136.8 127.7,138.5 145.3,140.1 163.0,141.8 180.7,143.5 198.3,145.1 216.0,146.8 233.7,148.5 251.3,150.1 269.0,151.8 286.7,153.5 304.3,155.2 322.0,156.8 339.7,158.5 357.3,160.2 375.0,161.8 392.7,163.5 410.3,165.2 428.0,166.8 445.7,168.5 463.3,170.2 481.0,171.8 498.7,173.5 516.3,175.2 534.0,176.9 551.7,178.5 569.3,180.2 587.0,181.9 604.7,183.5 622.3,185.2 640.0,186.9" fill="none" stroke="#7ec8e3" stroke-width="2" stroke-dasharray="5,3"/>
+<line x1="668" y1="150" x2="700" y2="150" stroke="#7777cc" stroke-width="2.5"/>
+<text x="710.0" y="154.0" text-anchor="start" font-size="13" fill="#e8e8e8">ε = 0.1 · 비율 0.679</text>
+<line x1="668" y1="182" x2="700" y2="182" stroke="#55c555" stroke-width="2.5"/>
+<text x="710.0" y="186.0" text-anchor="start" font-size="13" fill="#e8e8e8">ε = 0.5 · 비율 0.627</text>
+<line x1="668" y1="214" x2="700" y2="214" stroke="#7ec8e3" stroke-width="2.5"/>
+<text x="710.0" y="218.0" text-anchor="start" font-size="13" fill="#e8e8e8">ε = 1 · 비율 0.428</text>
+<line x1="668" y1="246" x2="700" y2="246" stroke="#7ec8e3" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="710.0" y="250.0" text-anchor="start" font-size="13" fill="#e8e8e8">ε = 1 상한 · 0.819</text>
+<text x="668.0" y="286.0" text-anchor="start" font-size="12" fill="#888">비율은 한 바퀴마다</text>
+<text x="668.0" y="304.0" text-anchor="start" font-size="12" fill="#888">오차가 줄어드는 배수</text>
+</svg>

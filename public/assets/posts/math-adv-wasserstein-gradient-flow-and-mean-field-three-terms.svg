@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="ad" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect width="880" height="500" rx="12" fill="#0a0a0a"/>
+<text x="440" y="40" text-anchor="middle" font-size="18" font-weight="700" fill="#e8e8e8">에너지의 세 항 → 경사흐름의 세 항</text>
+<rect x="60" y="66" width="240" height="64" rx="8" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="180" y="92" text-anchor="middle" font-size="15" font-weight="600" fill="#7ec8e3">퍼텐셜</text>
+<text x="180" y="116" text-anchor="middle" font-size="14" fill="#e8e8e8">∫ V dρ</text>
+<line x1="180" y1="130" x2="180" y2="166" stroke="#888" stroke-width="2" marker-end="url(#ad)"/>
+<rect x="60" y="166" width="240" height="46" rx="8" fill="#111" stroke="#333"/>
+<text x="180" y="194" text-anchor="middle" font-size="14" fill="#e8e8e8">δF/δρ : V</text>
+<line x1="180" y1="212" x2="180" y2="248" stroke="#888" stroke-width="2" marker-end="url(#ad)"/>
+<rect x="60" y="248" width="240" height="70" rx="8" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="180" y="277" text-anchor="middle" font-size="15" fill="#e8e8e8">∇·(ρ∇V)</text>
+<text x="180" y="301" text-anchor="middle" font-size="13" fill="#888">입자: 표류 −∇V</text>
+<rect x="320" y="66" width="240" height="64" rx="8" fill="#111" stroke="#55c555" stroke-width="1.5"/>
+<text x="440" y="92" text-anchor="middle" font-size="15" font-weight="600" fill="#55c555">엔트로피</text>
+<text x="440" y="116" text-anchor="middle" font-size="14" fill="#e8e8e8">∫ ρ log ρ</text>
+<line x1="440" y1="130" x2="440" y2="166" stroke="#888" stroke-width="2" marker-end="url(#ad)"/>
+<rect x="320" y="166" width="240" height="46" rx="8" fill="#111" stroke="#333"/>
+<text x="440" y="194" text-anchor="middle" font-size="14" fill="#e8e8e8">δF/δρ : log ρ + 1</text>
+<line x1="440" y1="212" x2="440" y2="248" stroke="#888" stroke-width="2" marker-end="url(#ad)"/>
+<rect x="320" y="248" width="240" height="70" rx="8" fill="#111" stroke="#55c555" stroke-width="1.5"/>
+<text x="440" y="277" text-anchor="middle" font-size="15" fill="#e8e8e8">Δρ</text>
+<text x="440" y="301" text-anchor="middle" font-size="13" fill="#888">입자: 잡음 √2 dW</text>
+<rect x="580" y="66" width="240" height="64" rx="8" fill="#111" stroke="#7777cc" stroke-width="1.5"/>
+<text x="700" y="92" text-anchor="middle" font-size="15" font-weight="600" fill="#7777cc">상호작용</text>
+<text x="700" y="116" text-anchor="middle" font-size="14" fill="#e8e8e8">½ ∬ W(x−y) dρ dρ</text>
+<line x1="700" y1="130" x2="700" y2="166" stroke="#888" stroke-width="2" marker-end="url(#ad)"/>
+<rect x="580" y="166" width="240" height="46" rx="8" fill="#111" stroke="#333"/>
+<text x="700" y="194" text-anchor="middle" font-size="14" fill="#e8e8e8">δF/δρ : W ∗ ρ</text>
+<line x1="700" y1="212" x2="700" y2="248" stroke="#888" stroke-width="2" marker-end="url(#ad)"/>
+<rect x="580" y="248" width="240" height="70" rx="8" fill="#111" stroke="#7777cc" stroke-width="1.5"/>
+<text x="700" y="277" text-anchor="middle" font-size="15" fill="#e8e8e8">∇·(ρ∇(W∗ρ))</text>
+<text x="700" y="301" text-anchor="middle" font-size="13" fill="#888">입자: 힘 −∇(W∗ρ)</text>
+<text x="452" y="152" font-size="12" fill="#888">첫 변분</text>
+<text x="452" y="234" font-size="12" fill="#888">∂ρ = ∇·(ρ∇ δF/δρ)</text>
+<rect x="60" y="346" width="500" height="54" rx="8" fill="#0f1a12" stroke="#55c555"/>
+<text x="310" y="368" text-anchor="middle" font-size="14" font-weight="600" fill="#e8e8e8">퍼텐셜 + 엔트로피 = KL(ρ‖π) − log Z</text>
+<text x="310" y="390" text-anchor="middle" font-size="13" fill="#888">→ 포커–플랑크 · 랑주뱅 · 확산의 정방향</text>
+<rect x="60" y="420" width="240" height="54" rx="8" fill="#14142a" stroke="#7777cc"/>
+<rect x="580" y="420" width="240" height="54" rx="8" fill="#14142a" stroke="#7777cc"/>
+<line x1="300" y1="447" x2="580" y2="447" stroke="#7777cc" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="180" y="442" text-anchor="middle" font-size="13" fill="#e8e8e8">퍼텐셜 −U(θ)</text>
+<text x="180" y="462" text-anchor="middle" font-size="12" fill="#888">U = E[y φ(x; θ)]</text>
+<text x="700" y="442" text-anchor="middle" font-size="13" fill="#e8e8e8">상호작용 K(θ, θ′)</text>
+<text x="700" y="462" text-anchor="middle" font-size="12" fill="#888">K = E[φ φ′]</text>
+<text x="440" y="433" text-anchor="middle" font-size="13" font-weight="600" fill="#e8e8e8">손실 R(ρ)</text>
+<text x="440" y="472" text-anchor="middle" font-size="12" fill="#888">두 층 망의 평균장 흐름</text>
+</svg>
