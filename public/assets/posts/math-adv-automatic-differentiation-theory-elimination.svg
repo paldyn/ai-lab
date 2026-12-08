@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="470" rx="12" fill="#0a0a0a"/>
+<defs>
+<marker id="ag" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker>
+</defs>
+<text x="440" y="40" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">같은 그래프, 제거 순서만 다르다: 곱셈 18 · 18 · 14</text>
+<text x="440" y="66" font-size="13" fill="#888" text-anchor="middle">정점 v를 지울 때 드는 곱셈 = (들어오는 변 수) × (나가는 변 수)</text>
+<line x1="138.8" y1="116.7" x2="241.2" y2="153.3" stroke="#888" stroke-width="1.5" marker-end="url(#ag)"/>
+<line x1="140.0" y1="160.0" x2="240.0" y2="160.0" stroke="#888" stroke-width="1.5" marker-end="url(#ag)"/>
+<line x1="138.8" y1="203.3" x2="241.2" y2="166.7" stroke="#888" stroke-width="1.5" marker-end="url(#ag)"/>
+<line x1="280.0" y1="160.0" x2="360.0" y2="160.0" stroke="#888" stroke-width="1.5" marker-end="url(#ag)"/>
+<line x1="400.0" y1="160.0" x2="480.0" y2="160.0" stroke="#888" stroke-width="1.5" marker-end="url(#ag)"/>
+<line x1="520.0" y1="160.0" x2="600.0" y2="160.0" stroke="#888" stroke-width="1.5" marker-end="url(#ag)"/>
+<line x1="638.8" y1="153.3" x2="741.2" y2="116.7" stroke="#888" stroke-width="1.5" marker-end="url(#ag)"/>
+<line x1="640.0" y1="160.0" x2="740.0" y2="160.0" stroke="#888" stroke-width="1.5" marker-end="url(#ag)"/>
+<line x1="638.8" y1="166.7" x2="741.2" y2="203.3" stroke="#888" stroke-width="1.5" marker-end="url(#ag)"/>
+<circle cx="120" cy="110" r="20" fill="#141420" stroke="#7777cc" stroke-width="2"/>
+<text x="120" y="115" font-size="14" fill="#e8e8e8" text-anchor="middle">x₁</text>
+<circle cx="120" cy="160" r="20" fill="#141420" stroke="#7777cc" stroke-width="2"/>
+<text x="120" y="165" font-size="14" fill="#e8e8e8" text-anchor="middle">x₂</text>
+<circle cx="120" cy="210" r="20" fill="#141420" stroke="#7777cc" stroke-width="2"/>
+<text x="120" y="215" font-size="14" fill="#e8e8e8" text-anchor="middle">x₃</text>
+<circle cx="260" cy="160" r="20" fill="#141420" stroke="#7ec8e3" stroke-width="2"/>
+<text x="260" y="165" font-size="14" fill="#e8e8e8" text-anchor="middle">v₁</text>
+<circle cx="380" cy="160" r="20" fill="#141420" stroke="#7ec8e3" stroke-width="2"/>
+<text x="380" y="165" font-size="14" fill="#e8e8e8" text-anchor="middle">v₂</text>
+<circle cx="500" cy="160" r="20" fill="#141420" stroke="#7ec8e3" stroke-width="2"/>
+<text x="500" y="165" font-size="14" fill="#e8e8e8" text-anchor="middle">v₃</text>
+<circle cx="620" cy="160" r="20" fill="#141420" stroke="#7ec8e3" stroke-width="2"/>
+<text x="620" y="165" font-size="14" fill="#e8e8e8" text-anchor="middle">v₄</text>
+<circle cx="760" cy="110" r="20" fill="#141420" stroke="#7777cc" stroke-width="2"/>
+<text x="760" y="115" font-size="14" fill="#e8e8e8" text-anchor="middle">y₁</text>
+<circle cx="760" cy="160" r="20" fill="#141420" stroke="#7777cc" stroke-width="2"/>
+<text x="760" y="165" font-size="14" fill="#e8e8e8" text-anchor="middle">y₂</text>
+<circle cx="760" cy="210" r="20" fill="#141420" stroke="#7777cc" stroke-width="2"/>
+<text x="760" y="215" font-size="14" fill="#e8e8e8" text-anchor="middle">y₃</text>
+<rect x="60" y="262" width="760" height="48" rx="8" fill="#141420" stroke="#3a3a55" stroke-width="1.5"/>
+<text x="84" y="291" font-size="14" fill="#e8e8e8" text-anchor="start" font-weight="600">전방 순서</text>
+<text x="250" y="291" font-size="13" fill="#e8e8e8" text-anchor="middle">v₁  3×1 = 3</text>
+<text x="375" y="291" font-size="13" fill="#e8e8e8" text-anchor="middle">v₂  3×1 = 3</text>
+<text x="500" y="291" font-size="13" fill="#e8e8e8" text-anchor="middle">v₃  3×1 = 3</text>
+<text x="625" y="291" font-size="13" fill="#e8e8e8" text-anchor="middle">v₄  3×3 = 9</text>
+<text x="796" y="291" font-size="14" fill="#e8e8e8" text-anchor="end" font-weight="600">합 18</text>
+<rect x="60" y="324" width="760" height="48" rx="8" fill="#141420" stroke="#3a3a55" stroke-width="1.5"/>
+<text x="84" y="353" font-size="14" fill="#e8e8e8" text-anchor="start" font-weight="600">역방향 순서</text>
+<text x="250" y="353" font-size="13" fill="#e8e8e8" text-anchor="middle">v₄  1×3 = 3</text>
+<text x="375" y="353" font-size="13" fill="#e8e8e8" text-anchor="middle">v₃  1×3 = 3</text>
+<text x="500" y="353" font-size="13" fill="#e8e8e8" text-anchor="middle">v₂  1×3 = 3</text>
+<text x="625" y="353" font-size="13" fill="#e8e8e8" text-anchor="middle">v₁  3×3 = 9</text>
+<text x="796" y="353" font-size="14" fill="#e8e8e8" text-anchor="end" font-weight="600">합 18</text>
+<rect x="60" y="386" width="760" height="48" rx="8" fill="#141420" stroke="#55c555" stroke-width="1.5"/>
+<text x="84" y="415" font-size="14" fill="#55c555" text-anchor="start" font-weight="600">가운데부터</text>
+<text x="250" y="415" font-size="13" fill="#e8e8e8" text-anchor="middle">v₂  1×1 = 1</text>
+<text x="375" y="415" font-size="13" fill="#e8e8e8" text-anchor="middle">v₃  1×1 = 1</text>
+<text x="500" y="415" font-size="13" fill="#e8e8e8" text-anchor="middle">v₁  3×1 = 3</text>
+<text x="625" y="415" font-size="13" fill="#e8e8e8" text-anchor="middle">v₄  3×3 = 9</text>
+<text x="796" y="415" font-size="14" fill="#55c555" text-anchor="end" font-weight="600">합 14</text>
+<text x="440" y="452" font-size="13" fill="#888" text-anchor="middle">마지막 v₄(또는 v₁)는 언제나 9: 3×3 야코비안 성분 아홉을 채우는 곱셈</text>
+</svg>

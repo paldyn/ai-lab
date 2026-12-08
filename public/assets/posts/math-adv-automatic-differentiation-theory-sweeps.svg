@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="420" rx="12" fill="#0a0a0a"/>
+<defs>
+<marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker>
+<marker id="ar" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker>
+</defs>
+<text x="440" y="40" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">f(x₁, x₂) = x₁x₂ + sin x₁ 를 (2, 3)에서 미분하는 두 방향</text>
+<text x="235" y="82" font-size="16" fill="#7ec8e3" text-anchor="middle" font-weight="600">전방 모드: 접선 (1, 0)을 앞으로</text>
+<text x="645" y="82" font-size="16" fill="#e05555" text-anchor="middle" font-weight="600">역방향 모드: 수반 1을 뒤로</text>
+<rect x="30" y="110" width="104" height="72" rx="8" fill="#141420" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="82.0" y="132.0" font-size="13" fill="#e8e8e8" text-anchor="middle">x₂</text>
+<text x="82.0" y="151.0" font-size="13" fill="#888" text-anchor="middle">= 3</text>
+<text x="82.0" y="170.0" font-size="13" fill="#7ec8e3" text-anchor="middle">접선 0</text>
+<rect x="30" y="250" width="104" height="72" rx="8" fill="#141420" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="82.0" y="272.0" font-size="13" fill="#e8e8e8" text-anchor="middle">x₁</text>
+<text x="82.0" y="291.0" font-size="13" fill="#888" text-anchor="middle">= 2</text>
+<text x="82.0" y="310.0" font-size="13" fill="#7ec8e3" text-anchor="middle">접선 1</text>
+<rect x="172" y="110" width="104" height="72" rx="8" fill="#141420" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="224.0" y="132.0" font-size="13" fill="#e8e8e8" text-anchor="middle">v₁ = x₁x₂</text>
+<text x="224.0" y="151.0" font-size="13" fill="#888" text-anchor="middle">= 6</text>
+<text x="224.0" y="170.0" font-size="13" fill="#7ec8e3" text-anchor="middle">접선 3</text>
+<rect x="172" y="250" width="104" height="72" rx="8" fill="#141420" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="224.0" y="272.0" font-size="13" fill="#e8e8e8" text-anchor="middle">v₂ = sin x₁</text>
+<text x="224.0" y="291.0" font-size="13" fill="#888" text-anchor="middle">= 0.909</text>
+<text x="224.0" y="310.0" font-size="13" fill="#7ec8e3" text-anchor="middle">접선 −0.416</text>
+<rect x="314" y="180" width="104" height="72" rx="8" fill="#141420" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="366.0" y="202.0" font-size="13" fill="#e8e8e8" text-anchor="middle">y = v₁ + v₂</text>
+<text x="366.0" y="221.0" font-size="13" fill="#888" text-anchor="middle">= 6.909</text>
+<text x="366.0" y="240.0" font-size="13" fill="#7ec8e3" text-anchor="middle">접선 2.584</text>
+<line x1="134" y1="146.0" x2="172" y2="146.0" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="134" y1="264" x2="172" y2="168" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="134" y1="286.0" x2="172" y2="286.0" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="276" y1="146.0" x2="314" y2="202" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="276" y1="286.0" x2="314" y2="230" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<rect x="452" y="110" width="104" height="72" rx="8" fill="#141420" stroke="#e05555" stroke-width="1.5"/>
+<text x="504.0" y="132.0" font-size="13" fill="#e8e8e8" text-anchor="middle">x₂</text>
+<text x="504.0" y="151.0" font-size="13" fill="#888" text-anchor="middle">= 3</text>
+<text x="504.0" y="170.0" font-size="13" fill="#e05555" text-anchor="middle">수반 2</text>
+<rect x="452" y="250" width="104" height="72" rx="8" fill="#141420" stroke="#e05555" stroke-width="1.5"/>
+<text x="504.0" y="272.0" font-size="13" fill="#e8e8e8" text-anchor="middle">x₁</text>
+<text x="504.0" y="291.0" font-size="13" fill="#888" text-anchor="middle">= 2</text>
+<text x="504.0" y="310.0" font-size="13" fill="#e05555" text-anchor="middle">수반 2.584</text>
+<rect x="594" y="110" width="104" height="72" rx="8" fill="#141420" stroke="#e05555" stroke-width="1.5"/>
+<text x="646.0" y="132.0" font-size="13" fill="#e8e8e8" text-anchor="middle">v₁ = x₁x₂</text>
+<text x="646.0" y="151.0" font-size="13" fill="#888" text-anchor="middle">= 6</text>
+<text x="646.0" y="170.0" font-size="13" fill="#e05555" text-anchor="middle">수반 1</text>
+<rect x="594" y="250" width="104" height="72" rx="8" fill="#141420" stroke="#e05555" stroke-width="1.5"/>
+<text x="646.0" y="272.0" font-size="13" fill="#e8e8e8" text-anchor="middle">v₂ = sin x₁</text>
+<text x="646.0" y="291.0" font-size="13" fill="#888" text-anchor="middle">= 0.909</text>
+<text x="646.0" y="310.0" font-size="13" fill="#e05555" text-anchor="middle">수반 1</text>
+<rect x="736" y="180" width="104" height="72" rx="8" fill="#141420" stroke="#e05555" stroke-width="1.5"/>
+<text x="788.0" y="202.0" font-size="13" fill="#e8e8e8" text-anchor="middle">y = v₁ + v₂</text>
+<text x="788.0" y="221.0" font-size="13" fill="#888" text-anchor="middle">= 6.909</text>
+<text x="788.0" y="240.0" font-size="13" fill="#e05555" text-anchor="middle">수반 1</text>
+<line x1="594" y1="146.0" x2="556" y2="146.0" stroke="#e05555" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="594" y1="168" x2="556" y2="264" stroke="#e05555" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="594" y1="286.0" x2="556" y2="286.0" stroke="#e05555" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="736" y1="202" x2="698" y2="146.0" stroke="#e05555" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="736" y1="230" x2="698" y2="286.0" stroke="#e05555" stroke-width="2" marker-end="url(#ar)"/>
+<text x="235" y="362" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">한 번에 ∂f/∂x₁ = 2.584 하나만</text>
+<text x="235" y="388" font-size="13" fill="#888" text-anchor="middle">입력 n개면 n번 돈다</text>
+<text x="645" y="362" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">한 번에 (2.584, 2) 전부</text>
+<text x="645" y="388" font-size="13" fill="#888" text-anchor="middle">출력이 스칼라면 한 번으로 끝난다</text>
+</svg>

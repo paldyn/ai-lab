@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="480" viewBox="0 0 880 480" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="480" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="42.0" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">log p(x) = ELBO + KL(q ‖ p(z | x))</text>
+<text x="440.0" y="68.0" font-size="13" fill="#888" text-anchor="middle">장난감 z ~ N(0, I₂), x | z ~ N(z₁ + z₂, 0.2), x = 2 에서 잰 세 높이</text>
+<line x1="150.0" y1="100.0" x2="150.0" y2="420.0" stroke="#888" stroke-width="1.5"/>
+<line x1="145.0" y1="141.6" x2="150.0" y2="141.6" stroke="#888" stroke-width="1.5"/>
+<text x="140.0" y="145.6" font-size="13" fill="#888" text-anchor="end">−2.2</text>
+<line x1="145.0" y1="204.7" x2="150.0" y2="204.7" stroke="#888" stroke-width="1.5"/>
+<text x="140.0" y="208.7" font-size="13" fill="#888" text-anchor="end">−2.4</text>
+<line x1="145.0" y1="267.9" x2="150.0" y2="267.9" stroke="#888" stroke-width="1.5"/>
+<text x="140.0" y="271.9" font-size="13" fill="#888" text-anchor="end">−2.6</text>
+<line x1="145.0" y1="331.1" x2="150.0" y2="331.1" stroke="#888" stroke-width="1.5"/>
+<text x="140.0" y="335.1" font-size="13" fill="#888" text-anchor="end">−2.8</text>
+<line x1="145.0" y1="394.2" x2="150.0" y2="394.2" stroke="#888" stroke-width="1.5"/>
+<text x="140.0" y="398.2" font-size="13" fill="#888" text-anchor="end">−3.0</text>
+<line x1="150.0" y1="148.6" x2="520.0" y2="148.6" stroke="#7ec8e3" stroke-width="2.5"/>
+<text x="530.0" y="153.6" font-size="13" fill="#e8e8e8" text-anchor="start">증거 log p(x) = −2.2223</text>
+<line x1="150.0" y1="335.8" x2="520.0" y2="335.8" stroke="#7777cc" stroke-width="2.5"/>
+<text x="530.0" y="340.8" font-size="13" fill="#e8e8e8" text-anchor="start">평균장 최선 ELBO = −2.8151</text>
+<line x1="150.0" y1="370.6" x2="520.0" y2="370.6" stroke="#e05555" stroke-width="2.5"/>
+<text x="530.0" y="375.6" font-size="13" fill="#e8e8e8" text-anchor="start">인코더가 평균을 0.1씩 비켜 낸 ELBO = −2.9251</text>
+<line x1="220.0" y1="151.6" x2="220.0" y2="332.8" stroke="#e8e8e8" stroke-width="2"/>
+<line x1="214.0" y1="151.6" x2="226.0" y2="151.6" stroke="#e8e8e8" stroke-width="2"/>
+<line x1="214.0" y1="332.8" x2="226.0" y2="332.8" stroke="#e8e8e8" stroke-width="2"/>
+<text x="236.0" y="238.2" font-size="16" fill="#e8e8e8" text-anchor="start" font-weight="600">근사 간극 0.5928</text>
+<text x="236.0" y="258.2" font-size="13" fill="#888" text-anchor="start">= ½ log(36/11), 족이 못 닿는 몫</text>
+<line x1="220.0" y1="338.8" x2="220.0" y2="367.6" stroke="#e8e8e8" stroke-width="2"/>
+<line x1="214.0" y1="338.8" x2="226.0" y2="338.8" stroke="#e8e8e8" stroke-width="2"/>
+<line x1="214.0" y1="367.6" x2="226.0" y2="367.6" stroke="#e8e8e8" stroke-width="2"/>
+<text x="236.0" y="400.6" font-size="16" fill="#e8e8e8" text-anchor="start" font-weight="600">상각 간극 0.1100</text>
+<text x="380.0" y="400.6" font-size="13" fill="#888" text-anchor="start">= ½ δᵀΛδ, 인코더가 못 맞춘 몫</text>
+<text x="440.0" y="466.0" font-size="13" fill="#888" text-anchor="middle">두 간극 모두 q 쪽의 사정이고, 생성 모형 p 는 그대로다</text>
+</svg>

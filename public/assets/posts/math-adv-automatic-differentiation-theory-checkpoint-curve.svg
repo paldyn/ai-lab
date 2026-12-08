@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="470" rx="12" fill="#0a0a0a"/>
+<defs>
+<marker id="ac" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker>
+</defs>
+<text x="440" y="40" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">24층을 되돌리는 최소 추가 순전파 (최적 이항 스케줄)</text>
+<text x="440" y="66" font-size="13" fill="#888" text-anchor="middle">칸 s는 입력 x₀ 말고 더 붙들 수 있는 상태의 수, 세로는 다 저장할 때(23걸음)보다 더 민 층 수</text>
+<line x1="110" y1="390" x2="820" y2="390" stroke="#888" stroke-width="1.5"/>
+<line x1="110" y1="390" x2="110" y2="90" stroke="#888" stroke-width="1.5"/>
+
+<text x="100" y="394.0" font-size="13" fill="#888" text-anchor="end">0</text>
+<line x1="110" y1="348.6" x2="810" y2="348.6" stroke="#444" stroke-width="1"/>
+<text x="100" y="352.6" font-size="13" fill="#888" text-anchor="end">10</text>
+<line x1="110" y1="307.1" x2="810" y2="307.1" stroke="#444" stroke-width="1"/>
+<text x="100" y="311.1" font-size="13" fill="#888" text-anchor="end">20</text>
+<line x1="110" y1="265.7" x2="810" y2="265.7" stroke="#444" stroke-width="1"/>
+<text x="100" y="269.7" font-size="13" fill="#888" text-anchor="end">30</text>
+<line x1="110" y1="224.3" x2="810" y2="224.3" stroke="#444" stroke-width="1"/>
+<text x="100" y="228.3" font-size="13" fill="#888" text-anchor="end">40</text>
+<line x1="110" y1="182.9" x2="810" y2="182.9" stroke="#444" stroke-width="1"/>
+<text x="100" y="186.9" font-size="13" fill="#888" text-anchor="end">50</text>
+<line x1="110" y1="141.4" x2="810" y2="141.4" stroke="#444" stroke-width="1"/>
+<text x="100" y="145.4" font-size="13" fill="#888" text-anchor="end">60</text>
+<line x1="110" y1="100.0" x2="810" y2="100.0" stroke="#444" stroke-width="1"/>
+<text x="100" y="104.0" font-size="13" fill="#888" text-anchor="end">70</text>
+<text x="110.0" y="412" font-size="13" fill="#888" text-anchor="middle">1</text>
+<text x="205.5" y="412" font-size="13" fill="#888" text-anchor="middle">4</text>
+<text x="332.7" y="412" font-size="13" fill="#888" text-anchor="middle">8</text>
+<text x="460.0" y="412" font-size="13" fill="#888" text-anchor="middle">12</text>
+<text x="587.3" y="412" font-size="13" fill="#888" text-anchor="middle">16</text>
+<text x="714.5" y="412" font-size="13" fill="#888" text-anchor="middle">20</text>
+<text x="810.0" y="412" font-size="13" fill="#888" text-anchor="middle">23</text>
+<text x="832" y="395" font-size="13" fill="#888" text-anchor="start">s</text>
+<text x="110" y="82" font-size="13" fill="#888" text-anchor="middle">추가 걸음</text>
+<polyline points="110.0,120.7 141.8,232.6 173.6,274.0 205.5,303.0 237.3,319.6 269.1,323.7 300.9,327.9 332.7,332.0 364.5,336.1 396.4,340.3 428.2,344.4 460.0,348.6 491.8,352.7 523.6,356.9 555.5,361.0 587.3,365.1 619.1,369.3 650.9,373.4 682.7,377.6 714.5,381.7 746.4,385.9 778.2,390.0 810.0,390.0" stroke="#7ec8e3" stroke-width="2.5" fill="none"/>
+<circle cx="110.0" cy="120.7" r="3.5" fill="#7ec8e3"/>
+<circle cx="141.8" cy="232.6" r="3.5" fill="#7ec8e3"/>
+<circle cx="173.6" cy="274.0" r="3.5" fill="#7ec8e3"/>
+<circle cx="205.5" cy="303.0" r="3.5" fill="#7ec8e3"/>
+<circle cx="237.3" cy="319.6" r="3.5" fill="#7ec8e3"/>
+<circle cx="269.1" cy="323.7" r="3.5" fill="#7ec8e3"/>
+<circle cx="300.9" cy="327.9" r="3.5" fill="#7ec8e3"/>
+<circle cx="332.7" cy="332.0" r="3.5" fill="#7ec8e3"/>
+<circle cx="364.5" cy="336.1" r="3.5" fill="#7ec8e3"/>
+<circle cx="396.4" cy="340.3" r="3.5" fill="#7ec8e3"/>
+<circle cx="428.2" cy="344.4" r="3.5" fill="#7ec8e3"/>
+<circle cx="460.0" cy="348.6" r="3.5" fill="#7ec8e3"/>
+<circle cx="491.8" cy="352.7" r="3.5" fill="#7ec8e3"/>
+<circle cx="523.6" cy="356.9" r="3.5" fill="#7ec8e3"/>
+<circle cx="555.5" cy="361.0" r="3.5" fill="#7ec8e3"/>
+<circle cx="587.3" cy="365.1" r="3.5" fill="#7ec8e3"/>
+<circle cx="619.1" cy="369.3" r="3.5" fill="#7ec8e3"/>
+<circle cx="650.9" cy="373.4" r="3.5" fill="#7ec8e3"/>
+<circle cx="682.7" cy="377.6" r="3.5" fill="#7ec8e3"/>
+<circle cx="714.5" cy="381.7" r="3.5" fill="#7ec8e3"/>
+<circle cx="746.4" cy="385.9" r="3.5" fill="#7ec8e3"/>
+<circle cx="778.2" cy="390.0" r="3.5" fill="#7ec8e3"/>
+<circle cx="810.0" cy="390.0" r="3.5" fill="#7ec8e3"/>
+<circle cx="332.7" cy="323.7" r="6" fill="none" stroke="#e05555" stroke-width="2"/>
+<line x1="337.7" y1="318.7" x2="372.7" y2="265.7" stroke="#e05555" stroke-width="1.5"/>
+<text x="378.7" y="243.7" font-size="13" fill="#e05555" text-anchor="start">√n 분할: 칸 8에 16걸음</text>
+<text x="378.7" y="261.7" font-size="13" fill="#7ec8e3" text-anchor="start">같은 칸 8의 최적은 14걸음</text>
+<circle cx="205.5" cy="303.0" r="5" fill="#e8e8e8"/>
+<text x="221.5" y="289.0" font-size="13" fill="#e8e8e8" text-anchor="start">칸 4: 21걸음</text>
+<circle cx="110.0" cy="120.7" r="5" fill="#e8e8e8"/>
+<text x="126.0" y="125.7" font-size="13" fill="#e8e8e8" text-anchor="start">칸 1: 65걸음</text>
+<text x="810.0" y="374.0" font-size="13" fill="#e8e8e8" text-anchor="end">칸 22 이상: 0</text>
+<text x="120" y="442" font-size="13" fill="#888" text-anchor="start">칸 0(매번 x₀에서 다시 출발)은 253걸음으로 그림 밖이다</text>
+</svg>

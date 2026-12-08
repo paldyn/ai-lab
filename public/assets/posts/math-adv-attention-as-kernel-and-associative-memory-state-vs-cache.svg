@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="440" rx="12" fill="#0a0a0a"/>
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker></defs>
+<text x="440" y="42" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="middle">KV 캐시는 자라고 선형 어텐션 상태는 고정이다</text>
+<text x="440" y="68" font-size="13" fill="#888" text-anchor="middle">한 층 한 헤드, 헤드 차원 128, bf16</text>
+<line x1="110.0" y1="370.0" x2="690.0" y2="370.0" stroke="#888" stroke-width="1.5"/>
+<line x1="110.0" y1="370.0" x2="110.0" y2="100.0" stroke="#888" stroke-width="1.5"/>
+<line x1="110.0" y1="370.0" x2="110.0" y2="375.0" stroke="#888" stroke-width="1.5"/>
+<text x="110.0" y="392.0" font-size="13" fill="#888" text-anchor="middle">0</text>
+<line x1="250.0" y1="370.0" x2="250.0" y2="375.0" stroke="#888" stroke-width="1.5"/>
+<text x="250.0" y="392.0" font-size="13" fill="#888" text-anchor="middle">32,768</text>
+<line x1="390.0" y1="370.0" x2="390.0" y2="375.0" stroke="#888" stroke-width="1.5"/>
+<text x="390.0" y="392.0" font-size="13" fill="#888" text-anchor="middle">65,536</text>
+<line x1="530.0" y1="370.0" x2="530.0" y2="375.0" stroke="#888" stroke-width="1.5"/>
+<text x="530.0" y="392.0" font-size="13" fill="#888" text-anchor="middle">98,304</text>
+<line x1="670.0" y1="370.0" x2="670.0" y2="375.0" stroke="#888" stroke-width="1.5"/>
+<text x="670.0" y="392.0" font-size="13" fill="#888" text-anchor="middle">131,072</text>
+<line x1="105.0" y1="370.0" x2="110.0" y2="370.0" stroke="#888" stroke-width="1.5"/>
+<text x="98.0" y="374.0" font-size="13" fill="#888" text-anchor="end">0</text>
+<line x1="105.0" y1="305.0" x2="110.0" y2="305.0" stroke="#888" stroke-width="1.5"/>
+<text x="98.0" y="309.0" font-size="13" fill="#888" text-anchor="end">16</text>
+<line x1="105.0" y1="240.0" x2="110.0" y2="240.0" stroke="#888" stroke-width="1.5"/>
+<text x="98.0" y="244.0" font-size="13" fill="#888" text-anchor="end">32</text>
+<line x1="105.0" y1="175.0" x2="110.0" y2="175.0" stroke="#888" stroke-width="1.5"/>
+<text x="98.0" y="179.0" font-size="13" fill="#888" text-anchor="end">48</text>
+<line x1="105.0" y1="110.0" x2="110.0" y2="110.0" stroke="#888" stroke-width="1.5"/>
+<text x="98.0" y="114.0" font-size="13" fill="#888" text-anchor="end">64</text>
+<text x="400.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">문맥 길이 n</text>
+<text x="110.0" y="92.0" font-size="13" fill="#888" text-anchor="middle">MiB</text>
+<polyline points="110.0,370.0 670.0,110.0" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<circle cx="250.0" cy="305.0" r="5" fill="#e8e8e8"/>
+<circle cx="390.0" cy="240.0" r="5" fill="#e8e8e8"/>
+<circle cx="670.0" cy="110.0" r="5" fill="#e8e8e8"/>
+<text x="240.0" y="295.0" font-size="13" fill="#e8e8e8" text-anchor="end">16</text>
+<text x="380.0" y="230.0" font-size="13" fill="#e8e8e8" text-anchor="end">32</text>
+<text x="658.0" y="108.0" font-size="13" fill="#7ec8e3" text-anchor="end" font-weight="600">KV 캐시 64 MiB</text>
+<polyline points="110.0,366.9 670.0,366.9" fill="none" stroke="#7777cc" stroke-width="2.5"/>
+<text x="670.0" y="356.0" font-size="13" fill="#7777cc" text-anchor="end" font-weight="600">선형 상태 S: 32 KiB</text>
+<rect x="150" y="104" width="330" height="96" rx="8" fill="#111" stroke="#3a4a6e"/>
+<text x="166.0" y="132.0" font-size="14" fill="#e8e8e8" text-anchor="start">갱신  S_i = S_(i−1) + φ(k_i) v_iᵀ</text>
+<text x="166.0" y="158.0" font-size="14" fill="#e8e8e8" text-anchor="start">읽기  o_i = φ(q_i)ᵀS_i / φ(q_i)ᵀz_i</text>
+<text x="166.0" y="184.0" font-size="13" fill="#888" text-anchor="start">상태 크기 r × d = 128 × 128, n과 무관</text>
+<text x="720.0" y="250.0" font-size="14" fill="#e8e8e8" text-anchor="start">128K에서</text>
+<text x="720.0" y="272.0" font-size="14" fill="#e8e8e8" text-anchor="start" font-weight="600">2,048배 차이</text>
+</svg>

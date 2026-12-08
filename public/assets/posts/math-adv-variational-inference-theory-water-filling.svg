@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="480" viewBox="0 0 880 480" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="480" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="40.0" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">선형 β-VAE는 역방향 물 채우기를 한다</text>
+<text x="440.0" y="64.0" font-size="13" fill="#888" text-anchor="middle">데이터 고윳값 λᵢ, 디코더 잡음 σ² = 1, 수위 βσ²</text>
+<rect x="90" y="136.4" width="34" height="263.6" fill="#7ec8e3" fill-opacity="0.55"/>
+<text x="107.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">5</text>
+<text x="107.0" y="128.4" font-size="13" fill="#e8e8e8" text-anchor="middle">0.80</text>
+<rect x="138" y="241.8" width="34" height="158.2" fill="#7ec8e3" fill-opacity="0.55"/>
+<text x="155.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">3</text>
+<text x="155.0" y="233.8" font-size="13" fill="#e8e8e8" text-anchor="middle">0.55</text>
+<rect x="186" y="294.5" width="34" height="105.5" fill="#7ec8e3" fill-opacity="0.55"/>
+<text x="203.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">2</text>
+<text x="203.0" y="286.5" font-size="13" fill="#e8e8e8" text-anchor="middle">0.35</text>
+<rect x="234" y="336.7" width="34" height="63.3" fill="#7ec8e3" fill-opacity="0.55"/>
+<text x="251.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">1.2</text>
+<text x="251.0" y="328.7" font-size="13" fill="#e8e8e8" text-anchor="middle">0.09</text>
+<rect x="282" y="357.8" width="34" height="42.2" fill="#444" fill-opacity="0.9"/>
+<text x="299.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">0.8</text>
+<rect x="330" y="373.6" width="34" height="26.4" fill="#444" fill-opacity="0.9"/>
+<text x="347.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">0.5</text>
+<rect x="378" y="384.2" width="34" height="15.8" fill="#444" fill-opacity="0.9"/>
+<text x="395.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">0.3</text>
+<rect x="426" y="389.5" width="34" height="10.5" fill="#444" fill-opacity="0.9"/>
+<text x="443.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">0.2</text>
+<line x1="80.0" y1="400.0" x2="480.0" y2="400.0" stroke="#888" stroke-width="1.5"/>
+<line x1="80.0" y1="347.3" x2="480.0" y2="347.3" stroke="#e05555" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="484.0" y="351.3" font-size="13" fill="#e05555" text-anchor="start">β = 1</text>
+<line x1="80.0" y1="320.9" x2="480.0" y2="320.9" stroke="#7777cc" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="484.0" y="324.9" font-size="13" fill="#7777cc" text-anchor="start">1.5</text>
+<line x1="80.0" y1="378.9" x2="480.0" y2="378.9" stroke="#55c555" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="484.0" y="382.9" font-size="13" fill="#55c555" text-anchor="start">0.4</text>
+<text x="280.0" y="446.0" font-size="13" fill="#888" text-anchor="middle">막대 위 숫자: 살아 있는 차원의 KL ½ log(λᵢ/βσ²), β = 1</text>
+<text x="280.0" y="466.0" font-size="13" fill="#888" text-anchor="middle">수위 아래 차원은 KL 0 — 사후 붕괴</text>
+<line x1="600.0" y1="400.0" x2="830.0" y2="400.0" stroke="#888" stroke-width="1.5"/>
+<line x1="600.0" y1="110.0" x2="600.0" y2="400.0" stroke="#888" stroke-width="1.5"/>
+<line x1="600.0" y1="396.0" x2="600.0" y2="404.0" stroke="#888" stroke-width="1.5"/>
+<text x="600.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">0</text>
+<line x1="644.0" y1="396.0" x2="644.0" y2="404.0" stroke="#888" stroke-width="1.5"/>
+<text x="644.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">1</text>
+<line x1="688.0" y1="396.0" x2="688.0" y2="404.0" stroke="#888" stroke-width="1.5"/>
+<text x="688.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">2</text>
+<line x1="732.0" y1="396.0" x2="732.0" y2="404.0" stroke="#888" stroke-width="1.5"/>
+<text x="732.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">3</text>
+<line x1="776.0" y1="396.0" x2="776.0" y2="404.0" stroke="#888" stroke-width="1.5"/>
+<text x="776.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">4</text>
+<line x1="820.0" y1="396.0" x2="820.0" y2="404.0" stroke="#888" stroke-width="1.5"/>
+<text x="820.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">5</text>
+<line x1="596.0" y1="400.0" x2="604.0" y2="400.0" stroke="#888" stroke-width="1.5"/>
+<text x="590.0" y="404.0" font-size="13" fill="#888" text-anchor="end">0</text>
+<line x1="596.0" y1="337.9" x2="604.0" y2="337.9" stroke="#888" stroke-width="1.5"/>
+<text x="590.0" y="341.9" font-size="13" fill="#888" text-anchor="end">3</text>
+<line x1="596.0" y1="275.7" x2="604.0" y2="275.7" stroke="#888" stroke-width="1.5"/>
+<text x="590.0" y="279.7" font-size="13" fill="#888" text-anchor="end">6</text>
+<line x1="596.0" y1="213.6" x2="604.0" y2="213.6" stroke="#888" stroke-width="1.5"/>
+<text x="590.0" y="217.6" font-size="13" fill="#888" text-anchor="end">9</text>
+<line x1="596.0" y1="151.4" x2="604.0" y2="151.4" stroke="#888" stroke-width="1.5"/>
+<text x="590.0" y="155.4" font-size="13" fill="#888" text-anchor="end">12</text>
+<text x="715.0" y="446.0" font-size="13" fill="#888" text-anchor="middle">율 R = Σ KL (nats)</text>
+<text x="606.0" y="96.0" font-size="13" fill="#888" text-anchor="start">왜곡 = 재구성 제곱오차</text>
+<path d="M 818.7 352.7 L 816.1 351.9 L 813.6 351.2 L 811.1 350.5 L 808.6 349.7 L 806.1 348.9 L 803.6 348.2 L 801.1 347.4 L 798.6 346.6 L 796.1 345.7 L 793.6 344.9 L 791.1 344.1 L 788.6 343.2 L 786.1 342.3 L 783.6 341.4 L 781.1 340.5 L 778.6 339.5 L 776.1 338.6 L 773.6 337.6 L 771.1 336.6 L 768.6 335.6 L 766.1 334.5 L 763.6 333.5 L 761.1 332.4 L 758.6 331.3 L 756.1 330.2 L 753.6 329.1 L 751.1 327.9 L 748.8 326.9 L 746.7 325.9 L 744.7 324.8 L 742.6 323.8 L 740.5 322.7 L 738.4 321.7 L 736.3 320.6 L 734.2 319.4 L 732.2 318.3 L 730.1 317.1 L 728.0 315.9 L 725.9 314.7 L 723.8 313.5 L 721.7 312.2 L 719.7 310.9 L 717.6 309.6 L 715.5 308.3 L 713.4 306.9 L 711.3 305.6 L 709.2 304.2 L 707.2 302.7 L 705.1 301.3 L 703.0 299.8 L 700.9 298.2 L 698.8 296.7 L 697.1 295.4 L 695.4 294.1 L 693.8 292.8 L 692.1 291.4 L 690.4 290.1 L 688.8 288.7 L 687.1 287.3 L 685.4 285.8 L 683.8 284.4 L 682.1 282.9 L 680.4 281.3 L 678.8 279.8 L 677.1 278.2 L 675.4 276.6 L 673.8 274.9 L 672.1 273.3 L 670.4 271.5 L 668.8 269.8 L 667.1 268.0 L 665.4 266.2 L 663.8 264.4 L 662.3 262.7 L 661.0 261.2 L 659.8 259.8 L 658.5 258.3 L 657.3 256.8 L 656.0 255.2 L 654.8 253.6 L 653.5 252.0 L 652.3 250.4 L 651.0 248.7 L 649.8 247.0 L 648.5 245.3 L 647.3 243.5 L 646.0 241.7 L 644.8 239.9 L 643.5 238.0 L 642.3 236.1 L 641.0 234.1 L 639.8 232.1 L 638.5 230.1 L 637.3 228.1 L 636.0 226.0 L 634.8 223.8 L 633.5 221.7 L 632.3 219.4 L 631.0 217.2 L 629.8 214.9 L 628.7 212.9 L 627.9 211.3 L 627.0 209.6 L 626.2 208.0 L 625.4 206.3 L 624.5 204.6 L 623.7 202.8 L 622.9 201.0 L 622.0 199.2 L 621.2 197.3 L 620.4 195.4 L 619.5 193.5 L 618.7 191.5 L 617.9 189.5 L 617.0 187.5 L 616.2 185.4 L 615.4 183.3 L 614.5 181.1 L 613.7 178.9 L 612.9 176.7 L 612.0 174.4 L 611.2 172.1 L 610.8 170.9 L 610.4 169.7 L 610.0 168.5 L 609.6 167.2 L 609.1 165.9 L 608.7 164.6 L 608.3 163.3 L 607.9 161.9 L 607.5 160.5 L 607.1 159.1 L 606.6 157.7 L 606.2 156.2 L 605.8 154.7 L 605.4 153.2 L 605.0 151.7 L 604.6 150.1 L 604.1 148.5 L 603.7 146.8 L 603.3 145.2 L 602.9 143.5 L 602.5 141.7 L 602.1 139.9 L 601.6 138.1 L 601.2 136.3 L 600.8 134.4 L 600.4 132.5 L 600.0 130.7 L 600.0 130.7 L 600.0 130.7" stroke="#7ec8e3" stroke-width="2.5" fill="none"/>
+<circle cx="779.6" cy="339.9" r="5" fill="#55c555"/>
+<text x="791.6" y="329.9" font-size="13" fill="#55c555" text-anchor="start">(4.08, 2.9)</text>
+<circle cx="678.8" cy="279.9" r="5" fill="#e05555"/>
+<text x="690.8" y="269.9" font-size="13" fill="#e05555" text-anchor="start">(1.79, 5.8)</text>
+<circle cx="648.1" cy="244.6" r="5" fill="#7777cc"/>
+<text x="660.1" y="234.6" font-size="13" fill="#7777cc" text-anchor="start">(1.09, 7.5)</text>
+</svg>

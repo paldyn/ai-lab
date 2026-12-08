@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="470" rx="12" fill="#0a0a0a"/>
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker></defs>
+<text x="440" y="42" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="middle">현대 홉필드: β가 작으면 평균, 크면 패턴 하나</text>
+<text x="440" y="68" font-size="13" fill="#888" text-anchor="middle">패턴 셋은 반지름 3인 원 위의 정삼각형, 출발점 (1, 0.5)</text>
+<text x="240.0" y="104.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">β = 0.1</text>
+<line x1="80.0" y1="250.0" x2="400.0" y2="250.0" stroke="#444" stroke-width="1"/>
+<line x1="240.0" y1="115.0" x2="240.0" y2="385.0" stroke="#444" stroke-width="1"/>
+<circle cx="240" cy="250" r="126" fill="none" stroke="#444" stroke-width="1" stroke-dasharray="4,4"/>
+<circle cx="366.0" cy="250.0" r="5" fill="#e8e8e8"/>
+<text x="380.0" y="254.0" font-size="13" fill="#888" text-anchor="start">(3, 0)</text>
+<circle cx="177.0" cy="140.9" r="5" fill="#e8e8e8"/>
+<text x="163.0" y="128.9" font-size="13" fill="#888" text-anchor="middle">(−1.5, 2.598)</text>
+<circle cx="177.0" cy="359.1" r="5" fill="#e8e8e8"/>
+<text x="163.0" y="381.1" font-size="13" fill="#888" text-anchor="middle">(−1.5, −2.598)</text>
+<path d="M 282.0 229.0 L 248.0 250.0" stroke="#7ec8e3" stroke-width="2.5" fill="none" marker-end="url(#ab)"/>
+<circle cx="282.0" cy="229.0" r="5" fill="#e0a050"/>
+<text x="286.0" y="215.0" font-size="13" fill="#e0a050" text-anchor="middle">출발</text>
+<circle cx="240.0" cy="250.0" r="6" fill="#7ec8e3"/>
+<text x="240.0" y="422.0" font-size="13" fill="#7ec8e3" text-anchor="middle">고정점 (0, 0): 셋의 평균, 준안정 상태</text>
+<text x="640.0" y="104.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">β = 1.0</text>
+<line x1="480.0" y1="250.0" x2="800.0" y2="250.0" stroke="#444" stroke-width="1"/>
+<line x1="640.0" y1="115.0" x2="640.0" y2="385.0" stroke="#444" stroke-width="1"/>
+<circle cx="640" cy="250" r="126" fill="none" stroke="#444" stroke-width="1" stroke-dasharray="4,4"/>
+<circle cx="766.0" cy="250.0" r="5" fill="#e8e8e8"/>
+<text x="780.0" y="254.0" font-size="13" fill="#888" text-anchor="start">(3, 0)</text>
+<circle cx="577.0" cy="140.9" r="5" fill="#e8e8e8"/>
+<text x="563.0" y="128.9" font-size="13" fill="#888" text-anchor="middle">(−1.5, 2.598)</text>
+<circle cx="577.0" cy="359.1" r="5" fill="#e8e8e8"/>
+<text x="563.0" y="381.1" font-size="13" fill="#888" text-anchor="middle">(−1.5, −2.598)</text>
+<path d="M 682.0 229.0 L 758.0 251.0" stroke="#7ec8e3" stroke-width="2.5" fill="none" marker-end="url(#ab)"/>
+<circle cx="682.0" cy="229.0" r="5" fill="#e0a050"/>
+<text x="686.0" y="215.0" font-size="13" fill="#e0a050" text-anchor="middle">출발</text>
+<text x="640.0" y="422.0" font-size="13" fill="#7ec8e3" text-anchor="middle">고정점 (3, 0): 패턴 하나로 복원</text>
+<text x="440.0" y="452.0" font-size="14" fill="#e8e8e8" text-anchor="middle">원점의 야코비안 = β · 공분산 = 4.5β · I  →  β &lt; 0.222이면 원점이 끌어당긴다</text>
+</svg>

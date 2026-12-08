@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="430" rx="12" fill="#0a0a0a"/>
+<defs>
+<marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker>
+<marker id="ar" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker>
+</defs>
+<text x="440" y="40" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">헤세-벡터 곱 = 이중수를 흘린 역전파 (전방-위-역방향)</text>
+<text x="440" y="66" font-size="13" fill="#888" text-anchor="middle">f(x) = x₁x₂ sin x₃ + exp(x₁x₃), x = (0.5, −1, 2), v = (1, 2, −1)</text>
+<text x="60" y="104" font-size="15" fill="#7ec8e3" text-anchor="start" font-weight="600">통과 1 · 순전파: 값과 접선을 함께</text>
+<rect x="60" y="118" width="220" height="76" rx="8" fill="#141420" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="170.0" y="151.5" font-size="13" fill="#e8e8e8" text-anchor="middle">입력 x = (0.5, −1, 2)</text>
+<text x="170.0" y="170.5" font-size="13" fill="#7ec8e3" text-anchor="middle">접선 v = (1, 2, −1)</text>
+<rect x="330" y="118" width="220" height="76" rx="8" fill="#141420" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="440.0" y="151.5" font-size="13" fill="#e8e8e8" text-anchor="middle">노드마다 (값, 접선) 쌍</text>
+<text x="440.0" y="170.5" font-size="13" fill="#7ec8e3" text-anchor="middle">국소 편미분도 이중수</text>
+<rect x="600" y="118" width="220" height="76" rx="8" fill="#141420" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="710.0" y="151.5" font-size="13" fill="#e8e8e8" text-anchor="middle">f = 2.2636</text>
+<text x="710.0" y="170.5" font-size="13" fill="#7ec8e3" text-anchor="middle">접선 ∇f·v = 3.8693</text>
+<line x1="280" y1="156" x2="330" y2="156" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="550" y1="156" x2="600" y2="156" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="710" y1="194" x2="710" y2="262" stroke="#888" stroke-width="2" marker-end="url(#ar)"/>
+<text x="724" y="233" font-size="13" fill="#888" text-anchor="start">수반 (1, 0)에서 출발</text>
+<text x="60" y="248" font-size="15" fill="#e05555" text-anchor="start" font-weight="600">통과 2 · 역전파: 수반과 그 접선을 함께</text>
+<rect x="600" y="262" width="220" height="76" rx="8" fill="#141420" stroke="#e05555" stroke-width="1.5"/>
+<text x="710.0" y="295.5" font-size="13" fill="#e8e8e8" text-anchor="middle">ȳ = 1</text>
+<text x="710.0" y="314.5" font-size="13" fill="#e05555" text-anchor="middle">접선 0</text>
+<rect x="330" y="262" width="220" height="76" rx="8" fill="#141420" stroke="#e05555" stroke-width="1.5"/>
+<text x="440.0" y="295.5" font-size="13" fill="#e8e8e8" text-anchor="middle">수반 += 수반 × 국소 편미분</text>
+<text x="440.0" y="314.5" font-size="13" fill="#e05555" text-anchor="middle">이중수 곱이라 접선도 흐른다</text>
+<rect x="40" y="262" width="240" height="76" rx="8" fill="#141420" stroke="#e05555" stroke-width="1.5"/>
+<text x="160.0" y="295.5" font-size="13" fill="#e8e8e8" text-anchor="middle">∇f = (4.527, 0.455, 1.567)</text>
+<text x="160.0" y="314.5" font-size="13" fill="#e05555" text-anchor="middle">Hv = (6.839, 1.117, 4.302)</text>
+<line x1="600" y1="300" x2="550" y2="300" stroke="#e05555" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="330" y1="300" x2="280" y2="300" stroke="#e05555" stroke-width="2" marker-end="url(#ar)"/>
+<text x="440" y="384" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">값 칸은 그래디언트, 접선 칸은 헤세-벡터 곱 — 중앙 유한차분과 여섯 자리까지 같다</text>
+<text x="440" y="408" font-size="13" fill="#888" text-anchor="middle">헤세 행렬 3×3은 어디서도 만들어지지 않는다</text>
+</svg>
