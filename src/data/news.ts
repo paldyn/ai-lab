@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-07';
+export const globalNewsUpdatedAt = '2026-12-08';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,86 @@ export const globalNewsUpdatedAt = '2026-12-07';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'claude-platform-december-8-2026',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Claude 플랫폼 Centralized Management 정식 출시·워크로드 인가 베타',
+    summary:
+      'Anthropic이 상위 조직 아래 여러 조직에 듣는 Admin API 키를 만드는 Centralized Management를 베타에서 정식으로 올렸다. ' +
+      '같은 날 조직 하나로 묶인 Compliance API 키가 활동 피드를 더 읽게 됐고, Managed Agents에 워크로드 인가 그랜트 베타가 나왔다.',
+    publishedAt: '2026-12-08',
+    collectedAt: '2026-12-15',
+    category: 'Product',
+    signal: '플랫폼 변경',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview#december-8-2026',
+  },
+  {
+    id: 'blog-nano-banana-3-brings-precise-creative-control-to-your-images',
+    source: 'Google DeepMind',
+    kind: 'model',
+    title: 'Google DeepMind, 객체 단위로 편집하는 이미지 모델 Nano Banana 3 공개',
+    summary:
+      'Google DeepMind가 이미지 속 객체를 골라 나머지는 그대로 둔 채 고치는 이미지 모델 Nano Banana 3를 공개했다. ' +
+      '레이어 분리, 투명 배경, 헥스 코드 색 지정, 최대 8K 업스케일을 지원하며 Gemini 앱·검색·Gemini API·Flow 등에 전 세계로 배포한다.',
+    publishedAt: '2026-12-08',
+    collectedAt: '2026-12-15',
+    category: 'Multimodal',
+    signal: '이미지 모델',
+    url: 'https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/',
+    model: {
+      family: 'Gemini',
+      name: 'Nano Banana 3',
+      kind: '신규 모델',
+      status: '공개',
+      useCase: '이미지 생성·정밀 편집',
+      headline: '객체를 짚어 레이어로 나누고 그 조각만 고치는 편집형 이미지 모델',
+      logo: 'assets/gemini.svg',
+      tone: 'gemini',
+    },
+  },
+  {
+    id: 'vulnerability-response-with-ai',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, Codex로 .NET 취약점 NemesIIS의 영향 범위를 가린 공동 대응 공개',
+    summary:
+      'OpenAI가 Searchlight Cyber가 Codex와 Daybreak로 찾은 .NET 취약점 NemesIIS를 함께 분석한 과정을 공개했다. ' +
+      'Exchange에서는 인증 없는 원격 코드 실행, SharePoint에서는 편집 권한이 있어야 했으며 Microsoft와 CISA에 알리고 임시 방어책을 시험했다.',
+    publishedAt: '2026-12-08',
+    collectedAt: '2026-12-15',
+    category: 'Safety',
+    signal: 'AI 사이버 방어',
+    url: 'https://openai.com/index/vulnerability-response-with-ai',
+  },
+  {
+    id: 'customer-stories-perplexity-builds-and-secures-codex',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'Perplexity, Codex로 개발하고 Daybreak로 보안을 점검하는 사례',
+    summary:
+      'OpenAI가 Perplexity의 활용 사례를 소개했다. 업무 에이전트 Computer가 GPT-6 Astra·Sol을 골라 쓰고, ' +
+      '엔지니어링 팀은 코드 작성부터 리뷰까지 Codex로 하며 보안 팀은 Cyber 모델과 Daybreak로 여러 시스템을 함께 점검한다.',
+    publishedAt: '2026-12-08',
+    collectedAt: '2026-12-15',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex',
+  },
+  {
+    id: 'millennium-expands-openai-access',
+    source: 'OpenAI',
+    kind: 'company',
+    title: '헤지펀드 Millennium, OpenAI와 다년 계약으로 ChatGPT·Codex 확대',
+    summary:
+      '글로벌 대체투자사 Millennium이 OpenAI와 다년 계약을 맺어 ChatGPT·Codex와 OpenAI 전문 인력 지원을 넓힌다. ' +
+      'OpenAI의 응용 AI 엔지니어가 Millennium의 기술·사업 리더와 함께 제품을 적용할 곳을 찾는다.',
+    publishedAt: '2026-12-08',
+    collectedAt: '2026-12-15',
+    category: 'Product',
+    signal: '기업 AI 도입',
+    url: 'https://openai.com/index/millennium-expands-openai-access',
+  },
   {
     id: 'developers-tools-kaggle-ai-evaluation-intensive-course-january-2027',
     source: 'Google DeepMind',

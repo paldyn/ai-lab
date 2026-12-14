@@ -2,6 +2,70 @@ import type { NewsDetail } from '../news';
 
 /** 2026-12 발표의 모달 본문. 목록은 news.ts에 있습니다. */
 export const details: Record<string, NewsDetail> = {
+  'claude-platform-december-8-2026': {
+    points: [
+      'Centralized Management가 베타를 벗어나 정식으로 나왔다',
+      '상위 조직이 등록돼 있고 Claude Enterprise 조직을 포함하면 admin.claude.com에서 그 아래 모든 조직에 듣는 Admin API 키를 만들 수 있다',
+      'claude.ai와 Claude Console에서 새로 만드는 Admin API 키는 조직 하나만 다루고, 기존 키는 접근 범위가 그대로다',
+      '조직 하나로 제한된 Compliance API 키가 활동 피드에서 로그인·로그아웃과 상위 조직 보안 설정 변경을 읽게 됐다',
+      '이 변경은 상위 조직마다 차례로 적용되며, 한 페이지가 limit보다 적게 올 수 있어 has_more가 false가 될 때까지 넘겨야 한다',
+      'Claude Managed Agents에 에이전트 신원의 일부로 워크로드 인가 그랜트가 베타로 나왔다',
+      '에이전트가 저장할 비밀 없이 자기 자격으로 OAuth로 보호된 MCP 서버를 부를 수 있고, 쓰려면 접근을 신청해야 한다',
+    ],
+    commentary:
+      '여러 자회사·부서 조직을 거느린 대기업이 키 하나로 전부를 관리하는 길이 정식으로 열렸다. 반대로 새 키의 기본 범위를 조직 하나로 좁혀, 편의와 권한 최소화를 갈라 놓은 설계가 눈에 띈다. 워크로드 인가 그랜트는 에이전트가 사람의 토큰을 빌리지 않고 제 신원으로 외부 도구를 부르게 하는 장치로, 에이전트 감사·권한 관리가 사용자 계정과 분리되는 방향을 보여 준다.',
+  },
+  'blog-nano-banana-3-brings-precise-creative-control-to-your-images': {
+    points: [
+      'Google이 Nano Banana 3를 가장 정밀한 이미지 모델로 소개하며 지난해 사용자 의견을 반영했다고 밝혔다',
+      '탭·낙서·프롬프트로 객체의 픽셀 경계를 잡아 그 객체만 고치고 나머지 장면은 그대로 둔다',
+      '평면 이미지를 배경·객체·글자 레이어로 나누고 가려졌던 부분을 채워 넣는다',
+      '헥스 코드로 색을 바꾸고 글꼴 이름으로 글자를 다시 꾸미며, 투명 배경 출력과 API·Flow의 SVG 출력을 지원한다',
+      '기본 출력은 1K·2K이고 4K·8K로 업스케일할 수 있으며, 여러 장 참조로 스타일을 맞춘다',
+      '모든 출력에 SynthID 워터마크와 C2PA 콘텐츠 자격 증명이 붙는다',
+      'Gemini 앱·검색·Gemini Notebook에서 모두에게, Flow·Gemini API 유료 티어·AI Studio·Antigravity·Gemini for business에서 전 세계로 배포한다',
+      'Adobe, Figma Weave, Comfy, Unreal Engine 통합부터 시작하며 일부 제품은 18세 이상만 쓴다',
+    ],
+    commentary:
+      '이미지 모델 경쟁의 축이 「한 번에 잘 뽑기」에서 「뽑은 뒤 고치기」로 옮겨 가고 있다. 객체 분리·레이어·SVG 출력은 디자이너가 결과물을 그대로 작업 파일로 쓰게 만드는 기능이라, Adobe·Figma 통합을 첫날부터 묶은 것과 맞물린다. 출력마다 SynthID와 C2PA를 붙인 것은 편집이 정교해질수록 출처 표시가 더 중요해진다는 점을 의식한 선택이다.',
+  },
+  'vulnerability-response-with-ai': {
+    points: [
+      'Searchlight Cyber의 Adam Kues가 Codex와 OpenAI Daybreak 모델로 Windows의 .NET에서 심각한 취약점을 찾았다',
+      'NemesIIS로 불리는 이 취약점은 Microsoft Exchange Server와 SharePoint Server가 함께 쓰는 소프트웨어의 논리 결함 사슬이다',
+      'OpenAI는 Codex로 두 제품의 바이너리를 분석하고 자체 시스템의 통제된 환경에서 결과를 따로 검증했다',
+      '시험한 Exchange 서버에서는 인증 없는 원격 코드 실행이 됐고, SharePoint에서는 사이트 콘텐츠 편집 권한이 필요했다',
+      'Searchlight Cyber와 함께 Microsoft에 알리고 미국 CISA에도 통보했으며, 패치 전까지 쓸 임시 방어책을 Codex로 설계·시험했다',
+      'Microsoft 보안 업데이트는 영향이 Exchange·SharePoint 밖으로도 퍼진다고 밝혀, .NET Framework 설치처를 점검하라고 권했다',
+      '10월 PHP 취약점 대응에 이어 Daybreak 접근을 신뢰할 수 있는 보안 연구자·기업·오픈소스 관리자로 넓혔다고 적었다',
+    ],
+    commentary:
+      'AI가 취약점을 찾는 쪽만이 아니라 「어디까지 번지나」를 가리는 대응 쪽 노동을 덜어 준다는 사례다. 같은 결함이 제품마다 위험도가 다르다는 판단은 보안 팀의 패치 우선순위를 바로 바꾼다. 다만 공격자도 같은 능력을 갖게 된다는 경고를 OpenAI 스스로 적은 만큼, 발견과 패치 사이의 간격을 줄이는 공동 대응 체계가 앞으로 더 중요해진다.',
+  },
+  'customer-stories-perplexity-builds-and-secures-codex': {
+    points: [
+      'Perplexity의 업무 에이전트 플랫폼 Computer는 GPT-6 Astra·GPT-6 Sol 등 여러 모델을 조율해 코딩부터 문서 작성까지 맡는다',
+      '사용자가 모델을 직접 고르거나 Computer가 과제 난도에 맞춰 대신 고르게 할 수 있다',
+      '금융·법률처럼 성능이 중요한 업무 흐름에서는 Ultrafast 모드로 사용자 경험을 높인다',
+      '엔지니어링 팀은 코드·테스트 작성, 코드 리뷰, PR의 보안 영향 검토까지 모든 개발을 Codex와 GPT-6 Astra로 한다',
+      '엔지니어는 원격 개발 인스턴스에서 Codex를 돌리고, 휴대폰이나 Slack에서 작업을 걸어 PR을 받는다',
+      '보안 팀은 Cyber 모델과 Daybreak로 제품·인프라를 점검하며, 여러 시스템을 함께 봐야 드러나는 문제를 찾는다',
+    ],
+    commentary:
+      '경쟁 검색 서비스이면서 OpenAI 모델의 큰 고객이라는 Perplexity의 이중 위치가 그대로 드러나는 사례다. 개발은 Codex, 보안은 Daybreak로 소프트웨어 수명주기 전체를 한 벤더 도구에 싣는 구성은 OpenAI가 고객 사례마다 강조하는 그림이다. 여러 모델을 갈아 끼우는 제품이 개발 도구만큼은 한 회사로 묶는다는 점이 흥미롭다.',
+  },
+  'millennium-expands-openai-access': {
+    points: [
+      '글로벌 대체투자사 Millennium이 OpenAI와 다년 계약을 맺어 ChatGPT·Codex와 OpenAI 전문 지원을 넓힌다',
+      'Millennium은 OpenAI 모델을 일찍 도입했고 투자·기술·운영 팀이 리서치와 분석 같은 복잡한 업무에 써 왔다',
+      '확대 계약에 따라 OpenAI 응용 AI 엔지니어가 Millennium의 기술·사업 리더와 함께 적용처를 찾는다',
+      '임직원에게 선도적인 상용 AI 도구를 제공한다는 회사 방침의 연장이라고 밝혔다',
+      '금융권에서 GPT-6 Astra·GPT-6.2 Sol 도입이 빨라지는 가운데 나온 계약이라고 적었다',
+      'JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore, Customers Bank 등과의 협업에 더해진다',
+    ],
+    commentary:
+      '헤지펀드는 정보 보안과 독자 모델에 민감해 외부 모델 도입이 느린 업종으로 꼽혀 왔다. 다년 계약과 상주형 엔지니어 지원을 묶은 구조는 모델 접근보다 적용 컨설팅을 함께 파는 OpenAI의 기업 영업 방식을 보여 준다. 계약 규모나 조건은 밝히지 않아 실제 도입 폭은 알 수 없다.',
+  },
   'developers-tools-kaggle-ai-evaluation-intensive-course-january-2027': {
     points: [
       'Google과 Kaggle이 5-Day AI Evaluation Intensive를 2027년 1월 25~29일에 무료로 연다',
