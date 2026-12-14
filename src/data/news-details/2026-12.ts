@@ -2,6 +2,19 @@ import type { NewsDetail } from '../news';
 
 /** 2026-12 발표의 모달 본문. 목록은 news.ts에 있습니다. */
 export const details: Record<string, NewsDetail> = {
+  'developers-tools-kaggle-ai-evaluation-intensive-course-january-2027': {
+    points: [
+      'Google과 Kaggle이 5-Day AI Evaluation Intensive를 2027년 1월 25~29일에 무료로 연다',
+      '지금까지 5-Day AI Intensive 과정들에 200만 명 넘는 학습자가 참여했다고 밝혔다',
+      '대상은 에이전트를 이미 배포했고 감에 의존한 점검에서 반복 가능한 평가로 옮기려는 개발자·AI 엔지니어다',
+      'Google 연구자·엔지니어가 공개 Kaggle 벤치마크를 만든 팀과 함께 만들었다',
+      '특정 플랫폼에 묶이지 않아 어느 모델·프레임워크·스택에도 옮겨 쓸 수 있다고 설명했다',
+      '날마다 백서, 팟캐스트, 코드랩, 실제 Kaggle 벤치마크 사례, 라이브 방송이 하나씩 짝을 이룬다',
+      '등록은 과정 웹사이트에서 지금 받는다',
+    ],
+    commentary:
+      '「에이전트를 만들었는데 정말 되나」라는 질문을 독립 과정으로 떼어 냈다는 점이 눈에 띈다. 에이전트 도입이 시연에서 운영으로 넘어가면서 평가가 병목이 됐고, 벤더가 교육 형태로 그 방법론을 먼저 깔아 두려는 흐름이다. 플랫폼 중립을 내세웠지만 사례가 Kaggle 벤치마크라 Google 평가 생태계로 끌어들이는 효과도 함께 노린 것으로 보인다.',
+  },
   'gemini-app-holiday-trends-tips-prompts-2026': {
     points: [
       '미국 Gemini 앱의 지난 한 달 집계·비식별 데이터를 보고 연말 질문을 정리했다',

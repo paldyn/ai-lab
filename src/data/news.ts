@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-03';
+export const globalNewsUpdatedAt = '2026-12-07';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,20 @@ export const globalNewsUpdatedAt = '2026-12-03';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'developers-tools-kaggle-ai-evaluation-intensive-course-january-2027',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google·Kaggle, 에이전트 평가를 다루는 무료 5일 과정 개설',
+    summary:
+      'Google이 Kaggle과 함께 AI 에이전트 평가를 가르치는 무료 5일 과정 AI Evaluation Intensive를 2027년 1월 25~29일에 연다. ' +
+      '에이전트를 배포해 본 개발자를 대상으로 하며 날마다 백서·팟캐스트·코드랩·Kaggle 벤치마크 사례·라이브 방송이 짝을 이룬다.',
+    publishedAt: '2026-12-07',
+    collectedAt: '2026-12-15',
+    category: 'Corporate',
+    signal: 'AI 교육',
+    url: 'https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/',
+  },
   {
     id: 'gemini-app-holiday-trends-tips-prompts-2026',
     source: 'Google DeepMind',
