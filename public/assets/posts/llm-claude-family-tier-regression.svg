@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="380" viewBox="0 0 880 380">
+  <defs>
+    <marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+      <path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/>
+    </marker>
+  </defs>
+  <rect width="880" height="380" rx="12" fill="#0a0a0a"/>
+  <text x="440" y="50" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8">티어를 한 단 내리는 회귀 확인</text>
+
+  <rect x="60" y="90" width="220" height="90" rx="8" fill="#111827" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="170" y="122" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">① 작업 유형 나누기</text>
+  <text x="170" y="146" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">요약·추출·코드 리뷰처럼</text>
+  <text x="170" y="166" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">유형마다 30~50건 모으기</text>
+
+  <rect x="330" y="90" width="220" height="90" rx="8" fill="#111827" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="440" y="122" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">② 기준선 기록</text>
+  <text x="440" y="146" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">지금 티어로 돌려</text>
+  <text x="440" y="166" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">유형별 통과율 저장</text>
+
+  <rect x="600" y="90" width="220" height="90" rx="8" fill="#111827" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="710" y="122" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">③ 한 단 내려 재실행</text>
+  <text x="710" y="146" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">같은 입력·같은 판정</text>
+  <text x="710" y="166" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">유형별 통과율 비교</text>
+
+  <line x1="280" y1="135" x2="330" y2="135" stroke="#7ec8e3" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="550" y1="135" x2="600" y2="135" stroke="#7ec8e3" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="740" y1="180" x2="740" y2="250" stroke="#7ec8e3" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M 680 180 L 680 215 L 440 215 L 440 250" fill="none" stroke="#7ec8e3" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="330" y="250" width="220" height="90" rx="8" fill="#111827" stroke="#55c555" stroke-width="1.5"/>
+  <text x="440" y="282" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#55c555">하락이 허용폭 안</text>
+  <text x="440" y="306" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">내린 티어로 확정하고</text>
+  <text x="440" y="326" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">통과율을 결정표에 기록</text>
+
+  <rect x="600" y="250" width="220" height="90" rx="8" fill="#111827" stroke="#e05555" stroke-width="1.5"/>
+  <text x="710" y="282" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e05555">허용폭을 넘김</text>
+  <text x="710" y="306" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">원래 티어를 유지하고</text>
+  <text x="710" y="326" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">먼저 무너진 유형을 기록</text>
+</svg>

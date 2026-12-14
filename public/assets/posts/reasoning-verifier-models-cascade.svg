@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500">
+  <defs>
+    <marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+      <path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="500" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="48" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8">검증 계층을 지나는 후보 수</text>
+  <text x="60" y="74" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">문제 1,000개 × 후보 8개. 값싼 관문이 먼저 거를수록 비싼 ORM 호출이 준다</text>
+
+  <rect x="60" y="110" width="760" height="64" rx="8" fill="#12121a" stroke="#888" stroke-width="1"/>
+  <text x="84" y="138" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">생성: 후보 8,000개</text>
+  <text x="84" y="160" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#9aa4b8">온도를 올려 문제마다 8번 호출</text>
+
+  <line x1="440" y1="174" x2="440" y2="206" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="60" y="206" width="760" height="64" rx="8" fill="#12121a" stroke="#55c555" stroke-width="1"/>
+  <text x="84" y="234" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">규칙 필터: 2,400개 탈락 → 5,600개</text>
+  <text x="84" y="256" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#9aa4b8">스키마 위반·원문에 없는 값을 비용 없이 제거 (ORM 호출 30% 절감)</text>
+
+  <line x1="440" y1="270" x2="440" y2="302" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="60" y="302" width="760" height="64" rx="8" fill="#12121a" stroke="#7ec8e3" stroke-width="1"/>
+  <text x="84" y="330" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">ORM 점수 0.7 + 합의 0.3</text>
+  <text x="84" y="352" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#9aa4b8">살아남은 후보가 하나뿐인 문제는 건너뛴다</text>
+
+  <line x1="240" y1="366" x2="240" y2="398" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="640" y1="366" x2="640" y2="398" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="60" y="398" width="360" height="64" rx="8" fill="#12121a" stroke="#55c555" stroke-width="1"/>
+  <text x="84" y="426" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">최고점 ≥ 0.5</text>
+  <text x="84" y="448" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#9aa4b8">그 후보를 답으로 낸다</text>
+
+  <rect x="460" y="398" width="360" height="64" rx="8" fill="#12121a" stroke="#e05555" stroke-width="1"/>
+  <text x="484" y="426" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">최고점 &lt; 0.5 또는 후보 0개</text>
+  <text x="484" y="448" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#9aa4b8">기권 → 큰 모델·재시도·사람 검토</text>
+</svg>

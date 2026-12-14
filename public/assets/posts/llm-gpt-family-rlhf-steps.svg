@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400">
+  <defs>
+    <marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+      <path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/>
+    </marker>
+    <marker id="arr2" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+      <path d="M 0 0 L 13 7 L 0 14 z" fill="#7777cc"/>
+    </marker>
+  </defs>
+  <rect width="880" height="400" fill="#0a0a0a" rx="12"/>
+  <g font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+    <text x="440" y="48" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">RLHF 세 단계</text>
+    <text x="440" y="74" text-anchor="middle" font-size="16" font-weight="600" fill="#e8e8e8">사전학습 모델 → 지시를 따르는 모델</text>
+
+    <rect x="60" y="110" width="220" height="130" rx="10" fill="#111a22" stroke="#7ec8e3" stroke-width="1.5"/>
+    <text x="170" y="146" text-anchor="middle" font-size="16" font-weight="600" fill="#e8e8e8">① 지시 학습</text>
+    <text x="170" y="176" text-anchor="middle" font-size="13" fill="#bbbbbb">사람이 쓴 모범 답으로</text>
+    <text x="170" y="196" text-anchor="middle" font-size="13" fill="#bbbbbb">파인튜닝</text>
+    <text x="170" y="220" text-anchor="middle" font-size="13" fill="#e05555">비용: 답을 쓰는 사람</text>
+
+    <rect x="330" y="110" width="220" height="130" rx="10" fill="#111a22" stroke="#7ec8e3" stroke-width="1.5"/>
+    <text x="440" y="146" text-anchor="middle" font-size="16" font-weight="600" fill="#e8e8e8">② 보상 모델</text>
+    <text x="440" y="176" text-anchor="middle" font-size="13" fill="#bbbbbb">답 여럿에 사람이 순위</text>
+    <text x="440" y="196" text-anchor="middle" font-size="13" fill="#bbbbbb">→ 순위를 맞히는 채점기</text>
+    <text x="440" y="220" text-anchor="middle" font-size="13" fill="#55c555">고르기가 쓰기보다 쌈</text>
+
+    <rect x="600" y="110" width="220" height="130" rx="10" fill="#111a22" stroke="#7ec8e3" stroke-width="1.5"/>
+    <text x="710" y="146" text-anchor="middle" font-size="16" font-weight="600" fill="#e8e8e8">③ 강화학습</text>
+    <text x="710" y="176" text-anchor="middle" font-size="13" fill="#bbbbbb">채점기 점수가 오르게</text>
+    <text x="710" y="196" text-anchor="middle" font-size="13" fill="#bbbbbb">PPO로 조금씩 수정</text>
+    <text x="710" y="220" text-anchor="middle" font-size="13" fill="#7ec8e3">원래 모델과 거리 벌점</text>
+
+    <line x1="280" y1="175" x2="330" y2="175" stroke="#7ec8e3" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="550" y1="175" x2="600" y2="175" stroke="#7ec8e3" stroke-width="2" marker-end="url(#arr)"/>
+
+    <path d="M 440 240 L 440 300 L 710 300 L 710 240" fill="none" stroke="#7777cc" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#arr2)"/>
+    <text x="575" y="330" text-anchor="middle" font-size="13" fill="#888">채점기가 매 답에 점수를 준다 — 사람 대신</text>
+
+    <text x="440" y="372" text-anchor="middle" font-size="13" fill="#888">InstructGPT(2022): 1.3B 정렬 모델의 답이 175B GPT-3보다 더 자주 선택됨</text>
+  </g>
+</svg>
