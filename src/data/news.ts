@@ -172,6 +172,86 @@ export const globalNewsUpdatedAt = '2026-12-08';
  */
 const entries: NewsItem[] = [
   {
+    id: 'risk-report-updates',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Anthropic, 위험 보고서 갱신 — 정렬 위험 상향·AI R&D 위험 「불확실」',
+    summary:
+      'Anthropic이 8월 위험 보고서의 정렬·자동화된 AI R&D 평가를 갱신했다. 정렬 실패의 파국 위험은 「낮음」이지만 8월보다 올랐고, ' +
+      'AI R&D 자동화 위험은 「낮음」에서 「불확실」로 바꿨으며 다음 프런티어 모델 사전학습을 1월까지 미뤘다.',
+    publishedAt: '2026-12-10',
+    collectedAt: '2026-12-15',
+    category: 'Safety',
+    signal: '프런티어 모델 안전',
+    url: 'https://www.anthropic.com/news/risk-report-updates',
+  },
+  {
+    id: 'blog-accurate-robust-transcription-for-real-world-audio',
+    source: 'Google DeepMind',
+    kind: 'model',
+    title: 'Google, 음성 전사 모델 Gemini Transcribe Live 1·Transcribe 1 출시',
+    summary:
+      'Google이 실시간 스트리밍용 Gemini Transcribe Live 1과 녹음 일괄 처리용 Gemini Transcribe 1을 냈다. ' +
+      '최대 1,000개 맞춤 용어를 받고, 일괄용은 8시간 녹음과 단어 단위 타임스탬프를 지원하며 Gemini API·AI Studio에서 바로 쓸 수 있다.',
+    publishedAt: '2026-12-10',
+    collectedAt: '2026-12-15',
+    category: 'Multimodal',
+    signal: '음성 전사',
+    url: 'https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/',
+    model: {
+      family: 'Gemini',
+      name: 'Gemini Transcribe Live 1 · Transcribe 1',
+      kind: '신규 모델',
+      status: '공개',
+      useCase: '실시간 음성 에이전트와 장시간 녹음 전사',
+      headline: '전화 음질 실시간 전사와 8시간 녹음 전사를 나눠 맡는 두 모델',
+      logo: 'assets/gemini.svg',
+      tone: 'gemini',
+    },
+  },
+  {
+    id: 'blog-alphafold-kinome-mapping-the-internal-wiring-of-the-cell',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google DeepMind, 키나아제 신호망을 예측하는 AlphaFold Kinome 공개',
+    summary:
+      'Google DeepMind가 AlphaFold 3 위에서 키나아제가 어떤 단백질 자리에 인산 꼬리표를 붙이는지 예측하는 AlphaFold Kinome을 공개했다. ' +
+      'EMBL-EBI와 함께 6개 생물종의 예측 1억 5천만 건 이상을 AlphaFold 데이터베이스에 올렸다.',
+    publishedAt: '2026-12-10',
+    collectedAt: '2026-12-15',
+    category: 'Research',
+    signal: '과학 AI',
+    url: 'https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/',
+  },
+  {
+    id: 'reconstructing-molecular-structures-with-ai',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 저온전자현미경 분석 벤치마크 CryoAnalysisBench 공개',
+    summary:
+      'OpenAI가 Ligo Biosciences와 저온전자현미경 데이터 분석 100개 과제로 된 CryoAnalysisBench를 만들어 GPT-6.2 Astra를 평가했다. ' +
+      'Astra는 전용 소프트웨어 없이 자체 코드를 짜 표준 시료 세 개에서 전문가 보고 해상도와 0.1Å 안쪽으로 맞췄다.',
+    publishedAt: '2026-12-10',
+    collectedAt: '2026-12-15',
+    category: 'Research',
+    signal: '과학 AI',
+    url: 'https://openai.com/index/reconstructing-molecular-structures-with-ai',
+  },
+  {
+    id: 'claude-platform-december-10-2026',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Claude Enterprise 프로젝트 태그를 Admin API로 관리하는 베타',
+    summary:
+      'Anthropic이 Claude Enterprise 사용량·비용을 분류하는 프로젝트 태그를 Admin API로 관리하는 기능을 베타로 냈다. ' +
+      '같은 날 Message Batch의 요청마다 OpenTelemetry 스팬이 나가게 됐고, 배치 단위로 끌 수 있다.',
+    publishedAt: '2026-12-10',
+    collectedAt: '2026-12-15',
+    category: 'Product',
+    signal: '플랫폼 변경',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview#december-10-2026',
+  },
+  {
     id: 'claude-platform-december-9-2026',
     source: 'Anthropic',
     kind: 'company',
