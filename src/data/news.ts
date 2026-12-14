@@ -172,6 +172,76 @@ export const globalNewsUpdatedAt = '2026-12-08';
  */
 const entries: NewsItem[] = [
   {
+    id: 'claude-platform-december-9-2026',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Claude Messages API에 비동기 도구 도입, Managed Agents 권한 정책 추가',
+    summary:
+      'Anthropic이 Messages API에 느린 도구 호출을 「실행 중」으로 먼저 답하고 결과를 나중에 보내는 비동기 도구를 냈다. ' +
+      '같은 날 Managed Agents의 비동기 도구 베타·커스텀 도구 권한 정책, Admin API의 IP 허용 목록 베타, 보안 센터 정식 출시가 함께 나왔다.',
+    publishedAt: '2026-12-09',
+    collectedAt: '2026-12-15',
+    category: 'Product',
+    signal: '플랫폼 변경',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview#december-9-2026',
+  },
+  {
+    id: 'violence-interventions-in-chatgpt',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, Moonshot과 ChatGPT의 폭력 위험 대화 조기 개입 장치 도입',
+    summary:
+      'OpenAI가 폭력 예방 단체 Moonshot과 함께 ChatGPT에 대화 내 경고, 우려되는 대화 종료, 24시간 계정 일시 정지를 넣었다. ' +
+      '안전 전문가 검토 대상이던 계정의 약 60%가 검토 전에 이 개입을 받았을 것으로 추정했다.',
+    publishedAt: '2026-12-09',
+    collectedAt: '2026-12-15',
+    category: 'Safety',
+    signal: '폭력 예방 안전',
+    url: 'https://openai.com/index/violence-interventions-in-chatgpt',
+  },
+  {
+    id: 'mazda-openai-automotive-design-astra',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI·Mazda, Astra로 충돌·공기역학 부품 설계를 자율 반복',
+    summary:
+      'OpenAI가 Mazda와 Astra로 크래시 캔과 앞쪽 패널을 시뮬레이션하며 설계를 고친 협업을 공개했다. ' +
+      '크래시 캔은 같은 최대 하중에서 흡수 에너지가 거의 두 배가 됐고, 에이전트 팀은 CX-5 전체 항력을 9.3% 낮춘 설계를 찾았다.',
+    publishedAt: '2026-12-09',
+    collectedAt: '2026-12-15',
+    category: 'Research',
+    signal: '하드웨어 엔지니어링 AI',
+    url: 'https://openai.com/index/mazda-openai-automotive-design-astra',
+  },
+  {
+    id: 'how-much-water-and-electricity-does-ai-use',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, ChatGPT·Codex 질의당 전력·물 사용량 실측 보고서 공개',
+    summary:
+      'OpenAI가 2026년 7월 실제 요청과 데이터센터 기록으로 질의 하나에 드는 전력·물·배출량을 추정한 보고서를 냈다. ' +
+      '중앙값은 전력 0.33Wh, 데이터센터 물 0.002ml이고, 3~7월 사이 평균 전력은 27%, 물은 49% 줄었다.',
+    publishedAt: '2026-12-09',
+    collectedAt: '2026-12-15',
+    category: 'Research',
+    signal: 'AI 환경 영향',
+    url: 'https://openai.com/index/how-much-water-and-electricity-does-ai-use',
+  },
+  {
+    id: 'developers-tools-google-ai-ultra-eligible-coding-agents',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google AI Ultra 구독으로 외부 코딩 에이전트에서 Gemini 4를 쓰는 시범 운영',
+    summary:
+      'Google이 AI Ultra 구독자가 Amp, OpenCode, Pi 등 외부 코딩 에이전트 일곱 곳에서 Gemini 4 모델을 쓰게 하는 시범을 2027년 1월 9일까지 연다. ' +
+      '별도 월 한도를 주며 Antigravity·Gemini 앱·AI Studio 한도에는 영향이 없다.',
+    publishedAt: '2026-12-09',
+    collectedAt: '2026-12-15',
+    category: 'Product',
+    signal: '코딩 에이전트 요금제',
+    url: 'https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/',
+  },
+  {
     id: 'claude-platform-december-8-2026',
     source: 'Anthropic',
     kind: 'company',
