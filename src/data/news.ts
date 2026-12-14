@@ -172,6 +172,20 @@ export const globalNewsUpdatedAt = '2026-12-03';
  */
 const entries: NewsItem[] = [
   {
+    id: 'gemini-app-holiday-trends-tips-prompts-2026',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google, Gemini 앱 연말 이용 경향 셋과 따라 해 볼 프롬프트 공개',
+    summary:
+      'Google이 지난 한 달간 미국 Gemini 앱의 집계·비식별 데이터를 보고 연말 질문의 세 갈래를 정리했다. ' +
+      '선물 고르기, 여행 계획, 요리 재료 대체이며 갈래마다 많이 묻는 대상·예산과 바로 써 볼 프롬프트를 붙였다.',
+    publishedAt: '2026-12-03',
+    collectedAt: '2026-12-15',
+    category: 'Product',
+    signal: '소비자 AI',
+    url: 'https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/',
+  },
+  {
     id: 'joint-statement-recent-advances-cryptography',
     source: 'OpenAI',
     kind: 'company',
