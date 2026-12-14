@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="420" rx="12" fill="#0a0a0a"/>
+<defs><marker id="p4" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7777cc"/></marker><marker id="b4" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="w4" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker></defs>
+<text x="440.0" y="42.0" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">유도 헤드: 앞 토큰 헤드 위에 선 두 층 회로</text>
+<text x="440.0" y="68.0" font-size="13" fill="#888" text-anchor="middle">수열 C A E B D A — 마지막 A가 「앞 토큰이 A인 자리」를 찾아 그 자리의 E를 복사한다</text>
+<rect x="80" y="230" width="64" height="44" rx="6" fill="#141414" stroke="#3a4a6e" stroke-width="1"/>
+<text x="112.0" y="259.0" font-size="18" fill="#e8e8e8" text-anchor="middle" font-weight="700">C</text>
+<text x="112.0" y="172.0" font-size="13" fill="#888" text-anchor="middle">1</text>
+<rect x="80" y="286" width="64" height="34" rx="6" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="112.0" y="308.0" font-size="15" fill="#888" text-anchor="middle">—</text>
+<rect x="174" y="230" width="64" height="44" rx="6" fill="#141414" stroke="#3a4a6e" stroke-width="1"/>
+<text x="206.0" y="259.0" font-size="18" fill="#e8e8e8" text-anchor="middle" font-weight="700">A</text>
+<text x="206.0" y="172.0" font-size="13" fill="#888" text-anchor="middle">2</text>
+<rect x="174" y="286" width="64" height="34" rx="6" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="206.0" y="308.0" font-size="15" fill="#7777cc" text-anchor="middle">C</text>
+<rect x="268" y="230" width="64" height="44" rx="6" fill="#141414" stroke="#7ec8e3" stroke-width="2"/>
+<text x="300.0" y="259.0" font-size="18" fill="#e8e8e8" text-anchor="middle" font-weight="700">E</text>
+<text x="300.0" y="172.0" font-size="13" fill="#888" text-anchor="middle">3</text>
+<rect x="268" y="286" width="64" height="34" rx="6" fill="#141414" stroke="#7777cc" stroke-width="1"/>
+<text x="300.0" y="308.0" font-size="15" fill="#7777cc" text-anchor="middle">A</text>
+<rect x="362" y="230" width="64" height="44" rx="6" fill="#141414" stroke="#3a4a6e" stroke-width="1"/>
+<text x="394.0" y="259.0" font-size="18" fill="#e8e8e8" text-anchor="middle" font-weight="700">B</text>
+<text x="394.0" y="172.0" font-size="13" fill="#888" text-anchor="middle">4</text>
+<rect x="362" y="286" width="64" height="34" rx="6" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="394.0" y="308.0" font-size="15" fill="#7777cc" text-anchor="middle">E</text>
+<rect x="456" y="230" width="64" height="44" rx="6" fill="#141414" stroke="#3a4a6e" stroke-width="1"/>
+<text x="488.0" y="259.0" font-size="18" fill="#e8e8e8" text-anchor="middle" font-weight="700">D</text>
+<text x="488.0" y="172.0" font-size="13" fill="#888" text-anchor="middle">5</text>
+<rect x="456" y="286" width="64" height="34" rx="6" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="488.0" y="308.0" font-size="15" fill="#7777cc" text-anchor="middle">B</text>
+<rect x="550" y="230" width="64" height="44" rx="6" fill="#141414" stroke="#7ec8e3" stroke-width="2"/>
+<text x="582.0" y="259.0" font-size="18" fill="#e8e8e8" text-anchor="middle" font-weight="700">A</text>
+<text x="582.0" y="172.0" font-size="13" fill="#888" text-anchor="middle">6</text>
+<rect x="550" y="286" width="64" height="34" rx="6" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="582.0" y="308.0" font-size="15" fill="#7777cc" text-anchor="middle">D</text>
+<text x="68.0" y="259.0" font-size="13" fill="#888" text-anchor="end">토큰</text>
+<text x="68.0" y="308.0" font-size="13" fill="#888" text-anchor="end">앞 토큰</text>
+<text x="68.0" y="172.0" font-size="13" fill="#888" text-anchor="end">위치</text>
+<path d="M 198.0 320 Q 159.0 364 120.0 322" fill="none" stroke="#7777cc" stroke-width="2" marker-end="url(#p4)"/>
+<path d="M 292.0 320 Q 253.0 364 214.0 322" fill="none" stroke="#7777cc" stroke-width="2" marker-end="url(#p4)"/>
+<path d="M 386.0 320 Q 347.0 364 308.0 322" fill="none" stroke="#7777cc" stroke-width="2" marker-end="url(#p4)"/>
+<path d="M 480.0 320 Q 441.0 364 402.0 322" fill="none" stroke="#7777cc" stroke-width="2" marker-end="url(#p4)"/>
+<path d="M 574.0 320 Q 535.0 364 496.0 322" fill="none" stroke="#7777cc" stroke-width="2" marker-end="url(#p4)"/>
+<text x="440.0" y="390.0" font-size="13" fill="#7777cc" text-anchor="middle">층 1 · 앞 토큰 헤드: 위치 t가 t−1을 보고 그 토큰을 「앞 토큰」 칸에 쓴다</text>
+<path d="M 582.0 230 C 582.0 120 300.0 120 300.0 228" fill="none" stroke="#7ec8e3" stroke-width="2.5" marker-end="url(#b4)"/>
+<text x="441.0" y="138.0" font-size="13" fill="#7ec8e3" text-anchor="middle">층 2 · 유도 헤드: 질의 A와 키(앞 토큰 칸) A가 맞는 자리, 가중치 0.99977</text>
+<line x1="614" y1="252.0" x2="654" y2="252.0" stroke="#e8e8e8" stroke-width="2" marker-end="url(#w4)"/>
+<rect x="654" y="230" width="64" height="44" rx="6" fill="#10202a" stroke="#55c555" stroke-width="2"/>
+<text x="686.0" y="259.0" font-size="18" fill="#55c555" text-anchor="middle" font-weight="700">E</text>
+<text x="686.0" y="218.0" font-size="13" fill="#55c555" text-anchor="middle">다음</text>
+</svg>

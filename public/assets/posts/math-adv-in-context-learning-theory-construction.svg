@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="500" rx="12" fill="#0a0a0a"/>
+<defs><marker id="a1" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker></defs>
+<text x="440.0" y="42.0" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">구성한 가중치로 어텐션 한 층이 하는 일</text>
+<text x="440.0" y="68.0" font-size="13" fill="#888" text-anchor="middle">예제 셋 (1,0)→2, (0,1)→−1, (1,1)→1, 질의 (1,−1), η = 1.5</text>
+<text x="92.0" y="167.0" font-size="14" fill="#888" text-anchor="end">x₁</text>
+<text x="92.0" y="199.0" font-size="14" fill="#888" text-anchor="end">x₂</text>
+<text x="92.0" y="231.0" font-size="14" fill="#e8e8e8" text-anchor="end">y칸</text>
+<text x="208.0" y="110.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">층 0: 입력</text>
+<text x="136.0" y="134.0" font-size="13" fill="#888" text-anchor="middle">예1</text>
+<text x="184.0" y="134.0" font-size="13" fill="#888" text-anchor="middle">예2</text>
+<text x="232.0" y="134.0" font-size="13" fill="#888" text-anchor="middle">예3</text>
+<text x="280.0" y="134.0" font-size="13" fill="#888" text-anchor="middle">질의</text>
+<rect x="112" y="146" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="136.0" y="167.0" font-size="14" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="160" y="146" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="184.0" y="167.0" font-size="14" fill="#e8e8e8" text-anchor="middle">0</text>
+<rect x="208" y="146" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="232.0" y="167.0" font-size="14" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="256" y="146" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="280.0" y="167.0" font-size="14" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="112" y="178" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="136.0" y="199.0" font-size="14" fill="#e8e8e8" text-anchor="middle">0</text>
+<rect x="160" y="178" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="184.0" y="199.0" font-size="14" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="208" y="178" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="232.0" y="199.0" font-size="14" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="256" y="178" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="280.0" y="199.0" font-size="14" fill="#e8e8e8" text-anchor="middle">−1</text>
+<rect x="112" y="210" width="48" height="32" fill="#10202a" stroke="#7ec8e3" stroke-width="1"/>
+<text x="136.0" y="231.0" font-size="14" fill="#7ec8e3" text-anchor="middle">2</text>
+<rect x="160" y="210" width="48" height="32" fill="#10202a" stroke="#7ec8e3" stroke-width="1"/>
+<text x="184.0" y="231.0" font-size="14" fill="#7ec8e3" text-anchor="middle">−1</text>
+<rect x="208" y="210" width="48" height="32" fill="#10202a" stroke="#7ec8e3" stroke-width="1"/>
+<text x="232.0" y="231.0" font-size="14" fill="#7ec8e3" text-anchor="middle">1</text>
+<rect x="256" y="210" width="48" height="32" fill="#10202a" stroke="#7ec8e3" stroke-width="1"/>
+<text x="280.0" y="231.0" font-size="14" fill="#7ec8e3" text-anchor="middle">0</text>
+<text x="208.0" y="272.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">예측 0</text>
+<line x1="312" y1="194.0" x2="366" y2="194.0" stroke="#7ec8e3" stroke-width="2" marker-end="url(#a1)"/>
+<text x="339.0" y="182.0" font-size="13" fill="#7ec8e3" text-anchor="middle">한 층</text>
+<text x="470.0" y="110.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">층 1 뒤</text>
+<text x="398.0" y="134.0" font-size="13" fill="#888" text-anchor="middle">예1</text>
+<text x="446.0" y="134.0" font-size="13" fill="#888" text-anchor="middle">예2</text>
+<text x="494.0" y="134.0" font-size="13" fill="#888" text-anchor="middle">예3</text>
+<text x="542.0" y="134.0" font-size="13" fill="#888" text-anchor="middle">질의</text>
+<rect x="374" y="146" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="398.0" y="167.0" font-size="14" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="422" y="146" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="446.0" y="167.0" font-size="14" fill="#e8e8e8" text-anchor="middle">0</text>
+<rect x="470" y="146" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="494.0" y="167.0" font-size="14" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="518" y="146" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="542.0" y="167.0" font-size="14" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="374" y="178" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="398.0" y="199.0" font-size="14" fill="#e8e8e8" text-anchor="middle">0</text>
+<rect x="422" y="178" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="446.0" y="199.0" font-size="14" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="470" y="178" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="494.0" y="199.0" font-size="14" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="518" y="178" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="542.0" y="199.0" font-size="14" fill="#e8e8e8" text-anchor="middle">−1</text>
+<rect x="374" y="210" width="48" height="32" fill="#10202a" stroke="#7ec8e3" stroke-width="1"/>
+<text x="398.0" y="231.0" font-size="14" fill="#7ec8e3" text-anchor="middle">0.5</text>
+<rect x="422" y="210" width="48" height="32" fill="#10202a" stroke="#7ec8e3" stroke-width="1"/>
+<text x="446.0" y="231.0" font-size="14" fill="#7ec8e3" text-anchor="middle">−1</text>
+<rect x="470" y="210" width="48" height="32" fill="#10202a" stroke="#7ec8e3" stroke-width="1"/>
+<text x="494.0" y="231.0" font-size="14" fill="#7ec8e3" text-anchor="middle">−0.5</text>
+<rect x="518" y="210" width="48" height="32" fill="#10202a" stroke="#7ec8e3" stroke-width="1"/>
+<text x="542.0" y="231.0" font-size="14" fill="#7ec8e3" text-anchor="middle">−1.5</text>
+<text x="470.0" y="272.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">예측 1.5</text>
+<line x1="574" y1="194.0" x2="628" y2="194.0" stroke="#7ec8e3" stroke-width="2" marker-end="url(#a1)"/>
+<text x="601.0" y="182.0" font-size="13" fill="#7ec8e3" text-anchor="middle">한 층</text>
+<text x="732.0" y="110.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">층 2 뒤</text>
+<text x="660.0" y="134.0" font-size="13" fill="#888" text-anchor="middle">예1</text>
+<text x="708.0" y="134.0" font-size="13" fill="#888" text-anchor="middle">예2</text>
+<text x="756.0" y="134.0" font-size="13" fill="#888" text-anchor="middle">예3</text>
+<text x="804.0" y="134.0" font-size="13" fill="#888" text-anchor="middle">질의</text>
+<rect x="636" y="146" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="660.0" y="167.0" font-size="14" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="684" y="146" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="708.0" y="167.0" font-size="14" fill="#e8e8e8" text-anchor="middle">0</text>
+<rect x="732" y="146" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="756.0" y="167.0" font-size="14" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="780" y="146" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="804.0" y="167.0" font-size="14" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="636" y="178" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="660.0" y="199.0" font-size="14" fill="#e8e8e8" text-anchor="middle">0</text>
+<rect x="684" y="178" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="708.0" y="199.0" font-size="14" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="732" y="178" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="756.0" y="199.0" font-size="14" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="780" y="178" width="48" height="32" fill="#141414" stroke="#333" stroke-width="1"/>
+<text x="804.0" y="199.0" font-size="14" fill="#e8e8e8" text-anchor="middle">−1</text>
+<rect x="636" y="210" width="48" height="32" fill="#10202a" stroke="#7ec8e3" stroke-width="1"/>
+<text x="660.0" y="231.0" font-size="14" fill="#7ec8e3" text-anchor="middle">0.5</text>
+<rect x="684" y="210" width="48" height="32" fill="#10202a" stroke="#7ec8e3" stroke-width="1"/>
+<text x="708.0" y="231.0" font-size="14" fill="#7ec8e3" text-anchor="middle">−0.25</text>
+<rect x="732" y="210" width="48" height="32" fill="#10202a" stroke="#7ec8e3" stroke-width="1"/>
+<text x="756.0" y="231.0" font-size="14" fill="#7ec8e3" text-anchor="middle">0.25</text>
+<rect x="780" y="210" width="48" height="32" fill="#10202a" stroke="#7ec8e3" stroke-width="1"/>
+<text x="804.0" y="231.0" font-size="14" fill="#7ec8e3" text-anchor="middle">−2.25</text>
+<text x="732.0" y="272.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">예측 2.25</text>
+<text x="440.0" y="300.0" font-size="13" fill="#888" text-anchor="middle">x 칸은 그대로이고 y칸만 바뀐다 · 예측은 질의 y칸의 부호를 뒤집은 값</text>
+<rect x="60" y="330" width="360" height="96" rx="8" fill="#141414" stroke="#3a4a6e" stroke-width="1"/>
+<text x="240.0" y="360.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">키·질의 W_KQ</text>
+<text x="240.0" y="386.0" font-size="15" fill="#7ec8e3" text-anchor="middle">[ I₂ 0 ; 0 0 ]</text>
+<text x="240.0" y="410.0" font-size="13" fill="#888" text-anchor="middle">점수 = x_iᵀ x_j (x 칸끼리의 내적)</text>
+<rect x="460" y="330" width="360" height="96" rx="8" fill="#141414" stroke="#3a4a6e" stroke-width="1"/>
+<text x="640.0" y="360.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">값 W_PV</text>
+<text x="640.0" y="386.0" font-size="15" fill="#7ec8e3" text-anchor="middle">[ 0 0 ; 0 −η ]</text>
+<text x="640.0" y="410.0" font-size="13" fill="#888" text-anchor="middle">값 = −η · (예제 i의 y칸)</text>
+<text x="440.0" y="460.0" font-size="14" fill="#e8e8e8" text-anchor="middle">y칸_j ← y칸_j − (η/N) Σᵢ y칸_i · x_iᵀx_j  =  y_j − w′ᵀx_j,   w′ = w − η∇L(w)</text>
+</svg>

@@ -489,3 +489,5 @@ B=4.0: p=16 테일러 칸 오차 상한 B^(p+1)/(p+1)!·e^B = 2.6e-03  랭크 �
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [자동미분의 이론: 무엇이 최적 배치이고 무엇이 조용히 틀리는가](/articles/math-adv-automatic-differentiation-theory)
+
+**다음 글:** [문맥 내 학습의 이론: 어텐션이 경사하강을 구현한다는 구성](/articles/math-adv-in-context-learning-theory)

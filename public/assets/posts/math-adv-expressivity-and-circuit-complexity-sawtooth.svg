@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="400" rx="12" fill="#0a0a0a"/>
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="ag" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker><marker id="ap" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7777cc"/></marker></defs>
+<text x="440" y="44" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">톱니 함수: 합성할 때마다 선형 조각이 두 배</text>
+<text x="170.0" y="82" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">t(x) · 조각 2개</text>
+<line x1="60" y1="290" x2="280" y2="290" stroke="#888" stroke-width="1.5"/>
+<line x1="60" y1="290" x2="60" y2="100" stroke="#888" stroke-width="1.5"/>
+<line x1="60" y1="100" x2="280" y2="100" stroke="#444" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="60" y="310" font-size="13" fill="#888" text-anchor="middle">0</text>
+<text x="280" y="310" font-size="13" fill="#888" text-anchor="middle">1</text>
+<text x="170.0" y="310" font-size="13" fill="#888" text-anchor="middle">1/2</text>
+<text x="48" y="105" font-size="13" fill="#888" text-anchor="end">1</text>
+<text x="48" y="295" font-size="13" fill="#888" text-anchor="end">0</text>
+<text x="294" y="295" font-size="13" fill="#888" text-anchor="start">x</text>
+<polyline points="60.0,290.0 170.0,100.0 280.0,290.0" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<circle cx="170.0" cy="100.0" r="4" fill="#e8e8e8"/>
+<text x="440.0" y="82" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">t(t(x)) · 조각 4개</text>
+<line x1="330" y1="290" x2="550" y2="290" stroke="#888" stroke-width="1.5"/>
+<line x1="330" y1="290" x2="330" y2="100" stroke="#888" stroke-width="1.5"/>
+<line x1="330" y1="100" x2="550" y2="100" stroke="#444" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="330" y="310" font-size="13" fill="#888" text-anchor="middle">0</text>
+<text x="550" y="310" font-size="13" fill="#888" text-anchor="middle">1</text>
+<text x="440.0" y="310" font-size="13" fill="#888" text-anchor="middle">1/2</text>
+<text x="318" y="105" font-size="13" fill="#888" text-anchor="end">1</text>
+<text x="318" y="295" font-size="13" fill="#888" text-anchor="end">0</text>
+<text x="564" y="295" font-size="13" fill="#888" text-anchor="start">x</text>
+<polyline points="330.0,290.0 385.0,100.0 440.0,290.0 495.0,100.0 550.0,290.0" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<circle cx="385.0" cy="100.0" r="4" fill="#e8e8e8"/>
+<circle cx="440.0" cy="290.0" r="4" fill="#e8e8e8"/>
+<circle cx="495.0" cy="100.0" r="4" fill="#e8e8e8"/>
+<text x="710.0" y="82" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">t(t(t(x))) · 조각 8개</text>
+<line x1="600" y1="290" x2="820" y2="290" stroke="#888" stroke-width="1.5"/>
+<line x1="600" y1="290" x2="600" y2="100" stroke="#888" stroke-width="1.5"/>
+<line x1="600" y1="100" x2="820" y2="100" stroke="#444" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="600" y="310" font-size="13" fill="#888" text-anchor="middle">0</text>
+<text x="820" y="310" font-size="13" fill="#888" text-anchor="middle">1</text>
+<text x="710.0" y="310" font-size="13" fill="#888" text-anchor="middle">1/2</text>
+<text x="588" y="105" font-size="13" fill="#888" text-anchor="end">1</text>
+<text x="588" y="295" font-size="13" fill="#888" text-anchor="end">0</text>
+<text x="834" y="295" font-size="13" fill="#888" text-anchor="start">x</text>
+<polyline points="600.0,290.0 627.5,100.0 655.0,290.0 682.5,100.0 710.0,290.0 737.5,100.0 765.0,290.0 792.5,100.0 820.0,290.0" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<circle cx="627.5" cy="100.0" r="4" fill="#e8e8e8"/>
+<circle cx="655.0" cy="290.0" r="4" fill="#e8e8e8"/>
+<circle cx="682.5" cy="100.0" r="4" fill="#e8e8e8"/>
+<circle cx="710.0" cy="290.0" r="4" fill="#e8e8e8"/>
+<circle cx="737.5" cy="100.0" r="4" fill="#e8e8e8"/>
+<circle cx="765.0" cy="290.0" r="4" fill="#e8e8e8"/>
+<circle cx="792.5" cy="100.0" r="4" fill="#e8e8e8"/>
+<text x="440" y="345" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">폭 2인 은닉층 k개 = ReLU 2k개 → 선형 조각 2^k개, 천막 2^(k−1)개</text>
+<text x="440" y="372" font-size="13" fill="#888" text-anchor="middle">k = 20이면 ReLU 40개로 조각 1,048,576개 · 은닉층 하나로 같은 그림을 그리려면 폭 1,048,575</text>
+</svg>

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="560" viewBox="0 0 880 560" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker></defs>
+<rect x="0" y="0" width="880" height="560" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="44.0" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">n = 8의 FFT: 세 단계, 단계마다 나비 넷</text>
+<text x="120.0" y="105.0" font-size="14" fill="#e8e8e8" text-anchor="end">a0</text>
+<text x="720.0" y="105.0" font-size="14" fill="#e8e8e8" text-anchor="start">â0</text>
+<text x="120.0" y="151.0" font-size="14" fill="#e8e8e8" text-anchor="end">a4</text>
+<text x="720.0" y="151.0" font-size="14" fill="#e8e8e8" text-anchor="start">â1</text>
+<text x="120.0" y="197.0" font-size="14" fill="#e8e8e8" text-anchor="end">a2</text>
+<text x="720.0" y="197.0" font-size="14" fill="#e8e8e8" text-anchor="start">â2</text>
+<text x="120.0" y="243.0" font-size="14" fill="#e8e8e8" text-anchor="end">a6</text>
+<text x="720.0" y="243.0" font-size="14" fill="#e8e8e8" text-anchor="start">â3</text>
+<text x="120.0" y="289.0" font-size="14" fill="#e8e8e8" text-anchor="end">a1</text>
+<text x="720.0" y="289.0" font-size="14" fill="#e8e8e8" text-anchor="start">â4</text>
+<text x="120.0" y="335.0" font-size="14" fill="#e8e8e8" text-anchor="end">a5</text>
+<text x="720.0" y="335.0" font-size="14" fill="#e8e8e8" text-anchor="start">â5</text>
+<text x="120.0" y="381.0" font-size="14" fill="#e8e8e8" text-anchor="end">a3</text>
+<text x="720.0" y="381.0" font-size="14" fill="#e8e8e8" text-anchor="start">â6</text>
+<text x="120.0" y="427.0" font-size="14" fill="#e8e8e8" text-anchor="end">a7</text>
+<text x="720.0" y="427.0" font-size="14" fill="#e8e8e8" text-anchor="start">â7</text>
+<line x1="150.0" y1="100.0" x2="330.0" y2="100.0" stroke="#555" stroke-width="1.5"/>
+<line x1="150.0" y1="146.0" x2="330.0" y2="146.0" stroke="#555" stroke-width="1.5"/>
+<line x1="150.0" y1="100.0" x2="330.0" y2="146.0" stroke="#7ec8e3" stroke-width="1.5"/>
+<line x1="150.0" y1="146.0" x2="330.0" y2="100.0" stroke="#7777cc" stroke-width="1.5"/>
+<line x1="150.0" y1="192.0" x2="330.0" y2="192.0" stroke="#555" stroke-width="1.5"/>
+<line x1="150.0" y1="238.0" x2="330.0" y2="238.0" stroke="#555" stroke-width="1.5"/>
+<line x1="150.0" y1="192.0" x2="330.0" y2="238.0" stroke="#7ec8e3" stroke-width="1.5"/>
+<line x1="150.0" y1="238.0" x2="330.0" y2="192.0" stroke="#7777cc" stroke-width="1.5"/>
+<line x1="150.0" y1="284.0" x2="330.0" y2="284.0" stroke="#555" stroke-width="1.5"/>
+<line x1="150.0" y1="330.0" x2="330.0" y2="330.0" stroke="#555" stroke-width="1.5"/>
+<line x1="150.0" y1="284.0" x2="330.0" y2="330.0" stroke="#7ec8e3" stroke-width="1.5"/>
+<line x1="150.0" y1="330.0" x2="330.0" y2="284.0" stroke="#7777cc" stroke-width="1.5"/>
+<line x1="150.0" y1="376.0" x2="330.0" y2="376.0" stroke="#555" stroke-width="1.5"/>
+<line x1="150.0" y1="422.0" x2="330.0" y2="422.0" stroke="#555" stroke-width="1.5"/>
+<line x1="150.0" y1="376.0" x2="330.0" y2="422.0" stroke="#7ec8e3" stroke-width="1.5"/>
+<line x1="150.0" y1="422.0" x2="330.0" y2="376.0" stroke="#7777cc" stroke-width="1.5"/>
+<line x1="330.0" y1="100.0" x2="510.0" y2="100.0" stroke="#555" stroke-width="1.5"/>
+<line x1="330.0" y1="192.0" x2="510.0" y2="192.0" stroke="#555" stroke-width="1.5"/>
+<line x1="330.0" y1="100.0" x2="510.0" y2="192.0" stroke="#7ec8e3" stroke-width="1.5"/>
+<line x1="330.0" y1="192.0" x2="510.0" y2="100.0" stroke="#7777cc" stroke-width="1.5"/>
+<line x1="330.0" y1="146.0" x2="510.0" y2="146.0" stroke="#555" stroke-width="1.5"/>
+<line x1="330.0" y1="238.0" x2="510.0" y2="238.0" stroke="#555" stroke-width="1.5"/>
+<line x1="330.0" y1="146.0" x2="510.0" y2="238.0" stroke="#7ec8e3" stroke-width="1.5"/>
+<line x1="330.0" y1="238.0" x2="510.0" y2="146.0" stroke="#7777cc" stroke-width="1.5"/>
+<line x1="330.0" y1="284.0" x2="510.0" y2="284.0" stroke="#555" stroke-width="1.5"/>
+<line x1="330.0" y1="376.0" x2="510.0" y2="376.0" stroke="#555" stroke-width="1.5"/>
+<line x1="330.0" y1="284.0" x2="510.0" y2="376.0" stroke="#7ec8e3" stroke-width="1.5"/>
+<line x1="330.0" y1="376.0" x2="510.0" y2="284.0" stroke="#7777cc" stroke-width="1.5"/>
+<line x1="330.0" y1="330.0" x2="510.0" y2="330.0" stroke="#555" stroke-width="1.5"/>
+<line x1="330.0" y1="422.0" x2="510.0" y2="422.0" stroke="#555" stroke-width="1.5"/>
+<line x1="330.0" y1="330.0" x2="510.0" y2="422.0" stroke="#7ec8e3" stroke-width="1.5"/>
+<line x1="330.0" y1="422.0" x2="510.0" y2="330.0" stroke="#7777cc" stroke-width="1.5"/>
+<line x1="510.0" y1="100.0" x2="690.0" y2="100.0" stroke="#555" stroke-width="1.5"/>
+<line x1="510.0" y1="284.0" x2="690.0" y2="284.0" stroke="#555" stroke-width="1.5"/>
+<line x1="510.0" y1="100.0" x2="690.0" y2="284.0" stroke="#7ec8e3" stroke-width="1.5"/>
+<line x1="510.0" y1="284.0" x2="690.0" y2="100.0" stroke="#7777cc" stroke-width="1.5"/>
+<line x1="510.0" y1="146.0" x2="690.0" y2="146.0" stroke="#555" stroke-width="1.5"/>
+<line x1="510.0" y1="330.0" x2="690.0" y2="330.0" stroke="#555" stroke-width="1.5"/>
+<line x1="510.0" y1="146.0" x2="690.0" y2="330.0" stroke="#7ec8e3" stroke-width="1.5"/>
+<line x1="510.0" y1="330.0" x2="690.0" y2="146.0" stroke="#7777cc" stroke-width="1.5"/>
+<line x1="510.0" y1="192.0" x2="690.0" y2="192.0" stroke="#555" stroke-width="1.5"/>
+<line x1="510.0" y1="376.0" x2="690.0" y2="376.0" stroke="#555" stroke-width="1.5"/>
+<line x1="510.0" y1="192.0" x2="690.0" y2="376.0" stroke="#7ec8e3" stroke-width="1.5"/>
+<line x1="510.0" y1="376.0" x2="690.0" y2="192.0" stroke="#7777cc" stroke-width="1.5"/>
+<line x1="510.0" y1="238.0" x2="690.0" y2="238.0" stroke="#555" stroke-width="1.5"/>
+<line x1="510.0" y1="422.0" x2="690.0" y2="422.0" stroke="#555" stroke-width="1.5"/>
+<line x1="510.0" y1="238.0" x2="690.0" y2="422.0" stroke="#7ec8e3" stroke-width="1.5"/>
+<line x1="510.0" y1="422.0" x2="690.0" y2="238.0" stroke="#7777cc" stroke-width="1.5"/>
+<rect x="161.0" y="154.0" width="26" height="19" rx="4" fill="#0a0a0a" stroke="#e8c46a" stroke-width="1"/>
+<text x="174.0" y="168.0" font-size="13" fill="#e8c46a" text-anchor="middle">ω⁰</text>
+<rect x="161.0" y="246.0" width="26" height="19" rx="4" fill="#0a0a0a" stroke="#e8c46a" stroke-width="1"/>
+<text x="174.0" y="260.0" font-size="13" fill="#e8c46a" text-anchor="middle">ω⁰</text>
+<rect x="161.0" y="338.0" width="26" height="19" rx="4" fill="#0a0a0a" stroke="#e8c46a" stroke-width="1"/>
+<text x="174.0" y="352.0" font-size="13" fill="#e8c46a" text-anchor="middle">ω⁰</text>
+<rect x="161.0" y="430.0" width="26" height="19" rx="4" fill="#0a0a0a" stroke="#e8c46a" stroke-width="1"/>
+<text x="174.0" y="444.0" font-size="13" fill="#e8c46a" text-anchor="middle">ω⁰</text>
+<rect x="341.0" y="200.0" width="26" height="19" rx="4" fill="#0a0a0a" stroke="#e8c46a" stroke-width="1"/>
+<text x="354.0" y="214.0" font-size="13" fill="#e8c46a" text-anchor="middle">ω⁰</text>
+<rect x="341.0" y="246.0" width="26" height="19" rx="4" fill="#0a0a0a" stroke="#e8c46a" stroke-width="1"/>
+<text x="354.0" y="260.0" font-size="13" fill="#e8c46a" text-anchor="middle">ω²</text>
+<rect x="341.0" y="384.0" width="26" height="19" rx="4" fill="#0a0a0a" stroke="#e8c46a" stroke-width="1"/>
+<text x="354.0" y="398.0" font-size="13" fill="#e8c46a" text-anchor="middle">ω⁰</text>
+<rect x="341.0" y="430.0" width="26" height="19" rx="4" fill="#0a0a0a" stroke="#e8c46a" stroke-width="1"/>
+<text x="354.0" y="444.0" font-size="13" fill="#e8c46a" text-anchor="middle">ω²</text>
+<rect x="521.0" y="292.0" width="26" height="19" rx="4" fill="#0a0a0a" stroke="#e8c46a" stroke-width="1"/>
+<text x="534.0" y="306.0" font-size="13" fill="#e8c46a" text-anchor="middle">ω⁰</text>
+<rect x="521.0" y="338.0" width="26" height="19" rx="4" fill="#0a0a0a" stroke="#e8c46a" stroke-width="1"/>
+<text x="534.0" y="352.0" font-size="13" fill="#e8c46a" text-anchor="middle">ω¹</text>
+<rect x="521.0" y="384.0" width="26" height="19" rx="4" fill="#0a0a0a" stroke="#e8c46a" stroke-width="1"/>
+<text x="534.0" y="398.0" font-size="13" fill="#e8c46a" text-anchor="middle">ω²</text>
+<rect x="521.0" y="430.0" width="26" height="19" rx="4" fill="#0a0a0a" stroke="#e8c46a" stroke-width="1"/>
+<text x="534.0" y="444.0" font-size="13" fill="#e8c46a" text-anchor="middle">ω³</text>
+<circle cx="150" cy="100" r="4" fill="#e8e8e8"/>
+<circle cx="150" cy="146" r="4" fill="#e8e8e8"/>
+<circle cx="150" cy="192" r="4" fill="#e8e8e8"/>
+<circle cx="150" cy="238" r="4" fill="#e8e8e8"/>
+<circle cx="150" cy="284" r="4" fill="#e8e8e8"/>
+<circle cx="150" cy="330" r="4" fill="#e8e8e8"/>
+<circle cx="150" cy="376" r="4" fill="#e8e8e8"/>
+<circle cx="150" cy="422" r="4" fill="#e8e8e8"/>
+<circle cx="330" cy="100" r="4" fill="#e8e8e8"/>
+<circle cx="330" cy="146" r="4" fill="#e8e8e8"/>
+<circle cx="330" cy="192" r="4" fill="#e8e8e8"/>
+<circle cx="330" cy="238" r="4" fill="#e8e8e8"/>
+<circle cx="330" cy="284" r="4" fill="#e8e8e8"/>
+<circle cx="330" cy="330" r="4" fill="#e8e8e8"/>
+<circle cx="330" cy="376" r="4" fill="#e8e8e8"/>
+<circle cx="330" cy="422" r="4" fill="#e8e8e8"/>
+<circle cx="510" cy="100" r="4" fill="#e8e8e8"/>
+<circle cx="510" cy="146" r="4" fill="#e8e8e8"/>
+<circle cx="510" cy="192" r="4" fill="#e8e8e8"/>
+<circle cx="510" cy="238" r="4" fill="#e8e8e8"/>
+<circle cx="510" cy="284" r="4" fill="#e8e8e8"/>
+<circle cx="510" cy="330" r="4" fill="#e8e8e8"/>
+<circle cx="510" cy="376" r="4" fill="#e8e8e8"/>
+<circle cx="510" cy="422" r="4" fill="#e8e8e8"/>
+<circle cx="690" cy="100" r="4" fill="#e8e8e8"/>
+<circle cx="690" cy="146" r="4" fill="#e8e8e8"/>
+<circle cx="690" cy="192" r="4" fill="#e8e8e8"/>
+<circle cx="690" cy="238" r="4" fill="#e8e8e8"/>
+<circle cx="690" cy="284" r="4" fill="#e8e8e8"/>
+<circle cx="690" cy="330" r="4" fill="#e8e8e8"/>
+<circle cx="690" cy="376" r="4" fill="#e8e8e8"/>
+<circle cx="690" cy="422" r="4" fill="#e8e8e8"/>
+<text x="240.0" y="474.0" font-size="13" fill="#888" text-anchor="middle">1단계: 이웃 줄</text>
+<text x="420.0" y="474.0" font-size="13" fill="#888" text-anchor="middle">2단계: 두 칸 건너</text>
+<text x="600.0" y="474.0" font-size="13" fill="#888" text-anchor="middle">3단계: 네 칸 건너</text>
+<text x="440.0" y="510.0" font-size="13" fill="#888" text-anchor="middle">아래 줄에 ωᵏ를 곱해 위로는 더하고 아래로는 뺀다: E + ωᵏO, E − ωᵏO</text>
+<text x="440.0" y="534.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">곱셈 = 단계 log₂ 8 = 3 × 나비 4 = 12번, 직접 곱셈은 8² = 64번</text>
+</svg>

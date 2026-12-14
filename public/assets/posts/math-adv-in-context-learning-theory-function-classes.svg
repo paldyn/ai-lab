@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="470" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="42.0" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">문맥 길이 N에 따른 오차: 함수 클래스와 알고리즘</text>
+<text x="440.0" y="68.0" font-size="13" fill="#888" text-anchor="middle">d = 20, 잡음 없음, 오차를 E[y²]로 나눈 값</text>
+<line x1="110" y1="380" x2="630" y2="380" stroke="#888" stroke-width="1.5"/>
+<line x1="110" y1="380" x2="110" y2="94" stroke="#888" stroke-width="1.5"/>
+<line x1="105" y1="380.0" x2="110" y2="380.0" stroke="#888" stroke-width="1.5"/>
+<text x="101.0" y="384.0" font-size="13" fill="#888" text-anchor="end">0</text>
+<line x1="105" y1="252.72727272727275" x2="110" y2="252.72727272727275" stroke="#888" stroke-width="1.5"/>
+<text x="101.0" y="256.7" font-size="13" fill="#888" text-anchor="end">0.5</text>
+<line x1="105" y1="125.45454545454547" x2="110" y2="125.45454545454547" stroke="#888" stroke-width="1.5"/>
+<text x="101.0" y="129.5" font-size="13" fill="#888" text-anchor="end">1.0</text>
+<line x1="110.0" y1="380" x2="110.0" y2="385" stroke="#888" stroke-width="1.5"/>
+<text x="110.0" y="402.0" font-size="13" fill="#888" text-anchor="middle">0</text>
+<line x1="240.0" y1="380" x2="240.0" y2="385" stroke="#888" stroke-width="1.5"/>
+<text x="240.0" y="402.0" font-size="13" fill="#888" text-anchor="middle">10</text>
+<line x1="370.0" y1="380" x2="370.0" y2="385" stroke="#888" stroke-width="1.5"/>
+<text x="370.0" y="402.0" font-size="13" fill="#888" text-anchor="middle">20</text>
+<line x1="500.0" y1="380" x2="500.0" y2="385" stroke="#888" stroke-width="1.5"/>
+<text x="500.0" y="402.0" font-size="13" fill="#888" text-anchor="middle">30</text>
+<line x1="630.0" y1="380" x2="630.0" y2="385" stroke="#888" stroke-width="1.5"/>
+<text x="630.0" y="402.0" font-size="13" fill="#888" text-anchor="middle">40</text>
+<text x="370.0" y="426.0" font-size="13" fill="#888" text-anchor="middle">문맥 속 예제 수 N</text>
+<line x1="370.0" y1="380" x2="370.0" y2="100" stroke="#444" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="376.0" y="112.0" font-size="13" fill="#888" text-anchor="start">N = d</text>
+<polyline points="110.0,125.5 116.5,131.4 123.0,137.0 129.5,142.4 136.0,147.6 142.5,152.5 149.0,157.3 155.5,161.8 162.0,166.2 168.5,170.4 175.0,174.4 181.5,178.3 188.0,182.0 194.5,185.6 201.0,189.1 207.5,192.4 214.0,195.7 220.5,198.8 227.0,201.8 233.5,204.7 240.0,207.6 246.5,210.3 253.0,213.0 259.5,215.5 266.0,218.0 272.5,220.4 279.0,222.8 285.5,225.1 292.0,227.3 298.5,229.4 305.0,231.5 311.5,233.5 318.0,235.5 324.5,237.5 331.0,239.3 337.5,241.2 344.0,242.9 350.5,244.7 357.0,246.4 363.5,248.0 370.0,249.6 376.5,251.2 383.0,252.7 389.5,254.2 396.0,255.7 402.5,257.1 409.0,258.5 415.5,259.9 422.0,261.2 428.5,262.5 435.0,263.8 441.5,265.0 448.0,266.3 454.5,267.5 461.0,268.6 467.5,269.8 474.0,270.9 480.5,272.0 487.0,273.1 493.5,274.1 500.0,275.2 506.5,276.2 513.0,277.2 519.5,278.2 526.0,279.1 532.5,280.1 539.0,281.0 545.5,281.9 552.0,282.8 558.5,283.7 565.0,284.5 571.5,285.4 578.0,286.2 584.5,287.0 591.0,287.8 597.5,288.6 604.0,289.4 610.5,290.2 617.0,290.9 623.5,291.6 630.0,292.4" fill="none" stroke="#7777cc" stroke-width="2.5"/>
+<polyline points="110.0,125.5 370.0,380.0 630.0,380.0" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<polyline points="162.0,178.4 214.0,327.1 240.0,365.5 266.0,374.9 292.0,380.0 318.0,380.0 370.0,380.0" fill="none" stroke="#55c555" stroke-width="2.5"/>
+<circle cx="162.0" cy="178.4" r="5" fill="#e8e8e8"/>
+<circle cx="214.0" cy="327.1" r="5" fill="#e8e8e8"/>
+<circle cx="240.0" cy="365.5" r="5" fill="#e8e8e8"/>
+<circle cx="266.0" cy="374.9" r="5" fill="#e8e8e8"/>
+<circle cx="292.0" cy="380.0" r="5" fill="#e8e8e8"/>
+<circle cx="318.0" cy="380.0" r="5" fill="#e8e8e8"/>
+<circle cx="370.0" cy="380.0" r="5" fill="#e8e8e8"/>
+<circle cx="162.0" cy="177.6" r="4" fill="none" stroke="#e8e8e8" stroke-width="1.5"/>
+<circle cx="214.0" cy="223.5" r="4" fill="none" stroke="#e8e8e8" stroke-width="1.5"/>
+<circle cx="266.0" cy="279.5" r="4" fill="none" stroke="#e8e8e8" stroke-width="1.5"/>
+<circle cx="318.0" cy="326.8" r="4" fill="none" stroke="#e8e8e8" stroke-width="1.5"/>
+<text x="626.0" y="280.4" font-size="13" fill="#e8e8e8" text-anchor="end">0.344</text>
+<line x1="650" y1="136" x2="674" y2="136" stroke="#7777cc" stroke-width="2.5"/>
+<text x="682.0" y="140.0" font-size="13" fill="#e8e8e8" text-anchor="start">한 층(경사하강 한 걸음, η*)</text>
+<text x="682.0" y="160.0" font-size="13" fill="#888" text-anchor="start">밀집 선형</text>
+<line x1="650" y1="190" x2="674" y2="190" stroke="#7ec8e3" stroke-width="2.5"/>
+<text x="682.0" y="194.0" font-size="13" fill="#e8e8e8" text-anchor="start">최소노름 최소제곱</text>
+<text x="682.0" y="214.0" font-size="13" fill="#888" text-anchor="start">밀집 선형</text>
+<line x1="650" y1="244" x2="674" y2="244" stroke="#55c555" stroke-width="2.5"/>
+<text x="682.0" y="248.0" font-size="13" fill="#e8e8e8" text-anchor="start">기저 추적 (L1 최소)</text>
+<text x="682.0" y="268.0" font-size="13" fill="#888" text-anchor="start">희소 선형 s = 3</text>
+<circle cx="662" cy="294" r="4" fill="none" stroke="#e8e8e8" stroke-width="1.5"/>
+<text x="682.0" y="298.0" font-size="13" fill="#888" text-anchor="start">빈 점: 최소노름 모의실험</text>
+<text x="440.0" y="452.0" font-size="14" fill="#e8e8e8" text-anchor="middle">밀집 선형은 N = 20에서 0에 닿고, 희소 선형은 N = 14 근처에서 닿으며, 한 층은 N = 40에서도 0.344다</text>
+</svg>
