@@ -172,6 +172,128 @@ export const globalNewsUpdatedAt = '2026-12-08';
  */
 const entries: NewsItem[] = [
   {
+    id: 'meet-skydive',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 말로 컴퓨터를 조작하는 Skydive를 ChatGPT 맥 앱에 출시',
+    summary:
+      'OpenAI가 말하거나 입력한 요청대로 데스크톱 앱을 직접 클릭·입력·이동하는 Skydive를 ChatGPT 맥 앱에 냈다. ' +
+      '화면을 스크린숏이 아니라 실시간 영상으로 보며, OSWorld 2.1 과제를 기존 컴퓨터 사용 기능보다 5배 넘게 빨리 끝냈다고 밝혔다.',
+    publishedAt: '2026-12-14',
+    collectedAt: '2026-12-15',
+    category: 'Product',
+    signal: '컴퓨터 사용',
+    url: 'https://openai.com/index/meet-skydive',
+  },
+  {
+    id: 'is-insurance-the-answer',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI 기고, 프런티어 AI 거버넌스 수단으로 보험을 제안',
+    summary:
+      'OpenAI 블로그에 실린 개인 기고가 프런티어 AI 거버넌스의 중간 해법으로 보험을 제안했다. ' +
+      '연구소 내부 배포 모델의 통제 상실 피해를 보험으로 덮게 하고, 독립 평가 기관을 보험사가 고르게 하자는 구상이다.',
+    publishedAt: '2026-12-14',
+    collectedAt: '2026-12-15',
+    category: 'Safety',
+    signal: 'AI 거버넌스',
+    url: 'https://openai.com/index/is-insurance-the-answer',
+  },
+  {
+    id: 'customer-stories-coderabbit-design-production-codex',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'CodeRabbit, 디자이너가 Codex로 디자인을 직접 배포하는 사례',
+    summary:
+      'OpenAI가 CodeRabbit 제품 디자이너가 Figma 시안을 Codex로 실행 가능한 미리보기와 PR로 바꿔 직접 배포하는 사례를 소개했다. ' +
+      '리뷰 댓글 로딩용 ASCII 토끼 애니메이션은 약 2시간 만에 만들었다.',
+    publishedAt: '2026-12-14',
+    collectedAt: '2026-12-15',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/coderabbit-design-production-codex',
+  },
+  {
+    id: 'norad-tracks-santa-2026',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI·NORAD, ChatGPT 안에 산타 추적 연휴 체험 세 가지 공개',
+    summary:
+      'OpenAI가 NORAD와의 협업을 이어 ChatGPT 안에 엘프 꾸미기·장난감 공방·이야기 만들기 세 가지 연휴 활동을 묶은 체험을 열었다. ' +
+      'NORADSanta.org의 NORAD Holiday Workshop에서 들어간다.',
+    publishedAt: '2026-12-14',
+    collectedAt: '2026-12-15',
+    category: 'Product',
+    signal: '소비자 AI',
+    url: 'https://openai.com/index/norad-tracks-santa-2026',
+  },
+  {
+    id: 'introducing-gpt-6-3-astra',
+    source: 'OpenAI',
+    kind: 'model',
+    title: 'OpenAI, GPT-6.3 Astra 공개 — 오디오·영상 직접 이해와 지속 모드',
+    summary:
+      'OpenAI가 새 플래그십 GPT-6.3 Astra를 냈다. 소리와 영상을 토큰으로 직접 처리하고, Codex·Responses API에서 몇 시간 넘게 혼자 일하는 지속 모드를 더했으며 ' +
+      'API 단가는 GPT-6.2 Astra와 같다.',
+    publishedAt: '2026-12-11',
+    collectedAt: '2026-12-15',
+    category: 'Frontier',
+    signal: '프런티어 모델',
+    url: 'https://openai.com/index/introducing-gpt-6-3-astra',
+    model: {
+      family: 'GPT',
+      name: 'GPT-6.3 Astra',
+      kind: '신규 모델',
+      status: '공개',
+      useCase: '에이전틱 코딩·공학 설계와 오디오·영상 분석',
+      headline: '같은 값에 소리와 움직임을 직접 읽고 하루 넘게 혼자 일하는 후속작이다.',
+      logo: 'assets/openai.svg',
+      tone: 'gpt',
+    },
+  },
+  {
+    id: 'customer-stories-mozilla-firefox-security',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'Mozilla, GPT-6 Cyber로 Firefox 버그 146건을 찾은 사례',
+    summary:
+      'OpenAI가 Mozilla의 보안 활용 사례를 소개했다. Codex SDK로 엮은 에이전트 파이프라인이 GPT-6 Cyber로 Firefox 코드를 약 3주간 점검해 ' +
+      '버그 146건(고위험 17건)을 찾고 재현 테스트와 수정안까지 냈다.',
+    publishedAt: '2026-12-11',
+    collectedAt: '2026-12-15',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/mozilla-firefox-security',
+  },
+  {
+    id: 'investing-in-san-francisco-housing',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 샌프란시스코 주택 건설에 최대 1억 달러 대출 약정',
+    summary:
+      'OpenAI가 Housing Accelerator Fund가 이끄는 SF Housing Catalyst Fund에 최대 1억 달러 대출을 약정했다. ' +
+      '인허가를 받고도 공사비·금융비 탓에 멈춘 주택 사업의 착공을 돕는 저리 자금이다.',
+    publishedAt: '2026-12-10',
+    collectedAt: '2026-12-15',
+    category: 'Corporate',
+    signal: '지역 주거 투자',
+    url: 'https://openai.com/index/investing-in-san-francisco-housing',
+  },
+  {
+    id: 'honoring-human-rights-defenders',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 인권의 날 맞아 인권 옹호자용 보호 장치와 대화 계획 공개',
+    summary:
+      'OpenAI가 인권의 날을 맞아 인권 옹호자가 쓸 수 있는 계정 보안·데이터 관리·신고 경로를 정리하고, ' +
+      '이들이 겪는 문제를 따로 받는 경로와 지역별 원탁회의를 준비하고 있다고 밝혔다.',
+    publishedAt: '2026-12-10',
+    collectedAt: '2026-12-15',
+    category: 'Safety',
+    signal: '인권 옹호자 보호',
+    url: 'https://openai.com/index/honoring-human-rights-defenders',
+  },
+  {
     id: 'risk-report-updates',
     source: 'Anthropic',
     kind: 'company',
