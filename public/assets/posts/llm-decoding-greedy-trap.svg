@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
+  <defs>
+    <marker id="ag" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker>
+    <marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker>
+  </defs>
+  <rect width="880" height="420" fill="#0a0a0a" rx="12"/>
+  <text x="440" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="middle">Greedy가 놓치는 두 스텝 경로</text>
+  <text x="440" y="72" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">첫 스텝 1등(store)이 두 스텝 합에서는 진다</text>
+  <rect x="60" y="186" width="170" height="56" fill="#1a1f2e" rx="8" stroke="#7777cc" stroke-width="2"/>
+  <text x="145" y="219" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">go to the ___</text>
+  <rect x="330" y="110" width="170" height="64" fill="#2a1a1a" rx="8" stroke="#e05555" stroke-width="2"/>
+  <text x="415" y="137" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">store</text>
+  <text x="415" y="159" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e05555" text-anchor="middle">P = 0.45 (1등)</text>
+  <rect x="330" y="254" width="170" height="64" fill="#1a2a1a" rx="8" stroke="#55c555" stroke-width="2"/>
+  <text x="415" y="281" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">bank</text>
+  <text x="415" y="303" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555" text-anchor="middle">P = 0.35 (2등)</text>
+  <rect x="600" y="110" width="220" height="64" fill="#2a1a1a" rx="8" stroke="#e05555" stroke-width="2"/>
+  <text x="710" y="137" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">store . (0.30)</text>
+  <text x="710" y="159" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e05555" text-anchor="middle">곱 0.135 · 로그 −2.00</text>
+  <rect x="600" y="254" width="220" height="64" fill="#1a2a1a" rx="8" stroke="#55c555" stroke-width="2"/>
+  <text x="710" y="281" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">bank account (0.90)</text>
+  <text x="710" y="303" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555" text-anchor="middle">곱 0.315 · 로그 −1.16</text>
+  <line x1="230" y1="204" x2="330" y2="148" stroke="#e05555" stroke-width="2" marker-end="url(#ag)"/>
+  <line x1="230" y1="224" x2="330" y2="280" stroke="#55c555" stroke-width="2" marker-end="url(#ab)"/>
+  <line x1="500" y1="142" x2="600" y2="142" stroke="#e05555" stroke-width="2" marker-end="url(#ag)"/>
+  <line x1="500" y1="286" x2="600" y2="286" stroke="#55c555" stroke-width="2" marker-end="url(#ab)"/>
+  <text x="440" y="366" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">Greedy(k=1)는 첫 스텝에서 bank를 버려 뒤집힘을 못 본다</text>
+  <text x="440" y="388" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">빔 폭 2면 bank가 살아남아 다음 스텝에서 앞선다</text>
+</svg>

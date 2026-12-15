@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
+  <rect width="880" height="420" fill="#0a0a0a" rx="12"/>
+  <text x="440" y="48" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="middle">다음 토큰 확률과 사실성</text>
+  <text x="440" y="76" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" fill="#888" text-anchor="middle">「아인슈타인은 1921년 노벨 물리학상을 ___로 받았다」 (예시 값)</text>
+  <text x="250" y="132" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="end">상대성이론</text>
+  <rect x="270" y="112" width="276" height="30" fill="#e05555" fill-opacity="0.8" rx="4"/>
+  <text x="560" y="132" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" fill="#e8e8e8">0.46</text>
+  <text x="620" y="132" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#e05555">빈도가 끌어온 오답</text>
+  <text x="250" y="188" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="end">광전효과</text>
+  <rect x="270" y="168" width="228" height="30" fill="#55c555" fill-opacity="0.8" rx="4"/>
+  <text x="512" y="188" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" fill="#e8e8e8">0.38</text>
+  <text x="620" y="188" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#55c555">사실</text>
+  <text x="250" y="244" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="end">브라운 운동</text>
+  <rect x="270" y="224" width="60" height="30" fill="#7777cc" fill-opacity="0.8" rx="4"/>
+  <text x="344" y="244" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" fill="#e8e8e8">0.10</text>
+  <text x="250" y="300" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="end">기타</text>
+  <rect x="270" y="280" width="36" height="30" fill="#7777cc" fill-opacity="0.5" rx="4"/>
+  <text x="320" y="300" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" fill="#e8e8e8">0.06</text>
+  <line x1="270" y1="100" x2="270" y2="322" stroke="#555" stroke-width="1"/>
+  <rect x="100" y="344" width="680" height="52" fill="#111827" rx="8" stroke="#7ec8e3" stroke-width="1"/>
+  <text x="440" y="366" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#7ec8e3" text-anchor="middle">분포가 담는 것은 「이 자리에 올 법한 말」이다</text>
+  <text x="440" y="385" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">Greedy든 Beam이든 이 분포 안에서 고르므로 맨 위의 오답을 바로잡지 못한다</text>
+</svg>

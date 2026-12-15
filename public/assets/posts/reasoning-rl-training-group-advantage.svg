@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="510" viewBox="0 0 880 510">
+  <rect x="0" y="0" width="880" height="510" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="48" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8">같은 문제를 8번 풀렸을 때의 상대 우위</text>
+  <text x="60" y="74" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">보상은 맞으면 1, 틀리면 0 · 우위 = (보상 − 평균) / 표준편차</text>
+  <rect x="60" y="110" width="760" height="100" rx="10" fill="#12121a" stroke="#2a2a3a" stroke-width="1"/>
+  <text x="84" y="142" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">3개 정답 · 5개 오답</text>
+  <text x="84" y="166" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">평균 0.375 · 표준편차 0.518</text>
+  <text x="84" y="190" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555">정답 +1.21 · 오답 −0.72 → 신호 있음</text>
+  <rect x="430" y="128" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#55c555" stroke-width="2"/>
+  <text x="449" y="152" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#55c555" text-anchor="middle">1</text>
+  <text x="449" y="190" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">+1.21</text>
+  <rect x="478" y="128" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#55c555" stroke-width="2"/>
+  <text x="497" y="152" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#55c555" text-anchor="middle">1</text>
+  <text x="497" y="190" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">+1.21</text>
+  <rect x="526" y="128" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#55c555" stroke-width="2"/>
+  <text x="545" y="152" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#55c555" text-anchor="middle">1</text>
+  <text x="545" y="190" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">+1.21</text>
+  <rect x="574" y="128" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#e05555" stroke-width="2"/>
+  <text x="593" y="152" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e05555" text-anchor="middle">0</text>
+  <text x="593" y="190" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e05555" text-anchor="middle">−0.72</text>
+  <rect x="622" y="128" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#e05555" stroke-width="2"/>
+  <text x="641" y="152" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e05555" text-anchor="middle">0</text>
+  <text x="641" y="190" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e05555" text-anchor="middle">−0.72</text>
+  <rect x="670" y="128" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#e05555" stroke-width="2"/>
+  <text x="689" y="152" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e05555" text-anchor="middle">0</text>
+  <text x="689" y="190" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e05555" text-anchor="middle">−0.72</text>
+  <rect x="718" y="128" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#e05555" stroke-width="2"/>
+  <text x="737" y="152" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e05555" text-anchor="middle">0</text>
+  <text x="737" y="190" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e05555" text-anchor="middle">−0.72</text>
+  <rect x="766" y="128" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#e05555" stroke-width="2"/>
+  <text x="785" y="152" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e05555" text-anchor="middle">0</text>
+  <text x="785" y="190" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e05555" text-anchor="middle">−0.72</text>
+  <rect x="60" y="228" width="760" height="100" rx="10" fill="#12121a" stroke="#2a2a3a" stroke-width="1"/>
+  <text x="84" y="260" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">8개 모두 정답</text>
+  <text x="84" y="284" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">평균 1 · 표준편차 0</text>
+  <text x="84" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">우위 전부 0 → 배울 것 없음</text>
+  <rect x="430" y="246" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#55c555" stroke-width="2"/>
+  <text x="449" y="270" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#55c555" text-anchor="middle">1</text>
+  <text x="449" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <rect x="478" y="246" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#55c555" stroke-width="2"/>
+  <text x="497" y="270" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#55c555" text-anchor="middle">1</text>
+  <text x="497" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <rect x="526" y="246" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#55c555" stroke-width="2"/>
+  <text x="545" y="270" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#55c555" text-anchor="middle">1</text>
+  <text x="545" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <rect x="574" y="246" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#55c555" stroke-width="2"/>
+  <text x="593" y="270" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#55c555" text-anchor="middle">1</text>
+  <text x="593" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <rect x="622" y="246" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#55c555" stroke-width="2"/>
+  <text x="641" y="270" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#55c555" text-anchor="middle">1</text>
+  <text x="641" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <rect x="670" y="246" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#55c555" stroke-width="2"/>
+  <text x="689" y="270" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#55c555" text-anchor="middle">1</text>
+  <text x="689" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <rect x="718" y="246" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#55c555" stroke-width="2"/>
+  <text x="737" y="270" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#55c555" text-anchor="middle">1</text>
+  <text x="737" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <rect x="766" y="246" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#55c555" stroke-width="2"/>
+  <text x="785" y="270" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#55c555" text-anchor="middle">1</text>
+  <text x="785" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <rect x="60" y="346" width="760" height="100" rx="10" fill="#12121a" stroke="#2a2a3a" stroke-width="1"/>
+  <text x="84" y="378" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">8개 모두 오답</text>
+  <text x="84" y="402" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">평균 0 · 표준편차 0</text>
+  <text x="84" y="426" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e05555">우위 전부 0 → 갈 방향 없음</text>
+  <rect x="430" y="364" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#e05555" stroke-width="2"/>
+  <text x="449" y="388" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e05555" text-anchor="middle">0</text>
+  <text x="449" y="426" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <rect x="478" y="364" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#e05555" stroke-width="2"/>
+  <text x="497" y="388" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e05555" text-anchor="middle">0</text>
+  <text x="497" y="426" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <rect x="526" y="364" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#e05555" stroke-width="2"/>
+  <text x="545" y="388" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e05555" text-anchor="middle">0</text>
+  <text x="545" y="426" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <rect x="574" y="364" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#e05555" stroke-width="2"/>
+  <text x="593" y="388" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e05555" text-anchor="middle">0</text>
+  <text x="593" y="426" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <rect x="622" y="364" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#e05555" stroke-width="2"/>
+  <text x="641" y="388" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e05555" text-anchor="middle">0</text>
+  <text x="641" y="426" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <rect x="670" y="364" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#e05555" stroke-width="2"/>
+  <text x="689" y="388" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e05555" text-anchor="middle">0</text>
+  <text x="689" y="426" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <rect x="718" y="364" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#e05555" stroke-width="2"/>
+  <text x="737" y="388" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e05555" text-anchor="middle">0</text>
+  <text x="737" y="426" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <rect x="766" y="364" width="38" height="38" rx="6" fill="#0a0a0a" stroke="#e05555" stroke-width="2"/>
+  <text x="785" y="388" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e05555" text-anchor="middle">0</text>
+  <text x="785" y="426" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <text x="60" y="470" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#7ec8e3">그래서 통과율이 0과 1 사이인 문제만 남겨 배치를 채운다</text>
+</svg>

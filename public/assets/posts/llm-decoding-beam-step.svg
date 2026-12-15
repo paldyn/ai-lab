@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520">
+  <defs>
+    <marker id="am" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7777cc"/></marker>
+  </defs>
+  <rect width="880" height="520" fill="#0a0a0a" rx="12"/>
+  <text x="440" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="middle">빔 폭 2의 세 스텝 손계산</text>
+  <text x="440" y="72" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">숫자는 누적 로그확률 · 초록은 살아남은 빔 · 회색은 가지치기</text>
+  <text x="175" y="106" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#888" text-anchor="middle">Step 1</text>
+  <text x="430" y="106" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#888" text-anchor="middle">Step 2</text>
+  <text x="695" y="106" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#888" text-anchor="middle">Step 3</text>
+  <rect x="100" y="140" width="150" height="56" fill="#1a2a1a" rx="8" stroke="#55c555" stroke-width="2"/>
+  <text x="175" y="164" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">A</text>
+  <text x="175" y="184" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555" text-anchor="middle">−0.69</text>
+  <rect x="100" y="250" width="150" height="56" fill="#1a2a1a" rx="8" stroke="#55c555" stroke-width="2"/>
+  <text x="175" y="274" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">B</text>
+  <text x="175" y="294" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555" text-anchor="middle">−0.92</text>
+  <rect x="100" y="360" width="150" height="56" fill="#161616" rx="8" stroke="#444" stroke-width="1.5"/>
+  <text x="175" y="384" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#888" text-anchor="middle">C</text>
+  <text x="175" y="404" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">−2.30</text>
+  <rect x="355" y="124" width="150" height="56" fill="#1a2a1a" rx="8" stroke="#55c555" stroke-width="2"/>
+  <text x="430" y="148" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">A x</text>
+  <text x="430" y="168" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555" text-anchor="middle">−1.61</text>
+  <rect x="355" y="194" width="150" height="56" fill="#161616" rx="8" stroke="#444" stroke-width="1.5"/>
+  <text x="430" y="218" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#888" text-anchor="middle">A y</text>
+  <text x="430" y="238" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">−1.90</text>
+  <rect x="355" y="264" width="150" height="56" fill="#1a2a1a" rx="8" stroke="#55c555" stroke-width="2"/>
+  <text x="430" y="288" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">B z</text>
+  <text x="430" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555" text-anchor="middle">−1.14 (1등)</text>
+  <rect x="355" y="334" width="150" height="56" fill="#161616" rx="8" stroke="#444" stroke-width="1.5"/>
+  <text x="430" y="358" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#888" text-anchor="middle">B w</text>
+  <text x="430" y="378" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">−3.22</text>
+  <rect x="610" y="124" width="170" height="56" fill="#1a2a1a" rx="8" stroke="#55c555" stroke-width="2"/>
+  <text x="695" y="148" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">A x r</text>
+  <text x="695" y="168" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555" text-anchor="middle">−1.71</text>
+  <rect x="610" y="234" width="170" height="56" fill="#1a1f2e" rx="8" stroke="#7ec8e3" stroke-width="2"/>
+  <text x="695" y="258" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">B z EOS</text>
+  <text x="695" y="278" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#7ec8e3" text-anchor="middle">−1.65 · 완료 풀로</text>
+  <rect x="610" y="304" width="170" height="56" fill="#1a2a1a" rx="8" stroke="#55c555" stroke-width="2"/>
+  <text x="695" y="328" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">B z q</text>
+  <text x="695" y="348" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555" text-anchor="middle">−2.34 · 빈자리 채움</text>
+  <line x1="250" y1="168" x2="355" y2="152" stroke="#7777cc" stroke-width="2" marker-end="url(#am)"/>
+  <line x1="250" y1="168" x2="355" y2="222" stroke="#444" stroke-width="1.5"/>
+  <line x1="250" y1="278" x2="355" y2="292" stroke="#7777cc" stroke-width="2" marker-end="url(#am)"/>
+  <line x1="250" y1="278" x2="355" y2="362" stroke="#444" stroke-width="1.5"/>
+  <line x1="505" y1="152" x2="610" y2="152" stroke="#7777cc" stroke-width="2" marker-end="url(#am)"/>
+  <line x1="505" y1="292" x2="610" y2="262" stroke="#7777cc" stroke-width="2" marker-end="url(#am)"/>
+  <line x1="505" y1="292" x2="610" y2="332" stroke="#7777cc" stroke-width="2" marker-end="url(#am)"/>
+  <text x="440" y="458" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">Step 1에서 2등이던 B가 Step 2에서 1등이 된다</text>
+  <text x="440" y="480" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">EOS로 끝난 가설은 빔을 떠나고, 다음 순위 후보가 빈 빔 자리를 채운다</text>
+</svg>
