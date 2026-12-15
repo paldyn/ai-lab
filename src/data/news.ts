@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-11';
+export const globalNewsUpdatedAt = '2026-12-14';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,62 @@ export const globalNewsUpdatedAt = '2026-12-11';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'preserving-human-understanding',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 초지능 시대 인간 이해 보존 방침 공개 — 완전한 RSI 추구 않기로',
+    summary:
+      'OpenAI가 정렬 책임자 Kai Chen과 함께 초지능 시대에 인간의 이해를 명시적 목표로 삼는 방침을 내놨다. ' +
+      '감독 가능한 연구에 투자를 늘리고 안전 사례에 사람의 책임을 두며, 사람의 판단 없는 완전한 재귀적 자기 개선은 추구하지 않는다고 밝혔다.',
+    publishedAt: '2026-12-14',
+    collectedAt: '2026-12-16',
+    category: 'Safety',
+    signal: '프런티어 모델 안전',
+    url: 'https://openai.com/index/preserving-human-understanding',
+  },
+  {
+    id: 'customer-stories-ollive-ai-decisions-api',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'Ollive AI, Decisions API로 에이전트 규정 위반을 잡고 Codex로 고치는 사례',
+    summary:
+      'OpenAI가 AI 책임 보험 계층을 만드는 Ollive AI가 Decisions API로 에이전트 대화의 규정 위반을 판정하고 Codex로 수정을 시험하는 사례를 소개했다. ' +
+      '한 고객 파일럿에서 고객 자체 평가보다 8% 더 정확했다고 밝혔다.',
+    publishedAt: '2026-12-14',
+    collectedAt: '2026-12-16',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/ollive-ai-decisions-api',
+  },
+  {
+    id: 'customer-stories-mixi-codex',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'MIXI, Codex로 모바일 게임을 실기기에서 시험하고 비개발자가 로봇 시제품 제작',
+    summary:
+      'OpenAI가 일본 MIXI의 Codex 활용 사례를 소개했다. QA 팀은 MCP로 Codex를 실기기에 연결해 게임을 직접 플레이하게 하고, ' +
+      '코딩 경험이 없는 직원은 대화형 로봇 Romi의 센서 시제품 소프트웨어를 하루 만에 만들었다.',
+    publishedAt: '2026-12-14',
+    collectedAt: '2026-12-16',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/mixi-codex',
+  },
+  {
+    id: 'claude-platform-december-14-2026',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Claude Plugins API 베타 종료 — 베타 헤더 없이 정식 사용',
+    summary:
+      'Claude Plugins API가 베타를 마쳐 ce-plugins-2026-09-01 베타 헤더 없이 쓸 수 있게 됐다. ' +
+      '헤더 없는 요청의 응답은 content_scan.reason 값에 밑줄을 쓰므로 이 값을 비교하는 코드를 업그레이드 전에 점검하라고 안내했다.',
+    publishedAt: '2026-12-14',
+    collectedAt: '2026-12-16',
+    category: 'Product',
+    signal: '플랫폼 변경',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview#december-14-2026',
+  },
   {
     id: 'blog-canos-pst-and-canos-switch-easing-power-grid-congestion',
     source: 'Google DeepMind',
