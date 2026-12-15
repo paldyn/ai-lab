@@ -172,6 +172,76 @@ export const globalNewsUpdatedAt = '2026-12-14';
  */
 const entries: NewsItem[] = [
   {
+    id: 'blog-lyria-4-evolving-music-generation-into-co-production',
+    source: 'Google DeepMind',
+    kind: 'model',
+    title: 'Google DeepMind, 녹음 위에 곡을 쌓고 고치는 음악 모델 Lyria 4 공개',
+    summary:
+      'Google DeepMind가 곡 구조를 먼저 설계하고 사용자 녹음을 기준으로 편곡하며 특정 구간·악기만 고칠 수 있는 음악 모델 Lyria 4를 공개했다. ' +
+      'Google Flow Music·Gemini API·AI Studio에 배포하고 Gemini 앱에서는 Ultra 구독자에게 먼저 연다.',
+    publishedAt: '2026-12-15',
+    collectedAt: '2026-12-16',
+    category: 'Multimodal',
+    signal: '생성형 음악',
+    url: 'https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production',
+  },
+  {
+    id: 'blog-how-gemini-4-is-helping-scientists-accelerate-their-research',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google, Antigravity의 Gemini로 단백질 예측·효소 설계·시뮬레이터 가속 사례 공개',
+    summary:
+      'Google이 에이전트 플랫폼 Antigravity에서 Gemini 모델로 양자 메모리 증명, 단백질 구조 예측 개선, 효소 800여 종 설계, 오픈소스 시뮬레이터 가속을 해낸 사례를 공개했다. ' +
+      '무료 연구자 파일럿에는 1만 명 넘게 합류했다.',
+    publishedAt: '2026-12-15',
+    collectedAt: '2026-12-16',
+    category: 'Research',
+    signal: '과학 AI',
+    url: 'https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research',
+  },
+  {
+    id: 'google-labs-google-flow-agent-preview',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google Flow 에이전트 개편 — 대화 한 줄기로 60초 다중 샷 영상 제작',
+    summary:
+      'Google이 Flow의 에이전트를 다시 설계해 한 대화 스레드에서 최대 60초 다중 샷 영상을 계획·생성·음악 입히기·편집까지 하게 했다. ' +
+      '데스크톱 웹의 Google AI Ultra 구독자에게 조기 이용으로 먼저 열고 2027년 초 넓힐 계획이다.',
+    publishedAt: '2026-12-15',
+    collectedAt: '2026-12-16',
+    category: 'Product',
+    signal: '생성형 영상',
+    url: 'https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview',
+  },
+  {
+    id: 'enterprise-ai-in-2027',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI 기업 AI 보고서 — 프런티어·일반 기업 격차 8.1배로 확대',
+    summary:
+      'OpenAI가 ChatGPT Enterprise 사용 데이터로 2026년 기업 AI 사용을 정리했다. 일반 기업 사용량이 1년 새 두 배 넘게 늘었지만 상위 10% 기업과의 격차는 5월 4.9배에서 11월 8.1배로 벌어졌고, ' +
+      '에이전트 제품이 기업 출력 토큰의 76%를 차지했다.',
+    publishedAt: '2026-12-15',
+    collectedAt: '2026-12-16',
+    category: 'Research',
+    signal: '경제 연구',
+    url: 'https://openai.com/index/enterprise-ai-in-2027',
+  },
+  {
+    id: 'disrupting-deceptive-recruitment-russia',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Anthropic·OpenAI·Meta, 러시아군 기만 모집 조직의 계정 차단 공동 공개',
+    summary:
+      'Anthropic이 외국인을 비전투 일자리로 속여 러시아군에 모집한 조직이 Claude를 모집 대상 관리 소프트웨어·위치 추적 앱 제작 같은 후방 업무에 쓴 사례를 공개했다. ' +
+      'OpenAI·Meta와 함께 계정을 차단하고 새 탐지 방법을 만들었다.',
+    publishedAt: '2026-12-15',
+    collectedAt: '2026-12-16',
+    category: 'Safety',
+    signal: 'AI 위협 인텔리전스',
+    url: 'https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia',
+  },
+  {
     id: 'preserving-human-understanding',
     source: 'OpenAI',
     kind: 'company',
