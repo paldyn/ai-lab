@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-10';
+export const globalNewsUpdatedAt = '2026-12-11';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,20 @@ export const globalNewsUpdatedAt = '2026-12-10';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'blog-canos-pst-and-canos-switch-easing-power-grid-congestion',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google DeepMind, 송전 혼잡을 밀리초에 푸는 CANOS-PST·CANOS-Switch 공개',
+    summary:
+      'Google DeepMind가 송전망 혼잡을 줄이는 머신러닝 모델 CANOS-PST와 CANOS-Switch를 공개했다. ' +
+      '현실적인 합성 송전망에서 기존 최적화기와 비슷하거나 나은 과부하 감소를 100~1,000배 빠르게 냈다.',
+    publishedAt: '2026-12-11',
+    collectedAt: '2026-12-16',
+    category: 'Research',
+    signal: '전력망 최적화',
+    url: 'https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion',
+  },
   {
     id: 'policies-au-privacy-information',
     source: 'OpenAI',
