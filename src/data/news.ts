@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-09';
+export const globalNewsUpdatedAt = '2026-12-10';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,76 @@ export const globalNewsUpdatedAt = '2026-12-09';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'policies-au-privacy-information',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 호주 사용자 대상 개인정보 처리 추가 고지 게시',
+    summary:
+      'OpenAI가 호주 개인정보 법에 맞춰 호주 사용자용 추가 개인정보 안내를 게시했다. ' +
+      '계정 제재·연령 보호·사용 한도·환불 판단과 광고 포함 개인화에 자동화 프로그램이 개인정보를 쓸 수 있다고 밝혔다.',
+    publishedAt: '2026-12-10',
+    collectedAt: '2026-12-16',
+    category: 'Safety',
+    signal: '개인정보 고지',
+    url: 'https://openai.com/policies/au-privacy-information',
+  },
+  {
+    id: 'ai-new-updates-to-synthid-detector',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'SynthID Detector에 C2PA 확인 추가, Verify AI API 정식 출시',
+    summary:
+      'Google SynthID Detector가 업로드한 이미지·영상·오디오에서 SynthID 워터마크와 함께 C2PA 콘텐츠 자격 증명을 확인한다. ' +
+      'Google Cloud는 같은 날 두 신호와 AI 이미지 탐지를 묶은 Verify AI API를 이미지용으로 정식 출시했다.',
+    publishedAt: '2026-12-10',
+    collectedAt: '2026-12-16',
+    category: 'Product',
+    signal: '콘텐츠 출처 표시',
+    url: 'https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector',
+  },
+  {
+    id: 'ai-playground-expansion',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google의 게임 제작 플랫폼 Playground, 30여 개국·40여 개 언어로 확대',
+    summary:
+      'Google이 10월 미국에서 출시한 노코드 게임 제작 플랫폼 Playground를 인도·캐나다·아르헨티나 등 30개국 넘게 새로 열었다. ' +
+      '40개가 넘는 언어를 지원하며 브라우저에서 모바일·데스크톱 모두 쓸 수 있다.',
+    publishedAt: '2026-12-10',
+    collectedAt: '2026-12-16',
+    category: 'Product',
+    signal: '시장 확대',
+    url: 'https://blog.google/innovation-and-ai/technology/ai/playground-expansion',
+  },
+  {
+    id: 'search-search-live-visual-responses-gemini-4-live',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Search Live, Gemini 4 Live로 음성 대화에 화면 시각 응답 추가',
+    summary:
+      'Google 검색의 Search Live가 새 Gemini 4 Live 모델을 바탕으로 음성 대화와 함께 화면에 한눈에 보는 시각 응답을 띄운다. ' +
+      '단계별 안내·비교·주변 매장 목록을 웹 링크와 함께 보여 주며, AI Mode 지원 지역 전체에 배포됐다.',
+    publishedAt: '2026-12-10',
+    collectedAt: '2026-12-16',
+    category: 'Product',
+    signal: '멀티모달 검색',
+    url: 'https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live',
+  },
+  {
+    id: 'global-network-american-farm-bureau-federation-partnership',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google, 미국농업인연맹과 다년 협력 — 농촌 스타트업·AI 교육 지원',
+    summary:
+      'Google이 American Farm Bureau Federation과 다년 파트너십을 맺고 농업 혁신 챌린지 후원, 결선 기업당 최대 20만 달러 Cloud 크레딧, ' +
+      '회원 가족 대상 무료 AI 자격 과정, 지역 의견 수렴 창구 네 가지 사업을 벌인다.',
+    publishedAt: '2026-12-10',
+    collectedAt: '2026-12-16',
+    category: 'Corporate',
+    signal: '농업 파트너십',
+    url: 'https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership',
+  },
   {
     id: 'google-research-policy-compass-south-africa-ai-research',
     source: 'Google DeepMind',
