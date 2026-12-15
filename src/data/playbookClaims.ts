@@ -130,6 +130,16 @@ export const playbookClaims: Claim[] = [
     source: { label: 'Claude Opus 4.6 모델 문서', url: 'https://platform.claude.com/docs/en/models/opus-4-6/overview' },
   },
   {
+    id: 'gpt-6-3-astra-context',
+    subject: { kind: 'model', id: 'gpt-6-3-astra' },
+    topic: 'context',
+    statement: 'GPT-6.3 Astra의 입력 컨텍스트 창',
+    value: '1.05M 토큰',
+    tier: 'vendor',
+    volatility: 'model',
+    source: { label: 'GPT-6.3 Astra 모델 문서', url: 'https://developers.openai.com/api/docs/models/gpt-6.3-astra' },
+  },
+  {
     id: 'gpt-6-2-astra-context',
     subject: { kind: 'model', id: 'gpt-6-2-astra' },
     topic: 'context',
@@ -1858,6 +1868,24 @@ export const playbookClaims: Claim[] = [
     source: {
       label: 'Gemini API — Pricing',
       url: 'https://ai.google.dev/gemini-api/docs/pricing',
+    },
+  },
+  {
+    id: 'gpt-6-3-astra-token-price',
+    subject: { kind: 'model', id: 'gpt-6-3-astra' },
+    topic: 'price',
+    statement: '100만 토큰당 입력 / 출력 단가',
+    /*
+      2026-12-15에 더했다. 경계(272K)는 모델 페이지 규칙 줄 「Above 272,000 input tokens, long-context rates apply to
+      the entire request. Standard input costs $16, cached input costs $0.80, and output costs $60 per million
+      tokens.」에 있고, 단가 표의 Long context 값이 그와 맞는다.
+    */
+    value: '$8 / $40 (272K 초과 시 $16 / $60)',
+    tier: 'vendor',
+    volatility: 'price',
+    source: {
+      label: 'OpenAI API — Pricing',
+      url: 'https://developers.openai.com/api/docs/pricing',
     },
   },
   {

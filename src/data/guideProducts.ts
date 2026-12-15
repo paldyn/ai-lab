@@ -261,6 +261,7 @@ export const guideProducts: Product[] = [
     role: '업무',
     surfaces: ['웹', '데스크톱'],
     models: [
+      'gpt-6-3-astra',
       'gpt-6-2-astra',
       'gpt-6-2-sol',
       'gpt-6-1-sol',
@@ -290,6 +291,10 @@ export const guideProducts: Product[] = [
       「We’re targeting December 23 to retire GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in ChatGPT Work and
       Codex. GPT-5.6 Luna will remain available in Work and Codex.」 Codex 선택기에서는 12-02에 이미 빠져 거기서만
       뺐고, Work는 그날까지 둡니다 — 12-23 뒤에 다시 열어 뺍니다.
+      **GPT-6.3 Astra를 더했습니다**(2026-12-15, 2026-12-11 출시). 릴리스 노트 2026-12-11 「Open Work and choose GPT-6.3
+      Astra from the model picker.」, 모델 카드 「ChatGPT | Web, mobile, and desktop」. 세대가 가장 새것이라 맨 앞입니다.
+      GPT-6.2 Astra는 카드가 남아 있어 그대로 둡니다(「On Plus and Pro, GPT-6.3 Astra can replace a saved GPT-6.2 Astra
+      selection in Work.」 — 저장해 둔 선택을 바꿀 뿐 선택기에서 빠진다는 말은 아닙니다).
     */
     oneLine: '목표를 넘기면 계획을 세우고 실행까지 하는 업무 에이전트.',
     officialUrl: 'https://learn.chatgpt.com/docs/get-started-with-work',
@@ -313,6 +318,7 @@ export const guideProducts: Product[] = [
     */
     surfaces: ['웹', '데스크톱', '터미널', 'IDE', '클라우드'],
     models: [
+      'gpt-6-3-astra',
       'gpt-6-2-astra',
       'gpt-6-2-sol',
       'gpt-6-1-sol',
@@ -326,6 +332,9 @@ export const guideProducts: Product[] = [
       **2026-12-08에 GPT-5.6 Sol · Terra를 뺐습니다.** 변경 기록과 모델 페이지 「On December 2, 2026, Codex removed
       GPT-5.6 Sol and GPT-5.6 Terra from the model picker for most users.」(대체: Sol → GPT-6.2 Sol, Terra → GPT-6.1
       Terra). 모델 릴리스 노트 「GPT-5.6 Luna will remain available in Work and Codex.」라 Luna는 남깁니다.
+      **2026-12-15에 GPT-6.3 Astra를 더했습니다.** 릴리스 노트 2026-12-11 「In Codex, choose the model in the app or use
+      /model in the CLI.」, 모델 카드 「Codex | App and CLI」, `learn.chatgpt.com/docs/models` 「If GPT-6.3 Astra appears in
+      the list, you can start a session with `codex -m gpt-6.3-astra`.」
     */
     /*
       **2026-09-29에 고쳤습니다.** GPT-6 Sol·Luna가 들어오고(Codex 변경 기록 2026-09-22 「GPT-6

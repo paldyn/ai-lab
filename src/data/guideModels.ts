@@ -295,6 +295,29 @@ const models: ModelInfo[] = [
 
   /* ── OpenAI ── */
   /*
+    **GPT-6.3 Astra**(2026-12-15에 더했다, 2026-12-11 출시). API 변경 기록 Dec 11 「GPT-6.3 Astra is available in
+    the Responses API and Chat Completions for complex coding, visual design, and research.」, ChatGPT 릴리스 노트
+    2026-12-11 「Open Work and choose GPT-6.3 Astra from the model picker. In Codex, choose the model in the app or
+    use /model in the CLI.」 API 「All models」 Flagship 목록 맨 위가 6.3 Astra이고, 모델 목록 머리 문장의 「our
+    flagship model for complex reasoning and coding」이 이 모델로 옮겨 왔다(쓰임). **등급 칩은 안 단다** — 모델
+    페이지 머리가 REASONING · SPEED 등급 대신 「**Latest** · State-of-the-art intelligence」만 적는다(2026-12-02부터
+    다른 OpenAI 모델 페이지도 같다). 마크는 카탈로그(`models/all`)에서 이름 옆에 서는
+    `images/api/models/icons/gpt-6.3-astra.png`다.
+  */
+  {
+    id: 'gpt-6-3-astra',
+    vendorId: 'openai',
+    name: 'GPT-6.3 Astra',
+    mark: { file: 'assets/model-gpt-6-3-astra.png', tile: true },
+    apiId: 'gpt-6.3-astra',
+    useWhen: {
+      text: '복잡한 추론·코딩에(대표 모델)',
+      url: 'https://developers.openai.com/api/docs/models',
+    },
+    current: true,
+    sourceUrl: 'https://developers.openai.com/api/docs/models/gpt-6.3-astra',
+  },
+  /*
     **GPT-6.2 Astra · GPT-6.2 Sol**(2026-11-24에 더했다, 2026-11-17 출시). ChatGPT 릴리스 노트 2026-11-17
     「We’re introducing GPT-6.2 Astra and GPT-6.2 Sol in ChatGPT Work and Codex.」, API 「All models」 Flagship
     목록이 6.2 Astra · 6.2 Sol · 6.1 Terra · 6 Luna로 섰다(GPT-6 Astra · 6.1 Sol은 「More models」로 내려갔다).
@@ -309,9 +332,14 @@ const models: ModelInfo[] = [
     name: 'GPT-6.2 Astra',
     mark: { file: 'assets/model-gpt-6-2-astra.png', tile: true },
     apiId: 'gpt-6.2-astra',
+    /*
+      2026-12-15에 쓰임을 갈았다. 「our flagship model for complex reasoning and coding」이 GPT-6.3 Astra로 옮겨 가,
+      모델 페이지 머리의 「A reasoning model for coding, computer use, and document editing.」을 쓴다. legacy ·
+      previous-generation · Retires from이라는 말은 없고 Work·Codex 모델 카드도 남아 `current`는 그대로다.
+    */
     useWhen: {
-      text: '복잡한 추론·코딩에(대표 모델)',
-      url: 'https://developers.openai.com/api/docs/models',
+      text: '코딩과 컴퓨터 사용, 문서 편집에',
+      url: 'https://developers.openai.com/api/docs/models/gpt-6.2-astra',
     },
     rating: {
       kind: 'scale',
