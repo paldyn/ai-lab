@@ -172,6 +172,20 @@ export const globalNewsUpdatedAt = '2026-12-08';
  */
 const entries: NewsItem[] = [
   {
+    id: 'analytics-end-of-year-analytics',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google Analytics, 대화형 에이전트 Ask Advisor로 연말 성과 진단 안내',
+    summary:
+      'Google이 Gemini 기능으로 만든 Google Analytics의 대화형 에이전트 Ask Advisor로 2026년 성과를 되짚는 법을 소개했다. ' +
+      '월별 매출이나 전환율 하락의 원인을 묻고 후속 질문을 이어 갈 수 있으며, 영어 속성에서 베타로 제공된다.',
+    publishedAt: '2026-12-08',
+    collectedAt: '2026-12-16',
+    category: 'Product',
+    signal: '기업용 에이전트',
+    url: 'https://blog.google/products/marketingplatform/analytics/end-of-year-analytics',
+  },
+  {
     id: 'meet-skydive',
     source: 'OpenAI',
     kind: 'company',
