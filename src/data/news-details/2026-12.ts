@@ -2,6 +2,18 @@ import type { NewsDetail } from '../news';
 
 /** 2026-12 발표의 모달 본문. 목록은 news.ts에 있습니다. */
 export const details: Record<string, NewsDetail> = {
+  'google-research-policy-compass-south-africa-ai-research': {
+    points: [
+      'Google Research가 남아공 대통령실, 스텔렌보스 대학교 Policy Innovation Lab과 Policy Compass를 공동 설계한다',
+      'Policy Compass는 정책 입안자를 위한 초기 단계의 AI 연구 보조 도구다',
+      '프리토리아에서 2년짜리 연구 파트너십과 리빙랩을 열고 대통령실 공무원과 실제 정책 사례를 다룬다',
+      '정책 초안을 실제 공공 데이터에 대 시험하고, 결정권자에게 가기 전 경제적 영향을 가늠하는 방법을 찾는다',
+      'Google Earth AI 지리공간 모델로 비공식 경제 활동처럼 기존 정부 데이터가 놓치는 부분을 잡는 방안도 본다',
+      '공공 데이터만 쓰고, 모든 발견에 추적 가능한 출처를 달고, 결정은 사람이 내리는 장치를 처음부터 넣었다',
+    ],
+    commentary:
+      '정부와의 AI 협력이 「공무원에게 챗봇 배포」에서 「정책 설계 과정에 들어가기」로 한 걸음 더 들어간 사례다. 공공 데이터만 쓰고 출처를 추적한다는 원칙은 정책 근거가 나중에 검증받아야 한다는 점을 의식한 것이다. 비공식 경제를 위성 지리 데이터로 잡겠다는 대목은 통계 기반이 약한 신흥국에서 특히 쓸모가 클 수 있다.',
+  },
   'analytics-end-of-year-analytics': {
     points: [
       'Ask Advisor는 Gemini 기능으로 만든 Google Analytics의 에이전트형 대화 기능이다',

@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-08';
+export const globalNewsUpdatedAt = '2026-12-09';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,20 @@ export const globalNewsUpdatedAt = '2026-12-08';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'google-research-policy-compass-south-africa-ai-research',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google Research, 남아공 대통령실과 정책 연구 보조 AI Policy Compass 공동 설계',
+    summary:
+      'Google Research가 남아프리카공화국 대통령실, 스텔렌보스 대학교 Policy Innovation Lab과 정책 입안자용 AI 연구 보조 도구 Policy Compass를 함께 설계한다. ' +
+      '프리토리아에 2년짜리 리빙랩을 열고 정책 초안을 공공 데이터에 대 보는 방법을 탐색한다.',
+    publishedAt: '2026-12-09',
+    collectedAt: '2026-12-16',
+    category: 'Corporate',
+    signal: '공공부문 AI',
+    url: 'https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research',
+  },
   {
     id: 'analytics-end-of-year-analytics',
     source: 'Google DeepMind',
