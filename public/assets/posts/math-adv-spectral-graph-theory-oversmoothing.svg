@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="480" viewBox="0 0 880 480" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs></defs>
+<rect x="0" y="0" width="880" height="480" rx="12" fill="#0a0a0a"/>
+<text x="60.0" y="48.0" font-size="22" fill="#e8e8e8" text-anchor="start" font-weight="700">전파 횟수 k에 따른 과평활화</text>
+<text x="60.0" y="74.0" font-size="14" fill="#888" text-anchor="start">두 공동체 그래프, Â를 k번 곱한 뒤 잼</text>
+<line x1="110" y1="400" x2="410" y2="400" stroke="#888" stroke-width="1.5"/><line x1="110" y1="120" x2="110" y2="400" stroke="#888" stroke-width="1.5"/>
+<text x="102.0" y="404.0" font-size="12" fill="#888" text-anchor="end">0.4</text>
+<line x1="110" y1="400.0" x2="410" y2="400.0" stroke="#333"/>
+<text x="102.0" y="310.7" font-size="12" fill="#888" text-anchor="end">0.6</text>
+<line x1="110" y1="306.7" x2="410" y2="306.7" stroke="#333"/>
+<text x="102.0" y="217.3" font-size="12" fill="#888" text-anchor="end">0.8</text>
+<line x1="110" y1="213.3" x2="410" y2="213.3" stroke="#333"/>
+<text x="102.0" y="124.0" font-size="12" fill="#888" text-anchor="end">1.0</text>
+<line x1="110" y1="120.0" x2="410" y2="120.0" stroke="#333"/>
+<line x1="110" y1="353.3" x2="410" y2="353.3" stroke="#e05555" stroke-width="1.5" stroke-dasharray="5,3"/>
+<text x="118.0" y="371.3" font-size="12" fill="#e05555" text-anchor="start">우연 0.5</text>
+<polyline points="130.0,319.7 167.1,218.5 204.3,146.1 241.4,127.9 278.6,127.9 315.7,288.5 352.9,371.5 390.0,371.5" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<circle cx="130.0" cy="319.7" r="4" fill="#e8e8e8"/>
+<text x="130.0" y="307.7" font-size="12" fill="#e8e8e8" text-anchor="middle">0.572</text>
+<text x="130.0" y="420.0" font-size="12" fill="#888" text-anchor="middle">0</text>
+<circle cx="167.1" cy="218.5" r="4" fill="#e8e8e8"/>
+<text x="167.1" y="206.5" font-size="12" fill="#e8e8e8" text-anchor="middle"></text>
+<text x="167.1" y="420.0" font-size="12" fill="#888" text-anchor="middle">1</text>
+<circle cx="204.3" cy="146.1" r="4" fill="#e8e8e8"/>
+<text x="204.3" y="134.1" font-size="12" fill="#e8e8e8" text-anchor="middle"></text>
+<text x="204.3" y="420.0" font-size="12" fill="#888" text-anchor="middle">2</text>
+<circle cx="241.4" cy="127.9" r="4" fill="#e8e8e8"/>
+<text x="241.4" y="115.9" font-size="12" fill="#e8e8e8" text-anchor="middle">0.983</text>
+<text x="241.4" y="420.0" font-size="12" fill="#888" text-anchor="middle">4</text>
+<circle cx="278.6" cy="127.9" r="4" fill="#e8e8e8"/>
+<text x="278.6" y="115.9" font-size="12" fill="#e8e8e8" text-anchor="middle"></text>
+<text x="278.6" y="420.0" font-size="12" fill="#888" text-anchor="middle">8</text>
+<circle cx="315.7" cy="288.5" r="4" fill="#e8e8e8"/>
+<text x="315.7" y="276.5" font-size="12" fill="#e8e8e8" text-anchor="middle">0.639</text>
+<text x="315.7" y="420.0" font-size="12" fill="#888" text-anchor="middle">16</text>
+<circle cx="352.9" cy="371.5" r="4" fill="#e8e8e8"/>
+<text x="352.9" y="393.5" font-size="12" fill="#e8e8e8" text-anchor="middle">0.461</text>
+<text x="352.9" y="420.0" font-size="12" fill="#888" text-anchor="middle">32</text>
+<circle cx="390.0" cy="371.5" r="4" fill="#e8e8e8"/>
+<text x="390.0" y="393.5" font-size="12" fill="#e8e8e8" text-anchor="middle"></text>
+<text x="390.0" y="420.0" font-size="12" fill="#888" text-anchor="middle">64</text>
+<text x="260.0" y="444.0" font-size="13" fill="#888" text-anchor="middle">k</text>
+<text x="110.0" y="106.0" font-size="13" fill="#888" text-anchor="start">정확도</text>
+<line x1="520" y1="400" x2="820" y2="400" stroke="#888" stroke-width="1.5"/><line x1="520" y1="120" x2="520" y2="400" stroke="#888" stroke-width="1.5"/>
+<text x="512.0" y="124.0" font-size="12" fill="#888" text-anchor="end">1</text>
+<line x1="520" y1="120.0" x2="820" y2="120.0" stroke="#333"/>
+<text x="512.0" y="217.3" font-size="12" fill="#888" text-anchor="end">1e−6</text>
+<line x1="520" y1="213.3" x2="820" y2="213.3" stroke="#333"/>
+<text x="512.0" y="310.7" font-size="12" fill="#888" text-anchor="end">1e−12</text>
+<line x1="520" y1="306.7" x2="820" y2="306.7" stroke="#333"/>
+<text x="512.0" y="404.0" font-size="12" fill="#888" text-anchor="end">1e−18</text>
+<line x1="520" y1="400.0" x2="820" y2="400.0" stroke="#333"/>
+<polyline points="540.0,120.0 577.1,123.8 614.3,127.6 651.4,135.2 688.6,150.4 725.7,180.8 762.9,241.6 800.0,363.2" fill="none" stroke="#7777cc" stroke-width="2.5" stroke-dasharray="5,3"/>
+<polyline points="540.0,120.0 577.1,137.9 614.3,150.0 651.4,166.5 688.6,185.8 725.7,216.6 762.9,277.4 800.0,399.1" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<circle cx="540.0" cy="120.0" r="4" fill="#e8e8e8"/>
+<text x="540.0" y="420.0" font-size="12" fill="#888" text-anchor="middle">0</text>
+<circle cx="577.1" cy="137.9" r="4" fill="#e8e8e8"/>
+<text x="577.1" y="420.0" font-size="12" fill="#888" text-anchor="middle">1</text>
+<circle cx="614.3" cy="150.0" r="4" fill="#e8e8e8"/>
+<text x="614.3" y="420.0" font-size="12" fill="#888" text-anchor="middle">2</text>
+<circle cx="651.4" cy="166.5" r="4" fill="#e8e8e8"/>
+<text x="651.4" y="420.0" font-size="12" fill="#888" text-anchor="middle">4</text>
+<circle cx="688.6" cy="185.8" r="4" fill="#e8e8e8"/>
+<text x="688.6" y="420.0" font-size="12" fill="#888" text-anchor="middle">8</text>
+<circle cx="725.7" cy="216.6" r="4" fill="#e8e8e8"/>
+<text x="725.7" y="420.0" font-size="12" fill="#888" text-anchor="middle">16</text>
+<circle cx="762.9" cy="277.4" r="4" fill="#e8e8e8"/>
+<text x="762.9" y="420.0" font-size="12" fill="#888" text-anchor="middle">32</text>
+<circle cx="800.0" cy="399.1" r="4" fill="#e8e8e8"/>
+<text x="800.0" y="420.0" font-size="12" fill="#888" text-anchor="middle">64</text>
+<text x="670.0" y="444.0" font-size="13" fill="#888" text-anchor="middle">k</text>
+<text x="520.0" y="106.0" font-size="13" fill="#888" text-anchor="start">에너지 비 (로그)</text>
+<text x="532.0" y="337.8" font-size="13" fill="#7ec8e3" text-anchor="start">— 실측 E_k / E_0</text>
+<text x="532.0" y="359.8" font-size="13" fill="#7777cc" text-anchor="start">- - 상한 s^2k, s = 0.7548</text>
+<text x="794.0" y="389.1" font-size="12" fill="#e8e8e8" text-anchor="end">1.15e−18</text>
+</svg>

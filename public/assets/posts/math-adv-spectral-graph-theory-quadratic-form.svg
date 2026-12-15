@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs></defs>
+<rect x="0" y="0" width="880" height="440" rx="12" fill="#0a0a0a"/>
+<text x="60.0" y="48.0" font-size="22" fill="#e8e8e8" text-anchor="start" font-weight="700">디리클레 에너지 xᵀLx = Σ (xᵢ − xⱼ)²</text>
+<text x="60.0" y="74.0" font-size="14" fill="#888" text-anchor="start">신호 x = (1, 2, 3, 4, 5, 6), 간선 옆 숫자는 차의 제곱</text>
+<line x1="120" y1="150" x2="120" y2="310" stroke="#666" stroke-width="2"/>
+<text x="100.0" y="235.0" font-size="15" fill="#ffcc66" text-anchor="middle" font-weight="600">1</text>
+<line x1="120" y1="150" x2="240" y2="230" stroke="#666" stroke-width="2"/>
+<text x="191.1" y="178.4" font-size="15" fill="#ffcc66" text-anchor="middle" font-weight="600">4</text>
+<line x1="120" y1="310" x2="240" y2="230" stroke="#666" stroke-width="2"/>
+<text x="191.1" y="291.6" font-size="15" fill="#ffcc66" text-anchor="middle" font-weight="600">1</text>
+<line x1="240" y1="230" x2="380" y2="230" stroke="#666" stroke-width="2"/>
+<text x="310.0" y="215.0" font-size="15" fill="#ffcc66" text-anchor="middle" font-weight="600">1</text>
+<line x1="380" y1="230" x2="500" y2="150" stroke="#666" stroke-width="2"/>
+<text x="428.9" y="178.4" font-size="15" fill="#ffcc66" text-anchor="middle" font-weight="600">1</text>
+<line x1="380" y1="230" x2="500" y2="310" stroke="#666" stroke-width="2"/>
+<text x="428.9" y="291.6" font-size="15" fill="#ffcc66" text-anchor="middle" font-weight="600">4</text>
+<line x1="500" y1="150" x2="500" y2="310" stroke="#666" stroke-width="2"/>
+<text x="520.0" y="235.0" font-size="15" fill="#ffcc66" text-anchor="middle" font-weight="600">1</text>
+<circle cx="120" cy="150" r="22" fill="#1b2a33" stroke="#7ec8e3" stroke-width="2"/>
+<text x="120.0" y="156.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="700">1</text>
+<text x="120.0" y="116.0" font-size="13" fill="#888" text-anchor="middle">노드 0</text>
+<circle cx="120" cy="310" r="22" fill="#1b2a33" stroke="#7ec8e3" stroke-width="2"/>
+<text x="120.0" y="316.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="700">2</text>
+<text x="120.0" y="356.0" font-size="13" fill="#888" text-anchor="middle">노드 1</text>
+<circle cx="240" cy="230" r="22" fill="#1b2a33" stroke="#7ec8e3" stroke-width="2"/>
+<text x="240.0" y="236.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="700">3</text>
+<text x="240.0" y="278.0" font-size="13" fill="#888" text-anchor="middle">노드 2</text>
+<circle cx="380" cy="230" r="22" fill="#1b2a33" stroke="#7ec8e3" stroke-width="2"/>
+<text x="380.0" y="236.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="700">4</text>
+<text x="380.0" y="278.0" font-size="13" fill="#888" text-anchor="middle">노드 3</text>
+<circle cx="500" cy="150" r="22" fill="#1b2a33" stroke="#7ec8e3" stroke-width="2"/>
+<text x="500.0" y="156.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="700">5</text>
+<text x="500.0" y="116.0" font-size="13" fill="#888" text-anchor="middle">노드 4</text>
+<circle cx="500" cy="310" r="22" fill="#1b2a33" stroke="#7ec8e3" stroke-width="2"/>
+<text x="500.0" y="316.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="700">6</text>
+<text x="500.0" y="356.0" font-size="13" fill="#888" text-anchor="middle">노드 5</text>
+<text x="310.0" y="400.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">1 + 4 + 1 + 1 + 1 + 4 + 1 = 13</text>
+<text x="700.0" y="130.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">L = D − A</text>
+<rect x="590" y="148" width="220" height="190" rx="8" fill="none" stroke="#444"/>
+<text x="616.0" y="180.0" font-size="14" fill="#7ec8e3" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">2</text>
+<text x="650.0" y="180.0" font-size="14" fill="#7777cc" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">-1</text>
+<text x="684.0" y="180.0" font-size="14" fill="#7777cc" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">-1</text>
+<text x="718.0" y="180.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="752.0" y="180.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="786.0" y="180.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="616.0" y="208.0" font-size="14" fill="#7777cc" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">-1</text>
+<text x="650.0" y="208.0" font-size="14" fill="#7ec8e3" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">2</text>
+<text x="684.0" y="208.0" font-size="14" fill="#7777cc" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">-1</text>
+<text x="718.0" y="208.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="752.0" y="208.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="786.0" y="208.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="616.0" y="236.0" font-size="14" fill="#7777cc" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">-1</text>
+<text x="650.0" y="236.0" font-size="14" fill="#7777cc" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">-1</text>
+<text x="684.0" y="236.0" font-size="14" fill="#7ec8e3" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">3</text>
+<text x="718.0" y="236.0" font-size="14" fill="#7777cc" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">-1</text>
+<text x="752.0" y="236.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="786.0" y="236.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="616.0" y="264.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="650.0" y="264.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="684.0" y="264.0" font-size="14" fill="#7777cc" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">-1</text>
+<text x="718.0" y="264.0" font-size="14" fill="#7ec8e3" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">3</text>
+<text x="752.0" y="264.0" font-size="14" fill="#7777cc" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">-1</text>
+<text x="786.0" y="264.0" font-size="14" fill="#7777cc" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">-1</text>
+<text x="616.0" y="292.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="650.0" y="292.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="684.0" y="292.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="718.0" y="292.0" font-size="14" fill="#7777cc" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">-1</text>
+<text x="752.0" y="292.0" font-size="14" fill="#7ec8e3" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">2</text>
+<text x="786.0" y="292.0" font-size="14" fill="#7777cc" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">-1</text>
+<text x="616.0" y="320.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="650.0" y="320.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="684.0" y="320.0" font-size="14" fill="#555" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">0</text>
+<text x="718.0" y="320.0" font-size="14" fill="#7777cc" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">-1</text>
+<text x="752.0" y="320.0" font-size="14" fill="#7777cc" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">-1</text>
+<text x="786.0" y="320.0" font-size="14" fill="#7ec8e3" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace">2</text>
+<text x="700.0" y="364.0" font-size="13" fill="#888" text-anchor="middle">대각 = 차수, 간선 자리 = −1</text>
+</svg>

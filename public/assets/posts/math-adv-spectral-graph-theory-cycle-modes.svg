@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs></defs>
+<rect x="0" y="0" width="880" height="520" rx="12" fill="#0a0a0a"/>
+<text x="60.0" y="48.0" font-size="22" fill="#e8e8e8" text-anchor="start" font-weight="700">순환 그래프 C8의 라플라시안 고유벡터</text>
+<text x="60.0" y="74.0" font-size="14" fill="#888" text-anchor="start">고유벡터 = DFT 모드, 고윳값 = 2 − 2cos(2πk/8)</text>
+<circle cx="230" cy="270" r="120" fill="none" stroke="#555" stroke-width="2"/>
+<circle cx="230.0" cy="150.0" r="22.0" fill="#1d3a46" stroke="#7ec8e3" stroke-width="2"/>
+<text x="230.0" y="113.0" font-size="13" fill="#e8e8e8" text-anchor="middle">+1.00</text>
+<circle cx="314.9" cy="185.1" r="17.9" fill="#1d3a46" stroke="#7ec8e3" stroke-width="2"/>
+<text x="344.6" y="160.4" font-size="13" fill="#e8e8e8" text-anchor="middle">+0.71</text>
+<circle cx="350.0" cy="270.0" r="8.0" fill="#222" stroke="#666" stroke-width="2"/>
+<text x="392.0" y="275.0" font-size="13" fill="#e8e8e8" text-anchor="middle">0</text>
+<circle cx="314.9" cy="354.9" r="17.9" fill="#2b2b4d" stroke="#7777cc" stroke-width="2"/>
+<text x="344.6" y="389.6" font-size="13" fill="#e8e8e8" text-anchor="middle">−0.71</text>
+<circle cx="230.0" cy="390.0" r="22.0" fill="#2b2b4d" stroke="#7777cc" stroke-width="2"/>
+<text x="230.0" y="437.0" font-size="13" fill="#e8e8e8" text-anchor="middle">−1.00</text>
+<circle cx="145.1" cy="354.9" r="17.9" fill="#2b2b4d" stroke="#7777cc" stroke-width="2"/>
+<text x="115.4" y="389.6" font-size="13" fill="#e8e8e8" text-anchor="middle">−0.71</text>
+<circle cx="110.0" cy="270.0" r="8.0" fill="#222" stroke="#666" stroke-width="2"/>
+<text x="68.0" y="275.0" font-size="13" fill="#e8e8e8" text-anchor="middle">0</text>
+<circle cx="145.1" cy="185.1" r="17.9" fill="#1d3a46" stroke="#7ec8e3" stroke-width="2"/>
+<text x="115.4" y="160.4" font-size="13" fill="#e8e8e8" text-anchor="middle">+0.71</text>
+<text x="230.0" y="264.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">k = 1 모드</text>
+<text x="230.0" y="286.0" font-size="13" fill="#888" text-anchor="middle">cos(2πj/8)</text>
+<line x1="500" y1="420" x2="820" y2="420" stroke="#888" stroke-width="1.5"/><line x1="500" y1="170" x2="500" y2="420" stroke="#888" stroke-width="1.5"/>
+<rect x="514" y="420.0" width="26" height="0.0" fill="#7ec8e3" fill-opacity="0.6"/>
+<text x="527.0" y="440.0" font-size="13" fill="#888" text-anchor="middle">0</text>
+<text x="527.0" y="412.0" font-size="12" fill="#e8e8e8" text-anchor="middle">0</text>
+<rect x="552" y="384.9" width="26" height="35.1" fill="#7ec8e3" fill-opacity="0.6"/>
+<text x="565.0" y="440.0" font-size="13" fill="#888" text-anchor="middle">1</text>
+<text x="565.0" y="376.9" font-size="12" fill="#e8e8e8" text-anchor="middle">0.586</text>
+<rect x="590" y="300.0" width="26" height="120.0" fill="#7ec8e3" fill-opacity="0.6"/>
+<text x="603.0" y="440.0" font-size="13" fill="#888" text-anchor="middle">2</text>
+<text x="603.0" y="292.0" font-size="12" fill="#e8e8e8" text-anchor="middle">2</text>
+<rect x="628" y="215.1" width="26" height="204.9" fill="#7ec8e3" fill-opacity="0.6"/>
+<text x="641.0" y="440.0" font-size="13" fill="#888" text-anchor="middle">3</text>
+<text x="641.0" y="207.1" font-size="12" fill="#e8e8e8" text-anchor="middle">3.414</text>
+<rect x="666" y="180.0" width="26" height="240.0" fill="#7ec8e3" fill-opacity="0.6"/>
+<text x="679.0" y="440.0" font-size="13" fill="#888" text-anchor="middle">4</text>
+<text x="679.0" y="172.0" font-size="12" fill="#e8e8e8" text-anchor="middle">4</text>
+<rect x="704" y="215.1" width="26" height="204.9" fill="#7ec8e3" fill-opacity="0.6"/>
+<text x="717.0" y="440.0" font-size="13" fill="#888" text-anchor="middle">5</text>
+<text x="717.0" y="207.1" font-size="12" fill="#e8e8e8" text-anchor="middle">3.414</text>
+<rect x="742" y="300.0" width="26" height="120.0" fill="#7ec8e3" fill-opacity="0.6"/>
+<text x="755.0" y="440.0" font-size="13" fill="#888" text-anchor="middle">6</text>
+<text x="755.0" y="292.0" font-size="12" fill="#e8e8e8" text-anchor="middle">2</text>
+<rect x="780" y="384.9" width="26" height="35.1" fill="#7ec8e3" fill-opacity="0.6"/>
+<text x="793.0" y="440.0" font-size="13" fill="#888" text-anchor="middle">7</text>
+<text x="793.0" y="376.9" font-size="12" fill="#e8e8e8" text-anchor="middle">0.586</text>
+<text x="666.0" y="464.0" font-size="13" fill="#888" text-anchor="middle">k</text>
+<text x="500.0" y="156.0" font-size="13" fill="#888" text-anchor="start">고윳값</text>
+<text x="440.0" y="490.0" font-size="13" fill="#888" text-anchor="middle">작은 k에서 2 − 2cos(2πk/8) ≈ (2πk/8)², k와 8 − k가 같은 고윳값</text>
+</svg>

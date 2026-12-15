@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs></defs>
+<rect x="0" y="0" width="880" height="440" rx="12" fill="#0a0a0a"/>
+<text x="60.0" y="48.0" font-size="22" fill="#e8e8e8" text-anchor="start" font-weight="700">피들러 벡터가 가르는 두 삼각형</text>
+<text x="60.0" y="74.0" font-size="14" fill="#888" text-anchor="start">L의 두 번째 고유벡터, 부호로 칠함 (보라 음수 · 파랑 양수)</text>
+<line x1="120" y1="150" x2="120" y2="310" stroke="#666" stroke-width="2"/>
+<line x1="120" y1="150" x2="240" y2="230" stroke="#666" stroke-width="2"/>
+<line x1="120" y1="310" x2="240" y2="230" stroke="#666" stroke-width="2"/>
+<line x1="240" y1="230" x2="380" y2="230" stroke="#e05555" stroke-width="2.5" stroke-dasharray="5,3"/>
+<line x1="380" y1="230" x2="500" y2="150" stroke="#666" stroke-width="2"/>
+<line x1="380" y1="230" x2="500" y2="310" stroke="#666" stroke-width="2"/>
+<line x1="500" y1="150" x2="500" y2="310" stroke="#666" stroke-width="2"/>
+<text x="310.0" y="205.0" font-size="13" fill="#e05555" text-anchor="middle" font-weight="600">절단 1</text>
+<circle cx="120" cy="150" r="22" fill="#2b2b4d" stroke="#7777cc" stroke-width="2"/>
+<text x="120.0" y="155.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="700">0</text>
+<text x="120.0" y="116.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">−0.465</text>
+<circle cx="120" cy="310" r="22" fill="#2b2b4d" stroke="#7777cc" stroke-width="2"/>
+<text x="120.0" y="315.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="700">1</text>
+<text x="120.0" y="354.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">−0.465</text>
+<circle cx="240" cy="230" r="22" fill="#2b2b4d" stroke="#7777cc" stroke-width="2"/>
+<text x="240.0" y="235.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="700">2</text>
+<text x="240.0" y="278.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">−0.261</text>
+<circle cx="380" cy="230" r="22" fill="#1d3a46" stroke="#7ec8e3" stroke-width="2"/>
+<text x="380.0" y="235.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="700">3</text>
+<text x="380.0" y="278.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">+0.261</text>
+<circle cx="500" cy="150" r="22" fill="#1d3a46" stroke="#7ec8e3" stroke-width="2"/>
+<text x="500.0" y="155.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="700">4</text>
+<text x="500.0" y="116.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">+0.465</text>
+<circle cx="500" cy="310" r="22" fill="#1d3a46" stroke="#7ec8e3" stroke-width="2"/>
+<text x="500.0" y="315.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="700">5</text>
+<text x="500.0" y="354.0" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">+0.465</text>
+<text x="180.0" y="400.0" font-size="13" fill="#888" text-anchor="middle">부피 2 + 2 + 3 = 7</text>
+<text x="440.0" y="400.0" font-size="13" fill="#888" text-anchor="middle">부피 3 + 2 + 2 = 7</text>
+<text x="600.0" y="150.0" font-size="15" fill="#e8e8e8" text-anchor="start" font-weight="600">L 고윳값</text>
+<text x="600.0" y="176.0" font-size="14" fill="#7ec8e3" text-anchor="start">0, 0.438, 3, 3, 3, 4.562</text>
+<text x="600.0" y="226.0" font-size="15" fill="#e8e8e8" text-anchor="start" font-weight="600">정규화 L 고윳값</text>
+<text x="600.0" y="252.0" font-size="14" fill="#7ec8e3" text-anchor="start">0, 0.205, 1.167, 1.5, 1.5, 1.629</text>
+<text x="600.0" y="302.0" font-size="14" fill="#888" text-anchor="start">λ2 = (5 − √17)/2 = 0.438</text>
+<text x="600.0" y="328.0" font-size="14" fill="#888" text-anchor="start">h = 1/7 = 0.143</text>
+</svg>

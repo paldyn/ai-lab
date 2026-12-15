@@ -423,3 +423,5 @@ n=1048576: 직접 곱셈 1.100e+12  FFT 곱셈 (n/2)log2 n = 1.049e+07
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [표현력의 한계: 한 번의 전방 통과로 풀 수 없는 문제의 증명](/articles/math-adv-expressivity-and-circuit-complexity)
+
+**다음 글:** [직교다항식과 HiPPO: 상태공간 모델이 과거를 압축하는 방식](/articles/math-adv-orthogonal-polynomials-and-hippo)

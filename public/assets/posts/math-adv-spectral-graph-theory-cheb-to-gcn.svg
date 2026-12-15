@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#aaa"/></marker></defs>
+<rect x="0" y="0" width="880" height="520" rx="12" fill="#0a0a0a"/>
+<text x="60.0" y="48.0" font-size="22" fill="#e8e8e8" text-anchor="start" font-weight="700">스펙트럴 합성곱에서 GCN까지</text>
+<text x="60.0" y="74.0" font-size="14" fill="#888" text-anchor="start">두 공동체 그래프에서 잰 값</text>
+<rect x="90" y="100" width="700" height="70" rx="10" fill="#111a20" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="440.0" y="130.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">U g(Λ) Uᵀ x</text>
+<text x="440.0" y="154.0" font-size="13" fill="#888" text-anchor="middle">고유분해 O(n³) · 계수 n개 · 필터가 그래프 전체에 퍼짐</text>
+<line x1="440" y1="170" x2="440" y2="204" stroke="#aaa" stroke-width="2" marker-end="url(#a)"/>
+<rect x="90" y="204" width="700" height="70" rx="10" fill="#111a20" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="440.0" y="234.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">Σ θₖ Tₖ(L̂) x</text>
+<text x="440.0" y="258.0" font-size="13" fill="#888" text-anchor="middle">계수 K+1개 · K칸 국소 · 노드 0에서 1·2·3칸에 11·80·197개</text>
+<line x1="440" y1="274" x2="440" y2="308" stroke="#aaa" stroke-width="2" marker-end="url(#a)"/>
+<rect x="90" y="308" width="700" height="70" rx="10" fill="#111a20" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="440.0" y="338.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">K = 1, λmax ≈ 2, θ = θ₀ = −θ₁ → θ(I + D^−1/2 A D^−1/2) x</text>
+<text x="440.0" y="362.0" font-size="13" fill="#888" text-anchor="middle">고윳값 [0.413, 2] · 10번 곱하면 노름 55.7배</text>
+<line x1="440" y1="378" x2="440" y2="412" stroke="#aaa" stroke-width="2" marker-end="url(#a)"/>
+<rect x="90" y="412" width="700" height="70" rx="10" fill="#111a20" stroke="#55c555" stroke-width="1.5"/>
+<text x="440.0" y="442.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">재정규화 D̃^−1/2 (A + I) D̃^−1/2</text>
+<text x="440.0" y="466.0" font-size="13" fill="#888" text-anchor="middle">고윳값 (−0.438, 1] · 쌓아도 폭발하지 않음</text>
+<text x="458.0" y="192.0" font-size="13" fill="#ffcc66" text-anchor="start">다항식으로 묶기</text>
+<text x="458.0" y="296.0" font-size="13" fill="#ffcc66" text-anchor="start">K = 1로 자르기</text>
+<text x="458.0" y="400.0" font-size="13" fill="#ffcc66" text-anchor="start">자기 고리 더하기</text>
+</svg>
