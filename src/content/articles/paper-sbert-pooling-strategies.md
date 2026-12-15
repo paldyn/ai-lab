@@ -224,3 +224,5 @@ KorQuAD에서 읽을 수 있는 e5-small은 scifact보다 더 크게 흔들렸�
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [512토큰을 받는 모델로 다시 재면: Luan 등의 길이 주장 — 상한을 256에서 508로 풀자 0.68%p가 돌아왔고, 같은 본문으로 BM25는 2.68%p를 얻었다](/articles/paper-dense-capacity-512-tokens)
+
+**다음 글:** [BM25+의 하한 항: 긴 문서가 과하게 깎인다는 주장 — KorQuAD에서는 이득이 가장 긴 무리에 몰렸고, scifact에서는 어느 무리에서도 갈리지 않았다](/articles/paper-bm25-plus-long-docs)
