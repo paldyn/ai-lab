@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-14';
+export const globalNewsUpdatedAt = '2026-12-15';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,48 @@ export const globalNewsUpdatedAt = '2026-12-14';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'dynamic-weird-machine-programming',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, GPT-6 Cyber가 실행 중 길을 찾는 NGINX 익스플로잇 실험',
+    summary:
+      'OpenAI가 NGINX HTTP/2 취약점을 두고, 고정 익스플로잇이 매번 멈춘 고부하 서버에서 GPT-6 Cyber가 실행 중 힙을 읽어 매번 코드 실행에 닿았다고 밝혔다. ' +
+      '이 방식을 동적 weird machine 프로그래밍이라 불렀다.',
+    publishedAt: '2026-12-15',
+    collectedAt: '2026-12-16',
+    category: 'Research',
+    signal: 'AI 사이버 방어',
+    url: 'https://openai.com/index/dynamic-weird-machine-programming',
+  },
+  {
+    id: 'customer-stories-meesho-code-review-codex',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'Meesho, GPT-6.1 Sol·Codex SDK 코드 리뷰로 저위험 PR 자동 승인',
+    summary:
+      '인도 이커머스 Meesho가 GPT-6.1 Sol과 Codex SDK로 코드 리뷰 도구 mReview를 만들었다고 OpenAI가 소개했다. ' +
+      '여러 에이전트가 찾고 따로 검증한 지적만 PR에 남기며, 저위험이고 지적이 모두 해결된 PR만 자동 승인한다.',
+    publishedAt: '2026-12-15',
+    collectedAt: '2026-12-16',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/meesho-code-review-codex',
+  },
+  {
+    id: 'the-judgement-bubble',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'Intelligence Age 에세이, 초지능에도 맡길 수 없는 판단의 영역',
+    summary:
+      'OpenAI Intelligence Age의 다음 경제 연재 세 번째 에세이로, 조언을 전달하는 비용 때문에 초지능에게도 맡기기 어려운 개인 판단의 영역을 「판단 거품」이라 불렀다. ' +
+      '필자 둘의 독자적 견해라고 밝혔다.',
+    publishedAt: '2026-12-15',
+    collectedAt: '2026-12-16',
+    category: 'Research',
+    signal: '경제 에세이',
+    url: 'https://openai.com/index/the-judgement-bubble',
+  },
   {
     id: 'blog-lyria-4-evolving-music-generation-into-co-production',
     source: 'Google DeepMind',
