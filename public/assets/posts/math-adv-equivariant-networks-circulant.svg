@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#aaa"/></marker></defs>
+<rect x="0" y="0" width="880" height="520" rx="12" fill="#0a0a0a"/>
+<text x="60" y="48" font-size="22" fill="#e8e8e8" text-anchor="start" font-weight="700">교환 조건이 강제하는 순환 행렬</text>
+<text x="60" y="74" font-size="14" fill="#888" text-anchor="start">n = 5, 첫 열 w = W e₀ 가 나머지 열을 모두 정한다</text>
+<rect x="90" y="120" width="52" height="52" rx="4" fill="#78c75d" fill-opacity="0.35" stroke="#555"/>
+<text x="116.0" y="152" font-size="13" fill="#e8e8e8" text-anchor="middle">W00</text>
+<rect x="510" y="120" width="52" height="52" rx="4" fill="#7ec8e3" fill-opacity="0.3" stroke="#7ec8e3"/>
+<text x="536.0" y="152" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w0</text>
+<rect x="146" y="120" width="52" height="52" rx="4" fill="#9ab54c" fill-opacity="0.35" stroke="#555"/>
+<text x="172.0" y="152" font-size="13" fill="#e8e8e8" text-anchor="middle">W01</text>
+<rect x="566" y="120" width="52" height="52" rx="4" fill="#e05555" fill-opacity="0.3" stroke="#e05555"/>
+<text x="592.0" y="152" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w4</text>
+<rect x="202" y="120" width="52" height="52" rx="4" fill="#3fb47e" fill-opacity="0.35" stroke="#555"/>
+<text x="228.0" y="152" font-size="13" fill="#e8e8e8" text-anchor="middle">W02</text>
+<rect x="622" y="120" width="52" height="52" rx="4" fill="#ffcc66" fill-opacity="0.3" stroke="#ffcc66"/>
+<text x="648.0" y="152" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w3</text>
+<rect x="258" y="120" width="52" height="52" rx="4" fill="#776db4" fill-opacity="0.35" stroke="#555"/>
+<text x="284.0" y="152" font-size="13" fill="#e8e8e8" text-anchor="middle">W03</text>
+<rect x="678" y="120" width="52" height="52" rx="4" fill="#55c555" fill-opacity="0.3" stroke="#55c555"/>
+<text x="704.0" y="152" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w2</text>
+<rect x="314" y="120" width="52" height="52" rx="4" fill="#c6c8b5" fill-opacity="0.35" stroke="#555"/>
+<text x="340.0" y="152" font-size="13" fill="#e8e8e8" text-anchor="middle">W04</text>
+<rect x="734" y="120" width="52" height="52" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="760.0" y="152" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w1</text>
+<rect x="90" y="176" width="52" height="52" rx="4" fill="#a16277" fill-opacity="0.35" stroke="#555"/>
+<text x="116.0" y="208" font-size="13" fill="#e8e8e8" text-anchor="middle">W10</text>
+<rect x="510" y="176" width="52" height="52" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="536.0" y="208" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w1</text>
+<rect x="146" y="176" width="52" height="52" rx="4" fill="#62c19f" fill-opacity="0.35" stroke="#555"/>
+<text x="172.0" y="208" font-size="13" fill="#e8e8e8" text-anchor="middle">W11</text>
+<rect x="566" y="176" width="52" height="52" rx="4" fill="#7ec8e3" fill-opacity="0.3" stroke="#7ec8e3"/>
+<text x="592.0" y="208" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w0</text>
+<rect x="202" y="176" width="52" height="52" rx="4" fill="#3f4c64" fill-opacity="0.35" stroke="#555"/>
+<text x="228.0" y="208" font-size="13" fill="#e8e8e8" text-anchor="middle">W12</text>
+<rect x="622" y="176" width="52" height="52" rx="4" fill="#e05555" fill-opacity="0.3" stroke="#e05555"/>
+<text x="648.0" y="208" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w4</text>
+<rect x="258" y="176" width="52" height="52" rx="4" fill="#468943" fill-opacity="0.35" stroke="#555"/>
+<text x="284.0" y="208" font-size="13" fill="#e8e8e8" text-anchor="middle">W13</text>
+<rect x="678" y="176" width="52" height="52" rx="4" fill="#ffcc66" fill-opacity="0.3" stroke="#ffcc66"/>
+<text x="704.0" y="208" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w3</text>
+<rect x="314" y="176" width="52" height="52" rx="4" fill="#80b59f" fill-opacity="0.35" stroke="#555"/>
+<text x="340.0" y="208" font-size="13" fill="#e8e8e8" text-anchor="middle">W14</text>
+<rect x="734" y="176" width="52" height="52" rx="4" fill="#55c555" fill-opacity="0.3" stroke="#55c555"/>
+<text x="760.0" y="208" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w2</text>
+<rect x="90" y="232" width="52" height="52" rx="4" fill="#a9a1ad" fill-opacity="0.35" stroke="#555"/>
+<text x="116.0" y="264" font-size="13" fill="#e8e8e8" text-anchor="middle">W20</text>
+<rect x="510" y="232" width="52" height="52" rx="4" fill="#55c555" fill-opacity="0.3" stroke="#55c555"/>
+<text x="536.0" y="264" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w2</text>
+<rect x="146" y="232" width="52" height="52" rx="4" fill="#5e9954" fill-opacity="0.35" stroke="#555"/>
+<text x="172.0" y="264" font-size="13" fill="#e8e8e8" text-anchor="middle">W21</text>
+<rect x="566" y="232" width="52" height="52" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="592.0" y="264" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w1</text>
+<rect x="202" y="232" width="52" height="52" rx="4" fill="#455eba" fill-opacity="0.35" stroke="#555"/>
+<text x="228.0" y="264" font-size="13" fill="#e8e8e8" text-anchor="middle">W22</text>
+<rect x="622" y="232" width="52" height="52" rx="4" fill="#7ec8e3" fill-opacity="0.3" stroke="#7ec8e3"/>
+<text x="648.0" y="264" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w0</text>
+<rect x="258" y="232" width="52" height="52" rx="4" fill="#737eab" fill-opacity="0.35" stroke="#555"/>
+<text x="284.0" y="264" font-size="13" fill="#e8e8e8" text-anchor="middle">W23</text>
+<rect x="678" y="232" width="52" height="52" rx="4" fill="#e05555" fill-opacity="0.3" stroke="#e05555"/>
+<text x="704.0" y="264" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w4</text>
+<rect x="314" y="232" width="52" height="52" rx="4" fill="#89a7bd" fill-opacity="0.35" stroke="#555"/>
+<text x="340.0" y="264" font-size="13" fill="#e8e8e8" text-anchor="middle">W24</text>
+<rect x="734" y="232" width="52" height="52" rx="4" fill="#ffcc66" fill-opacity="0.3" stroke="#ffcc66"/>
+<text x="760.0" y="264" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w3</text>
+<rect x="90" y="288" width="52" height="52" rx="4" fill="#9e95c4" fill-opacity="0.35" stroke="#555"/>
+<text x="116.0" y="320" font-size="13" fill="#e8e8e8" text-anchor="middle">W30</text>
+<rect x="510" y="288" width="52" height="52" rx="4" fill="#ffcc66" fill-opacity="0.3" stroke="#ffcc66"/>
+<text x="536.0" y="320" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w3</text>
+<rect x="146" y="288" width="52" height="52" rx="4" fill="#a47792" fill-opacity="0.35" stroke="#555"/>
+<text x="172.0" y="320" font-size="13" fill="#e8e8e8" text-anchor="middle">W31</text>
+<rect x="566" y="288" width="52" height="52" rx="4" fill="#55c555" fill-opacity="0.3" stroke="#55c555"/>
+<text x="592.0" y="320" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w2</text>
+<rect x="202" y="288" width="52" height="52" rx="4" fill="#438365" fill-opacity="0.35" stroke="#555"/>
+<text x="228.0" y="320" font-size="13" fill="#e8e8e8" text-anchor="middle">W32</text>
+<rect x="622" y="288" width="52" height="52" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="648.0" y="320" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w1</text>
+<rect x="258" y="288" width="52" height="52" rx="4" fill="#8fc656" fill-opacity="0.35" stroke="#555"/>
+<text x="284.0" y="320" font-size="13" fill="#e8e8e8" text-anchor="middle">W33</text>
+<rect x="678" y="288" width="52" height="52" rx="4" fill="#7ec8e3" fill-opacity="0.3" stroke="#7ec8e3"/>
+<text x="704.0" y="320" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w0</text>
+<rect x="314" y="288" width="52" height="52" rx="4" fill="#728084" fill-opacity="0.35" stroke="#555"/>
+<text x="340.0" y="320" font-size="13" fill="#e8e8e8" text-anchor="middle">W34</text>
+<rect x="734" y="288" width="52" height="52" rx="4" fill="#e05555" fill-opacity="0.3" stroke="#e05555"/>
+<text x="760.0" y="320" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w4</text>
+<rect x="90" y="344" width="52" height="52" rx="4" fill="#5b4cb7" fill-opacity="0.35" stroke="#555"/>
+<text x="116.0" y="376" font-size="13" fill="#e8e8e8" text-anchor="middle">W40</text>
+<rect x="510" y="344" width="52" height="52" rx="4" fill="#e05555" fill-opacity="0.3" stroke="#e05555"/>
+<text x="536.0" y="376" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w4</text>
+<rect x="146" y="344" width="52" height="52" rx="4" fill="#b75294" fill-opacity="0.35" stroke="#555"/>
+<text x="172.0" y="376" font-size="13" fill="#e8e8e8" text-anchor="middle">W41</text>
+<rect x="566" y="344" width="52" height="52" rx="4" fill="#ffcc66" fill-opacity="0.3" stroke="#ffcc66"/>
+<text x="592.0" y="376" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w3</text>
+<rect x="202" y="344" width="52" height="52" rx="4" fill="#4da562" fill-opacity="0.35" stroke="#555"/>
+<text x="228.0" y="376" font-size="13" fill="#e8e8e8" text-anchor="middle">W42</text>
+<rect x="622" y="344" width="52" height="52" rx="4" fill="#55c555" fill-opacity="0.3" stroke="#55c555"/>
+<text x="648.0" y="376" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w2</text>
+<rect x="258" y="344" width="52" height="52" rx="4" fill="#4187a9" fill-opacity="0.35" stroke="#555"/>
+<text x="284.0" y="376" font-size="13" fill="#e8e8e8" text-anchor="middle">W43</text>
+<rect x="678" y="344" width="52" height="52" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="704.0" y="376" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w1</text>
+<rect x="314" y="344" width="52" height="52" rx="4" fill="#a65a47" fill-opacity="0.35" stroke="#555"/>
+<text x="340.0" y="376" font-size="13" fill="#e8e8e8" text-anchor="middle">W44</text>
+<rect x="734" y="344" width="52" height="52" rx="4" fill="#7ec8e3" fill-opacity="0.3" stroke="#7ec8e3"/>
+<text x="760.0" y="376" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w0</text>
+<text x="228" y="430" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">밀집: 자유 25</text>
+<text x="648" y="430" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">순환: 자유 5</text>
+<line x1="384" y1="260" x2="496" y2="260" stroke="#aaa" stroke-width="2" marker-end="url(#a)"/>
+<text x="440.0" y="244" font-size="14" fill="#ffcc66" text-anchor="middle" font-weight="600">W S = S W</text>
+<text x="440" y="480" font-size="15" fill="#e8e8e8" text-anchor="middle">(i, j) 칸 = w₍ᵢ₋ⱼ₎ : 열 j 는 열 0 을 j 칸 민 것, 같은 대각선은 같은 값</text>
+</svg>

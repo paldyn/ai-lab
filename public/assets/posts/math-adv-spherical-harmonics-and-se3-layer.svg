@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="560" viewBox="0 0 880 560" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#aaa"/></marker></defs>
+<rect x="0" y="0" width="880" height="560" rx="12" fill="#0a0a0a"/>
+<text x="60" y="48" font-size="22" fill="#e8e8e8" text-anchor="start" font-weight="700">SE(3) 등변 메시지 한 번</text>
+<text x="60" y="74" font-size="14" fill="#888" text-anchor="start">원자 6개 분자에서 f(Rx + t, h, RV) − D¹(R) f(x, h, V) = 4.4e−16</text>
+<rect x="60" y="110" width="220" height="64" rx="10" fill="#111a20" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="170.0" y="137" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">좌표 xᵢ, xⱼ</text>
+<text x="170.0" y="158" font-size="13" fill="#888" text-anchor="middle">x ↦ Rx + t</text>
+<rect x="60" y="240" width="220" height="64" rx="10" fill="#111a20" stroke="#55c555" stroke-width="1.5"/>
+<text x="170.0" y="267" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">rᵢⱼ = xⱼ − xᵢ</text>
+<text x="170.0" y="288" font-size="13" fill="#888" text-anchor="middle">t가 지워진다</text>
+<rect x="340" y="110" width="200" height="64" rx="10" fill="#111a20" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="440.0" y="137" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">이웃 특징 fⱼ</text>
+<text x="440.0" y="158" font-size="13" fill="#888" text-anchor="middle">ℓ₁ = 0, 1 조각</text>
+<rect x="340" y="240" width="200" height="64" rx="10" fill="#111a20" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="440.0" y="267" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">구면 조화 Y(r̂ᵢⱼ)</text>
+<text x="440.0" y="288" font-size="13" fill="#888" text-anchor="middle">ℓ₂ = 0, 1, 2</text>
+<rect x="340" y="370" width="200" height="64" rx="10" fill="#111a20" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="440.0" y="397" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">w(|rᵢⱼ|)</text>
+<text x="440.0" y="418" font-size="13" fill="#888" text-anchor="middle">거리만 보는 가중치</text>
+<rect x="600" y="240" width="220" height="64" rx="10" fill="#111a20" stroke="#7777cc" stroke-width="1.5"/>
+<text x="710.0" y="267" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">CG 텐서곱</text>
+<text x="710.0" y="288" font-size="13" fill="#888" text-anchor="middle">fⱼ ⊗ Y → ℓ₃ 조각, × w</text>
+<rect x="600" y="370" width="220" height="64" rx="10" fill="#111a20" stroke="#7777cc" stroke-width="1.5"/>
+<text x="710.0" y="397" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">Σⱼ 이웃 합</text>
+<text x="710.0" y="418" font-size="13" fill="#888" text-anchor="middle">순서와 무관</text>
+<rect x="600" y="110" width="220" height="64" rx="10" fill="#111a20" stroke="#55c555" stroke-width="1.5"/>
+<text x="710.0" y="137" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">새 특징 fᵢ′</text>
+<text x="710.0" y="158" font-size="13" fill="#888" text-anchor="middle">ℓ₃마다 D(R)로 돈다</text>
+<line x1="170.0" y1="174" x2="170.0" y2="240" stroke="#aaa" stroke-width="2" marker-end="url(#a)"/>
+<line x1="280" y1="272" x2="340" y2="272" stroke="#aaa" stroke-width="2" marker-end="url(#a)"/>
+<line x1="280" y1="290" x2="340" y2="395" stroke="#aaa" stroke-width="2" marker-end="url(#a)"/>
+<line x1="540" y1="142" x2="600" y2="258" stroke="#aaa" stroke-width="2" marker-end="url(#a)"/>
+<line x1="540" y1="272" x2="600" y2="272" stroke="#aaa" stroke-width="2" marker-end="url(#a)"/>
+<line x1="540" y1="402" x2="600" y2="288" stroke="#aaa" stroke-width="2" marker-end="url(#a)"/>
+<line x1="710.0" y1="304" x2="710.0" y2="370" stroke="#aaa" stroke-width="2" marker-end="url(#a)"/>
+<path d="M 820 402 L 850 402 L 850 142 L 820 142" fill="none" stroke="#aaa" stroke-width="2" marker-end="url(#a)"/>
+<text x="60" y="480" font-size="14" fill="#e8e8e8" text-anchor="start">방향은 Y가, 거리는 w가 맡는다. 회전은 Y와 f에 D로 걸리고 CG가 그것을 ℓ₃마다 D 하나로 모은다.</text>
+<text x="60" y="506" font-size="13" fill="#888" text-anchor="start">경로 0⊗1→1, 1⊗0→1, 1⊗1→1, 1⊗2→1을 모두 더한 층으로 쟀다</text>
+</svg>

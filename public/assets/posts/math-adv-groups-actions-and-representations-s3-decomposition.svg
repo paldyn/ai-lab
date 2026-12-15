@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="480" viewBox="0 0 880 480" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker></defs>
+<rect x="0" y="0" width="880" height="480" rx="12" fill="#0a0a0a"/>
+<text x="60" y="48" font-size="22" fill="#e8e8e8" font-weight="700">S3의 치환 표현은 자명 표현과 표준 표현의 직합이다</text>
+<text x="60" y="74" font-size="14" fill="#888">3-순환 σ (0→1→2→0)의 행렬을 대칭에 맞춘 정규직교 기저로 다시 쓴다</text>
+<text x="165.0" y="122" font-size="15" fill="#e8e8e8" font-weight="600" text-anchor="middle">P_σ (표준 기저)</text>
+<path d="M 86 140 L 78 140 L 78 260 L 86 260" fill="none" stroke="#888" stroke-width="1.5"/>
+<path d="M 244 140 L 252 140 L 252 260 L 244 260" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="115.0" y="165" font-size="15" fill="#e8e8e8" text-anchor="middle">0</text>
+<text x="165.0" y="165" font-size="15" fill="#e8e8e8" text-anchor="middle">0</text>
+<text x="215.0" y="165" font-size="15" fill="#e8e8e8" text-anchor="middle">1</text>
+<text x="115.0" y="205" font-size="15" fill="#e8e8e8" text-anchor="middle">1</text>
+<text x="165.0" y="205" font-size="15" fill="#e8e8e8" text-anchor="middle">0</text>
+<text x="215.0" y="205" font-size="15" fill="#e8e8e8" text-anchor="middle">0</text>
+<text x="115.0" y="245" font-size="15" fill="#e8e8e8" text-anchor="middle">0</text>
+<text x="165.0" y="245" font-size="15" fill="#e8e8e8" text-anchor="middle">1</text>
+<text x="215.0" y="245" font-size="15" fill="#e8e8e8" text-anchor="middle">0</text>
+<line x1="270" y1="200" x2="420" y2="200" stroke="#7ec8e3" stroke-width="2" marker-end="url(#a)"/>
+<text x="345" y="184" font-size="14" fill="#7ec8e3" text-anchor="middle">기저 바꾸기</text>
+<text x="345" y="228" font-size="13" fill="#888" text-anchor="middle">Qᵀ P_σ Q</text>
+<text x="595.0" y="122" font-size="15" fill="#e8e8e8" font-weight="600" text-anchor="middle">대칭에 맞춘 기저</text>
+<rect x="464" y="144" width="82" height="32" rx="6" fill="#55c555" fill-opacity="0.15" stroke="#55c555" stroke-width="1.5"/>
+<rect x="554" y="184" width="172" height="72" rx="6" fill="#7777cc" fill-opacity="0.15" stroke="#7777cc" stroke-width="1.5"/>
+<path d="M 456 140 L 448 140 L 448 260 L 456 260" fill="none" stroke="#888" stroke-width="1.5"/>
+<path d="M 734 140 L 742 140 L 742 260 L 734 260" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="505.0" y="165" font-size="15" fill="#e8e8e8" text-anchor="middle">1</text>
+<text x="595.0" y="165" font-size="15" fill="#e8e8e8" text-anchor="middle">0</text>
+<text x="685.0" y="165" font-size="15" fill="#e8e8e8" text-anchor="middle">0</text>
+<text x="505.0" y="205" font-size="15" fill="#e8e8e8" text-anchor="middle">0</text>
+<text x="595.0" y="205" font-size="15" fill="#e8e8e8" text-anchor="middle">−0.5</text>
+<text x="685.0" y="205" font-size="15" fill="#e8e8e8" text-anchor="middle">−0.866</text>
+<text x="505.0" y="245" font-size="15" fill="#e8e8e8" text-anchor="middle">0</text>
+<text x="595.0" y="245" font-size="15" fill="#e8e8e8" text-anchor="middle">0.866</text>
+<text x="685.0" y="245" font-size="15" fill="#e8e8e8" text-anchor="middle">−0.5</text>
+<text x="60" y="294" font-size="14" fill="#888">Q의 열: (1, 1, 1)/√3,  (1, −1, 0)/√2,  (1, 1, −2)/√6</text>
+<rect x="60" y="342" width="370" height="108" rx="10" fill="#141414" stroke="#55c555" stroke-width="1.5"/>
+<text x="84" y="372" font-size="15" fill="#55c555" font-weight="600">자명 표현 (1차원)</text>
+<text x="84" y="400" font-size="14" fill="#e8e8e8">직선 span(1, 1, 1), 모든 σ가 1을 곱함</text>
+<text x="84" y="428" font-size="14" fill="#888">지표 (1, 1, 1)</text>
+<rect x="450" y="342" width="370" height="108" rx="10" fill="#141414" stroke="#7777cc" stroke-width="1.5"/>
+<text x="474" y="372" font-size="15" fill="#7777cc" font-weight="600">표준 표현 (2차원)</text>
+<text x="474" y="400" font-size="14" fill="#e8e8e8">평면 x + y + z = 0, σ는 120도 회전</text>
+<text x="474" y="428" font-size="14" fill="#888">지표 (2, 0, −1)</text>
+<text x="60" y="322" font-size="14" fill="#e8e8e8" font-weight="600">치환 표현의 지표 (3, 1, 0) = (1, 1, 1) + (2, 0, −1)</text>
+</svg>

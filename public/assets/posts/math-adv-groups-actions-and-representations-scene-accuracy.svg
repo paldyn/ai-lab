@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="490" viewBox="0 0 880 490" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="490" rx="12" fill="#0a0a0a"/>
+<text x="60" y="48" font-size="22" fill="#e8e8e8" font-weight="700">점구름 분류기 셋의 시험 정확도</text>
+<text x="60" y="74" font-size="14" fill="#888">구 대 타원체, 점 20개, 시험 점구름 400개. 같은 시험 집합을 섞거나 돌려서 다시 잼</text>
+<rect x="60" y="96" width="14" height="14" fill="#7ec8e3"/>
+<text x="82" y="108" font-size="13" fill="#e8e8e8">원본</text>
+<rect x="148" y="96" width="14" height="14" fill="#7777cc"/>
+<text x="170" y="108" font-size="13" fill="#e8e8e8">점 순서 섞기</text>
+<rect x="301" y="96" width="14" height="14" fill="#55c555"/>
+<text x="323" y="108" font-size="13" fill="#e8e8e8">무작위 회전</text>
+<line x1="110" y1="390" x2="820" y2="390" stroke="#888" stroke-width="1.5"/>
+<line x1="110" y1="150" x2="110" y2="390" stroke="#888" stroke-width="1.5"/>
+<text x="98" y="394" font-size="13" fill="#888" text-anchor="end">0</text>
+<text x="98" y="274" font-size="13" fill="#888" text-anchor="end">0.5</text>
+<text x="98" y="154" font-size="13" fill="#888" text-anchor="end">1</text>
+<line x1="110" y1="150.0" x2="820" y2="150.0" stroke="#444" stroke-width="1"/>
+<line x1="110" y1="270.0" x2="820" y2="270.0" stroke="#e05555" stroke-width="2" stroke-dasharray="4,4"/>
+<text x="98" y="292" font-size="13" fill="#e05555" text-anchor="end">찍기</text>
+<rect x="161" y="152.4" width="46" height="237.6" fill="#7ec8e3" fill-opacity="0.85"/>
+<text x="184" y="144.4" font-size="13" fill="#e8e8e8" text-anchor="middle">0.990</text>
+<rect x="217" y="265.9" width="46" height="124.1" fill="#7777cc" fill-opacity="0.85"/>
+<text x="240" y="257.9" font-size="13" fill="#e8e8e8" text-anchor="middle">0.517</text>
+<rect x="273" y="254.4" width="46" height="135.6" fill="#55c555" fill-opacity="0.85"/>
+<text x="296" y="246.4" font-size="13" fill="#e8e8e8" text-anchor="middle">0.565</text>
+<text x="240" y="418" font-size="15" fill="#e8e8e8" font-weight="600" text-anchor="middle">A 펼친 좌표</text>
+<rect x="391" y="156.0" width="46" height="234.0" fill="#7ec8e3" fill-opacity="0.85"/>
+<text x="414" y="148.0" font-size="13" fill="#e8e8e8" text-anchor="middle">0.975</text>
+<rect x="447" y="156.0" width="46" height="234.0" fill="#7777cc" fill-opacity="0.85"/>
+<text x="470" y="148.0" font-size="13" fill="#e8e8e8" text-anchor="middle">0.975</text>
+<rect x="503" y="256.8" width="46" height="133.2" fill="#55c555" fill-opacity="0.85"/>
+<text x="526" y="248.8" font-size="13" fill="#e8e8e8" text-anchor="middle">0.555</text>
+<text x="470" y="418" font-size="15" fill="#e8e8e8" font-weight="600" text-anchor="middle">B 합 풀링</text>
+<rect x="621" y="165.6" width="46" height="224.4" fill="#7ec8e3" fill-opacity="0.85"/>
+<text x="644" y="157.6" font-size="13" fill="#e8e8e8" text-anchor="middle">0.935</text>
+<rect x="677" y="165.6" width="46" height="224.4" fill="#7777cc" fill-opacity="0.85"/>
+<text x="700" y="157.6" font-size="13" fill="#e8e8e8" text-anchor="middle">0.935</text>
+<rect x="733" y="165.6" width="46" height="224.4" fill="#55c555" fill-opacity="0.85"/>
+<text x="756" y="157.6" font-size="13" fill="#e8e8e8" text-anchor="middle">0.935</text>
+<text x="700" y="418" font-size="15" fill="#e8e8e8" font-weight="600" text-anchor="middle">C 모멘트 고윳값</text>
+<text x="240" y="442" font-size="13" fill="#888" text-anchor="middle">불변 아님</text>
+<text x="470" y="442" font-size="13" fill="#888" text-anchor="middle">S20 불변</text>
+<text x="700" y="442" font-size="13" fill="#888" text-anchor="middle">S20 × SO(3) 불변</text>
+</svg>

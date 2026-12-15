@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#aaa"/></marker></defs>
+<rect x="0" y="0" width="880" height="520" rx="12" fill="#0a0a0a"/>
+<text x="60" y="48" font-size="22" fill="#e8e8e8" text-anchor="start" font-weight="700">모든 ℓ ≤ L끼리 텐서곱할 때 CG 칸의 수</text>
+<text x="60" y="74" font-size="14" fill="#888" text-anchor="start">세로는 로그 눈금 · L을 4에서 8로 두 배 하면 완전 33.9배, 선택 규칙 18.6배</text>
+<line x1="140" y1="440" x2="820" y2="440" stroke="#888" stroke-width="1.5"/>
+<line x1="140" y1="440" x2="140" y2="100" stroke="#888" stroke-width="1.5"/>
+<line x1="140" y1="440.0" x2="820" y2="440.0" stroke="#222" stroke-width="1"/>
+<text x="128" y="445.0" font-size="13" fill="#888" text-anchor="end">10¹</text>
+<line x1="140" y1="374.0" x2="820" y2="374.0" stroke="#222" stroke-width="1"/>
+<text x="128" y="379.0" font-size="13" fill="#888" text-anchor="end">10²</text>
+<line x1="140" y1="308.0" x2="820" y2="308.0" stroke="#222" stroke-width="1"/>
+<text x="128" y="313.0" font-size="13" fill="#888" text-anchor="end">10³</text>
+<line x1="140" y1="242.0" x2="820" y2="242.0" stroke="#222" stroke-width="1"/>
+<text x="128" y="247.0" font-size="13" fill="#888" text-anchor="end">10⁴</text>
+<line x1="140" y1="176.0" x2="820" y2="176.0" stroke="#222" stroke-width="1"/>
+<text x="128" y="181.0" font-size="13" fill="#888" text-anchor="end">10⁵</text>
+<line x1="140" y1="110.0" x2="820" y2="110.0" stroke="#222" stroke-width="1"/>
+<text x="128" y="115.0" font-size="13" fill="#888" text-anchor="end">10⁶</text>
+<text x="140.0" y="464" font-size="13" fill="#888" text-anchor="middle">L = 1</text>
+<text x="360.0" y="464" font-size="13" fill="#888" text-anchor="middle">L = 2</text>
+<text x="580.0" y="464" font-size="13" fill="#888" text-anchor="middle">L = 4</text>
+<text x="800.0" y="464" font-size="13" fill="#888" text-anchor="middle">L = 8</text>
+<polyline points="140.0,391.1 360.0,321.9 580.0,234.3 800.0,133.3" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<circle cx="140.0" cy="391.1" r="5" fill="#7ec8e3"/>
+<text x="154.0" y="411.1360624933799" font-size="13" fill="#e8e8e8" text-anchor="start">55</text>
+<circle cx="360.0" cy="321.9" r="5" fill="#7ec8e3"/>
+<text x="360.0" y="307.9342423588225" font-size="13" fill="#e8e8e8" text-anchor="middle">615</text>
+<circle cx="580.0" cy="234.3" r="5" fill="#7ec8e3"/>
+<text x="580.0" y="220.31484796240542" font-size="13" fill="#e8e8e8" text-anchor="middle">13,075</text>
+<circle cx="800.0" cy="133.3" r="5" fill="#7ec8e3"/>
+<text x="800.0" y="119.3101270352123" font-size="13" fill="#e8e8e8" text-anchor="middle">443,421</text>
+<polyline points="140.0,386.8 360.0,317.1 580.0,229.2 800.0,128.1" fill="none" stroke="#888" stroke-width="2.5" stroke-dasharray="5,3"/>
+<polyline points="140.0,424.8 360.0,369.5 580.0,297.6 800.0,213.8" fill="none" stroke="#7777cc" stroke-width="2.5"/>
+<circle cx="140.0" cy="424.8" r="5" fill="#7777cc"/>
+<text x="154.0" y="433.7903711890339" font-size="13" fill="#e8e8e8" text-anchor="start">17</text>
+<circle cx="360.0" cy="369.5" r="5" fill="#7777cc"/>
+<text x="360.0" y="393.49973312475333" font-size="13" fill="#e8e8e8" text-anchor="middle">117</text>
+<circle cx="580.0" cy="297.6" r="5" fill="#7777cc"/>
+<text x="580.0" y="321.56798760018404" font-size="13" fill="#e8e8e8" text-anchor="middle">1,439</text>
+<circle cx="800.0" cy="213.8" r="5" fill="#7777cc"/>
+<text x="800.0" y="237.78913036947864" font-size="13" fill="#e8e8e8" text-anchor="middle">26,757</text>
+<line x1="170" y1="115" x2="200" y2="115" stroke="#7ec8e3" stroke-width="2.5"/>
+<text x="210" y="120" font-size="13" fill="#e8e8e8" text-anchor="start">완전 (2ℓ₁+1)(2ℓ₂+1)(2ℓ₃+1)</text>
+<line x1="170" y1="139" x2="200" y2="139" stroke="#888" stroke-width="2.5" stroke-dasharray="5,3"/>
+<text x="210" y="144" font-size="13" fill="#e8e8e8" text-anchor="start">(L+1)⁶</text>
+<line x1="170" y1="163" x2="200" y2="163" stroke="#7777cc" stroke-width="2.5"/>
+<text x="210" y="168" font-size="13" fill="#e8e8e8" text-anchor="start">m₁+m₂=m₃ 칸만</text>
+</svg>

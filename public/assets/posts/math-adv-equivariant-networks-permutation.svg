@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#aaa"/></marker></defs>
+<rect x="0" y="0" width="880" height="460" rx="12" fill="#0a0a0a"/>
+<text x="60" y="48" font-size="22" fill="#e8e8e8" text-anchor="start" font-weight="700">치환 등변 선형층과 궤도 수</text>
+<text x="60" y="74" font-size="14" fill="#888" text-anchor="start">칸의 자리가 순열로 옮겨 다니는 궤도마다 값이 하나</text>
+<rect x="80" y="110" width="46" height="46" rx="4" fill="#7ec8e3" fill-opacity="0.3" stroke="#7ec8e3"/>
+<text x="103.0" y="139" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">a</text>
+<rect x="130" y="110" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="153.0" y="139" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="180" y="110" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="203.0" y="139" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="230" y="110" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="253.0" y="139" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="280" y="110" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="303.0" y="139" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="80" y="160" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="103.0" y="189" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="130" y="160" width="46" height="46" rx="4" fill="#7ec8e3" fill-opacity="0.3" stroke="#7ec8e3"/>
+<text x="153.0" y="189" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">a</text>
+<rect x="180" y="160" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="203.0" y="189" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="230" y="160" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="253.0" y="189" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="280" y="160" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="303.0" y="189" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="80" y="210" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="103.0" y="239" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="130" y="210" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="153.0" y="239" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="180" y="210" width="46" height="46" rx="4" fill="#7ec8e3" fill-opacity="0.3" stroke="#7ec8e3"/>
+<text x="203.0" y="239" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">a</text>
+<rect x="230" y="210" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="253.0" y="239" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="280" y="210" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="303.0" y="239" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="80" y="260" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="103.0" y="289" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="130" y="260" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="153.0" y="289" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="180" y="260" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="203.0" y="289" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="230" y="260" width="46" height="46" rx="4" fill="#7ec8e3" fill-opacity="0.3" stroke="#7ec8e3"/>
+<text x="253.0" y="289" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">a</text>
+<rect x="280" y="260" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="303.0" y="289" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="80" y="310" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="103.0" y="339" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="130" y="310" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="153.0" y="339" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="180" y="310" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="203.0" y="339" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="230" y="310" width="46" height="46" rx="4" fill="#7777cc" fill-opacity="0.3" stroke="#7777cc"/>
+<text x="253.0" y="339" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">b</text>
+<rect x="280" y="310" width="46" height="46" rx="4" fill="#7ec8e3" fill-opacity="0.3" stroke="#7ec8e3"/>
+<text x="303.0" y="339" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">a</text>
+<text x="203" y="392" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">W = (a − b) I + b 11ᵀ</text>
+<text x="203" y="416" font-size="13" fill="#888" text-anchor="middle">S₅ 와 교환: 자유 2</text>
+<text x="430" y="120" font-size="13" fill="#888" text-anchor="start">입력 → 출력</text>
+<text x="590" y="120" font-size="13" fill="#888" text-anchor="middle">궤도 수</text>
+<rect x="414" y="140" width="396" height="66" rx="10" fill="#111a20" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="430" y="168" font-size="16" fill="#e8e8e8" text-anchor="start" font-weight="600">노드 → 노드</text>
+<text x="590" y="168" font-size="18" fill="#ffcc66" text-anchor="middle" font-weight="700">2</text>
+<text x="430" y="190" font-size="13" fill="#888" text-anchor="start">첨자 2개의 같음 무늬 (n ≥ 2)</text>
+<rect x="414" y="222" width="396" height="66" rx="10" fill="#111a20" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="430" y="250" font-size="16" fill="#e8e8e8" text-anchor="start" font-weight="600">쌍 → 노드</text>
+<text x="590" y="250" font-size="18" fill="#ffcc66" text-anchor="middle" font-weight="700">5</text>
+<text x="430" y="272" font-size="13" fill="#888" text-anchor="start">첨자 3개의 같음 무늬 (n ≥ 3)</text>
+<rect x="414" y="304" width="396" height="66" rx="10" fill="#111a20" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="430" y="332" font-size="16" fill="#e8e8e8" text-anchor="start" font-weight="600">쌍 → 쌍</text>
+<text x="590" y="332" font-size="18" fill="#ffcc66" text-anchor="middle" font-weight="700">15</text>
+<text x="430" y="354" font-size="13" fill="#888" text-anchor="start">첨자 4개의 같음 무늬 (n ≥ 4)</text>
+</svg>

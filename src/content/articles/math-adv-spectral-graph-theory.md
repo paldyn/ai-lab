@@ -510,3 +510,5 @@ GCN 층 등변성 최대 차: 8.881784197001252e-16
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [토플리츠·순환 행렬과 상태공간 모델: 선형 시간 시퀀스의 선형대수](/articles/math-adv-toeplitz-circulant-and-state-space-models)
+
+**다음 글:** [군·군작용·표현론: 대칭을 수학으로 적기](/articles/math-adv-groups-actions-and-representations)

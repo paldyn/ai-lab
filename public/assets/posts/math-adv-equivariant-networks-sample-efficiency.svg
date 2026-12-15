@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#aaa"/></marker></defs>
+<rect x="0" y="0" width="880" height="500" rx="12" fill="#0a0a0a"/>
+<text x="60" y="48" font-size="22" fill="#e8e8e8" text-anchor="start" font-weight="700">구조와 증강의 표본 효율</text>
+<text x="60" y="74" font-size="14" fill="#888" text-anchor="start">무늬 분류, 시험 2,000개 정확도, 시드 3개 평균</text>
+<line x1="110" y1="450" x2="660" y2="450" stroke="#888" stroke-width="1.5"/>
+<line x1="110" y1="450" x2="110" y2="140" stroke="#888" stroke-width="1.5"/>
+<line x1="110" y1="450.0" x2="640" y2="450.0" stroke="#444" stroke-width="1"/>
+<text x="98" y="455.0" font-size="13" fill="#888" text-anchor="end">0.5</text>
+<line x1="110" y1="390.0" x2="640" y2="390.0" stroke="#444" stroke-width="1"/>
+<text x="98" y="395.0" font-size="13" fill="#888" text-anchor="end">0.6</text>
+<line x1="110" y1="330.0" x2="640" y2="330.0" stroke="#444" stroke-width="1"/>
+<text x="98" y="335.0" font-size="13" fill="#888" text-anchor="end">0.7</text>
+<line x1="110" y1="270.0" x2="640" y2="270.0" stroke="#444" stroke-width="1"/>
+<text x="98" y="275.0" font-size="13" fill="#888" text-anchor="end">0.8</text>
+<line x1="110" y1="210.0" x2="640" y2="210.0" stroke="#444" stroke-width="1"/>
+<text x="98" y="215.0" font-size="13" fill="#888" text-anchor="end">0.9</text>
+<line x1="110" y1="150.0" x2="640" y2="150.0" stroke="#444" stroke-width="1"/>
+<text x="98" y="155.0" font-size="13" fill="#888" text-anchor="end">1.0</text>
+<text x="110.0" y="474" font-size="13" fill="#888" text-anchor="middle">8</text>
+<text x="286.66666666666663" y="474" font-size="13" fill="#888" text-anchor="middle">32</text>
+<text x="463.3333333333333" y="474" font-size="13" fill="#888" text-anchor="middle">128</text>
+<text x="640.0" y="474" font-size="13" fill="#888" text-anchor="middle">512</text>
+<text x="666" y="455" font-size="13" fill="#888" text-anchor="start">훈련 수</text>
+<text x="110" y="128" font-size="13" fill="#888" text-anchor="middle">정확도</text>
+<line x1="110" y1="175.2" x2="640" y2="175.2" stroke="#e8e8e8" stroke-width="2" stroke-dasharray="5,3"/>
+<path d="M 110.0 331.8 L 286.7 263.4 L 463.3 209.4 L 640.0 190.8" stroke="#55c555" stroke-width="2.5" fill="none"/>
+<circle cx="110.0" cy="331.8" r="5" fill="#55c555"/>
+<circle cx="286.7" cy="263.4" r="5" fill="#55c555"/>
+<circle cx="463.3" cy="209.4" r="5" fill="#55c555"/>
+<circle cx="640.0" cy="190.8" r="5" fill="#55c555"/>
+<path d="M 110.0 370.8 L 286.7 306.0 L 463.3 256.8 L 640.0 206.4" stroke="#7ec8e3" stroke-width="2.5" fill="none"/>
+<circle cx="110.0" cy="370.8" r="5" fill="#7ec8e3"/>
+<circle cx="286.7" cy="306.0" r="5" fill="#7ec8e3"/>
+<circle cx="463.3" cy="256.8" r="5" fill="#7ec8e3"/>
+<circle cx="640.0" cy="206.4" r="5" fill="#7ec8e3"/>
+<path d="M 110.0 448.2 L 286.7 431.4 L 463.3 408.6 L 640.0 361.2" stroke="#e05555" stroke-width="2.5" fill="none"/>
+<circle cx="110.0" cy="448.2" r="5" fill="#e05555"/>
+<circle cx="286.7" cy="431.4" r="5" fill="#e05555"/>
+<circle cx="463.3" cy="408.6" r="5" fill="#e05555"/>
+<circle cx="640.0" cy="361.2" r="5" fill="#e05555"/>
+<line x1="680" y1="240" x2="706" y2="240" stroke="#55c555" stroke-width="2.5"/>
+<text x="714" y="245" font-size="13" fill="#e8e8e8" text-anchor="start">합성곱 137개</text>
+<text x="714" y="265" font-size="13" fill="#888" text-anchor="start">0.697 → 0.932</text>
+<line x1="680" y1="304" x2="706" y2="304" stroke="#7ec8e3" stroke-width="2.5"/>
+<text x="714" y="309" font-size="13" fill="#e8e8e8" text-anchor="start">밀집+증강 4,105개</text>
+<text x="714" y="329" font-size="13" fill="#888" text-anchor="start">0.632 → 0.906</text>
+<line x1="680" y1="368" x2="706" y2="368" stroke="#e05555" stroke-width="2.5"/>
+<text x="714" y="373" font-size="13" fill="#e8e8e8" text-anchor="start">밀집 4,105개</text>
+<text x="714" y="393" font-size="13" fill="#888" text-anchor="start">0.503 → 0.648</text>
+<line x1="680" y1="176" x2="706" y2="176" stroke="#e8e8e8" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="714" y="181" font-size="13" fill="#e8e8e8" text-anchor="start">정합 필터 0.958</text>
+</svg>
