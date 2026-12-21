@@ -282,3 +282,5 @@ ModernBERT는 이 4코어에서 깊이 5부터 1초 가까이 걸려, 대화형 
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [torch 없이 임베딩 돌리기: sentence-transformers·fastembed·model2vec — fastembed는 순위를 하나도 안 바꾸고 설치를 25분의 1로 줄였고, model2vec은 영어에서만 공짜였다](/articles/bench-lightweight-embedding-runtimes)
+
+**다음 글:** [평가 데이터셋의 약관: 우리가 쓴 데이터로 점수를 내걸어도 되는가 — BeIR 저장소 열넷이 모두 CC BY-SA 4.0이라 적었고, 원 출처와 같은 값은 HotpotQA 하나였다](/articles/spec-eval-dataset-licenses)
