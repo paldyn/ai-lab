@@ -172,6 +172,86 @@ export const globalNewsUpdatedAt = '2026-12-17';
  */
 const entries: NewsItem[] = [
   {
+    id: 'claude-platform-december-18-2026',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Claude API, MCP 도구가 돌려준 이미지를 받는 기능 베타 출시',
+    summary:
+      'Anthropic이 MCP 커넥터에서 도구가 돌려준 이미지를 Claude가 받는 기능을 베타로 냈다. ' +
+      '같은 날 Claude API·Console·claude.ai의 TLS 인증서를 P-384 키로 바꾼다고 알리고, 조직 플러그인의 Git 동기화 업데이트가 콘텐츠 검사를 기다릴 수 있게 했다.',
+    publishedAt: '2026-12-18',
+    collectedAt: '2026-12-22',
+    category: 'Product',
+    signal: '플랫폼 변경',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview#december-18-2026',
+  },
+  {
+    id: 'human-oversight-of-ai-research',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 연구원이 Codex의 연구 설계 결정을 얼마나 아는지 측정',
+    summary:
+      'OpenAI가 사내 연구에서 에이전트가 내리는 연구 설계 결정과 사람의 감독 수준을 잰 결과를 공개했다. ' +
+      'Codex의 설계 결정은 4월에서 11월 사이 16배 늘었고, 가장 중요하다고 꼽은 결정에서 연구원이 에이전트가 한 일을 맞힌 비율은 51%였다.',
+    publishedAt: '2026-12-18',
+    collectedAt: '2026-12-22',
+    category: 'Safety',
+    signal: 'AI 연구 감독',
+    url: 'https://openai.com/index/human-oversight-of-ai-research',
+  },
+  {
+    id: 'faster-inference-with-etched',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI 모델, 처음 보는 Etched 칩용 추론 커널을 28시간 만에 최적화',
+    summary:
+      'OpenAI와 Etched가 학습 데이터에 없던 Etched 하드웨어의 문서만 주고 OpenAI 모델이 Kimi-K3 Gated MLA 커널을 만들어 28시간 만에 루프라인의 97%까지 최적화했다고 밝혔다. ' +
+      '이미 최적화된 모델의 prefill·decode 성능도 끌어올렸다.',
+    publishedAt: '2026-12-18',
+    collectedAt: '2026-12-22',
+    category: 'Research',
+    signal: '추론 가속',
+    url: 'https://openai.com/index/faster-inference-with-etched',
+  },
+  {
+    id: 'expanding-safeguards-ai-research',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Anthropic, 다음 Opus부터 LLM 사전학습 연구 지원을 차단',
+    summary:
+      'Anthropic이 다음 Opus 모델부터 대형 언어 모델의 사전학습 연구를 돕는 요청을 막고, Claude Fable 5.2 이후 공개 모델의 학습을 바꿔 LLM 연구 능력이 오르는 속도를 늦추고 있다고 밝혔다. ' +
+      '두 조치의 목표선은 Claude Opus 5.5 수준이다.',
+    publishedAt: '2026-12-18',
+    collectedAt: '2026-12-22',
+    category: 'Safety',
+    signal: '프런티어 모델 안전',
+    url: 'https://www.anthropic.com/news/expanding-safeguards-ai-research',
+  },
+  {
+    id: 'introducing-gpt-live-1-2',
+    source: 'OpenAI',
+    kind: 'model',
+    title: 'OpenAI, 듣고 말하며 영상도 보는 음성 모델 GPT-Live-1.2 공개',
+    summary:
+      'OpenAI가 듣기·말하기·보기를 동시에 하는 전이중 영상 음성 모델 GPT-Live-1.2를 냈다. ' +
+      'ChatGPT 유료 요금제의 기본 음성 모델이 되어 iOS·Android에서 실시간 영상과 화면 공유를 지원하고, OpenAI API에서도 쓸 수 있다.',
+    publishedAt: '2026-12-18',
+    collectedAt: '2026-12-22',
+    category: 'Multimodal',
+    signal: '실시간 음성',
+    url: 'https://openai.com/index/introducing-gpt-live-1-2',
+    model: {
+      family: 'GPT',
+      name: 'GPT-Live-1.2',
+      kind: '신규 모델',
+      status: '공개',
+      useCase: '실시간 영상 안내·번역과 음성·영상 에이전트',
+      headline: '카메라와 화면을 보면서 끼어들고 안내하는 ChatGPT의 새 기본 음성 모델',
+      logo: 'assets/openai.svg',
+      tone: 'gpt',
+    },
+  },
+  {
     id: 'conjectures',
     source: 'Anthropic',
     kind: 'company',
