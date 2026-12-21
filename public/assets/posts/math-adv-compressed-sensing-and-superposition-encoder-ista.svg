@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect width="880" height="500" fill="#0a0a0a" rx="12"/>
+<defs><marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<text x="440.0" y="44.0" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">SAE 인코더는 ISTA의 첫 걸음이다</text>
+<text x="75.0" y="90.0" font-size="16" fill="#e8e8e8" text-anchor="start" font-weight="600">SAE 인코더 — 한 번 계산</text>
+<rect x="75" y="106" width="130" height="72" rx="8" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="140.0" y="136.0" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">y</text>
+<text x="140.0" y="158.0" font-size="13" fill="#888" text-anchor="middle">잔차 활성</text>
+<rect x="245" y="106" width="180" height="72" rx="8" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="335.0" y="136.0" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">Dᵀy</text>
+<text x="335.0" y="158.0" font-size="13" fill="#888" text-anchor="middle">방향마다 내적</text>
+<rect x="465" y="106" width="170" height="72" rx="8" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="550.0" y="136.0" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">Dᵀy − b</text>
+<text x="550.0" y="158.0" font-size="13" fill="#888" text-anchor="middle">문턱 빼기</text>
+<rect x="675" y="106" width="130" height="72" rx="8" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="740.0" y="136.0" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">ReLU</text>
+<text x="740.0" y="158.0" font-size="13" fill="#888" text-anchor="middle">음수를 0으로</text>
+<line x1="205" y1="142" x2="245" y2="142" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="425" y1="142" x2="465" y2="142" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="635" y1="142" x2="675" y2="142" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+<text x="75.0" y="250.0" font-size="16" fill="#e8e8e8" text-anchor="start" font-weight="600">ISTA — 되풀이</text>
+<rect x="75" y="266" width="130" height="72" rx="8" fill="#111" stroke="#7777cc" stroke-width="1.5"/>
+<text x="140.0" y="296.0" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">xᵗ</text>
+<text x="140.0" y="318.0" font-size="13" fill="#888" text-anchor="middle">지금 추정</text>
+<rect x="245" y="266" width="180" height="72" rx="8" fill="#111" stroke="#7777cc" stroke-width="1.5"/>
+<text x="335.0" y="296.0" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">기울기 걸음</text>
+<text x="335.0" y="318.0" font-size="13" fill="#888" text-anchor="middle">x + Dᵀ(y − Dx)/L</text>
+<rect x="465" y="266" width="170" height="72" rx="8" fill="#111" stroke="#7777cc" stroke-width="1.5"/>
+<text x="550.0" y="296.0" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">소프트 임계값</text>
+<text x="550.0" y="318.0" font-size="13" fill="#888" text-anchor="middle">λ/L만큼 줄이기</text>
+<rect x="675" y="266" width="130" height="72" rx="8" fill="#111" stroke="#7777cc" stroke-width="1.5"/>
+<text x="740.0" y="296.0" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">xᵗ⁺¹</text>
+<text x="740.0" y="318.0" font-size="13" fill="#888" text-anchor="middle">다음 추정</text>
+<line x1="205" y1="302" x2="245" y2="302" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="425" y1="302" x2="465" y2="302" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="635" y1="302" x2="675" y2="302" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M 740 338 C 740 400, 140 400, 140 338" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#arr)"/>
+<text x="440.0" y="420.0" font-size="13" fill="#888" text-anchor="middle">되풀이하면 라소의 해로 수렴한다</text>
+<text x="440.0" y="464.0" font-size="13" fill="#7ec8e3" text-anchor="middle">x⁰ = 0 에서 출발한 첫 걸음 = 위 줄 (b = λ/L, 특징이 비음수이면 소프트 임계값이 ReLU)</text>
+</svg>

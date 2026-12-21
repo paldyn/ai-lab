@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" viewBox="0 0 880 470" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="ar" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker></defs>
+<rect x="0" y="0" width="880" height="470" rx="12" fill="#0a0a0a"/>
+<text x="440" y="40" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">전방 오차와 후방 오차</text>
+<rect x="60" y="70" width="270" height="300" rx="10" fill="none" stroke="#444" stroke-width="1.5"/>
+<text x="195" y="98" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">입력 공간</text>
+<rect x="550" y="70" width="270" height="300" rx="10" fill="none" stroke="#444" stroke-width="1.5"/>
+<text x="685" y="98" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">출력 공간</text>
+<line x1="195" y1="165" x2="195" y2="295" stroke="#888" stroke-width="1.5" stroke-dasharray="4,4"/>
+<line x1="685" y1="165" x2="685" y2="295" stroke="#888" stroke-width="1.5" stroke-dasharray="4,4"/>
+<line x1="207" y1="150" x2="671" y2="150" stroke="#7ec8e3" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="207" y1="310" x2="671" y2="310" stroke="#7ec8e3" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="206" y1="302" x2="672" y2="158" stroke="#e05555" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#ar)"/>
+<text x="440" y="134" font-size="13" fill="#7ec8e3" text-anchor="middle">f (정확한 함수)</text>
+<text x="440" y="334" font-size="13" fill="#7ec8e3" text-anchor="middle">f (정확한 함수)</text>
+<text x="500" y="262" font-size="13" fill="#e05555" text-anchor="middle">알고리즘 f̂</text>
+<circle cx="195" cy="150" r="5" fill="#e8e8e8"/>
+<circle cx="195" cy="310" r="5" fill="#e8e8e8"/>
+<circle cx="685" cy="150" r="5" fill="#e8e8e8"/>
+<circle cx="685" cy="310" r="5" fill="#e8e8e8"/>
+<text x="178" y="155" font-size="14" fill="#e8e8e8" text-anchor="end">x + Δx</text>
+<text x="178" y="315" font-size="14" fill="#e8e8e8" text-anchor="end">x</text>
+<text x="700" y="155" font-size="14" fill="#e8e8e8" text-anchor="start">f̂(x) = f(x + Δx)</text>
+<text x="700" y="315" font-size="14" fill="#e8e8e8" text-anchor="start">f(x)</text>
+<text x="110" y="222" font-size="13" fill="#e8e8e8" text-anchor="middle" font-weight="600">후방 오차</text>
+<text x="110" y="242" font-size="13" fill="#888" text-anchor="middle">1.12×10⁻⁵</text>
+<text x="752" y="222" font-size="13" fill="#e8e8e8" text-anchor="middle" font-weight="600">전방 오차</text>
+<text x="752" y="242" font-size="13" fill="#888" text-anchor="middle">2.67×10⁻³</text>
+<text x="440" y="412" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">전방 오차 2.67×10⁻³ = 조건수 238.87 × 후방 오차 1.12×10⁻⁵</text>
+<text x="440" y="438" font-size="13" fill="#888" text-anchor="middle">부호 섞인 fp16 수 4096개의 쌍별 합 — 합산에서는 이 관계가 등식이다</text>
+</svg>

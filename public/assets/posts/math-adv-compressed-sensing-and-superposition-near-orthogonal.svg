@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="480" viewBox="0 0 880 480" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect width="880" height="480" fill="#0a0a0a" rx="12"/>
+<text x="440.0" y="44.0" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">2000개를 넣었을 때 가장 덜 직교한 쌍</text>
+<line x1="120.0" y1="410" x2="840.0" y2="410" stroke="#888" stroke-width="1.5"/>
+<line x1="120.0" y1="410" x2="120.0" y2="106.0" stroke="#888" stroke-width="1.5"/>
+<line x1="120.0" y1="410" x2="120.0" y2="415" stroke="#444" stroke-width="1.5"/>
+<text x="120.0" y="432.0" font-size="13" fill="#888" text-anchor="middle">32</text>
+<line x1="240.0" y1="410" x2="240.0" y2="415" stroke="#444" stroke-width="1.5"/>
+<text x="240.0" y="432.0" font-size="13" fill="#888" text-anchor="middle">64</text>
+<line x1="360.0" y1="410" x2="360.0" y2="415" stroke="#444" stroke-width="1.5"/>
+<text x="360.0" y="432.0" font-size="13" fill="#888" text-anchor="middle">128</text>
+<line x1="480.0" y1="410" x2="480.0" y2="415" stroke="#444" stroke-width="1.5"/>
+<text x="480.0" y="432.0" font-size="13" fill="#888" text-anchor="middle">256</text>
+<line x1="600.0" y1="410" x2="600.0" y2="415" stroke="#444" stroke-width="1.5"/>
+<text x="600.0" y="432.0" font-size="13" fill="#888" text-anchor="middle">512</text>
+<line x1="720.0" y1="410" x2="720.0" y2="415" stroke="#444" stroke-width="1.5"/>
+<text x="720.0" y="432.0" font-size="13" fill="#888" text-anchor="middle">1024</text>
+<line x1="840.0" y1="410" x2="840.0" y2="415" stroke="#444" stroke-width="1.5"/>
+<text x="840.0" y="432.0" font-size="13" fill="#888" text-anchor="middle">2048</text>
+<line x1="120.0" y1="330.0" x2="840.0" y2="330.0" stroke="#222" stroke-width="1"/>
+<text x="108.0" y="335.0" font-size="13" fill="#888" text-anchor="end">0.25</text>
+<line x1="120.0" y1="250.0" x2="840.0" y2="250.0" stroke="#222" stroke-width="1"/>
+<text x="108.0" y="255.0" font-size="13" fill="#888" text-anchor="end">0.5</text>
+<line x1="120.0" y1="170.0" x2="840.0" y2="170.0" stroke="#222" stroke-width="1"/>
+<text x="108.0" y="175.0" font-size="13" fill="#888" text-anchor="end">0.75</text>
+<text x="840.0" y="456.0" font-size="13" fill="#888" text-anchor="end">차원 d (로그 눈금)</text>
+<text x="108.0" y="94.0" font-size="13" fill="#888" text-anchor="start">최대 |cos|</text>
+<polyline points="129.1,106.2 138.2,114.1 147.3,121.8 156.5,129.3 165.6,136.5 174.7,143.7 183.8,150.6 192.9,157.3 202.0,163.9 211.1,170.3 220.3,176.5 229.4,182.6 238.5,188.5 247.6,194.2 256.7,199.8 265.8,205.3 274.9,210.6 284.1,215.8 293.2,220.8 302.3,225.8 311.4,230.5 320.5,235.2 329.6,239.7 338.7,244.2 347.8,248.5 357.0,252.7 366.1,256.8 375.2,260.7 384.3,264.6 393.4,268.4 402.5,272.1 411.6,275.7 420.8,279.1 429.9,282.5 439.0,285.9 448.1,289.1 457.2,292.2 466.3,295.3 475.4,298.3 484.6,301.2 493.7,304.0 502.8,306.7 511.9,309.4 521.0,312.0 530.1,314.6 539.2,317.1 548.4,319.5 557.5,321.8 566.6,324.1 575.7,326.4 584.8,328.5 593.9,330.6 603.0,332.7 612.2,334.7 621.3,336.7 630.4,338.6 639.5,340.4 648.6,342.2 657.7,344.0 666.8,345.7 675.9,347.4 685.1,349.0 694.2,350.6 703.3,352.1 712.4,353.6 721.5,355.1 730.6,356.5 739.7,357.9 748.9,359.3 758.0,360.6 767.1,361.9 776.2,363.1 785.3,364.3 794.4,365.5 803.5,366.7 812.7,367.8 821.8,368.9 830.9,370.0 840.0,371.0" fill="none" stroke="#7777cc" stroke-width="2.5" stroke-dasharray="5,3"/>
+<circle cx="240.0" cy="219.9" r="5" fill="#7ec8e3"/>
+<text x="226.0" y="241.9" font-size="13" fill="#7ec8e3" text-anchor="end">0.594</text>
+<circle cx="480.0" cy="300.6" r="5" fill="#7ec8e3"/>
+<text x="466.0" y="322.6" font-size="13" fill="#7ec8e3" text-anchor="end">0.342</text>
+<circle cx="720.0" cy="361.0" r="5" fill="#7ec8e3"/>
+<text x="706.0" y="383.0" font-size="13" fill="#7ec8e3" text-anchor="end">0.153</text>
+<rect x="520" y="100" width="260" height="72" rx="8" fill="#111" stroke="#333"/>
+<circle cx="553" cy="123" r="5" fill="#7ec8e3"/>
+<text x="580.0" y="128.0" font-size="13" fill="#e8e8e8" text-anchor="start">실측 (무작위 단위벡터)</text>
+<line x1="538" y1="149" x2="568" y2="149" stroke="#7777cc" stroke-width="2.5" stroke-dasharray="5,3"/>
+<text x="580.0" y="154.0" font-size="13" fill="#e8e8e8" text-anchor="start">합집합 상계 √(4 ln n / d)</text>
+</svg>

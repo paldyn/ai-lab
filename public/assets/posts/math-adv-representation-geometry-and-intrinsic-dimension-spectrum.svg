@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" viewBox="0 0 880 510" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="510" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">공분산 고윳값 스펙트럼</text>
+<text x="440.0" y="70" text-anchor="middle" font-size="14" fill="#888">원 다섯을 곱한 다양체는 선형으로 축 열 개를 쓴다</text>
+<line x1="100.0" y1="450.0" x2="560.0" y2="450.0" stroke="#444" stroke-width="1"/>
+<text x="88.0" y="454.0" text-anchor="end" font-size="13" fill="#888">10⁻⁵</text>
+<line x1="100.0" y1="380.0" x2="560.0" y2="380.0" stroke="#444" stroke-width="1"/>
+<text x="88.0" y="384.0" text-anchor="end" font-size="13" fill="#888">10⁻⁴</text>
+<line x1="100.0" y1="310.0" x2="560.0" y2="310.0" stroke="#444" stroke-width="1"/>
+<text x="88.0" y="314.0" text-anchor="end" font-size="13" fill="#888">10⁻³</text>
+<line x1="100.0" y1="240.0" x2="560.0" y2="240.0" stroke="#444" stroke-width="1"/>
+<text x="88.0" y="244.0" text-anchor="end" font-size="13" fill="#888">10⁻²</text>
+<line x1="100.0" y1="170.0" x2="560.0" y2="170.0" stroke="#444" stroke-width="1"/>
+<text x="88.0" y="174.0" text-anchor="end" font-size="13" fill="#888">10⁻¹</text>
+<line x1="100.0" y1="100.0" x2="560.0" y2="100.0" stroke="#444" stroke-width="1"/>
+<text x="88.0" y="104.0" text-anchor="end" font-size="13" fill="#888">1</text>
+<line x1="100.0" y1="450.0" x2="100.0" y2="456.0" stroke="#888" stroke-width="1.5"/>
+<text x="100.0" y="474.0" text-anchor="middle" font-size="13" fill="#888">1</text>
+<line x1="176.7" y1="450.0" x2="176.7" y2="456.0" stroke="#888" stroke-width="1.5"/>
+<text x="176.7" y="474.0" text-anchor="middle" font-size="13" fill="#888">2</text>
+<line x1="278.0" y1="450.0" x2="278.0" y2="456.0" stroke="#888" stroke-width="1.5"/>
+<text x="278.0" y="474.0" text-anchor="middle" font-size="13" fill="#888">5</text>
+<line x1="354.7" y1="450.0" x2="354.7" y2="456.0" stroke="#888" stroke-width="1.5"/>
+<text x="354.7" y="474.0" text-anchor="middle" font-size="13" fill="#888">10</text>
+<line x1="431.3" y1="450.0" x2="431.3" y2="456.0" stroke="#888" stroke-width="1.5"/>
+<text x="431.3" y="474.0" text-anchor="middle" font-size="13" fill="#888">20</text>
+<line x1="560.0" y1="450.0" x2="560.0" y2="456.0" stroke="#888" stroke-width="1.5"/>
+<text x="560.0" y="474.0" text-anchor="middle" font-size="13" fill="#888">64</text>
+<line x1="100.0" y1="450.0" x2="560.0" y2="450.0" stroke="#888" stroke-width="1.5"/>
+<line x1="100.0" y1="450.0" x2="100.0" y2="90.0" stroke="#888" stroke-width="1.5"/>
+<text x="330.0" y="500.0" text-anchor="middle" font-size="13" fill="#888">고윳값 순위 i (로그 눈금)</text>
+<text x="52.0" y="80.0" text-anchor="start" font-size="13" fill="#888">분산 비율 λᵢ / Σλ</text>
+<polyline points="100.0,155.0 176.7,159.4 221.5,166.0 253.3,169.0 278.0,172.0 298.2,175.5 315.2,182.2 330.0,186.7 343.0,190.3 354.7,199.1 365.2,262.1 374.8,264.8 383.7,266.6 391.9,267.9 399.5,268.7 406.7,270.8 413.4,273.7 419.7,276.8 425.7,277.1 431.3,278.9 436.7,280.3 441.9,283.3 446.8,284.7 451.5,286.1 456.0,287.0 460.4,288.5 464.5,289.4 468.6,291.2 472.4,291.8 476.2,293.4 479.8,294.2 483.3,295.9 486.7,297.2 490.0,299.8 493.2,300.5 496.4,303.1 499.4,303.7 502.3,305.5 505.2,307.2 508.0,308.7 510.7,309.6 513.4,310.8 516.0,311.8 518.6,313.4 521.0,315.3 523.5,316.6 525.9,318.4 528.2,320.1 530.5,321.8 532.7,323.7 534.9,324.9 537.0,326.3 539.1,327.0 541.2,328.6 543.2,331.9 545.2,332.7 547.2,334.2 549.1,336.1 551.0,338.5 552.9,339.6 554.7,342.8 556.5,345.0 558.3,346.4 560.0,352.0" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<polyline points="100.0,141.8 176.7,145.4 221.5,152.4 253.3,169.3 278.0,176.1 298.2,202.7 315.2,205.4 330.0,212.3 343.0,221.7 354.7,237.2 365.2,251.6 374.8,260.0 383.7,265.4 391.9,270.8 399.5,272.5 406.7,279.9 413.4,286.0 419.7,288.6 425.7,293.0 431.3,305.0 436.7,308.0 441.9,310.5 446.8,316.9 451.5,323.2 456.0,331.6 460.4,334.4 464.5,342.1 468.6,345.6 472.4,349.1 476.2,353.4 479.8,356.0 483.3,357.9 486.7,362.5 490.0,368.9 493.2,373.9 496.4,376.6 499.4,380.8 502.3,383.6 505.2,384.4 508.0,386.9 510.7,388.3 513.4,391.9 516.0,393.2 518.6,394.4 521.0,395.7 523.5,398.2 525.9,399.6 528.2,400.7 530.5,401.9 532.7,403.2 534.9,403.6 537.0,404.5 539.1,405.1 541.2,405.7 543.2,405.9 545.2,406.7 547.2,407.3 549.1,408.7 551.0,409.1 552.9,409.5 554.7,410.0 556.5,410.9 558.3,411.8 560.0,412.6" fill="none" stroke="#7777cc" stroke-width="2.5"/>
+<line x1="354.7" y1="193.1" x2="354.7" y2="322.3" stroke="#888" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="344.7" y="306.3" text-anchor="end" font-size="13" fill="#888">10 → 11에서</text>
+<text x="344.7" y="324.3" text-anchor="end" font-size="13" fill="#888">0.0384 → 0.0048</text>
+<rect x="600" y="130" width="230" height="140" rx="8" fill="none" stroke="#7ec8e3" stroke-width="1.5"/>
+<line x1="624.0" y1="160.0" x2="654.0" y2="160.0" stroke="#7ec8e3" stroke-width="2.5"/>
+<text x="666.0" y="165.0" text-anchor="start" font-size="16" fill="#e8e8e8" font-weight="600">모델 A</text>
+<text x="624.0" y="192.0" text-anchor="start" font-size="13" fill="#e8e8e8">TwoNN 5.38</text>
+<text x="624.0" y="212.0" text-anchor="start" font-size="13" fill="#e8e8e8">PR 10.16</text>
+<text x="624.0" y="232.0" text-anchor="start" font-size="13" fill="#e8e8e8">α 1.82 (1–60)</text>
+<text x="624.0" y="252.0" text-anchor="start" font-size="13" fill="#e8e8e8">α 1.50 (11–60)</text>
+<rect x="600" y="294" width="230" height="140" rx="8" fill="none" stroke="#7777cc" stroke-width="1.5"/>
+<line x1="624.0" y1="324.0" x2="654.0" y2="324.0" stroke="#7777cc" stroke-width="2.5"/>
+<text x="666.0" y="329.0" text-anchor="start" font-size="16" fill="#e8e8e8" font-weight="600">모델 B</text>
+<text x="624.0" y="356.0" text-anchor="start" font-size="13" fill="#e8e8e8">TwoNN 5.73</text>
+<text x="624.0" y="376.0" text-anchor="start" font-size="13" fill="#e8e8e8">PR 6.01</text>
+<text x="624.0" y="396.0" text-anchor="start" font-size="13" fill="#e8e8e8">α 2.84 (1–60)</text>
+<text x="624.0" y="416.0" text-anchor="start" font-size="13" fill="#e8e8e8">α 3.40 (11–60)</text>
+</svg>

@@ -458,3 +458,5 @@ L 4→8 기울기(log2 비): 완전 5.08, m1+m2=m3 만 4.22
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [등변 신경망의 구조 정리: 등변 선형층은 왜 합성곱이 되는가](/articles/math-adv-equivariant-networks)
+
+**다음 글:** [압축 감지와 중첩: 희소 오토인코더가 딛고 선 정리](/articles/math-adv-compressed-sensing-and-superposition)

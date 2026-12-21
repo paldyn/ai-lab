@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" viewBox="0 0 880 530" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs></defs>
+<rect x="0" y="0" width="880" height="530" rx="12" fill="#0a0a0a"/>
+<text x="440" y="40" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">fp16 입력 · fp32 누산의 오차 예산</text>
+<line x1="120" y1="70.0" x2="800" y2="70.0" stroke="#444" stroke-width="1"/>
+<text x="108" y="74.0" font-size="13" fill="#888" text-anchor="end">1</text>
+<line x1="120" y1="125.0" x2="800" y2="125.0" stroke="#444" stroke-width="1"/>
+<text x="108" y="129.0" font-size="13" fill="#888" text-anchor="end">10⁻¹</text>
+<line x1="120" y1="180.0" x2="800" y2="180.0" stroke="#444" stroke-width="1"/>
+<text x="108" y="184.0" font-size="13" fill="#888" text-anchor="end">10⁻²</text>
+<line x1="120" y1="235.0" x2="800" y2="235.0" stroke="#444" stroke-width="1"/>
+<text x="108" y="239.0" font-size="13" fill="#888" text-anchor="end">10⁻³</text>
+<line x1="120" y1="290.0" x2="800" y2="290.0" stroke="#444" stroke-width="1"/>
+<text x="108" y="294.0" font-size="13" fill="#888" text-anchor="end">10⁻⁴</text>
+<line x1="120" y1="345.0" x2="800" y2="345.0" stroke="#444" stroke-width="1"/>
+<text x="108" y="349.0" font-size="13" fill="#888" text-anchor="end">10⁻⁵</text>
+<line x1="120" y1="400.0" x2="800" y2="400.0" stroke="#444" stroke-width="1"/>
+<text x="108" y="404.0" font-size="13" fill="#888" text-anchor="end">10⁻⁶</text>
+<line x1="120.0" y1="400" x2="120.0" y2="406" stroke="#888" stroke-width="1.5"/>
+<text x="120.0" y="424" font-size="13" fill="#888" text-anchor="middle">1,024</text>
+<line x1="346.7" y1="400" x2="346.7" y2="406" stroke="#888" stroke-width="1.5"/>
+<text x="346.66666666666663" y="424" font-size="13" fill="#888" text-anchor="middle">4,096</text>
+<line x1="573.3" y1="400" x2="573.3" y2="406" stroke="#888" stroke-width="1.5"/>
+<text x="573.3333333333333" y="424" font-size="13" fill="#888" text-anchor="middle">16,384</text>
+<line x1="800.0" y1="400" x2="800.0" y2="406" stroke="#888" stroke-width="1.5"/>
+<text x="800.0" y="424" font-size="13" fill="#888" text-anchor="middle">65,536</text>
+<line x1="120" y1="400" x2="812" y2="400" stroke="#888" stroke-width="1.5"/>
+<line x1="120" y1="400" x2="120" y2="62" stroke="#888" stroke-width="1.5"/>
+<text x="824" y="405" font-size="13" fill="#888" text-anchor="start">n</text>
+<text x="128" y="60" font-size="13" fill="#888" text-anchor="start">상대오차</text>
+<line x1="120.0" y1="235.6" x2="800.0" y2="235.6" stroke="#aaaaaa" stroke-width="2" stroke-dasharray="5,3"/>
+<polyline points="120.0,301.8 148.3,297.7 176.7,293.5 205.0,289.4 233.3,285.2 261.7,281.1 290.0,277.0 318.3,272.8 346.7,268.7 375.0,264.5 403.3,260.4 431.7,256.3 460.0,252.1 488.3,248.0 516.7,243.8 545.0,239.7 573.3,235.5 601.7,231.4 630.0,227.3 658.3,223.1 686.7,219.0 715.0,214.8 743.3,210.7 771.7,206.5 800.0,202.4" fill="none" stroke="#7777cc" stroke-width="2" stroke-dasharray="2,3"/>
+<polyline points="120.0,234.1 148.3,233.9 176.7,233.5 205.0,233.2 233.3,232.8 261.7,232.3 290.0,231.7 318.3,231.0 346.7,230.2 375.0,229.3 403.3,228.3 431.7,227.2 460.0,225.9 488.3,224.4 516.7,222.8 545.0,221.0 573.3,219.0 601.7,216.8 630.0,214.5 658.3,212.0 686.7,209.3 715.0,206.4 743.3,203.5 771.7,200.3 800.0,197.0" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<line x1="573.3" y1="80" x2="573.3" y2="400" stroke="#888" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="565.3333333333333" y="330" font-size="13" fill="#e8e8e8" text-anchor="end">두 항이 같아지는 n = 16,384</text>
+<polyline points="120.0,342.9 346.7,363.1 573.3,376.3 800.0,372.4" fill="none" stroke="#55c555" stroke-width="2.5"/>
+<circle cx="120.0" cy="342.9" r="4" fill="#55c555"/>
+<circle cx="346.7" cy="363.1" r="4" fill="#55c555"/>
+<circle cx="573.3" cy="376.3" r="4" fill="#55c555"/>
+<circle cx="800.0" cy="372.4" r="4" fill="#55c555"/>
+<polyline points="120.0,190.9 346.7,133.2 573.3,86.6 800.0,73.2" fill="none" stroke="#e05555" stroke-width="2.5"/>
+<circle cx="120.0" cy="190.9" r="4" fill="#e05555"/>
+<circle cx="346.7" cy="133.2" r="4" fill="#e05555"/>
+<circle cx="573.3" cy="86.6" r="4" fill="#e05555"/>
+<circle cx="800.0" cy="73.2" r="4" fill="#e05555"/>
+<line x1="120" y1="458" x2="146" y2="458" stroke="#7ec8e3" stroke-width="2.5"/>
+<text x="154" y="462" font-size="13" fill="#e8e8e8" text-anchor="start">상계 2u₁₆ + γₙ(u₃₂)</text>
+<line x1="120" y1="478" x2="146" y2="478" stroke="#aaaaaa" stroke-width="2.5" stroke-dasharray="5,3"/>
+<text x="154" y="482" font-size="13" fill="#e8e8e8" text-anchor="start">입력 반올림 2u₁₆ = 9.77×10⁻⁴</text>
+<line x1="120" y1="498" x2="146" y2="498" stroke="#7777cc" stroke-width="2.5" stroke-dasharray="2,3"/>
+<text x="154" y="502" font-size="13" fill="#e8e8e8" text-anchor="start">누산 γₙ(u₃₂)</text>
+<line x1="480" y1="458" x2="506" y2="458" stroke="#55c555" stroke-width="2.5"/>
+<text x="514" y="462" font-size="13" fill="#e8e8e8" text-anchor="start">측정: fp16 입력 · fp32 누산</text>
+<line x1="480" y1="478" x2="506" y2="478" stroke="#e05555" stroke-width="2.5"/>
+<text x="514" y="482" font-size="13" fill="#e8e8e8" text-anchor="start">측정: fp16 순차 누산</text>
+</svg>

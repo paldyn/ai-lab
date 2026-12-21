@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect width="880" height="450" fill="#0a0a0a" rx="12"/>
+<text x="440.0" y="44.0" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">64차원에 특징 512개: 복원 성공률</text>
+<line x1="120" y1="380" x2="800" y2="380" stroke="#888" stroke-width="1.5"/>
+<line x1="120" y1="380" x2="120" y2="88.39999999999998" stroke="#888" stroke-width="1.5"/>
+<line x1="120" y1="380" x2="120" y2="385" stroke="#444" stroke-width="1.5"/>
+<text x="120.0" y="402.0" font-size="13" fill="#888" text-anchor="middle">0</text>
+<line x1="200" y1="380" x2="200" y2="385" stroke="#444" stroke-width="1.5"/>
+<text x="200.0" y="402.0" font-size="13" fill="#888" text-anchor="middle">4</text>
+<line x1="280" y1="380" x2="280" y2="385" stroke="#444" stroke-width="1.5"/>
+<text x="280.0" y="402.0" font-size="13" fill="#888" text-anchor="middle">8</text>
+<line x1="360" y1="380" x2="360" y2="385" stroke="#444" stroke-width="1.5"/>
+<text x="360.0" y="402.0" font-size="13" fill="#888" text-anchor="middle">12</text>
+<line x1="440" y1="380" x2="440" y2="385" stroke="#444" stroke-width="1.5"/>
+<text x="440.0" y="402.0" font-size="13" fill="#888" text-anchor="middle">16</text>
+<line x1="520" y1="380" x2="520" y2="385" stroke="#444" stroke-width="1.5"/>
+<text x="520.0" y="402.0" font-size="13" fill="#888" text-anchor="middle">20</text>
+<line x1="600" y1="380" x2="600" y2="385" stroke="#444" stroke-width="1.5"/>
+<text x="600.0" y="402.0" font-size="13" fill="#888" text-anchor="middle">24</text>
+<line x1="680" y1="380" x2="680" y2="385" stroke="#444" stroke-width="1.5"/>
+<text x="680.0" y="402.0" font-size="13" fill="#888" text-anchor="middle">28</text>
+<line x1="760" y1="380" x2="760" y2="385" stroke="#444" stroke-width="1.5"/>
+<text x="760.0" y="402.0" font-size="13" fill="#888" text-anchor="middle">32</text>
+<line x1="120" y1="380" x2="800" y2="380" stroke="#222" stroke-width="1"/>
+<text x="108.0" y="385.0" font-size="13" fill="#888" text-anchor="end">0</text>
+<line x1="120" y1="245.0" x2="800" y2="245.0" stroke="#222" stroke-width="1"/>
+<text x="108.0" y="250.0" font-size="13" fill="#888" text-anchor="end">0.5</text>
+<line x1="120" y1="110" x2="800" y2="110" stroke="#222" stroke-width="1"/>
+<text x="108.0" y="115.0" font-size="13" fill="#888" text-anchor="end">1</text>
+<text x="460.0" y="430.0" font-size="13" fill="#888" text-anchor="middle">입력마다 켜진 특징 수 k</text>
+<text x="108.0" y="76.4" font-size="13" fill="#888" text-anchor="end">성공률</text>
+<line x1="149.6" y1="380" x2="149.6" y2="88.39999999999998" stroke="#e05555" stroke-width="2" stroke-dasharray="4,4"/>
+<text x="159.6" y="92.4" font-size="13" fill="#e05555" text-anchor="start">코히런스 보장 k &lt; 1.48</text>
+<polyline points="160.0,110.0 200.0,110.0 280.0,110.0 360.0,169.4 440.0,350.3 520.0,377.3 600.0,380.0 760.0,380.0" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<circle cx="160.0" cy="110.0" r="5" fill="#7ec8e3"/>
+<circle cx="200.0" cy="110.0" r="5" fill="#7ec8e3"/>
+<circle cx="280.0" cy="110.0" r="5" fill="#7ec8e3"/>
+<circle cx="360.0" cy="169.4" r="5" fill="#7ec8e3"/>
+<circle cx="440.0" cy="350.3" r="5" fill="#7ec8e3"/>
+<circle cx="520.0" cy="377.3" r="5" fill="#7ec8e3"/>
+<circle cx="600.0" cy="380.0" r="5" fill="#7ec8e3"/>
+<circle cx="760.0" cy="380.0" r="5" fill="#7ec8e3"/>
+<polyline points="160.0,380.0 200.0,380.0 280.0,380.0 360.0,380.0 440.0,380.0 520.0,380.0 600.0,380.0 760.0,380.0" fill="none" stroke="#7777cc" stroke-width="2.5" stroke-dasharray="5,3"/>
+<circle cx="160.0" cy="380.0" r="5" fill="#7777cc"/>
+<circle cx="200.0" cy="380.0" r="5" fill="#7777cc"/>
+<circle cx="280.0" cy="380.0" r="5" fill="#7777cc"/>
+<circle cx="360.0" cy="380.0" r="5" fill="#7777cc"/>
+<circle cx="440.0" cy="380.0" r="5" fill="#7777cc"/>
+<circle cx="520.0" cy="380.0" r="5" fill="#7777cc"/>
+<circle cx="600.0" cy="380.0" r="5" fill="#7777cc"/>
+<circle cx="760.0" cy="380.0" r="5" fill="#7777cc"/>
+<text x="374.0" y="174.4" font-size="13" fill="#7ec8e3" text-anchor="start">0.78</text>
+<text x="454.0" y="355.3" font-size="13" fill="#7ec8e3" text-anchor="start">0.11</text>
+<rect x="560" y="110" width="240" height="72" rx="8" fill="#111" stroke="#333"/>
+<line x1="578" y1="133" x2="608" y2="133" stroke="#7ec8e3" stroke-width="2.5"/>
+<text x="620.0" y="138.0" font-size="13" fill="#e8e8e8" text-anchor="start">L1 (FISTA + 지지 보정)</text>
+<line x1="578" y1="159" x2="608" y2="159" stroke="#7777cc" stroke-width="2.5" stroke-dasharray="5,3"/>
+<text x="620.0" y="164.0" font-size="13" fill="#e8e8e8" text-anchor="start">L2 (최소 노름 최소제곱)</text>
+</svg>
