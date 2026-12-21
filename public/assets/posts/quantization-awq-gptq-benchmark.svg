@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460">
   <rect width="880" height="460" fill="#0a0a0a" rx="12"/>
   <text x="440" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="middle">INT4 양자화 방법별 벤치마크</text>
-  <text x="440" y="72" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#888" text-anchor="middle">LLaMA-2-7B 기준 · Perplexity(↓ 낮을수록 좋음) · MMLU Acc(↑ 높을수록 좋음)</text>
+  <text x="440" y="72" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#888" text-anchor="middle">LLaMA-2-7B 예시 수치 · 퍼플렉시티 ↓ · MMLU ↑ · 속도는 커널에 따라 달라짐</text>
 
   <!-- Table header -->
   <rect x="60" y="90" width="760" height="34" rx="4" fill="#151c24"/>
@@ -9,7 +9,7 @@
   <text x="300" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">크기</text>
   <text x="420" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">Perplexity</text>
   <text x="560" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">MMLU 정확도</text>
-  <text x="720" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">추론 속도</text>
+  <text x="720" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">속도 (예시)</text>
 
   <!-- FP16 baseline -->
   <rect x="60" y="124" width="760" height="32" rx="0" fill="#111"/>
@@ -21,8 +21,8 @@
 
   <!-- RTN INT4 -->
   <rect x="60" y="156" width="760" height="32" rx="0" fill="#0d0d0d"/>
-  <text x="160" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">RTN INT4</text>
-  <text x="300" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">3.5 GB</text>
+  <text x="160" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">RTN INT4 (그룹 없음)</text>
+  <text x="300" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">3.8 GB</text>
   <text x="420" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e05555" text-anchor="middle">8.12</text>
   <text x="560" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e05555" text-anchor="middle">38.4%</text>
   <text x="720" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">1.6×</text>
@@ -30,7 +30,7 @@
   <!-- GPTQ g128 -->
   <rect x="60" y="188" width="760" height="32" rx="0" fill="#111"/>
   <text x="160" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">GPTQ-g128</text>
-  <text x="300" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">3.7 GB</text>
+  <text x="300" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">3.9 GB</text>
   <text x="420" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#7ec8e3" text-anchor="middle">5.83</text>
   <text x="560" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#7ec8e3" text-anchor="middle">43.8%</text>
   <text x="720" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">1.5×</text>
@@ -38,8 +38,8 @@
   <!-- AWQ -->
   <rect x="60" y="220" width="760" height="32" rx="0" fill="#0f1a0f"/>
   <rect x="60" y="220" width="4" height="32" fill="#55c555"/>
-  <text x="160" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="700" fill="#55c555" text-anchor="middle">AWQ ★</text>
-  <text x="300" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">3.6 GB</text>
+  <text x="160" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="700" fill="#55c555" text-anchor="middle">AWQ</text>
+  <text x="300" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">3.9 GB</text>
   <text x="420" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555" text-anchor="middle">5.60</text>
   <text x="560" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555" text-anchor="middle">44.5%</text>
   <text x="720" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555" text-anchor="middle">1.8×</text>
@@ -55,15 +55,15 @@
   <!-- Summary box -->
   <rect x="60" y="304" width="360" height="120" rx="6" fill="#111" stroke="#222"/>
   <text x="80" y="326" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3">AWQ 선택 시나리오</text>
-  <text x="80" y="348" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">• NVIDIA GPU에서 빠른 서빙이 필요할 때</text>
+  <text x="80" y="348" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">• NVIDIA GPU 서빙 (vLLM awq_marlin)</text>
   <text x="80" y="368" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">• 보정 시간을 최소화하고 싶을 때</text>
-  <text x="80" y="388" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">• vLLM·TGI 서빙 스택과 통합할 때</text>
-  <text x="80" y="408" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">• 추론 처리량이 최우선일 때</text>
+  <text x="80" y="388" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">• 보정셋 분포에 덜 흔들리고 싶을 때</text>
+  <text x="80" y="408" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">• 어느 쪽이든 Marlin 커널이 붙는지 확인</text>
 
   <rect x="460" y="304" width="360" height="120" rx="6" fill="#111" stroke="#222"/>
   <text x="480" y="326" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7777cc">GPTQ 선택 시나리오</text>
-  <text x="480" y="348" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">• 품질 정밀도를 최대화해야 할 때</text>
-  <text x="480" y="368" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">• group_size를 세밀하게 제어할 때</text>
-  <text x="480" y="388" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">• Hugging Face 생태계와 완전 통합</text>
+  <text x="480" y="348" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">• NVIDIA GPU 서빙 (vLLM gptq_marlin)</text>
+  <text x="480" y="368" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">• act-order로 품질을 더 짜내고 싶을 때</text>
+  <text x="480" y="388" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">• 공개된 GPTQ 체크포인트를 쓸 때</text>
   <text x="480" y="408" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">• 보정 비용을 감수할 수 있을 때</text>
 </svg>

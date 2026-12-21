@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460">
+  <rect width="880" height="460" fill="#0a0a0a" rx="12"/>
+  <text x="440" y="44" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="middle">대화 턴마다 다시 보내는 입력</text>
+  <text x="440" y="70" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#888" text-anchor="middle">시스템 2,000토큰 + 턴마다 600토큰씩 쌓이는 기록, 30턴</text>
+  <line x1="104" y1="380.0" x2="710" y2="380.0" stroke="#2a2a2a" stroke-width="1"/>
+  <text x="98" y="384.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="end">0</text>
+  <line x1="104" y1="278.0" x2="710" y2="278.0" stroke="#2a2a2a" stroke-width="1"/>
+  <text x="98" y="282.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="end">10K</text>
+  <line x1="104" y1="176.0" x2="710" y2="176.0" stroke="#2a2a2a" stroke-width="1"/>
+  <text x="98" y="180.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="end">20K</text>
+  <rect x="112" y="353.5" width="16" height="26.5" fill="#7ec8e3" rx="2"/>
+  <rect x="132" y="347.4" width="16" height="32.6" fill="#7ec8e3" rx="2"/>
+  <rect x="152" y="341.2" width="16" height="38.8" fill="#7ec8e3" rx="2"/>
+  <rect x="172" y="335.1" width="16" height="44.9" fill="#7ec8e3" rx="2"/>
+  <rect x="192" y="329.0" width="16" height="51.0" fill="#7ec8e3" rx="2"/>
+  <rect x="212" y="322.9" width="16" height="57.1" fill="#7ec8e3" rx="2"/>
+  <rect x="232" y="316.8" width="16" height="63.2" fill="#7ec8e3" rx="2"/>
+  <rect x="252" y="310.6" width="16" height="69.4" fill="#7ec8e3" rx="2"/>
+  <rect x="272" y="304.5" width="16" height="75.5" fill="#7ec8e3" rx="2"/>
+  <rect x="292" y="298.4" width="16" height="81.6" fill="#7ec8e3" rx="2"/>
+  <rect x="312" y="292.3" width="16" height="87.7" fill="#7ec8e3" rx="2"/>
+  <rect x="332" y="286.2" width="16" height="93.8" fill="#7ec8e3" rx="2"/>
+  <rect x="352" y="280.0" width="16" height="100.0" fill="#7ec8e3" rx="2"/>
+  <rect x="372" y="273.9" width="16" height="106.1" fill="#7ec8e3" rx="2"/>
+  <rect x="392" y="267.8" width="16" height="112.2" fill="#7ec8e3" rx="2"/>
+  <rect x="412" y="261.7" width="16" height="118.3" fill="#7ec8e3" rx="2"/>
+  <rect x="432" y="255.6" width="16" height="124.4" fill="#7ec8e3" rx="2"/>
+  <rect x="452" y="249.4" width="16" height="130.6" fill="#7ec8e3" rx="2"/>
+  <rect x="472" y="243.3" width="16" height="136.7" fill="#7ec8e3" rx="2"/>
+  <rect x="492" y="237.2" width="16" height="142.8" fill="#7ec8e3" rx="2"/>
+  <rect x="512" y="231.1" width="16" height="148.9" fill="#7ec8e3" rx="2"/>
+  <rect x="532" y="225.0" width="16" height="155.0" fill="#7ec8e3" rx="2"/>
+  <rect x="552" y="218.8" width="16" height="161.2" fill="#7ec8e3" rx="2"/>
+  <rect x="572" y="212.7" width="16" height="167.3" fill="#7ec8e3" rx="2"/>
+  <rect x="592" y="206.6" width="16" height="173.4" fill="#7ec8e3" rx="2"/>
+  <rect x="612" y="200.5" width="16" height="179.5" fill="#7ec8e3" rx="2"/>
+  <rect x="632" y="194.4" width="16" height="185.6" fill="#7ec8e3" rx="2"/>
+  <rect x="652" y="188.2" width="16" height="191.8" fill="#7ec8e3" rx="2"/>
+  <rect x="672" y="182.1" width="16" height="197.9" fill="#7ec8e3" rx="2"/>
+  <rect x="692" y="176.0" width="16" height="204.0" fill="#e05555" rx="2"/>
+  <text x="120" y="400" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">1</text>
+  <text x="300" y="400" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">10</text>
+  <text x="500" y="400" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">20</text>
+  <text x="700" y="400" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">30</text>
+  <text x="410" y="424" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">턴</text>
+  <rect x="150" y="90" width="300" height="60" fill="#111827" rx="8" stroke="#3a4a6e" stroke-width="1"/>
+  <text x="300" y="114" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">30번째 턴 입력 20,000</text>
+  <text x="300" y="134" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">윈도우 128K의 15%</text>
+  <rect x="490" y="90" width="300" height="60" fill="#111827" rx="8" stroke="#3a4a6e" stroke-width="1"/>
+  <text x="640" y="114" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">30턴 누적 전송 339,000</text>
+  <text x="640" y="134" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">막대를 모두 더한 값 — 턴 수의 제곱으로 자람</text>
+</svg>

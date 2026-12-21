@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500">
+  <defs>
+    <marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+      <path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/>
+    </marker>
+  </defs>
+  <rect width="880" height="500" fill="#0a0a0a" rx="12"/>
+  <text x="440" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="middle">이상치 하나가 스케일을 정할 때</text>
+  <text x="440" y="72" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">INT4 대칭(−8~7) · absmax 스케일 · 값 여덟 개</text>
+  <text x="60" y="110" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="start">이상치 포함 · s = 1.20 / 7 ≈ 0.171</text>
+  <rect x="68" y="126" width="80" height="44" rx="6" fill="#111" stroke="#333" stroke-width="1"/>
+  <text x="108" y="153" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.02</text>
+  <line x1="108" y1="170" x2="108" y2="206" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="68" y="206" width="80" height="44" rx="6" fill="#000" stroke="#e05555" stroke-width="2"/>
+  <text x="108" y="233" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">q = 0</text>
+  <rect x="163" y="126" width="80" height="44" rx="6" fill="#111" stroke="#333" stroke-width="1"/>
+  <text x="203" y="153" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">−0.05</text>
+  <line x1="203" y1="170" x2="203" y2="206" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="163" y="206" width="80" height="44" rx="6" fill="#000" stroke="#e05555" stroke-width="2"/>
+  <text x="203" y="233" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">q = 0</text>
+  <rect x="258" y="126" width="80" height="44" rx="6" fill="#111" stroke="#333" stroke-width="1"/>
+  <text x="298" y="153" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.04</text>
+  <line x1="298" y1="170" x2="298" y2="206" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="258" y="206" width="80" height="44" rx="6" fill="#000" stroke="#e05555" stroke-width="2"/>
+  <text x="298" y="233" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">q = 0</text>
+  <rect x="353" y="126" width="80" height="44" rx="6" fill="#111" stroke="#333" stroke-width="1"/>
+  <text x="393" y="153" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.01</text>
+  <line x1="393" y1="170" x2="393" y2="206" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="353" y="206" width="80" height="44" rx="6" fill="#000" stroke="#e05555" stroke-width="2"/>
+  <text x="393" y="233" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">q = 0</text>
+  <rect x="448" y="126" width="80" height="44" rx="6" fill="#111" stroke="#333" stroke-width="1"/>
+  <text x="488" y="153" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">−0.04</text>
+  <line x1="488" y1="170" x2="488" y2="206" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="448" y="206" width="80" height="44" rx="6" fill="#000" stroke="#e05555" stroke-width="2"/>
+  <text x="488" y="233" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">q = 0</text>
+  <rect x="543" y="126" width="80" height="44" rx="6" fill="#111" stroke="#333" stroke-width="1"/>
+  <text x="583" y="153" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.06</text>
+  <line x1="583" y1="170" x2="583" y2="206" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="543" y="206" width="80" height="44" rx="6" fill="#000" stroke="#e05555" stroke-width="2"/>
+  <text x="583" y="233" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">q = 0</text>
+  <rect x="638" y="126" width="80" height="44" rx="6" fill="#111" stroke="#333" stroke-width="1"/>
+  <text x="678" y="153" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">−0.02</text>
+  <line x1="678" y1="170" x2="678" y2="206" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="638" y="206" width="80" height="44" rx="6" fill="#000" stroke="#e05555" stroke-width="2"/>
+  <text x="678" y="233" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">q = 0</text>
+  <rect x="733" y="126" width="80" height="44" rx="6" fill="#111" stroke="#e05555" stroke-width="2"/>
+  <text x="773" y="153" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">1.20</text>
+  <line x1="773" y1="170" x2="773" y2="206" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="733" y="206" width="80" height="44" rx="6" fill="#000" stroke="#55c555" stroke-width="2"/>
+  <text x="773" y="233" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#55c555" text-anchor="middle">q = 7</text>
+  <text x="60" y="290" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="start">이상치 제외 · s = 0.06 / 7 ≈ 0.0086</text>
+  <rect x="68" y="306" width="80" height="44" rx="6" fill="#111" stroke="#333" stroke-width="1"/>
+  <text x="108" y="333" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.02</text>
+  <line x1="108" y1="350" x2="108" y2="386" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="68" y="386" width="80" height="44" rx="6" fill="#000" stroke="#55c555" stroke-width="2"/>
+  <text x="108" y="413" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#55c555" text-anchor="middle">q = 2</text>
+  <rect x="163" y="306" width="80" height="44" rx="6" fill="#111" stroke="#333" stroke-width="1"/>
+  <text x="203" y="333" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">−0.05</text>
+  <line x1="203" y1="350" x2="203" y2="386" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="163" y="386" width="80" height="44" rx="6" fill="#000" stroke="#55c555" stroke-width="2"/>
+  <text x="203" y="413" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#55c555" text-anchor="middle">q = −6</text>
+  <rect x="258" y="306" width="80" height="44" rx="6" fill="#111" stroke="#333" stroke-width="1"/>
+  <text x="298" y="333" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.04</text>
+  <line x1="298" y1="350" x2="298" y2="386" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="258" y="386" width="80" height="44" rx="6" fill="#000" stroke="#55c555" stroke-width="2"/>
+  <text x="298" y="413" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#55c555" text-anchor="middle">q = 5</text>
+  <rect x="353" y="306" width="80" height="44" rx="6" fill="#111" stroke="#333" stroke-width="1"/>
+  <text x="393" y="333" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.01</text>
+  <line x1="393" y1="350" x2="393" y2="386" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="353" y="386" width="80" height="44" rx="6" fill="#000" stroke="#55c555" stroke-width="2"/>
+  <text x="393" y="413" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#55c555" text-anchor="middle">q = 1</text>
+  <rect x="448" y="306" width="80" height="44" rx="6" fill="#111" stroke="#333" stroke-width="1"/>
+  <text x="488" y="333" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">−0.04</text>
+  <line x1="488" y1="350" x2="488" y2="386" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="448" y="386" width="80" height="44" rx="6" fill="#000" stroke="#55c555" stroke-width="2"/>
+  <text x="488" y="413" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#55c555" text-anchor="middle">q = −5</text>
+  <rect x="543" y="306" width="80" height="44" rx="6" fill="#111" stroke="#333" stroke-width="1"/>
+  <text x="583" y="333" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.06</text>
+  <line x1="583" y1="350" x2="583" y2="386" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="543" y="386" width="80" height="44" rx="6" fill="#000" stroke="#55c555" stroke-width="2"/>
+  <text x="583" y="413" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#55c555" text-anchor="middle">q = 7</text>
+  <rect x="638" y="306" width="80" height="44" rx="6" fill="#111" stroke="#333" stroke-width="1"/>
+  <text x="678" y="333" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">−0.02</text>
+  <line x1="678" y1="350" x2="678" y2="386" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="638" y="386" width="80" height="44" rx="6" fill="#000" stroke="#55c555" stroke-width="2"/>
+  <text x="678" y="413" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#55c555" text-anchor="middle">q = −2</text>
+  <text x="440" y="472" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">위: 일곱 값이 전부 0번 칸에 뭉개진다 · 아래: 같은 일곱 값이 −6부터 7까지 칸을 고루 쓴다</text>
+</svg>

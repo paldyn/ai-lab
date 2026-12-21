@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="712" viewBox="0 0 880 712">
+  <defs>
+    <marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+      <path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/>
+    </marker>
+  </defs>
+  <rect width="880" height="712" fill="#0a0a0a" rx="12"/>
+  <text x="440" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="middle">추론 엔진을 고르는 순서</text>
+  <text x="440" y="72" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">질문 넷에 차례로 답하면 후보가 둘 안쪽으로 준다</text>
+  <rect x="60" y="100" width="330" height="82" rx="8" fill="#111" stroke="#444"/>
+  <text x="84" y="135" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="700" fill="#e8e8e8">① 동시 요청 수</text>
+  <text x="84" y="158" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">한 번에 몇 개가 들어오나</text>
+  <rect x="480" y="100" width="340" height="82" rx="8" fill="#0d141a" stroke="#7ec8e3"/>
+  <text x="504" y="135" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e8e8e8">llama.cpp · Ollama</text>
+  <text x="504" y="158" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">배치할 요청이 없어 가벼운 쪽이 낫다</text>
+  <line x1="390" y1="141" x2="480" y2="141" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="435" y="127" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#7ec8e3" text-anchor="middle">두셋 이하</text>
+  <line x1="225" y1="182" x2="225" y2="224" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="60" y="224" width="330" height="82" rx="8" fill="#111" stroke="#444"/>
+  <text x="84" y="259" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="700" fill="#e8e8e8">② 모델 크기</text>
+  <text x="84" y="282" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">카드 한 장에 가중치와 캐시가 드나</text>
+  <rect x="480" y="224" width="340" height="82" rx="8" fill="#0d141a" stroke="#7ec8e3"/>
+  <text x="504" y="259" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e8e8e8">4비트 체크포인트 포맷 확인</text>
+  <text x="504" y="282" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">그래도 안 들면 텐서 병렬 지원 확인</text>
+  <line x1="390" y1="265" x2="480" y2="265" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="435" y="251" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#7ec8e3" text-anchor="middle">안 든다</text>
+  <line x1="225" y1="306" x2="225" y2="348" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="60" y="348" width="330" height="82" rx="8" fill="#111" stroke="#444"/>
+  <text x="84" y="383" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="700" fill="#e8e8e8">③ 하드웨어</text>
+  <text x="84" y="406" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">어떤 칩 위에서 도나</text>
+  <rect x="480" y="348" width="340" height="82" rx="8" fill="#0d141a" stroke="#7ec8e3"/>
+  <text x="504" y="374" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">CPU·맥 → llama.cpp 계열</text>
+  <text x="504" y="394" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">AMD → vLLM · SGLang</text>
+  <text x="504" y="414" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">NVIDIA 극한 → TensorRT-LLM도 후보</text>
+  <line x1="390" y1="389" x2="480" y2="389" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="435" y="375" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#7ec8e3" text-anchor="middle">칩 종류</text>
+  <line x1="225" y1="430" x2="225" y2="472" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="60" y="472" width="330" height="82" rx="8" fill="#111" stroke="#444"/>
+  <text x="84" y="507" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="700" fill="#e8e8e8">④ 출력 형식 제약</text>
+  <text x="84" y="530" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">JSON·도구 호출이 필요한가</text>
+  <rect x="480" y="472" width="340" height="82" rx="8" fill="#0d141a" stroke="#7ec8e3"/>
+  <text x="504" y="507" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e8e8e8">제약 디코딩·파서 지원 확인</text>
+  <text x="504" y="530" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">그 조건으로 속도를 따로 잰다</text>
+  <line x1="390" y1="513" x2="480" y2="513" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="435" y="499" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#7ec8e3" text-anchor="middle">필요하다</text>
+  <line x1="225" y1="554" x2="225" y2="596" stroke="#888" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="60" y="596" width="760" height="56" rx="8" fill="#0f1a0f" stroke="#55c555"/>
+  <text x="440" y="630" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="700" fill="#55c555" text-anchor="middle">남은 후보(대개 vLLM · SGLang)를 같은 조건의 벤치마크로 가른다</text>
+</svg>

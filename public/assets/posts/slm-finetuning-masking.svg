@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="340" viewBox="0 0 880 340">
+  <rect x="0" y="0" width="880" height="340" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="50" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8">학습 한 건에서 채점되는 자리</text>
+
+  <rect x="60" y="86" width="170" height="64" rx="8" fill="#12161c" stroke="#555555" stroke-width="1.5"/>
+  <text x="145" y="112" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">시스템 지시</text>
+  <text x="145" y="134" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">라벨 하나만 답한다</text>
+
+  <rect x="242" y="86" width="170" height="64" rx="8" fill="#12161c" stroke="#555555" stroke-width="1.5"/>
+  <text x="327" y="112" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">사용자 입력</text>
+  <text x="327" y="134" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">배송이 일주일째…</text>
+
+  <rect x="424" y="86" width="130" height="64" rx="8" fill="#12161c" stroke="#555555" stroke-width="1.5"/>
+  <text x="489" y="112" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">역할 표시</text>
+  <text x="489" y="134" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">assistant</text>
+
+  <rect x="566" y="86" width="150" height="64" rx="8" fill="#101820" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="641" y="112" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">답</text>
+  <text x="641" y="134" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">배송지연</text>
+
+  <rect x="728" y="86" width="92" height="64" rx="8" fill="#101820" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="774" y="112" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">EOS</text>
+  <text x="774" y="134" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">끝 토큰</text>
+
+  <rect x="60" y="174" width="170" height="44" rx="6" fill="#0a0a0a" stroke="#555555" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="145" y="201" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace" font-size="14" fill="#888">-100</text>
+  <rect x="242" y="174" width="170" height="44" rx="6" fill="#0a0a0a" stroke="#555555" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="327" y="201" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace" font-size="14" fill="#888">-100</text>
+  <rect x="424" y="174" width="130" height="44" rx="6" fill="#0a0a0a" stroke="#555555" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="489" y="201" text-anchor="middle" font-family="'JetBrains Mono','Menlo','Consolas',monospace" font-size="14" fill="#888">-100</text>
+  <rect x="566" y="174" width="150" height="44" rx="6" fill="#101820" stroke="#55c555" stroke-width="1.5"/>
+  <text x="641" y="201" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555">정답 토큰</text>
+  <rect x="728" y="174" width="92" height="44" rx="6" fill="#101820" stroke="#55c555" stroke-width="1.5"/>
+  <text x="774" y="201" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555">정답 토큰</text>
+
+
+  <path d="M 60 240 L 60 250 L 554 250 L 554 240" fill="none" stroke="#888888" stroke-width="1.5"/>
+  <text x="307" y="276" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">손실에서 빠진다 · 받아 적기를 배우지 않는다</text>
+  <path d="M 566 240 L 566 250 L 820 250 L 820 240" fill="none" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="693" y="276" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#7ec8e3">손실에 들어간다</text>
+
+  <text x="60" y="314" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e05555">EOS 칸까지 -100이 되면 모델은 멈추는 시점을 배우지 못한다</text>
+</svg>

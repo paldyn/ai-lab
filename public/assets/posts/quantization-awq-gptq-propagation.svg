@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="480" viewBox="0 0 880 480">
+  <defs>
+    <marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+      <path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/>
+    </marker>
+  </defs>
+  <rect width="880" height="480" fill="#0a0a0a" rx="12"/>
+  <text x="440" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="middle">GPTQ의 열 단위 오차 보상</text>
+  <text x="440" y="72" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">열 q를 반올림하고, 그 오차를 아직 반올림하지 않은 열들이 떠안는다</text>
+  <rect x="150" y="110" width="80" height="190" rx="6" fill="#111" stroke="#555" stroke-width="2"/>
+  <text x="190" y="195" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">열 1</text>
+  <text x="190" y="221" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">완료</text>
+  <rect x="250" y="110" width="80" height="190" rx="6" fill="#111" stroke="#555" stroke-width="2"/>
+  <text x="290" y="195" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">열 2</text>
+  <text x="290" y="221" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">완료</text>
+  <rect x="350" y="110" width="80" height="190" rx="6" fill="#111" stroke="#e05555" stroke-width="2"/>
+  <text x="390" y="195" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">열 q</text>
+  <text x="390" y="221" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e05555" text-anchor="middle">반올림 중</text>
+  <rect x="450" y="110" width="80" height="190" rx="6" fill="#111" stroke="#7ec8e3" stroke-width="2"/>
+  <text x="490" y="195" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">열 4</text>
+  <text x="490" y="221" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#7ec8e3" text-anchor="middle">남은 열</text>
+  <rect x="550" y="110" width="80" height="190" rx="6" fill="#111" stroke="#7ec8e3" stroke-width="2"/>
+  <text x="590" y="195" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">열 5</text>
+  <text x="590" y="221" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#7ec8e3" text-anchor="middle">남은 열</text>
+  <rect x="650" y="110" width="80" height="190" rx="6" fill="#111" stroke="#7ec8e3" stroke-width="2"/>
+  <text x="690" y="195" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">열 6</text>
+  <text x="690" y="221" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#7ec8e3" text-anchor="middle">남은 열</text>
+  <text x="110" y="210" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="700" fill="#e8e8e8" text-anchor="end">W</text>
+  <path d="M 390 300 C 390 345, 490 345, 490 300" fill="none" stroke="#7ec8e3" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#arr)"/>
+  <path d="M 390 300 C 390 370, 590 370, 590 300" fill="none" stroke="#7ec8e3" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#arr)"/>
+  <path d="M 390 300 C 390 395, 690 395, 690 300" fill="none" stroke="#7ec8e3" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#arr)"/>
+  <text x="270" y="420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e05555" text-anchor="middle">e = (w_q − Q(w_q)) / [H⁻¹]_qq</text>
+  <text x="610" y="420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#7ec8e3" text-anchor="middle">w_F ← w_F − e · [H⁻¹]_F,q</text>
+  <text x="440" y="448" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">[H⁻¹]_F,q가 큰 열, 곧 입력이 열 q와 함께 움직이는 열일수록 오차를 많이 떠안는다</text>
+</svg>

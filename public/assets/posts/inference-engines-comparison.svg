@@ -1,90 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500">
-  <rect width="880" height="500" fill="#0a0a0a" rx="12"/>
-  <text x="440" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="middle">LLM 추론 엔진 비교</text>
-  <text x="440" y="72" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#888" text-anchor="middle">사용 시나리오별 최적 선택 가이드</text>
-
-  <!-- Table header -->
-  <rect x="60" y="90" width="760" height="34" rx="4" fill="#151c24"/>
-  <text x="130" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" font-weight="600" fill="#7ec8e3" text-anchor="middle">엔진</text>
-  <text x="230" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" font-weight="600" fill="#7ec8e3" text-anchor="middle">특화</text>
-  <text x="340" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" font-weight="600" fill="#7ec8e3" text-anchor="middle">배치</text>
-  <text x="440" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" font-weight="600" fill="#7ec8e3" text-anchor="middle">양자화</text>
-  <text x="560" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" font-weight="600" fill="#7ec8e3" text-anchor="middle">설치 난이도</text>
-  <text x="680" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" font-weight="600" fill="#7ec8e3" text-anchor="middle">처리량(↑ 좋음)</text>
-  <text x="790" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" font-weight="600" fill="#7ec8e3" text-anchor="middle">권장</text>
-
-  <!-- vLLM -->
-  <rect x="60" y="124" width="760" height="32" rx="0" fill="#0f1a0f"/>
-  <rect x="60" y="124" width="4" height="32" fill="#55c555"/>
-  <text x="130" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="700" fill="#55c555" text-anchor="middle">vLLM ★</text>
-  <text x="230" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 고처리량</text>
-  <text x="340" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">Continuous</text>
-  <text x="440" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e8e8e8" text-anchor="middle">AWQ·GPTQ·FP8</text>
-  <text x="560" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">pip 1줄</text>
-  <text x="680" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">★★★★★</text>
-  <text x="790" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">API 서버</text>
-
-  <!-- TGI -->
-  <rect x="60" y="156" width="760" height="32" rx="0" fill="#111"/>
-  <text x="130" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">TGI</text>
-  <text x="230" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">HF 생태계</text>
-  <text x="340" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">Continuous</text>
-  <text x="440" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">GPTQ·AWQ·FP8</text>
-  <text x="560" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">Docker</text>
-  <text x="680" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#7ec8e3" text-anchor="middle">★★★★</text>
-  <text x="790" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">HF 배포</text>
-
-  <!-- SGLang -->
-  <rect x="60" y="188" width="760" height="32" rx="0" fill="#0d0d0d"/>
-  <text x="130" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">SGLang</text>
-  <text x="230" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">구조화 생성</text>
-  <text x="340" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">Continuous</text>
-  <text x="440" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">AWQ·GPTQ·FP8</text>
-  <text x="560" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">pip</text>
-  <text x="680" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">★★★★★</text>
-  <text x="790" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">JSON/구조화</text>
-
-  <!-- llama.cpp -->
-  <rect x="60" y="220" width="760" height="32" rx="0" fill="#111"/>
-  <text x="130" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">llama.cpp</text>
-  <text x="230" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">CPU/엣지</text>
-  <text x="340" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">제한적</text>
-  <text x="440" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">GGUF K-Quant</text>
-  <text x="560" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">cmake 빌드</text>
-  <text x="680" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#7ec8e3" text-anchor="middle">★★★ (CPU)</text>
-  <text x="790" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">로컬/엣지</text>
-
-  <!-- Ollama -->
-  <rect x="60" y="252" width="760" height="32" rx="0" fill="#0d0d0d"/>
-  <text x="130" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">Ollama</text>
-  <text x="230" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">개발자 UX</text>
-  <text x="340" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">단일 요청</text>
-  <text x="440" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#7ec8e3" text-anchor="middle">GGUF 자동</text>
-  <text x="560" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">앱 설치</text>
-  <text x="680" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">★★</text>
-  <text x="790" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">개발/테스트</text>
-
-  <!-- TensorRT-LLM -->
-  <rect x="60" y="284" width="760" height="32" rx="0" fill="#111"/>
-  <text x="130" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">TensorRT-LLM</text>
-  <text x="230" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">NVIDIA 최적화</text>
-  <text x="340" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">Inflight</text>
-  <text x="440" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">INT8·FP8·INT4</text>
-  <text x="560" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e05555" text-anchor="middle">복잡 (컴파일)</text>
-  <text x="680" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">★★★★★</text>
-  <text x="790" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">NVIDIA 전용</text>
-
-  <!-- Decision guide -->
-  <rect x="60" y="334" width="760" height="140" rx="6" fill="#111" stroke="#222"/>
-  <text x="80" y="358" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e8e8e8">선택 가이드</text>
-  <text x="80" y="378" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555">GPU 프로덕션 서버</text>
-  <text x="200" y="378" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">→ vLLM (가장 쉬운 세팅, 최고 처리량, OpenAI 호환 API)</text>
-  <text x="80" y="398" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#7ec8e3">개발·테스트·개인 사용</text>
-  <text x="230" y="398" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">→ Ollama (설치 1분, 모델 자동 다운로드, GUI 앱 연동)</text>
-  <text x="80" y="418" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#7777cc">CPU/엣지/저사양</text>
-  <text x="190" y="418" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">→ llama.cpp + GGUF (VRAM 없어도 동작, 4GB RAM으로 7B 모델)</text>
-  <text x="80" y="438" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e05555">최고 성능이 필요한 NVIDIA 전용 환경</text>
-  <text x="318" y="438" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">→ TensorRT-LLM (복잡하지만 처리량 최고)</text>
-  <text x="80" y="458" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">JSON·구조화 출력 서버</text>
-  <text x="218" y="458" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">→ SGLang (Radix Cache·구조화 생성 특화)</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="480" viewBox="0 0 880 480">
+  <rect width="880" height="480" fill="#0a0a0a" rx="12"/>
+  <text x="440" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="middle">LLM 추론 엔진 지형</text>
+  <text x="440" y="72" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">엔진마다 겨냥하는 자리와 받는 포맷이 다르다</text>
+  <rect x="60" y="96" width="760" height="36" rx="4" fill="#151c24"/>
+  <text x="120" y="119" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">엔진</text>
+  <text x="250" y="119" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">겨냥하는 자리</text>
+  <text x="400" y="119" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">스케줄러 특징</text>
+  <text x="545" y="119" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">주 양자화 포맷</text>
+  <text x="662" y="119" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">배포 형태</text>
+  <text x="767" y="119" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">지금 위치</text>
+  <rect x="60" y="132" width="760" height="38" fill="#111"/>
+  <rect x="60" y="132" width="4" height="38" fill="#55c555"/>
+  <text x="120" y="156" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e8e8e8" text-anchor="middle">vLLM</text>
+  <text x="250" y="156" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">GPU 서버 범용</text>
+  <text x="400" y="156" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">연속 배칭·접두사 캐시</text>
+  <text x="545" y="156" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">AWQ·GPTQ·FP8</text>
+  <text x="662" y="156" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">pip · Docker</text>
+  <text x="767" y="156" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#55c555" text-anchor="middle">새 서빙 기본</text>
+  <rect x="60" y="170" width="760" height="38" fill="#0d0d0d"/>
+  <rect x="60" y="170" width="4" height="38" fill="#55c555"/>
+  <text x="120" y="194" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e8e8e8" text-anchor="middle">SGLang</text>
+  <text x="250" y="194" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">접두사 많은 작업</text>
+  <text x="400" y="194" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">RadixAttention</text>
+  <text x="545" y="194" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">AWQ·GPTQ·FP8</text>
+  <text x="662" y="194" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">pip · Docker</text>
+  <text x="767" y="194" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#55c555" text-anchor="middle">새 서빙 기본</text>
+  <rect x="60" y="208" width="760" height="38" fill="#111"/>
+  <rect x="60" y="208" width="4" height="38" fill="#e05555"/>
+  <text x="120" y="232" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e8e8e8" text-anchor="middle">TGI</text>
+  <text x="250" y="232" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">HF Hub 배포</text>
+  <text x="400" y="232" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">연속 배칭</text>
+  <text x="545" y="232" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">AWQ·GPTQ·FP8</text>
+  <text x="662" y="232" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">Docker</text>
+  <text x="767" y="232" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">유지보수 모드</text>
+  <rect x="60" y="246" width="760" height="38" fill="#0d0d0d"/>
+  <rect x="60" y="246" width="4" height="38" fill="#7ec8e3"/>
+  <text x="120" y="270" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e8e8e8" text-anchor="middle">llama.cpp</text>
+  <text x="250" y="270" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">CPU·맥·엣지</text>
+  <text x="400" y="270" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">슬롯 몇 개</text>
+  <text x="545" y="270" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">GGUF</text>
+  <text x="662" y="270" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">빌드 · 바이너리</text>
+  <text x="767" y="270" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">로컬</text>
+  <rect x="60" y="284" width="760" height="38" fill="#111"/>
+  <rect x="60" y="284" width="4" height="38" fill="#7ec8e3"/>
+  <text x="120" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e8e8e8" text-anchor="middle">Ollama</text>
+  <text x="250" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">개발·개인 사용</text>
+  <text x="400" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">소수 병렬</text>
+  <text x="545" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">GGUF</text>
+  <text x="662" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">앱 · 데몬</text>
+  <text x="767" y="308" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">로컬</text>
+  <rect x="60" y="322" width="760" height="38" fill="#0d0d0d"/>
+  <rect x="60" y="322" width="4" height="38" fill="#7777cc"/>
+  <text x="120" y="346" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e8e8e8" text-anchor="middle">TensorRT-LLM</text>
+  <text x="250" y="346" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">NVIDIA 극한 성능</text>
+  <text x="400" y="346" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">in-flight 배칭</text>
+  <text x="545" y="346" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">FP8·FP4·INT4</text>
+  <text x="662" y="346" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#bbb" text-anchor="middle">엔진 빌드</text>
+  <text x="767" y="346" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7777cc" text-anchor="middle">NVIDIA 전용</text>
+  <rect x="60" y="382" width="760" height="56" rx="6" fill="#111" stroke="#333"/>
+  <text x="80" y="406" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8">구조화 출력(JSON 스키마)은 여섯 모두 받는다 — 차이는 컴파일과 걸음마다 드는 비용이다.</text>
+  <text x="80" y="426" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">처리량 순위는 판·모델·작업마다 뒤바뀐다. 같은 가중치·같은 카드·같은 부하로 직접 잰다.</text>
 </svg>

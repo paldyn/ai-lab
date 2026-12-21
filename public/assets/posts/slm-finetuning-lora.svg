@@ -24,11 +24,11 @@
 
   <rect x="250" y="228" width="95" height="62" rx="8" fill="#101820" stroke="#7ec8e3" stroke-width="1.5"/>
   <text x="297" y="252" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">A</text>
-  <text x="297" y="276" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">d × r</text>
+  <text x="297" y="276" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">r × d</text>
 
   <rect x="365" y="228" width="95" height="62" rx="8" fill="#101820" stroke="#7ec8e3" stroke-width="1.5"/>
   <text x="412" y="252" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8">B</text>
-  <text x="412" y="276" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">r × d</text>
+  <text x="412" y="276" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">d × r</text>
 
   <circle cx="560" cy="180" r="24" fill="#12161c" stroke="#8a8a8a" stroke-width="1.5"/>
   <text x="560" y="187" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="18" font-weight="700" fill="#e8e8e8">+</text>

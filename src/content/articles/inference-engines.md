@@ -1,6 +1,6 @@
 ---
-title: "LLM 추론 엔진 완전 비교: vLLM·TGI·llama.cpp·Ollama"
-description: "vLLM, TGI, SGLang, llama.cpp, Ollama, TensorRT-LLM 등 주요 LLM 추론 엔진의 특징·성능·PagedAttention·Continuous Batching 원리와 시나리오별 선택 기준."
+title: "LLM 추론 엔진 비교: vLLM·TGI·llama.cpp·Ollama"
+description: "vLLM·SGLang·TGI·llama.cpp·Ollama·TensorRT-LLM을 스케줄러·양자화 포맷·구조화 출력 지원으로 견주고, 고르기 전에 답할 질문 넷과 같은 조건의 벤치마크 절차, 엔진을 갈아탈 때 드는 비용까지 정리한다."
 author: "PALDYN Team"
 pubDate: "2026-05-17"
 category: "ml-ops"
@@ -11,60 +11,86 @@ draft: false
 ---
 [지난 글](/articles/speculative-decoding)에서 투기적 디코딩으로 추론 속도를 높이는 알고리즘을 다뤘다. 이제 이를 실제 서비스에 올리는 도구인 **추론 엔진**을 살펴볼 차례다. vLLM, Hugging Face TGI, llama.cpp, Ollama, SGLang, TensorRT-LLM 등 선택지가 많아 혼란스러울 수 있다. 이 글에서는 각 엔진의 특징, 핵심 기술, 성능, 그리고 어떤 상황에서 무엇을 선택해야 하는지 구체적 기준을 제시한다.
 
-## 추론 엔진이 필요한 이유
+## 전용 엔진의 역할
 
-Hugging Face Transformers의 `model.generate()`로도 추론할 수 있다. 그런데 왜 전용 추론 엔진이 필요한가? 이유는 두 가지다.
+### 배칭과 처리량
 
-**배치 효율성**: `generate()`는 각 요청을 독립적으로 처리한다. 동시 요청이 10개라면 GPU가 10번 직렬로 처리한다. 전용 엔진은 Continuous Batching으로 10개 요청을 GPU 한 번의 Forward Pass에 섞어 처리한다.
+Hugging Face Transformers의 `model.generate()`로도 문장은 나온다. 그런데 이것을 웹 서버 뒤에 그대로 두고 사용자를 받으면 곧 벽에 부딪힌다. 이유를 보려면 낱말 셋을 먼저 잡아 둬야 한다. LLM은 토큰 하나를 만들 때마다 모델 전체를 한 번 통과하는데, 이 한 번의 통과가 **순전파**다. 여러 요청을 한 번의 순전파에 함께 실어 보내는 일이 **배칭**이고, 그렇게 해서 초당 만들어 내는 토큰 수가 **처리량**이다. 순전파 한 번의 비용은 대부분 모델 안의 숫자, 곧 가중치를 GPU 메모리에서 읽어 오는 데 들고, 가중치는 요청이 하나든 서른둘이든 한 번만 읽으면 된다. 그래서 배칭은 거의 공짜로 처리량을 올리는 수단이다.
 
-**메모리 효율성**: Transformers는 각 요청에 최대 컨텍스트 길이만큼 KV 캐시를 미리 예약한다. 실제 사용량과 무관하게. 64K 컨텍스트를 지원하는 모델이라면 짧은 응답에도 64K 분량의 GPU 메모리가 예약된다. PagedAttention 같은 기술이 이를 해결한다.
+`generate()`를 그냥 두면 요청마다 순전파를 따로 돌리거나, 고정된 묶음을 만들어 한꺼번에 돌린다. 앞쪽은 GPU가 가중치를 읽는 동안 계산 유닛 대부분이 쉬고, 뒤쪽은 묶음 안에서 가장 긴 응답이 끝날 때까지 나머지가 기다린다. 사용자가 느끼는 지연도 함께 나빠진다. 요청을 보내고 첫 토큰이 화면에 찍힐 때까지의 시간을 **TTFT**(Time To First Token)라 하는데, 앞 묶음이 끝나기를 기다리는 동안 이 값이 그대로 늘어난다. 처리량은 서버가 얼마나 많이 만드느냐이고 TTFT는 한 사람이 얼마나 오래 기다리느냐라서, 둘은 한쪽을 밀면 다른 쪽이 밀리는 사이다.
 
-## 핵심 기술 1: Continuous Batching
+### KV 캐시 예약
 
-전통적 정적 배치는 한 배치의 모든 요청이 끝날 때까지 다음 요청이 기다려야 한다. 500 토큰 요청 하나가 10 토큰 요청 7개를 막는 상황이 발생한다. **Continuous Batching**(Iteration-level Scheduling)은 각 Forward Pass(iteration) 단위로 배치를 재구성한다. 완료된 요청은 즉시 제거하고 대기 중인 요청을 빈 슬롯에 채운다. GPU 활용률이 크게 향상된다.
+두 번째 벽은 메모리다. 트랜스포머는 다음 토큰을 만들 때 앞 토큰들의 키·값 벡터를 다시 쓰므로, 한 번 계산한 것을 GPU 메모리에 쌓아 둔다. 이것이 **KV 캐시**이고, 대화가 길어질수록 토큰 수에 비례해 자란다. Llama 3.1 8B로 크기를 세 보면 층 32개, KV 헤드 8개, 헤드 차원 128, FP16(2바이트)이므로 토큰 하나에
 
-## 핵심 기술 2: PagedAttention
+$$2 \times 32 \times 8 \times 128 \times 2 = 131{,}072 \text{ 바이트} \approx 128\text{KB}$$
 
-vLLM이 도입한 **PagedAttention**은 운영체제의 가상 메모리 페이지 개념을 KV 캐시에 적용한다. KV 캐시를 고정 크기 블록(보통 16~32 토큰)으로 나눠 관리한다. 요청은 실제 필요한 블록만 동적으로 할당받는다.
+가 든다. 맨 앞의 2는 키와 값 두 벌이라는 뜻이다. 8K 토큰짜리 대화 하나면 1GB다.
+
+24GB 카드에 이 모델을 FP16으로 올리면 가중치가 16GB를 먹는다. 엔진이 쓰기로 한 90% 가운데 남는 몫은 5.6GB 남짓, 토큰으로 4만 개 조금 넘는 양이다. 요청마다 최대 길이 8K를 미리 예약하면 동시에 다섯 명만 받는다. 실제 대화가 평균 1K 토큰에서 끝난다면 같은 메모리로 마흔 명을 받을 수 있었는데, 예약 방식 탓에 잡아 둔 자리의 8분의 7이 빈 채로 묶인다. 전용 엔진이 하는 일은 결국 이 둘이다 — 순전파를 요청으로 꽉 채우는 일, 그리고 KV 캐시를 실제로 쓰는 만큼만 잡는 일. 두 가지를 매 순간 결정하는 부품이 다음 절의 스케줄러다.
+
+## 스케줄러
+
+엔진들은 겉으로 같은 기술 이름을 내건다. 연속 배칭, PagedAttention, FlashAttention. 그런데 같은 모델을 같은 카드에 올려도 숫자가 갈린다. 갈리는 자리는 **스케줄러**, 곧 매 순전파 직전에 「이번 걸음에 어떤 요청을 몇 토큰씩 넣을지」를 정하는 부품이다. 연산 커널은 엔진끼리 서로 빌려 쓰는 일이 많지만, 이 결정 규칙은 엔진마다 제각각이다.
+
+### 연속 배칭
+
+고정 배치에서는 묶음의 모든 요청이 끝나야 다음 묶음이 들어온다. 500토큰을 쓰는 요청 하나가 10토큰짜리 일곱을 붙잡아 두는 식이다. **연속 배칭**은 묶음을 순전파 한 걸음마다 다시 짠다. 끝난 요청은 그 걸음에서 바로 빼고, 대기열의 요청을 빈자리에 채운다. 반복 단위로 스케줄한다고 해서 iteration-level scheduling이라고도 부르고, TensorRT-LLM 문서는 같은 것을 in-flight batching이라 부른다. 이름은 셋이지만 하는 일은 하나다. 걸음마다 무엇이 바뀌는지는 [연속 배칭](/articles/serving-continuous-batching)에서 자세히 다룬다.
+
+### 페이지 단위 캐시
+
+vLLM이 들고나온 **PagedAttention**은 운영체제의 가상 메모리처럼 KV 캐시를 16토큰 안팎의 고정 크기 블록으로 쪼개고, 요청마다 블록 표로 잇는다. 요청은 토큰이 늘어나는 만큼 블록을 하나씩 받으므로 앞에서 본 「잡아 두고 노는」 예약이 사라진다. 같은 시스템 프롬프트로 시작하는 요청들은 블록 표만 베껴 앞부분 블록을 함께 쓸 수도 있다. 지금은 주요 GPU 엔진이 모두 비슷한 블록 관리를 갖췄으므로, 이것 자체는 더 이상 엔진을 가르는 기준이 아니다. 구조는 [PagedAttention](/articles/serving-paged-attention)에 있다.
+
+![PagedAttention 메모리 관리](/assets/posts/inference-engines-architecture.svg)
+
+### 프리필과 디코드
+
+요청 하나는 두 국면을 지난다. 프롬프트 전체를 한꺼번에 읽어 KV 캐시를 채우는 **프리필**과, 그 뒤 토큰을 하나씩 만드는 **디코드**다. 프리필은 계산이 무겁고 디코드는 메모리 읽기가 무겁다. 긴 프롬프트가 들어왔을 때 그 프리필을 한 걸음에 다 넣으면 그동안 디코드 중이던 다른 요청들의 토큰이 멈추고, 미루면 새 요청의 TTFT가 늘어난다. 프리필을 잘게 나눠 디코드 사이사이에 끼우는 분할 프리필(chunked prefill)이 그 타협인데, 조각을 얼마로 자를지가 엔진과 설정마다 다르다. 메모리가 모자랄 때 어느 요청을 잠시 내보내고 나중에 다시 계산할지, 곧 선점도 스케줄러의 몫이다.
+
+vLLM에서 이 판단을 움직이는 손잡이는 아래 몇 개다. 메모리 비율이 KV 캐시 몫을, 최대 동시 시퀀스 수가 한 걸음에 실을 요청 수의 상한을 정한다.
 
 ```python
 from vllm import LLM, SamplingParams
 
-# vLLM 기본 사용 - PagedAttention이 자동으로 적용됨
 llm = LLM(
     model="meta-llama/Llama-3.1-8B-Instruct",
-    max_model_len=8192,
-    gpu_memory_utilization=0.90,   # GPU 메모리 90% 사용
-    max_num_seqs=256,               # 최대 동시 시퀀스 수
+    max_model_len=8192,             # 요청 하나의 최대 길이
+    gpu_memory_utilization=0.90,    # 가중치를 뺀 나머지가 KV 캐시 몫
+    max_num_seqs=256,               # 한 걸음에 실을 요청 수의 상한
+    enable_chunked_prefill=True,    # 긴 프리필을 쪼개 디코드 사이에 끼운다
 )
 
-sampling_params = SamplingParams(temperature=0.7, max_tokens=512)
-prompts = ["Python 데코레이터를 설명해줘", "서울의 역사를 알려줘"]
-outputs = llm.generate(prompts, sampling_params)
+outputs = llm.generate(
+    ["Python 데코레이터를 설명해줘", "서울의 역사를 알려줘"],
+    SamplingParams(temperature=0.7, max_tokens=512),
+)
 for out in outputs:
     print(out.outputs[0].text)
 ```
 
-![LLM 추론 엔진 비교](/assets/posts/inference-engines-comparison.svg)
+### 접두사 재사용
 
-## vLLM: GPU 서버의 사실상 표준
+SGLang이 앞서 나간 자리가 여기다. SGLang의 RadixAttention은 지나간 요청들의 KV 캐시를 접두사 트리로 보관해 두고, 새 요청의 앞부분이 트리에 있으면 그만큼 프리필을 건너뛴다. 스케줄러도 캐시를 많이 재사용하는 요청부터 꺼내도록 차례를 바꾼다. 같은 시스템 프롬프트, 같은 문서를 두고 여러 번 묻는 에이전트·RAG 작업에서 효과가 크고, 프롬프트가 매번 다른 작업에서는 거의 차이가 없다. vLLM도 자동 접두사 캐싱을 갖추고 있어 지금의 차이는 기능의 유무보다 정책과 기본값에서 난다. 그래서 「어느 엔진이 더 빠른가」는 엔진에 대한 질문이 아니라 내 요청이 어떤 모양인가에 대한 질문이다.
 
-**vLLM**은 현재 GPU 기반 LLM 서빙에서 가장 널리 사용되는 엔진이다. PagedAttention, Continuous Batching, Flash Attention을 통합했고, OpenAI API 호환 서버를 내장한다.
+## 엔진 지형
+
+![LLM 추론 엔진 지형](/assets/posts/inference-engines-comparison.svg)
+
+### vLLM과 SGLang
+
+**vLLM**은 GPU 서빙에서 가장 널리 쓰이는 오픈소스 엔진이다. 받는 모델 구조와 양자화 포맷이 가장 넓고, NVIDIA 말고도 AMD ROCm 같은 여러 가속기를 지원하며, OpenAI 호환 API 서버를 내장한다. 새 모델이 공개된 날 바로 돌아가는 경우가 많다는 것이 실무에서 가장 큰 장점이다. 설정을 하나씩 짚는 일은 [vLLM](/articles/serving-vllm)에서 한다.
 
 ```bash
 pip install vllm
 
-# OpenAI 호환 API 서버 실행
-python -m vllm.entrypoints.openai.api_server \
-  --model meta-llama/Llama-3.1-8B-Instruct \
-  --quantization awq \
+# OpenAI 호환 API 서버
+vllm serve meta-llama/Llama-3.1-8B-Instruct \
   --tensor-parallel-size 2 \
   --max-model-len 32768 \
   --port 8000
 ```
 
 ```python
-# OpenAI 클라이언트로 그대로 호출 가능
 from openai import OpenAI
 
 client = OpenAI(base_url="http://localhost:8000/v1", api_key="dummy")
@@ -76,93 +102,144 @@ resp = client.chat.completions.create(
 print(resp.choices[0].message.content)
 ```
 
-![vLLM PagedAttention 메모리 관리](/assets/posts/inference-engines-architecture.svg)
+**SGLang**은 같은 자리를 두고 vLLM과 겨루는 엔진이다. 앞 절의 RadixAttention과 빠른 구조화 출력이 강점이고, 역시 OpenAI 호환 서버를 띄운다. 겹치는 앞부분이 많은 작업이라면 먼저 재 볼 후보다. 두 엔진의 처리량 순위는 판마다, 모델마다, 작업마다 뒤바뀌므로 「SGLang이 더 빠르다」나 「vLLM이 더 빠르다」는 문장은 조건이 붙어 있지 않으면 믿지 않는다. 내부는 [SGLang](/articles/serving-sglang)에서 다룬다.
 
-## TGI: Hugging Face 생태계의 서빙 엔진
+### TGI
 
-**Text Generation Inference**(TGI)는 Hugging Face가 만든 프로덕션 서빙 솔루션이다. Hugging Face Hub의 모델을 Docker로 바로 배포할 수 있어 HF 생태계와의 통합이 뛰어나다.
+**TGI**(Text Generation Inference)는 Hugging Face가 만든 서빙 엔진으로, Hub의 모델 이름 하나로 Docker 컨테이너를 띄우는 편의가 강점이었다. 연속 배칭, 한 층의 계산을 여러 GPU에 쪼개 싣는 텐서 병렬, 문법 제약 출력도 일찍 갖췄다. 다만 지금 TGI는 유지보수 모드에 들어가 작은 버그 수정과 문서 개선만 받고, Hugging Face 스스로 새 서빙에는 vLLM이나 SGLang을 권한다. 그사이 TGI는 TensorRT-LLM·llama.cpp 같은 다른 엔진을 백엔드로 갈아 끼우는 구조로도 넓어졌다 — 앞단의 라우터는 TGI이고 계산은 다른 엔진이 하는 꼴이다. 이미 운영 중이라면 당장 옮길 이유는 없지만, 새로 고를 때 첫 후보는 아니다. 인자 하나하나의 뜻은 [TGI](/articles/inference-tgi)에 있다.
 
-```bash
-# Docker로 TGI 실행
-docker run --gpus all \
-  -p 8080:80 \
-  -v $HF_HOME:/root/.cache/huggingface \
-  ghcr.io/huggingface/text-generation-inference:latest \
-  --model-id meta-llama/Llama-3.1-8B-Instruct \
-  --quantize awq \
-  --max-input-length 4096 \
-  --max-total-tokens 8192
-```
+### llama.cpp와 Ollama
+
+**llama.cpp**는 C/C++로 쓴 추론 엔진이다. CPU의 SIMD 명령, Apple Silicon의 Metal, CUDA·ROCm·Vulkan을 한 코드로 받고, 자기 포맷인 GGUF로 줄인 모델을 노트북 메모리 안에 넣는다. GPU가 없거나 약한 기계에서 쓸 만한 속도를 내는 거의 유일한 계열이다. 내장 서버도 슬롯 몇 개를 두고 연속 배칭을 하지만, 수십 명을 받는 GPU 서버 엔진과는 겨냥하는 규모가 다르다.
+
+**Ollama**는 모델을 이름으로 내려받고 데몬으로 띄워 주는 도구다. llama.cpp를 감싸는 도구로 출발했고 지금도 같은 GGUF 파일과 같은 텐서 라이브러리를 쓰지만, 근래 판은 상당수 모델을 자체 엔진으로 돌린다. 그래서 「Ollama는 llama.cpp의 껍데기」라고 단정하면 틀린다. 설치가 가장 쉬워 개발·시연·개인 사용의 기본값이다.
+
+### TensorRT-LLM
+
+**TensorRT-LLM**은 NVIDIA가 만든 엔진으로, 자사 GPU 세대마다 맞춘 커널과 FP8·FP4 같은 낮은 정밀도를 빠르게 받는다. 대신 NVIDIA 하드웨어에서만 돌고, 전통적으로는 모델을 GPU 종류와 정밀도에 맞춰 엔진 파일로 빌드한 뒤 띄웠다. 근래 판은 PyTorch 기반 경로를 더해 이 문턱을 낮췄지만, 손댈 설정 면은 여전히 가장 넓다. 같은 카드에서 끝까지 짜내야 하는 대규모 운영이라면 재 볼 값어치가 있고, 그 이득이 뒤에서 볼 이전·운영 비용을 넘는지는 실제로 재야 안다. NVIDIA의 Triton Inference Server 뒤에 두는 배치가 흔하다.
+
+## 선택 기준
+
+엔진 이름부터 견주기 시작하면 장단점 목록만 길어진다. 순서를 뒤집어 내 상황에 대한 질문 넷에 먼저 답하면 후보가 둘 안쪽으로 준다.
+
+![추론 엔진을 고르는 순서](/assets/posts/inference-engines-decision.svg)
+
+### 동시 사용자 수
+
+첫 질문은 한 번에 몇 개의 요청이 들어오는가다. 한 사람이 쓰거나 많아야 두셋이면 연속 배칭이 벌어 주는 것이 거의 없다. 배치에 넣을 요청이 애초에 없기 때문이다. 이때는 설치와 운영이 가벼운 llama.cpp나 Ollama가 맞다. 동시 요청이 수십을 넘기 시작하면 스케줄러의 품질이 처리량을 가르므로 vLLM·SGLang 같은 GPU 서버 엔진으로 간다.
+
+사이의 회색 지대에서 가장 자주 잘못 고른다. 사내 도구를 Ollama로 시작했다가 사용자가 늘면서 대기열이 쌓이는 경우다. Ollama도 병렬 요청 수를 늘릴 수는 있지만, 수십 명을 받을 것이 보이는 자리라면 처음부터 서버 엔진을 고르는 편이 나중의 이전 비용을 아낀다. 이 단계에서 하나 더 따진다 — 트래픽이 적으면 직접 띄우는 것보다 상용 API가 총비용에서 싼 경우가 많다. 엔진을 고르기 전에 직접 띄우는 것이 맞는지부터 계산한다.
+
+### 모델 크기
+
+두 번째는 모델이 어디에 들어가는가다. 가중치 크기는 파라미터 수에 파라미터당 바이트를 곱하면 나온다. 70B 모델은 FP16(2바이트)으로 140GB라 80GB 카드 두 장에 올려도 KV 캐시 자리가 20GB 안쪽으로 빠듯하고, 4비트로 줄이면 35~40GB라 한 장에 들어간다. 여러 카드에 나눠야 하면 텐서 병렬을 얼마나 잘 받는지가 기준에 들어오고, 이 지점에서 노트북용 엔진은 후보에서 빠진다. 반대로 8B 이하의 작은 모델이면 메모리가 병목이 아니어서 엔진 사이의 차이가 작아진다. 작은 모델로 잰 벤치마크를 큰 모델의 선택 근거로 쓰면 안 되는 이유가 이것이다.
+
+### 하드웨어
+
+세 번째는 어떤 칩 위에서 도는가다. NVIDIA GPU면 모든 엔진이 열려 있다. AMD GPU면 vLLM과 SGLang이 ROCm을 받고 TensorRT-LLM은 빠진다. Apple Silicon 맥이나 CPU 서버면 llama.cpp 계열이 사실상 답이다. 같은 NVIDIA 안에서도 세대가 선택을 흔든다. FP8 연산을 하드웨어가 직접 받는 것은 Ada·Hopper 세대부터라, A100 같은 앞 세대에서는 FP8 체크포인트를 올려도 기대만큼 빨라지지 않거나 다른 경로로 돈다.
+
+### 출력 형식 제약
+
+네 번째는 출력이 정해진 꼴을 지켜야 하는가다. 응답을 사람이 읽는 채팅이면 이 질문은 건너뛴다. 응답을 프로그램이 받아 JSON으로 파싱하거나 함수를 부르는 데 쓴다면, 엔진이 출력 형식을 강제하는 방식과 그 비용이 선택 기준이 된다. 형식을 지키는지는 이제 대부분의 엔진에서 「된다」로 답이 나오므로, 실제로 가르는 것은 다음 절에서 볼 속도와 모델 지원이다.
+
+## 지원 기능 차이
+
+### 양자화 포맷
+
+**양자화**는 가중치를 16비트보다 적은 비트로 줄여 담는 일이고, 줄이는 방법마다 파일 형식과 그것을 읽는 커널이 다르다. 엔진 선택이 뒤집히는 일이 이 자리에서 잦다. GGUF는 llama.cpp의 포맷이라 llama.cpp와 Ollama에서 가장 잘 돈다. vLLM에도 GGUF를 읽는 길이 있지만 실험적 지원이라 주력 경로가 아니다. 반대로 AWQ·GPTQ·FP8 체크포인트는 vLLM·SGLang의 주 무대이고, llama.cpp에서 쓰려면 원본 가중치에서 GGUF로 다시 만들어야 한다. TensorRT-LLM은 NVIDIA 도구로 자기 방식의 양자화를 거친 체크포인트를 쓴다.
+
+그래서 실제 결정은 「어느 엔진이 좋은가」가 아니라 「내가 쓸 체크포인트가 어떤 꼴로 나와 있는가」에서 시작될 때가 많다. 공개 모델이 AWQ와 GGUF로만 올라와 있으면, 직접 양자화할 보정 데이터와 시간이 없는 팀에게는 그 둘을 받는 엔진만 남는다. 같은 4비트라도 포맷마다 품질이 조금씩 다르므로, 엔진을 바꾸면서 포맷까지 바꿨다면 품질도 다시 잰다. 포맷별 차이는 [AWQ와 GPTQ](/articles/quantization-awq-gptq), [GGUF](/articles/quantization-gguf)에서 다룬다.
+
+### 구조화 출력
+
+**구조화 출력**은 모델 응답이 JSON 스키마나 정규식 같은 정해진 꼴을 반드시 지키게 하는 기능이다. 엔진은 디코드 걸음마다 그 꼴에 어긋나는 토큰의 확률을 0으로 지우는 **제약 디코딩**으로 이를 구현한다. 지금은 주요 엔진이 모두 갖췄다. vLLM과 SGLang은 xgrammar 같은 문법 엔진을 백엔드로 쓰고 OpenAI 호환 API의 `response_format`으로 JSON 스키마를 받는다. llama.cpp는 GBNF라는 자체 문법 표기를 쓰고 JSON 스키마를 그 문법으로 바꿔 준다. Ollama는 요청의 `format` 필드에 스키마를 넣는다.
 
 ```python
-# Python 클라이언트
-from huggingface_hub import InferenceClient
-
-client = InferenceClient(model="http://localhost:8080")
-for token in client.text_generation(
-    "한국의 전통 음식을 설명해줘",
-    max_new_tokens=200,
-    stream=True,
-):
-    print(token, end="", flush=True)
+resp = client.chat.completions.create(
+    model="meta-llama/Llama-3.1-8B-Instruct",
+    messages=[{"role": "user", "content": "김철수는 서울 출신 엔지니어다. 정보를 추출해줘."}],
+    response_format={
+        "type": "json_schema",
+        "json_schema": {
+            "name": "person",
+            "schema": {
+                "type": "object",
+                "properties": {"name": {"type": "string"}, "city": {"type": "string"}},
+                "required": ["name", "city"],
+            },
+        },
+    },
+)
 ```
 
-## SGLang: 구조화 생성 특화
+차이는 「되느냐」보다 비용에서 난다. 스키마를 처음 받으면 엔진은 그것을 토큰 단위 오토마톤으로 컴파일하는데, 복잡한 스키마일수록 이 컴파일이 첫 토큰 지연에 얹힌다. 같은 스키마를 되풀이해 쓰면 캐시가 그 비용을 지운다. 걸음마다 허용 토큰을 계산하는 비용은 배치 크기와 함께 커지므로, 구조화 출력 요청이 대부분인 서비스라면 반드시 그 조건으로 재야 한다. 원리는 [제약 디코딩](/articles/structured-output-constrained-decoding)에 있다.
 
-**SGLang**은 JSON 출력, 함수 호출, 복잡한 멀티스텝 생성에 특화된 엔진이다. Radix Attention으로 공통 프리픽스를 재사용해 배치 처리 효율을 높인다. 처리량 벤치마크에서 vLLM을 앞서는 경우가 많다.
+### 도구 호출
+
+**도구 호출**은 모델이 「이 함수를 이 인자로 불러 달라」는 응답을 내고, 서버가 그것을 OpenAI API의 `tool_calls` 필드로 돌려주는 기능이다. 모델마다 도구 호출을 적는 꼴이 다르므로, 엔진은 모델 계열별 파서로 출력을 읽어 구조로 바꿔야 한다. vLLM과 SGLang은 서버를 띄울 때 파서 이름을 지정하고, llama.cpp 서버는 모델의 채팅 템플릿을 읽어 처리한다.
+
+가장 흔한 실패는 파서와 모델이 어긋나는 경우다. 모델은 도구를 제대로 불렀는데 파서가 그 꼴을 못 알아봐 호출이 평범한 글자로 `content`에 섞여 나오고, 에이전트는 도구가 안 불린 줄 알고 다음 걸음으로 넘어간다. 오류가 아니라 엉뚱한 정상 응답으로 나타나서 늦게 발견된다. 새 모델을 올릴 때는 그 모델 계열의 파서가 엔진에 있는지부터 보고, 도구 호출이 든 시험 대화 몇 개를 배포 검사에 넣어 둔다.
+
+## 벤치마크 절차
+
+### 조건 고정
+
+엔진을 견줄 때 가장 흔한 실수는 서로 다른 것을 재는 것이다. 한 엔진은 FP16, 다른 엔진은 4비트, 한쪽은 최대 길이 32K이고 다른 쪽은 기본값 4K라면 그 숫자는 엔진이 아니라 설정을 비교한 것이다. 맞출 것은 넷이다.
+
+1. 같은 가중치와 같은 양자화 포맷
+2. 같은 카드 종류와 같은 카드 수
+3. 같은 최대 컨텍스트 길이와 메모리 비율
+4. 같은 입출력 길이 분포
+
+출력 길이는 종료 토큰을 무시하게 해서 고정하는 편이 안전하다. 그러지 않으면 한 엔진이 채팅 템플릿을 다르게 입혀 응답을 짧게 끝내는 것만으로 빨라 보인다. 포맷을 같게 맞출 수 없는 비교, 예를 들어 GGUF 대 AWQ라면 품질도 같은 평가 세트로 함께 재야 공정하다.
+
+### 지표
+
+재는 값은 처리량 하나가 아니다. TTFT, 토큰과 토큰 사이 간격(TPOT 또는 ITL로 부른다), 처리량을 재고, 각각을 평균이 아니라 백분위로 적는다. p50은 보통 사용자의 경험이고 p99는 백 명 중 가장 운 나쁜 한 명의 경험이다. 처리량이 높은 엔진이 TTFT의 p99에서 뒤지는 일이 흔하다. 배치를 크게 키우면 처리량은 오르지만 새 요청이 끼어들 자리가 줄기 때문이다. 채팅 서비스는 지연 쪽을, 밤새 도는 일괄 처리는 처리량 쪽을 본다.
+
+### 부하 곡선
+
+부하는 초당 요청 수를 낮은 값부터 올려 가며 걸고, 각 단계에서 위 지표를 기록한다. 그러면 엔진마다 처리량–지연 곡선이 하나씩 나온다. 비교는 곡선 위 아무 점이 아니라 「TTFT p99를 1초 아래로 지키면서 낼 수 있는 처리량」처럼 서비스 목표를 고정한 지점에서 한다. 목표를 안 정하고 최대 처리량만 견주면 실제로는 쓸 수 없는 지연 구간의 숫자를 고르게 된다.
+
+vLLM과 SGLang 모두 벤치마크 스크립트를 함께 내놓지만, 엔진마다 제 스크립트로 재면 측정 방식부터 달라진다. 한 도구로 두 서버를 다 잰다. 처음 몇 요청에는 그래프 컴파일과 캐시 예열이 섞이므로 버리고, 같은 측정을 세 번 이상 되풀이해 흔들림을 적어 둔다. 절차 전체는 [서빙 벤치마크](/articles/serving-benchmarking)에 있다.
+
+## 이전 비용
+
+엔진을 바꾸는 일은 실행 명령 한 줄을 바꾸는 일이 아니다. 함께 바뀌는 것이 셋이다.
+
+### API 표면
+
+vLLM, SGLang, llama.cpp 서버, Ollama 모두 OpenAI 호환 엔드포인트(`/v1/chat/completions`)를 갖췄으므로 기본 채팅 호출은 대개 주소만 바꿔도 돈다. 문제는 그 바깥이다. 구조화 출력과 샘플링의 확장 인자, 정지 토큰, 스트리밍 청크의 세부 필드, 토큰 사용량 집계가 엔진마다 조금씩 다르다. 채팅 템플릿도 엔진이 모델 파일에서 읽는 방식에 따라 갈려, 같은 메시지가 다른 프롬프트가 되어 다른 답을 낼 수 있다. 엔진 고유 API를 썼다면 차이는 더 크다.
 
 ```python
-from sglang import function, system, user, assistant, gen, set_default_backend
-from sglang.backend.runtime_endpoint import RuntimeEndpoint
-
-set_default_backend(RuntimeEndpoint("http://localhost:30000"))
-
-@function
-def extract_info(s, text):
-    s += system("정보를 JSON으로 추출하세요.")
-    s += user(f"텍스트: {text}")
-    s += assistant(gen("json", max_tokens=200, regex=r'\{.*\}'))
-
-state = extract_info.run(text="김철수는 서울 출신 소프트웨어 엔지니어다.")
-print(state["json"])
-```
-
-## 엔진별 사용 코드 패턴 비교
-
-```python
-# 같은 작업을 세 엔진으로 비교
-
-# 1. vLLM (Python API)
-from vllm import LLM, SamplingParams
-llm = LLM(model="Qwen/Qwen2.5-7B-Instruct")
-out = llm.generate(["안녕"], SamplingParams(max_tokens=100))
-
-# 2. TGI (HTTP API)
 import requests
+
+# TGI 고유 API
 resp = requests.post("http://localhost:8080/generate",
     json={"inputs": "안녕", "parameters": {"max_new_tokens": 100}})
 text = resp.json()["generated_text"]
 
-# 3. Ollama (REST API)
-import requests
+# Ollama 고유 API
 resp = requests.post("http://localhost:11434/api/generate",
     json={"model": "qwen2.5:7b", "prompt": "안녕", "stream": False})
 text = resp.json()["response"]
 ```
 
-## 선택 기준 요약
+요청 키도 응답 키도 다르다. 그래서 애플리케이션 코드는 처음부터 OpenAI 호환 표면만 쓰고, 엔진 고유 기능은 어댑터 한 겹 뒤에 가둬 두면 이전 비용이 준다. 표면을 어떻게 설계하는지는 [서빙 API](/articles/serving-api-design)에서 다룬다.
 
-**GPU가 있는 프로덕션 서버**: vLLM이 첫 번째 선택이다. pip 설치 후 5분이면 OpenAI 호환 API 서버가 뜬다. 처리량 최고, 설정 최소.
+### 배포 형태
 
-**Hugging Face Hub 모델을 빠르게 서빙**: TGI가 Docker 한 줄로 해결한다. HF Inference Endpoints도 TGI 기반이다.
+배포 단위도 엔진마다 다르다. vLLM·SGLang은 pip로 설치하는 파이썬 패키지이자 공식 Docker 이미지이고, TGI는 Docker 이미지, llama.cpp는 직접 빌드하는 바이너리, Ollama는 상주 데몬, TensorRT-LLM은 GPU별로 엔진을 만들어 내는 빌드 단계가 붙는 경우가 많다. 엔진을 바꾸면 컨테이너 이미지, CUDA와 드라이버 판 맞춤, 모델 파일을 두는 위치와 내려받는 방식, 기동 시간이 함께 바뀐다.
 
-**JSON 구조화 출력이 중요한 서비스**: SGLang이 적합하다. 함수 호출, 에이전트 파이프라인에 특화.
+기동 시간은 오토스케일링에서 특히 중요하다. 새 인스턴스가 가중치를 올리고 그래프를 준비해 첫 요청을 받기까지 몇 분이 걸리면, 인스턴스를 늘리는 판단을 그만큼 일찍 내려야 한다. 엔진을 바꾸면서 이 시간이 두 배가 됐다면 처리량이 조금 오른 것보다 급증 구간의 대기열이 더 크게 보일 수 있다.
 
-**개발·테스트·개인 사용**: Ollama가 가장 쉽다. GUI 앱(Open WebUI, LM Studio)과 바로 연동.
+### 운영 지표
 
-**CPU 또는 VRAM이 없는 환경**: llama.cpp + GGUF가 유일한 선택. 다음 글에서 상세히 다룬다.
+엔진은 Prometheus 같은 수집기에 대기열 길이, 실행 중 요청 수, KV 캐시 사용률, TTFT 분포를 내보내지만, 이름과 정의가 엔진마다 다르다. 대시보드와 알림, 그리고 대기열 길이로 인스턴스를 늘리는 오토스케일링 규칙이 모두 그 이름에 묶여 있으므로, 엔진을 바꾸는 날 한꺼번에 깨진다. 더 나쁜 것은 이름만 같고 정의가 다른 경우다. 「캐시 사용률 90%」가 한 엔진에서는 선점 직전이고 다른 엔진에서는 평상시일 수 있다.
 
-**NVIDIA 하드웨어 최고 성능 필요**: TensorRT-LLM. 설정이 복잡하지만 처리량이 가장 높다.
+그래서 이전 계획에는 옛 지표와 새 지표의 대응표를 만들고, 새 엔진을 옛 엔진 옆에 띄워 같은 트래픽 일부를 흘리며 두 대시보드를 나란히 보는 기간을 넣는다. 이 셋을 다 치르고도 남는 이득이 앞 절의 벤치마크에서 확인될 때만 옮긴다. 이득이 몇 퍼센트라면 대개 옮기지 않는 쪽이 싸다.
+
+로컬 쪽 두 도구, llama.cpp와 Ollama는 다음 글에서 같은 자리마다 짝지어 자세히 다룬다.
 
 ---
 
