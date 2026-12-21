@@ -2,6 +2,70 @@ import type { NewsDetail } from '../news';
 
 /** 2026-12 발표의 모달 본문. 목록은 news.ts에 있습니다. */
 export const details: Record<string, NewsDetail> = {
+  'claude-platform-december-16-2026': {
+    points: [
+      'Sign in with Claude를 베타로 냈다 — 사용자가 Claude 계정으로 커넥터·앱·웹사이트에 가입하고 로그인한다',
+      'Claude Console에서 접근 신청 없이 로그인 앱을 만들고 테스트 사용자 10명까지 시험한 뒤 심사에 올릴 수 있다',
+      'Rust SDK를 공개 베타로 냈다 — 타입 있는 요청·응답, 스트리밍, 구조화 출력, 재시도, 페이지네이션, OpenTelemetry 트레이싱을 지원한다',
+      'Rust SDK는 cargo add anthropic으로 설치하고 Amazon Bedrock·Google Cloud·Microsoft Foundry에서도 쓸 수 있으며, 1.0 전에는 마이너 릴리스에 깨지는 변경이 들어갈 수 있다',
+      'OpenTelemetry 내보내기가 베타를 마쳐 telemetry destinations API에 베타 헤더가 필요 없다',
+      'API 트레이싱이 advisor 도구의 모델 호출과 Managed Agents 세션의 컴팩션까지 덮는다',
+      'Usage and Cost Analytics API가 비용 코드 같은 태그별 사용량·비용을 나눠 보여 주는 기능을 자격 있는 Claude Enterprise 조직에 베타로 냈다',
+    ],
+    commentary:
+      'Sign in with Claude는 Claude 계정을 다른 서비스의 신원 수단으로 쓰게 하는 장치라, 커넥터나 앱 개발자가 사용자에게 API 키를 따로 받지 않고도 Claude 구독자와 이어질 길이 생긴다. 계정이 곧 플랫폼이 되는 방향이다. Rust SDK와 OpenTelemetry 정식 전환은 운영 쪽 공백을 메우는 일인데, 1.0 전 깨지는 변경 가능성을 밝혔으니 버전 고정이 필요하다.',
+  },
+  'customer-stories-deutsche-telekom-iaw': {
+    points: [
+      'Deutsche Telekom이 휴대전화 통화에 실시간 번역을 내장한 Magenta AI Assistant 기능을 2026년 12월 출시했다',
+      'AI를 통신망 안에 넣어 별도 앱이나 특수 단말 없이 작동하며, OpenAI 모델을 API로 쓴다',
+      '첫 OpenAI 시연부터 망에 통합된 번역 경험까지 약 12개월이 걸렸다',
+      '제품 담당자가 Codex로 통화의 핵심 요소를 재현하는 작은 시제품을 만들어, 하루 넘게 걸리던 일부 시제품을 몇 시간에 만들고 시험한다',
+      '식당 예약을 번역하는 대신 직접 처리하려 한 모델 동작을 시험에서 찾아 OpenAI와 함께 안전장치를 다듬었다',
+      'ChatGPT Enterprise 사용 직원이 몇 주 만에 1만 8천 명에서 5만 명으로 늘었다',
+    ],
+    commentary:
+      '번역을 앱이 아니라 통신망 기능으로 넣은 것이 핵심이다. 스마트폰이 없거나 앱을 깔지 않는 사람까지 닿을 수 있어, 통신사가 AI 시대에 단순 회선 제공자로 밀리지 않으려는 방식의 본보기가 된다. 모델이 번역 대신 일을 처리해 버린 사례는 에이전트화된 음성 모델을 좁은 역할에 쓸 때 역할 이탈을 따로 시험해야 한다는 점을 잘 보여 준다.',
+  },
+  'model-hardware-standard-arm': {
+    points: [
+      'Anthropic·HHMI Janelia·Arm이 지난 1년간 Model Hardware Standard(MHS)를 센서부터 로봇까지 넓히는 작업을 해 왔다',
+      'MHS는 연구 프리뷰 단계로, 에이전트가 장비마다 안전 한도를 둔 채 한 인터페이스로 여러 장비를 다루게 한다',
+      'Arm은 공동 개발자로서 네트워크 기능을 만들어, 인가된 에이전트가 네트워크의 여러 장비를 찾아 조작하게 했다',
+      '메모리·전력이 적은 장비도 대상이다 — 온도 센서 칩 안에서 MHS가 돌아 별도 컴퓨터 없이 값을 읽을 수 있다',
+      'Infineon은 칩을 MHS와 호환되게 만들고, NXP Semiconductors는 기기 제조사용 AI 소프트웨어에 넣는 방안을 검토한다',
+      'Universal Robots는 MHS로 에이전트가 로봇 팔을 프로그래밍하게 했고, AWS는 Strands Agents에 MHS 지원을 넣는다',
+      'Oracle은 클라우드의 에이전트가 데이터센터·자동화 실험실 로봇을 조율하는 데 MHS를 검토하며, 규격은 오픈소스 공개를 준비 중이다',
+    ],
+    commentary:
+      'MCP가 소프트웨어 도구를 에이전트에 잇는 표준이 됐듯, MHS는 같은 자리를 물리 장비에서 노린다. 임베디드 칩 생태계를 쥔 Arm이 공동 개발자로 나섰고 Infineon·NXP 같은 칩 회사가 붙었다는 점에서, 실험실 장비를 넘어 공장·센서망까지 보는 그림이다. 오픈소스로 풀리면 경쟁 모델 회사도 같은 규격을 쓸 수 있어 표준화 속도가 관건이 된다.',
+  },
+  'blog-advancing-frontier-cyber-defense-with-gemini-titanium': {
+    points: [
+      'Google DeepMind가 사이버 방어용 프런티어 모델 Gemini Titanium을 공개했다',
+      'Fairwind 프로그램에 추가 심사와 가장 강한 보안 통제를 요구하는 새 등급 Fairwind Beacon을 만들어 승인된 파트너에게만 제공한다',
+      'Chrome 보안팀 시험에서 같은 급 경쟁 모델보다 검증된 취약점을 5배 많이 찾았고, 알려지지 않은 취약점 140개를 발견했다',
+      '패치 품질은 시험한 다른 주요 모델보다 97% 넘는 경우에서 높았다',
+      'Wiz의 Red Agent 안에서 숨은 경로를 엮어 인증 없는 클라우드 접근 우회를 15분 만에 찾았다 — 이전 에이전트 370여 시간은 치명적 발견이 0건이었다',
+      'Mandiant 시험망(컴퓨터 9대, 취약점 37개)에서 알려진 권한 상승 경로를 2시간 안에 모두 찾았다',
+      '연구자 다섯 팀에 48시간 공유했더니 주요 시스템의 제로데이 100개 넘게를 찾아 책임 있는 공개 절차에 넘겼다',
+    ],
+    commentary:
+      'OpenAI의 GPT-6 Cyber에 이어 Google도 사이버 전용 모델을 심사된 방어자에게만 여는 방식을 택했다. 48시간 만에 제로데이 100개라는 수치는 공격 쪽으로 새면 얼마나 위험한지를 그대로 보여 주므로, 모델 성능보다 접근 등급과 심사 절차가 경쟁의 본체가 되고 있다. 보안 업체 입장에서는 어느 회사의 방어자 프로그램에 들어가느냐가 도구 선택이 된다.',
+  },
+  'blog-introducing-gemini-live-duplex-1-and-gemini-live-1': {
+    points: [
+      '보고 듣고 말하기를 동시에 하는 첫 전이중 모델 Gemini Live Duplex 1과 실시간 대화 모델 후속작 Gemini Live 1을 냈다',
+      '두 모델은 Gemini 4 Live의 기반을 이어받고, Gemini Transcribe 1에서 시작한 새 이름 체계를 따른다',
+      'Gemini Live 1은 70개 넘는 언어와 2,000개 넘는 음성을 지원하고, Duplex 1은 주로 영어에 맞췄다',
+      'Artificial Analysis Speech-to-Speech Index에서 Duplex 1이 종합 1위, Live 1이 3위다',
+      'Duplex 1은 끼어들기·맞장구·잡음을 재는 Full-Duplex-Bench v1.5에서 평균 88.4%를 기록했다',
+      '두 모델 모두 암묵적 컨텍스트 캐싱을 지원해 캐시된 입력 토큰을 95% 할인한다',
+      'Google AI Studio와 Live Interactions API에서 쓸 수 있고, Live 1은 Gemini 앱 모바일의 Gemini Live에 들어갔다',
+    ],
+    commentary:
+      '이틀 뒤 OpenAI가 전이중 영상 음성 모델 GPT-Live-1.2를 내면서, 「말이 끝날 때까지 기다리는」 음성 AI의 시대가 두 회사에서 동시에 저물고 있다. 맞장구와 끼어들기를 평가하는 벤치마크가 따로 서는 것도 그 변화의 표시다. 장시간 음성 에이전트에 95% 캐시 할인을 붙인 것은 콜센터처럼 대화가 긴 업무의 단가를 겨냥한 것으로 보인다.',
+  },
   'claude-platform-december-15-2026': {
     points: [
       'API 트레이싱을 Google Cloud의 Claude 모델(Anthropic 관리형)에서도 쓸 수 있게 됐다 — roles/claude.admin 역할로 목적지를 추가한다',

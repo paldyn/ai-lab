@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-15';
+export const globalNewsUpdatedAt = '2026-12-16';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,96 @@ export const globalNewsUpdatedAt = '2026-12-15';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'claude-platform-december-16-2026',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Sign in with Claude 베타·Rust SDK 공개 베타 출시',
+    summary:
+      'Anthropic이 사용자가 Claude 계정으로 외부 커넥터·앱·웹사이트에 가입하고 로그인하는 Sign in with Claude를 베타로 내고, Rust SDK를 공개 베타로 냈다. ' +
+      'OpenTelemetry 내보내기도 같은 날 베타를 마쳤다.',
+    publishedAt: '2026-12-16',
+    collectedAt: '2026-12-22',
+    category: 'Product',
+    signal: '플랫폼 변경',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview#december-16-2026',
+  },
+  {
+    id: 'customer-stories-deutsche-telekom-iaw',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'Deutsche Telekom, OpenAI 모델로 통화 중 실시간 번역을 망에 내장',
+    summary:
+      'Deutsche Telekom이 OpenAI 모델을 API로 써서 별도 앱 없이 휴대전화 통화에서 실시간 번역을 하는 Magenta AI Assistant 기능을 2026년 12월 출시했다고 OpenAI가 소개했다. ' +
+      '시제품 일부는 Codex로 하루 넘게 걸리던 것을 몇 시간에 만든다.',
+    publishedAt: '2026-12-16',
+    collectedAt: '2026-12-22',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/deutsche-telekom-iaw',
+  },
+  {
+    id: 'model-hardware-standard-arm',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Anthropic·Arm, 장비 조작 규격 MHS를 칩·로봇·클라우드로 확대',
+    summary:
+      'Anthropic이 Arm, HHMI Janelia와 함께 AI 에이전트가 물리 장비를 다루는 규격 Model Hardware Standard(MHS)를 센서부터 로봇 군단까지 넓히고 있다고 밝혔다. ' +
+      'Infineon·Universal Robots·AWS 등이 도입을 진행하며, 규격은 오픈소스로 공개할 준비 중이다.',
+    publishedAt: '2026-12-16',
+    collectedAt: '2026-12-22',
+    category: 'Product',
+    signal: '하드웨어 제어 표준',
+    url: 'https://www.anthropic.com/news/model-hardware-standard-arm',
+  },
+  {
+    id: 'blog-advancing-frontier-cyber-defense-with-gemini-titanium',
+    source: 'Google DeepMind',
+    kind: 'model',
+    title: 'Google DeepMind, 사이버 방어 전용 모델 Gemini Titanium 제한 공개',
+    summary:
+      'Google DeepMind가 사이버 방어용 프런티어 모델 Gemini Titanium을 공개했다. ' +
+      '추가 심사를 거친 파트너만 쓰는 Fairwind 프로그램의 새 등급 Fairwind Beacon으로 제공하며, Chrome 팀 시험에서 알려지지 않은 취약점 140개를 찾았다.',
+    publishedAt: '2026-12-16',
+    collectedAt: '2026-12-22',
+    category: 'Domain',
+    signal: '사이버 방어 모델',
+    url: 'https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium',
+    model: {
+      family: 'Gemini',
+      name: 'Gemini Titanium',
+      kind: '신규 모델',
+      status: '제한 공개',
+      useCase: '취약점 탐지·패치, 모의 침투, 보안 관제 조사',
+      headline: '심사받은 방어자에게만 여는 Google의 사이버 보안 전용 모델',
+      logo: 'assets/gemini.svg',
+      tone: 'gemini',
+    },
+  },
+  {
+    id: 'blog-introducing-gemini-live-duplex-1-and-gemini-live-1',
+    source: 'Google DeepMind',
+    kind: 'model',
+    title: 'Google DeepMind, 듣고 말하고 보는 전이중 모델 Gemini Live Duplex 1 공개',
+    summary:
+      'Google DeepMind가 보고 듣고 말하기를 동시에 하는 첫 전이중 모델 Gemini Live Duplex 1과 실시간 대화 모델 후속작 Gemini Live 1을 냈다. ' +
+      '둘 다 Google AI Studio와 Live Interactions API에서 쓸 수 있고, Live 1은 Gemini 앱 모바일 Gemini Live에도 들어갔다.',
+    publishedAt: '2026-12-16',
+    collectedAt: '2026-12-22',
+    category: 'Multimodal',
+    signal: '실시간 음성',
+    url: 'https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1',
+    model: {
+      family: 'Gemini',
+      name: 'Gemini Live Duplex 1 · Live 1',
+      kind: '신규 모델',
+      status: '공개',
+      useCase: '실시간 음성·영상 대화와 음성 에이전트',
+      headline: '차례를 기다리지 않고 끼어들고 맞장구치는 실시간 대화 모델 둘',
+      logo: 'assets/gemini.svg',
+      tone: 'gemini',
+    },
+  },
   {
     id: 'claude-platform-december-15-2026',
     source: 'Anthropic',
