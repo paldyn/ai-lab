@@ -172,6 +172,86 @@ export const globalNewsUpdatedAt = '2026-12-15';
  */
 const entries: NewsItem[] = [
   {
+    id: 'claude-platform-december-15-2026',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Claude API 트레이싱, Google Cloud·MCP 요청·Chat Completions로 확대',
+    summary:
+      'Claude API의 OpenTelemetry 트레이싱이 Google Cloud의 Anthropic 관리형 Claude 모델로 넓어지고, MCP 서버 요청과 OpenAI 호환 엔드포인트도 스팬으로 남게 됐다. ' +
+      '같은 날 Terraform 공급자의 호환성 깨지는 변경과 제한 샌드박스 API 호출 차단 확대도 안내했다.',
+    publishedAt: '2026-12-15',
+    collectedAt: '2026-12-22',
+    category: 'Product',
+    signal: '플랫폼 변경',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview#december-15-2026',
+  },
+  {
+    id: 'policy-principles-embedded-evaluators',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Anthropic, 독립 평가자를 AI 기업 안에 두는 법안의 7원칙 제안',
+    summary:
+      'Anthropic이 외부 독립 검증 기관(IVO)을 프런티어 AI 기업 내부에 상주시키는 법의 원칙 일곱 가지를 내놓고 2027년 입법을 촉구했다. ' +
+      '자사에는 이미 METR 팀을 들였다고 밝혔다.',
+    publishedAt: '2026-12-15',
+    collectedAt: '2026-12-22',
+    category: 'Safety',
+    signal: 'AI 정책',
+    url: 'https://www.anthropic.com/news/policy-principles-embedded-evaluators',
+  },
+  {
+    id: 'ai-ai-economy-atlas-december-2026',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google AI & Economy ATLAS 2.0 — AI 대화 6천만 건으로 본 확산',
+    summary:
+      'Google이 151개국의 비식별 AI 대화 6천만 건을 분석한 ATLAS 2.0 보고서를 냈다. ' +
+      '18~34세가 45~64세보다 두 배 많이 쓰고, 세계 고용의 90% 이상을 차지하는 직업군에서 AI를 쓰며, 대화 열에 아홉은 업무 밖 용도라고 밝혔다.',
+    publishedAt: '2026-12-15',
+    collectedAt: '2026-12-22',
+    category: 'Research',
+    signal: '경제 연구',
+    url: 'https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026',
+  },
+  {
+    id: 'ai-ai-science-research-december-2026',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google·MIT FutureTech, 과학자의 AI 사용 실태 연구 공개',
+    summary:
+      'Google·Google DeepMind·MIT FutureTech가 과학 관련 Gemini 대화 100만여 건, Antigravity 과학 워크플로 18만 5천 건, 과학자 1,600여 명 설문을 분석한 연구를 냈다. ' +
+      'AI를 쓰는 과학자 다섯 중 넷 가까이가 시간을 아낀다고 답했다.',
+    publishedAt: '2026-12-15',
+    collectedAt: '2026-12-22',
+    category: 'Research',
+    signal: '과학 AI',
+    url: 'https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026',
+  },
+  {
+    id: 'blog-gemini-decision-2-a-frontier-decision-model',
+    source: 'Google DeepMind',
+    kind: 'model',
+    title: 'Google DeepMind, 판정 전용 모델 Gemini Decision 2 출시',
+    summary:
+      'Google DeepMind가 답을 생성하지 않고 선택지에 확률을 매기는 Gemini Decision 2를 냈다. ' +
+      'Decision 1보다 빠르고 영상·오디오·PDF를 직접 받으며, 값은 입력 100만 토큰당 0.10달러에 출력 0달러로 같다.',
+    publishedAt: '2026-12-15',
+    collectedAt: '2026-12-22',
+    category: 'Domain',
+    signal: '저지연 추론',
+    url: 'https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model',
+    model: {
+      family: 'Gemini',
+      name: 'Gemini Decision 2',
+      kind: '신규 모델',
+      status: '공개',
+      useCase: '대량 분류·루브릭 채점·에이전트 라우팅',
+      headline: '수백 개의 예/아니오·객관식 질문을 한 번에 확률로 답하는 판정 모델',
+      logo: 'assets/gemini.svg',
+      tone: 'gemini',
+    },
+  },
+  {
     id: 'dynamic-weird-machine-programming',
     source: 'OpenAI',
     kind: 'company',
