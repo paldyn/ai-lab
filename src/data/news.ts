@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-16';
+export const globalNewsUpdatedAt = '2026-12-17';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,76 @@ export const globalNewsUpdatedAt = '2026-12-16';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'conjectures',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Anthropic, Claude가 찾은 생물학 추측 목록 Claude Conjectures 공개',
+    summary:
+      'Anthropic이 Claude 에이전트 팀이 공개 유전체 데이터에서 찾은 후보 발견 수만 건 가운데 수백 건을 추린 공개 목록 Claude Conjectures를 냈다. ' +
+      '이를 실험으로 검증할 과학자에게 최대 1억 달러의 연구비를 지원한다.',
+    publishedAt: '2026-12-17',
+    collectedAt: '2026-12-22',
+    category: 'Research',
+    signal: '과학 AI',
+    url: 'https://www.anthropic.com/conjectures',
+  },
+  {
+    id: 'global-post-election-report',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 2026년 세계 선거 대응 결과 보고서 공개',
+    summary:
+      'OpenAI가 2026년 세계 선거에서 유권자 지원·악용 차단·방어자 지원을 어떻게 했는지 정리한 보고서를 냈다. ' +
+      'Democracy Works 검증 정보로 2천만 건 넘는 투표 절차 질문에 답했고, AP 실시간 개표 결과를 처음 ChatGPT에 넣었다.',
+    publishedAt: '2026-12-17',
+    collectedAt: '2026-12-22',
+    category: 'Safety',
+    signal: '선거 무결성',
+    url: 'https://openai.com/index/global-post-election-report',
+  },
+  {
+    id: 'health-embeddinggemma-biomed',
+    source: 'Google DeepMind',
+    kind: 'model',
+    title: 'Google, 의료 영상·임상 문서·단일세포 데이터를 잇는 EmbeddingGemma for Biomedicine',
+    summary:
+      'Google DeepMind가 의료 영상·임상 텍스트·단일세포 유전자 발현을 한 임베딩 공간에 담는 오픈 경량 모델 EmbeddingGemma for Biomedicine을 냈다. ' +
+      '병원 서버나 오프라인 기기에서 돌려 환자 데이터를 밖으로 보내지 않고 검색·분류를 할 수 있다.',
+    publishedAt: '2026-12-17',
+    collectedAt: '2026-12-22',
+    category: 'Open',
+    signal: '보건 의료 AI',
+    url: 'https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed',
+  },
+  {
+    id: 'search-google-finance-ios-app',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google Finance 앱, iOS로 전 세계 출시 — AI 질의응답 포함',
+    summary:
+      'Google이 올해 Android로 먼저 낸 Google Finance 앱을 iOS에서도 전 세계에 출시했다. ' +
+      '실시간 시세와 관심 종목, 웹과 동기화되는 포트폴리오, 링크를 곁들인 AI 답변으로 시장 질문에 답하는 기능을 담았다.',
+    publishedAt: '2026-12-17',
+    collectedAt: '2026-12-22',
+    category: 'Product',
+    signal: '소비자 AI',
+    url: 'https://blog.google/products-and-platforms/products/search/google-finance-ios-app',
+  },
+  {
+    id: 'customer-stories-perfectted',
+    source: 'OpenAI',
+    kind: 'company',
+    title: '말차 브랜드 PerfectTed, ChatGPT·Codex로 캠페인 준비를 몇 주로 단축',
+    summary:
+      'OpenAI가 영국 말차 음료 회사 PerfectTed의 ChatGPT·Codex·API 활용 사례를 소개했다. ' +
+      '자동화로 행사팀 업무 약 600시간을 돌려받았고, 마케팅 캠페인 기획·집행이 몇 달에서 몇 주로 줄었다.',
+    publishedAt: '2026-12-17',
+    collectedAt: '2026-12-22',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/perfectted',
+  },
   {
     id: 'claude-platform-december-16-2026',
     source: 'Anthropic',
