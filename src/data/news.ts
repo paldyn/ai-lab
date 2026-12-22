@@ -172,6 +172,76 @@ export const globalNewsUpdatedAt = '2026-12-21';
  */
 const entries: NewsItem[] = [
   {
+    id: 'updating-claudes-constitution',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Anthropic, Claude 헌법 v2 공개 — 다중 에이전트 협업 절 신설',
+    summary:
+      'Anthropic이 Claude 헌법 두 번째 판을 CC0로 공개했다. 분량을 크게 줄이고 다른 AI 에이전트와의 자율 협업 절을 새로 넣었으며, ' +
+      '네 가지 순위 가치 대신 Claude의 역할과 성격을 축으로 다시 짰다.',
+    publishedAt: '2026-12-21',
+    collectedAt: '2026-12-23',
+    category: 'Safety',
+    signal: '모델 행동 규범',
+    url: 'https://www.anthropic.com/news/updating-claudes-constitution',
+  },
+  {
+    id: 'piloting-a-speed-limit',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Anthropic, 새 모델의 역량 연구 사용을 14일 미룬 첫 시범 결과 공개',
+    summary:
+      'Anthropic이 새 프런티어 모델을 14일간 안전 연구에만 쓰게 한 대기 기간 시범을 마쳤다. ' +
+      '이 기간 새 모델 사용량 중 역량 연구에 간 몫은 0.3%로, 이전 모델 첫 14일의 약 12%보다 크게 낮았다고 밝혔다.',
+    publishedAt: '2026-12-21',
+    collectedAt: '2026-12-23',
+    category: 'Safety',
+    signal: '학습 속도 조절',
+    url: 'https://www.anthropic.com/news/piloting-a-speed-limit',
+  },
+  {
+    id: 'aligning-claude',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Anthropic, Claude 정렬 학습 방법과 정렬 평가를 다룬 기술 보고서 두 편 공개',
+    summary:
+      'Anthropic이 2026년 12월 기준 정렬 학습 방법과 정렬 평가 방식을 정리한 기술 보고서 두 편을 냈다. ' +
+      '사전학습·지도 파인튜닝·강화학습 세 단계 모두에 정렬 개입을 넣고 있으며, 접종 프롬프팅은 효과가 작아 줄였다고 밝혔다.',
+    publishedAt: '2026-12-21',
+    collectedAt: '2026-12-23',
+    category: 'Safety',
+    signal: '모델 정렬',
+    url: 'https://www.anthropic.com/research/aligning-claude',
+  },
+  {
+    id: 'customer-stories-hebbia-gpt-6-3-astra',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'Hebbia, GPT-6.3 Astra로 금융 분석 단계를 9단계에서 약 5단계로',
+    summary:
+      'M&A용 AI 에이전트를 만드는 Hebbia의 GPT-6.3 Astra 도입 사례다. ' +
+      '자체 테스트에서 이전 OpenAI 모델이 9단계 걸리던 금융 분석을 약 5단계로 마쳤고, 대출 약정 개정이 반영된 커버넌트 여유를 다시 계산하는 데 쓰고 있다.',
+    publishedAt: '2026-12-21',
+    collectedAt: '2026-12-23',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra',
+  },
+  {
+    id: 'claude-platform-december-21-2026',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Claude API, 생각 중 상태 줄을 보여 주는 thinking titles 베타 출시',
+    summary:
+      'Anthropic이 Claude 4 이후 모델에서 생각 요약 대신 짧은 상태 줄을 내보내는 thinking titles를 베타로 냈다. ' +
+      '같은 날 Google Cloud에서 Opus 5.6의 fast mode를 열고, 스키마 불일치 종료 사유와 Claude Academy 수강 기록 Admin API를 더했다.',
+    publishedAt: '2026-12-21',
+    collectedAt: '2026-12-23',
+    category: 'Product',
+    signal: '플랫폼 변경',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview#december-21-2026',
+  },
+  {
     id: 'claude-opus-5-6-and-sonnet-5-6',
     source: 'Anthropic',
     kind: 'model',
