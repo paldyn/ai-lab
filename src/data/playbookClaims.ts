@@ -40,6 +40,16 @@ import type { Claim } from '../types/playbook';
  */
 export const playbookClaims: Claim[] = [
   {
+    id: 'claude-opus-5-6-context',
+    subject: { kind: 'model', id: 'claude-opus-5-6' },
+    topic: 'context',
+    statement: 'Claude Opus 5.6의 입력 컨텍스트 창',
+    value: '1M 토큰',
+    tier: 'vendor',
+    volatility: 'model',
+    source: { label: 'Claude Opus 5.6 모델 문서', url: 'https://platform.claude.com/docs/en/models/opus-5-6/overview' },
+  },
+  {
     id: 'claude-opus-5-5-context',
     subject: { kind: 'model', id: 'claude-opus-5-5' },
     topic: 'context',
@@ -58,6 +68,16 @@ export const playbookClaims: Claim[] = [
     tier: 'vendor',
     volatility: 'model',
     source: { label: 'Claude Opus 5 모델 문서', url: 'https://platform.claude.com/docs/en/models/opus-5/overview' },
+  },
+  {
+    id: 'claude-sonnet-5-6-context',
+    subject: { kind: 'model', id: 'claude-sonnet-5-6' },
+    topic: 'context',
+    statement: 'Claude Sonnet 5.6의 입력 컨텍스트 창',
+    value: '1M 토큰',
+    tier: 'vendor',
+    volatility: 'model',
+    source: { label: 'Claude Sonnet 5.6 모델 문서', url: 'https://platform.claude.com/docs/en/models/sonnet-5-6/overview' },
   },
   {
     id: 'claude-sonnet-5-5-context',
@@ -299,6 +319,17 @@ export const playbookClaims: Claim[] = [
     tier: 'vendor',
     volatility: 'model',
     source: { label: 'Gemini 4 Argon 모델 문서', url: 'https://ai.google.dev/gemini-api/docs/models/gemini-4-argon' },
+  },
+  {
+    id: 'gemini-helium-context',
+    subject: { kind: 'model', id: 'gemini-helium' },
+    topic: 'context',
+    /* 입력과 출력을 합친 한도다 — 「Context window (unified input and output token limit)」. Hydrogen과 같다. */
+    statement: 'Gemini Helium의 컨텍스트 창(입력·출력 합산)',
+    value: '1M 토큰',
+    tier: 'vendor',
+    volatility: 'model',
+    source: { label: 'Gemini Helium 모델 문서', url: 'https://ai.google.dev/gemini-api/docs/models/gemini-helium' },
   },
   {
     id: 'gemini-4-hydrogen-context',
@@ -1767,7 +1798,24 @@ export const playbookClaims: Claim[] = [
       못 넘어, 값이 한 행에 함께 실린 페이지를 출처로 둔다. 2026-11-24에 「What's new in Gemini 4
       Hydrogen」에서 그 행이 사라져(표가 칸마다 한 줄로 갈렸다) 「Latest Gemini models」로 옮겼다 — 모델
       카드마다 「Price (1M)」 한 줄에 입력 / 출력이 함께 선다. Neon도 같은 페이지라 여는 페이지 수는 그대로다.
+      2026-12-22에 그 페이지의 비교 카드에서 Hydrogen이 빠지고 Helium이 같은 자리에 같은 값으로 섰다 — 단가 표로
+      되돌렸다. 화면 글자로는 표 한 행이 「Input price」 · 무료 칸 · 유료 칸을 한 줄에 싣는다(Carbon과 같은 꼴).
+      단가 표는 이미 여는 페이지라 여는 페이지 수는 그대로다.
     */
+    value: '$1.50 / $7.50',
+    tier: 'vendor',
+    volatility: 'price',
+    source: {
+      label: 'Gemini API — Pricing',
+      url: 'https://ai.google.dev/gemini-api/docs/pricing',
+    },
+  },
+  {
+    id: 'gemini-helium-token-price',
+    subject: { kind: 'model', id: 'gemini-helium' },
+    topic: 'price',
+    statement: '100만 토큰당 입력 / 출력 단가',
+    /* 「Latest Gemini models」의 Helium 카드 「Price (1M)」 한 줄에 입력 / 출력이 함께 선다(Neon과 같은 페이지). */
     value: '$1.50 / $7.50',
     tier: 'vendor',
     volatility: 'price',
@@ -2108,6 +2156,19 @@ export const playbookClaims: Claim[] = [
     },
   },
   {
+    id: 'claude-opus-5-6-token-price',
+    subject: { kind: 'model', id: 'claude-opus-5-6' },
+    topic: 'price',
+    statement: '100만 토큰당 입력 / 출력 단가',
+    value: '$4 / $20',
+    tier: 'vendor',
+    volatility: 'price',
+    source: {
+      label: 'Claude Docs — Pricing',
+      url: 'https://platform.claude.com/docs/en/about-claude/pricing',
+    },
+  },
+  {
     id: 'claude-opus-5-5-token-price',
     subject: { kind: 'model', id: 'claude-opus-5-5' },
     topic: 'price',
@@ -2126,6 +2187,19 @@ export const playbookClaims: Claim[] = [
     topic: 'price',
     statement: '100만 토큰당 입력 / 출력 단가',
     value: '$5 / $25',
+    tier: 'vendor',
+    volatility: 'price',
+    source: {
+      label: 'Claude Docs — Pricing',
+      url: 'https://platform.claude.com/docs/en/about-claude/pricing',
+    },
+  },
+  {
+    id: 'claude-sonnet-5-6-token-price',
+    subject: { kind: 'model', id: 'claude-sonnet-5-6' },
+    topic: 'price',
+    statement: '100만 토큰당 입력 / 출력 단가',
+    value: '$2 / $10',
     tier: 'vendor',
     volatility: 'price',
     source: {

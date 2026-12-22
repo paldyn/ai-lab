@@ -99,8 +99,10 @@ export const guideProducts: Product[] = [
       'claude-fable-5-2',
       'claude-fable-5-1',
       'claude-fable-5',
+      'claude-opus-5-6',
       'claude-opus-5-5',
       'claude-opus-5',
+      'claude-sonnet-5-6',
       'claude-sonnet-5-5',
       'claude-sonnet-5',
     ],
@@ -112,6 +114,10 @@ export const guideProducts: Product[] = [
       자동 전환을 풀면서 「You can switch back to Sonnet 5.5 anytime from the model picker.」라고
       적고, 바로 앞 문장이 「the model picker stays on Sonnet 5 for the rest of the chat」입니다 —
       고르는 동작 자체를 적은 문장이라 Opus 둘과 같은 근거입니다.
+
+      2026-12-22 — Opus 5.6 · Sonnet 5.6을 더했습니다. 같은 두 문서가 「You can switch back to Opus 5.6, Opus 5.5, or
+      Opus 5 anytime from the model picker.」 · 「You can switch back to Sonnet 5.6 or Sonnet 5.5 anytime from the
+      model picker.」로 바뀌었습니다.
 
       support.claude.com/en/articles/15424964 — 「select “Fable 5.2,” "Fable 5.1," or “Fable 5”
       from the model picker」(2026-11-11에 Fable 5.2가 더해졌습니다). **고르는 동작 자체를 적은 문장**이라 근거가 됩니다.
@@ -179,8 +185,10 @@ export const guideProducts: Product[] = [
       'claude-fable-5-2',
       'claude-fable-5-1',
       'claude-fable-5',
+      'claude-opus-5-6',
       'claude-opus-5-5',
       'claude-opus-5',
+      'claude-sonnet-5-6',
       'claude-sonnet-5-5',
       'claude-sonnet-5',
       'claude-haiku-5-5',
@@ -190,6 +198,11 @@ export const guideProducts: Product[] = [
       code.claude.com/docs/en/model-config 의 별칭 해소 표
       (「| Anthropic API | Opus 5.5 | Sonnet 5 |」)와 「run `/model claude-fable-5`」 같은
       선택 지시입니다.
+
+      **2026-12-22 — `opus` · `sonnet`이 Opus 5.6 · Sonnet 5.6으로 풀립니다** — 별칭 표 「| Anthropic API | Opus 5.6 |
+      Sonnet 5.6 | Haiku 5.5 |」, 「Use Claude Code v2.1.354 or later with Opus 5.6 and Sonnet 5.6.」. 5.5 둘은 별칭에서
+      빠졌지만 같은 문서가 「An excluded Opus or Sonnet 5.6 default switches to version 5.5 instead」로 아직 부르고,
+      앱 도움말이 적용 범위에 Claude Code를 넣고 5.5로 「switch back」을 적어 목록에 남깁니다. 구세대라 화면에서는 빠집니다.
 
       **2026-11-11 — Fable 5.2를 더했습니다.** 「**Fable 5.2**: run `/model fable`, or launch with
       `claude --model fable`.」 `fable` 별칭이 Fable 5.2로 풀리고, 5.1 · 5는 「select it by model ID」입니다.
@@ -424,7 +437,7 @@ export const guideProducts: Product[] = [
     name: 'Gemini app',
     role: '챗',
     surfaces: ['웹', '데스크톱', '모바일'],
-    models: ['gemini-app-carbon', 'gemini-app-neon', 'gemini-app-hydrogen'],
+    models: ['gemini-app-carbon', 'gemini-app-neon', 'gemini-app-helium'],
     /*
       support.google.com/gemini/answer/18648722(「About Gemini models」) — 「Overview of Gemini
       models」에 넷이 한 줄씩 서고, 「Manually switch models」 절이 「Click the model you want to
@@ -444,6 +457,9 @@ export const guideProducts: Product[] = [
       2026-11-24 — 줄이 Hydrogen · Neon · Carbon 셋으로 줄었습니다. Neon을 더하고 줄도 표도 사라진 Argon ·
       Pro · Flash-Lite를 뺐습니다(표는 Pro 칸 「Auto · Hydrogen · Neon」, Ultra 칸 「Auto · Hydrogen · Neon ·
       Carbon」). Auto는 모델이 아니라 고르는 방식이라 안 넣습니다.
+
+      2026-12-22 — 줄이 Helium · Neon · Carbon이 됐습니다. 「Gemini Helium: A high-speed, capable model that balances
+      performance and responsiveness.」가 Hydrogen 자리에 서고, 표의 모든 칸이 「Helium」을 적습니다.
 
       **번호를 안 붙입니다.** 같은 회사 요금제 페이지는 같은 자리를 「Gemini 3.6
       Flash」·「Gemini 3.1 Pro」로 적지만 **원문이 그 둘을 잇지 않습니다** — 번호를
@@ -512,6 +528,7 @@ export const guideProducts: Product[] = [
       'gemini-4-carbon',
       'gemini-4-neon',
       'gemini-4-argon',
+      'gemini-helium',
       'gemini-4-hydrogen',
       'gemini-3-8-flash',
       'gemini-3-7-flash',
@@ -527,6 +544,10 @@ export const guideProducts: Product[] = [
 
       Gemini 4 Carbon은 2026-11-11에 더했습니다 — 표 맨 위에 「Gemini 4 Carbon ❌ ❌ ✅ ✅」로 섭니다
       (Google AI Ultra · 엔터프라이즈).
+
+      Gemini Helium은 2026-12-22에 더했습니다 — 표에서 Carbon 아래 「Gemini Helium ✅ ✅ ✅ ✅」로 서고, 표 아래
+      「**Gemini Helium** is available on all plans and is the default model for Free, Google AI Plus, and standard
+      Google AI Pro trial accounts」입니다. 차례는 Hydrogen 바로 앞입니다(표 차례와 같습니다).
 
       Gemini 4 Hydrogen은 2026-11-13에 더했습니다 — 표에서 Argon 아래 「Gemini 4 Hydrogen ✅ ✅ ✅ ✅」로
       서고, 선택기 예시 맨 위에도 「Gemini 4 Hydrogen」이 있습니다. 같은 표의 「Orchestrator」(Carbon이

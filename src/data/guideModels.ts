@@ -112,12 +112,23 @@ const models: ModelInfo[] = [
     마크는 문서 첫 화면의 Opus 5.5 카드가 짝지어 둔 것입니다 — `cursor.svg`를
     `--cds-orange-250`(그 사이트 CSS에서 `#f09978`) 판에 세웁니다.
   */
+  /*
+    **2026-12-22에 넣었습니다**(2026-12-21 출시). 모델 개요 비교표의 둘째 열이 Opus 5.6이 됐고(「Claude API ID |
+    `claude-fable-5-2` | `claude-opus-5-6` | `claude-sonnet-5-6` | `claude-haiku-5-5` |」), 제 모델 문서가
+    「**Latest.** Released December 21, 2026.」으로 시작합니다. 쓰임은 선택표 「Complex agentic coding and enterprise
+    work | Claude Opus 5.6」(5.5 때와 같은 줄), 서열은 선택표 차례(Fable 5.2 → Opus 5.6 → Sonnet 5.6 → Haiku 5.5)의
+    2위, 속도는 개요 표의 「Moderate」입니다. 마크와 판 색은 Opus 5.5와 같게 둡니다(같은 등급의 그림과 판이라
+    문서 첫 화면 카드를 따로 다시 대조하지는 않았습니다 — 다음 확인 때 봅니다).
+
+    서열 문장(`optimizing-for-cost-and-intelligence`)은 아직 「the newest models measured here are Claude Haiku 5.5,
+    Claude Sonnet 5.5, Claude Opus 5.5, and Claude Fable 5.2」라 5.6을 안 부릅니다 — 그래서 서열 링크는 선택표입니다.
+  */
   {
-    id: 'claude-opus-5-5',
+    id: 'claude-opus-5-6',
     vendorId: 'anthropic',
-    name: 'Claude Opus 5.5',
+    name: 'Claude Opus 5.6',
     mark: { file: 'assets/model-opus.svg', plate: '#F09978' },
-    apiId: 'claude-opus-5-5',
+    apiId: 'claude-opus-5-6',
     useWhen: {
       text: '복잡한 에이전트 코딩과 기업 업무에',
       url: 'https://platform.claude.com/docs/en/about-claude/models/choosing-a-model',
@@ -131,8 +142,23 @@ const models: ModelInfo[] = [
       speedUrl: 'https://platform.claude.com/docs/en/models/overview',
     },
     current: true,
-    sourceUrl:
-      'https://platform.claude.com/docs/en/about-claude/models/overview',
+    sourceUrl: 'https://platform.claude.com/docs/en/models/opus-5-6/overview',
+  },
+  /*
+    **2026-12-22에 구세대로 내렸습니다.** 제 모델 문서가 「**Legacy.** Released September 22, 2026.」으로 시작하고
+    설명이 「Claude Opus 5.5 is a legacy model; Claude Opus 5.6 is the current Opus model.」입니다. 선택표의 줄이
+    Opus 5.6으로 옮겨 가 쓰임은 `null`이고, 서열 칩은 현행에만 서므로 걷었습니다. Claude 앱 · Claude Code ·
+    Antigravity에서 아직 고를 수 있어 목록에 남깁니다.
+  */
+  {
+    id: 'claude-opus-5-5',
+    vendorId: 'anthropic',
+    name: 'Claude Opus 5.5',
+    mark: { file: 'assets/model-opus.svg', plate: '#F09978' },
+    apiId: 'claude-opus-5-5',
+    useWhen: null,
+    current: false,
+    sourceUrl: 'https://platform.claude.com/docs/en/models/opus-5-5/overview',
   },
   /*
     **2026-09-28에 구세대로 내렸습니다.** 모델 개요가 「Legacy models (still available)」
@@ -231,14 +257,20 @@ const models: ModelInfo[] = [
     **2026-10-08에 그 서열 문장이 `optimizing-for-cost-and-intelligence`에서 사라졌습니다**(페이지가
     다시 쓰였습니다). 그래서 Anthropic 넷의 서열 링크가 모두 선택표를 가리킵니다.
   */
+  /*
+    **Claude Sonnet 5.6**(2026-12-21 출시)이 현행 Sonnet입니다 — 2026-12-22에 넣었습니다. 개요 비교표의 셋째 열,
+    제 모델 문서의 「**Latest.** Released December 21, 2026.」, 선택표의 「Speed and capability for well-scoped
+    coding, agent, and enterprise workloads | Claude Sonnet 5.6」입니다(쓰임은 이 줄에서 옮깁니다). 서열 3위,
+    속도 「Fast」. 마크와 판 색은 Sonnet 5.5와 같게 둡니다.
+  */
   {
-    id: 'claude-sonnet-5-5',
+    id: 'claude-sonnet-5-6',
     vendorId: 'anthropic',
-    name: 'Claude Sonnet 5.5',
+    name: 'Claude Sonnet 5.6',
     mark: { file: 'assets/model-sonnet.svg', plate: '#F0EEE6' },
-    apiId: 'claude-sonnet-5-5',
+    apiId: 'claude-sonnet-5-6',
     useWhen: {
-      text: '속도와 성능이 함께 필요한 일상의 코딩·에이전트·기업 업무에',
+      text: '범위가 분명한 코딩·에이전트·기업 업무를 빠르고 능숙하게 처리할 때에',
       url: 'https://platform.claude.com/docs/en/about-claude/models/choosing-a-model',
     },
     rating: {
@@ -250,6 +282,21 @@ const models: ModelInfo[] = [
       speedUrl: 'https://platform.claude.com/docs/en/models/overview',
     },
     current: true,
+    sourceUrl: 'https://platform.claude.com/docs/en/models/sonnet-5-6/overview',
+  },
+  /*
+    **2026-12-22에 구세대로 내렸습니다.** 제 모델 문서가 「**Legacy.** Released September 28, 2026.」으로 시작하고
+    설명이 「Claude Sonnet 5.5 is a legacy model; Claude Sonnet 5.6 is the current Sonnet model.」입니다. 쓰임은
+    `null`, 서열 칩은 걷었습니다. 앱 · Claude Code · Antigravity에서 아직 고를 수 있어 목록에 남깁니다.
+  */
+  {
+    id: 'claude-sonnet-5-5',
+    vendorId: 'anthropic',
+    name: 'Claude Sonnet 5.5',
+    mark: { file: 'assets/model-sonnet.svg', plate: '#F0EEE6' },
+    apiId: 'claude-sonnet-5-5',
+    useWhen: null,
+    current: false,
     sourceUrl: 'https://platform.claude.com/docs/en/models/sonnet-5-5/overview',
   },
   /*
@@ -668,13 +715,19 @@ const models: ModelInfo[] = [
     Carbon · Argon과 같은 꼴로 번호 없이 둡니다. Gemini Flash는 어느 제품에도 안 서고 주장도 로그도
     없어 등록부에서 걷었습니다.
   */
+  /*
+    **2026-12-22에 Hydrogen 자리를 Helium이 받았습니다.** 「Overview of Gemini models」의 첫 줄이 「Gemini Helium:
+    A high-speed, capable model that balances performance and responsiveness.」이고, 「Model availability」 표의
+    모든 칸(요금제 없음 · Plus · Pro · Ultra)이 「Helium」을 적습니다. Hydrogen은 줄도 표도 없어 앱 목록에서 빠졌고,
+    `gemini-app-hydrogen`은 어느 제품에도 안 서고 주장도 로그도 없어 등록부에서 걷었습니다.
+  */
   {
-    id: 'gemini-app-hydrogen',
+    id: 'gemini-app-helium',
     vendorId: 'google',
-    name: 'Gemini Hydrogen',
+    name: 'Gemini Helium',
     apiId: null,
     useWhen: {
-      text: '성능과 반응 속도를 함께 챙길 일반 채팅·작업에',
+      text: '성능과 반응 속도를 함께 챙길 때에',
       url: 'https://support.google.com/gemini/answer/18648722',
     },
     current: true,
@@ -789,6 +842,28 @@ const models: ModelInfo[] = [
     agentic workflows, …」입니다. Antigravity 표에서 Argon 바로 아래 「Gemini 4 Hydrogen ✅ ✅ ✅ ✅」로
     섭니다.
   */
+  /*
+    **2026-12-22에 더했습니다**(2026-12-18 정식 공개). Gemini API 변경 기록 12-18 「Gemini Helium (`gemini-helium`)
+    generally available (GA)」 · 「Succeeding `gemini-4-hydrogen`, …」. 모델 목록의 Gemini 4 카드 셋째가 「Gemini Helium —
+    Best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex
+    everyday tasks.」입니다. **등급 칩은 안 답니다** — 「Best-in-class」를 최상급 구절로 볼지는 사람이 정할 몫이라
+    보고로 남깁니다. Antigravity 표에 「Gemini Helium ✅ ✅ ✅ ✅」로 섭니다.
+
+    같은 날 Hydrogen은 목록 카드와 「Latest Gemini models」 비교 카드에서 빠졌지만 「All Gemini 4 models」 표에 남고
+    벤더가 previous-generation · legacy로 부르지 않아 현행으로 둡니다.
+  */
+  {
+    id: 'gemini-helium',
+    vendorId: 'google',
+    name: 'Gemini Helium',
+    apiId: 'gemini-helium',
+    useWhen: {
+      text: '대량 작업·병렬 서브에이전트·복잡한 일상 작업을 빠르고 효율적으로 돌릴 때에',
+      url: 'https://ai.google.dev/gemini-api/docs/models/gemini-helium',
+    },
+    current: true,
+    sourceUrl: 'https://ai.google.dev/gemini-api/docs/models/gemini-helium',
+  },
   {
     id: 'gemini-4-hydrogen',
     vendorId: 'google',
