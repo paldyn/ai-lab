@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-17';
+export const globalNewsUpdatedAt = '2026-12-21';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,176 @@ export const globalNewsUpdatedAt = '2026-12-17';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'claude-opus-5-6-and-sonnet-5-6',
+    source: 'Anthropic',
+    kind: 'model',
+    title: 'Anthropic, Claude Opus 5.6·Sonnet 5.6 공개 — 값은 그대로',
+    summary:
+      'Anthropic이 Claude Opus 5.6과 Claude Sonnet 5.6을 내놓았다. 단가는 전 세대와 같은 100만 토큰당 Opus 4·20달러, Sonnet 2·10달러이고 ' +
+      'Sonnet 5.6이 claude.ai 무료 요금제의 기본 모델이 됐다. 생물·사이버·LLM 사전학습·암호 분야에는 요청을 이전 모델로 돌리는 안전장치를 걸었다.',
+    publishedAt: '2026-12-21',
+    collectedAt: '2026-12-22',
+    category: 'Frontier',
+    signal: '프런티어 모델',
+    url: 'https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6',
+    model: {
+      family: 'Claude',
+      name: 'Claude Opus 5.6',
+      kind: '신규 모델',
+      status: '공개',
+      useCase: '에이전틱 코딩·시각 이해·3D·분석 작업',
+      headline: 'Opus 5.5와 같은 값에 FrontierCode 2.0을 47.3%에서 57.6%로. Sonnet 5.6은 무료 기본 모델로.',
+      logo: 'assets/claude.svg',
+      tone: 'claude',
+    },
+  },
+  {
+    id: 'introducing-gpt-6-2-cyber',
+    source: 'OpenAI',
+    kind: 'model',
+    title: 'OpenAI, 익스플로잇·바이너리 패치용 GPT-6.2 Cyber 제한 공개',
+    summary:
+      'OpenAI가 익스플로잇 발견과 패치에 가장 강한 GPT-6.2 Cyber를 일부 Daybreak Red 고객에게 Amazon Bedrock 등으로 내놓았다. ' +
+      'Red 고객 전원에게는 거절을 줄인 GPT-6.3 Astra를, Blue에는 GPT-6 Astra·GPT-6.1 Sol 시험 접근을 넓혔다.',
+    publishedAt: '2026-12-21',
+    collectedAt: '2026-12-22',
+    category: 'Domain',
+    signal: '사이버 방어 모델',
+    url: 'https://openai.com/index/introducing-gpt-6-2-cyber',
+    model: {
+      family: 'GPT',
+      name: 'GPT-6.2 Cyber',
+      kind: '신규 모델',
+      status: '제한 공개',
+      useCase: '승인된 방어자의 익스플로잇 검증과 바이너리 패치',
+      headline: '소스 없이 출하된 바이너리를 훑고 직접 패치한다. Daybreak Red 일부 고객부터.',
+      logo: 'assets/openai.svg',
+      tone: 'gpt',
+    },
+  },
+  {
+    id: 'next-generation-game-development',
+    source: 'OpenAI',
+    kind: 'model',
+    title: 'OpenAI, GPT-Ada로 두 주 만에 게임 두 편을 만든 과정 공개',
+    summary:
+      'OpenAI가 GPT-Ada와 Codex로 애니메이션 영화 CRITTERZ의 섬을 Unreal Engine 게임으로 옮기고 원작 게임 Bite Size Town을 만든 과정을 소개했다. ' +
+      '캐릭터·지형·부서지는 물체·애니메이션을 모델이 만들었다.',
+    publishedAt: '2026-12-21',
+    collectedAt: '2026-12-22',
+    category: 'Frontier',
+    signal: '게임 개발',
+    url: 'https://openai.com/index/next-generation-game-development',
+  },
+  {
+    id: 'gpt-ada-physics',
+    source: 'OpenAI',
+    kind: 'company',
+    title: '물리학자들, GPT-Ada로 M이론 가속 팽창 모형·표준모형 격자 연구 진전',
+    summary:
+      'OpenAI가 GPT-Ada를 쓴 물리학 프리프린트 두 편을 소개했다. ' +
+      'M이론에서 가장 단순한 가속 팽창 우주 모형을 만들었고, 원치 않는 짝 입자 없이 표준모형을 시간에 따라 격자에서 다루는 방법을 제시했다.',
+    publishedAt: '2026-12-21',
+    collectedAt: '2026-12-22',
+    category: 'Research',
+    signal: '과학 AI',
+    url: 'https://openai.com/index/gpt-ada-physics',
+  },
+  {
+    id: 'voyager',
+    source: 'OpenAI',
+    kind: 'model',
+    title: 'OpenAI, 협력 기관 전용 Voyager 프로그램과 첫 모델 GPT-Ada 공개',
+    summary:
+      'OpenAI가 일부 기업·연구 기관과 최신 역량을 먼저 시험하는 Voyager 프로그램을 열고 첫 모델 GPT-Ada를 내놓았다. ' +
+      '칩 설계·커널 최적화·로보틱스·공학·예측 결과를 공개했고 Codex·API·파트너 플랫폼으로 쓸 수 있다.',
+    publishedAt: '2026-12-21',
+    collectedAt: '2026-12-22',
+    category: 'Frontier',
+    signal: '프런티어 모델',
+    url: 'https://openai.com/index/voyager',
+    model: {
+      family: 'GPT',
+      name: 'GPT-Ada',
+      kind: '신규 모델',
+      status: '제한 공개',
+      useCase: '칩 설계·커널 최적화·로봇 제어 같은 공학 연구',
+      headline: '처음부터 짠 RISC-V 코어가 기준 코어 처리량의 5배. Voyager 협력 기관부터.',
+      logo: 'assets/openai.svg',
+      tone: 'gpt',
+    },
+  },
+  {
+    id: 'ai-2026-google-year-in-review',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google, 2026년 연구 성과 결산 — Gemini·TPU·과학·보건',
+    summary:
+      'Google이 2026년 연구 성과를 정리했다. Gemini Helium·Titanium 등 모델, 학습용·추론용으로 나뉜 8세대 TPU, ' +
+      '양자·우주 프로젝트, 초파리 뇌 지도·AlphaGenome 2 같은 과학 성과와 의료·재난 예측 결과를 담았다.',
+    publishedAt: '2026-12-18',
+    collectedAt: '2026-12-22',
+    category: 'Research',
+    signal: '연간 결산',
+    url: 'https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review',
+  },
+  {
+    id: 'customer-stories-qodo',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'Qodo, GPT-6 계열로 코드 리뷰 조치율 20% 높이고 토큰 절반으로',
+    summary:
+      'OpenAI가 코드 리뷰 기업 Qodo의 사례를 소개했다. ' +
+      'GPT-5.6으로 리뷰당 토큰을 절반쯤 줄이고 1.5배 빨라졌으며, GPT-6로 옮긴 뒤 개발자가 실제로 조치한 버그 지적의 비율이 20% 늘었다.',
+    publishedAt: '2026-12-18',
+    collectedAt: '2026-12-22',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/qodo',
+  },
+  {
+    id: 'customer-stories-abundance-wealth-counselors',
+    source: 'OpenAI',
+    kind: 'company',
+    title: '소형 자산관리사 Abundance, ChatGPT·Codex·dots로 업무 자동화',
+    summary:
+      'OpenAI가 미국 자산관리사 Abundance Wealth Counselors의 사례를 소개했다. ' +
+      'COO가 ChatGPT 스킬로 인터뷰 준비를 몇 분으로 줄이고, dot Cayde가 메일을 지켜보며 처리할 일을 알려 주며, 팀은 Codex로 사내 도구를 만든다.',
+    publishedAt: '2026-12-18',
+    collectedAt: '2026-12-22',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/abundance-wealth-counselors',
+  },
+  {
+    id: 'market-beyond-your-means',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 캠페인 기획부터 성과 측정까지 돕는 ChatGPT for Marketing 출시',
+    summary:
+      'OpenAI가 ChatGPT를 마케팅 도구에 잇는 Marketing 플러그인을 내놓았다. ' +
+      '브랜드 가이드·고객 조사·지난 캠페인을 끌어와 리서치·브리프·광고·영상·이메일 작업을 돕고, 파트너 플러그인으로 외부 도구를 연결한다.',
+    publishedAt: '2026-12-18',
+    collectedAt: '2026-12-22',
+    category: 'Product',
+    signal: '마케팅 플러그인',
+    url: 'https://openai.com/index/market-beyond-your-means',
+  },
+  {
+    id: 'how-we-built-intelligent-ui',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, ChatGPT Intelligent UI를 만든 응답 형식·컴파일러·런타임 공개',
+    summary:
+      'OpenAI가 ChatGPT가 답마다 화면을 짜는 Intelligent UI를 어떻게 만들었는지 설명했다. ' +
+      'Markdown·JSX·JavaScript를 섞은 새 응답 형식과 서버 컴파일러, 클라이언트 런타임, 플랫폼별 네이티브 렌더러를 응답 경로에 넣었다.',
+    publishedAt: '2026-12-18',
+    collectedAt: '2026-12-22',
+    category: 'Research',
+    signal: '생성형 UI',
+    url: 'https://openai.com/index/how-we-built-intelligent-ui',
+  },
   {
     id: 'claude-platform-december-18-2026',
     source: 'Anthropic',
@@ -252,6 +422,20 @@ const entries: NewsItem[] = [
     },
   },
   {
+    id: 'ai-ai-creativity-artists-lessons-2026',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google, 2026년 예술가·문화기관과 만든 창작 도구 협업 정리',
+    summary:
+      'Google이 한 해 동안 영화감독·음악가·디자이너·미술관과 Veo·Flow·Lyria 4·Nano Banana를 함께 쓴 사례와 거기서 얻은 교훈을 정리했다. ' +
+      'Google Flow를 여러 사람이 한 타임라인에서 작업하는 스튜디오로 키우고 있다고 밝혔다.',
+    publishedAt: '2026-12-17',
+    collectedAt: '2026-12-22',
+    category: 'Product',
+    signal: '생성형 미디어',
+    url: 'https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026',
+  },
+  {
     id: 'conjectures',
     source: 'Anthropic',
     kind: 'company',
@@ -320,6 +504,20 @@ const entries: NewsItem[] = [
     category: 'Product',
     signal: '기업 도입 사례',
     url: 'https://openai.com/business/customer-stories/perfectted',
+  },
+  {
+    id: 'customer-stories-brex-daybreak-security-reviews',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'Brex, 애플리케이션 보안 검토에 Daybreak 시험 도입',
+    summary:
+      'OpenAI가 핀테크 기업 Brex가 Daybreak를 애플리케이션 보안부터 시험하는 사례를 소개했다. ' +
+      'AI가 지적을 내고 엔지니어가 수정 여부를 정하는 방식이며, 데이터 보존·학습 제외 조건이 도입 결정에 영향을 줬다.',
+    publishedAt: '2026-12-16',
+    collectedAt: '2026-12-22',
+    category: 'Product',
+    signal: '기업 도입 사례',
+    url: 'https://openai.com/business/customer-stories/brex-daybreak-security-reviews',
   },
   {
     id: 'claude-platform-december-16-2026',
@@ -672,6 +870,20 @@ const entries: NewsItem[] = [
     category: 'Research',
     signal: '전력망 최적화',
     url: 'https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion',
+  },
+  {
+    id: 'learn-firmware-vulnerability-research-with-codex',
+    source: 'OpenAI',
+    kind: 'model',
+    title: 'OpenAI, Codex로 펌웨어 취약점을 찾고 기기에서 검증하는 가이드',
+    summary:
+      'OpenAI가 소스 코드 없이 펌웨어 바이너리를 Codex로 분석하는 보안 팀용 PDF 가이드를 냈다. ' +
+      '위협 모델링·정적 분석·에뮬레이션과 실제 기기 검증까지 단계별로 다루며, 도달 가능성 확인과 오탐 제거를 강조한다.',
+    publishedAt: '2026-12-10',
+    collectedAt: '2026-12-22',
+    category: 'Domain',
+    signal: 'AI 사이버 방어',
+    url: 'https://openai.com/business/learn/firmware-vulnerability-research-with-codex',
   },
   {
     id: 'policies-au-privacy-information',
