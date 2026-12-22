@@ -327,3 +327,5 @@ LAC 크기1 0.602, 그 안의 정답률 0.9597
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [순차 검정과 e-값: 계속 보면서도 틀리지 않기](/articles/math-adv-sequential-testing-and-e-values)
+
+**다음 글:** [인과추론: 상관을 넘어서 개입을 재기](/articles/math-adv-causal-inference-and-interventions)

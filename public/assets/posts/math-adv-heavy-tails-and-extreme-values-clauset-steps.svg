@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="544" viewBox="0 0 880 544" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="544" rx="12" fill="#0a0a0a"/>
+<text x="440" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">멱법칙 꼬리를 적합하는 다섯 걸음</text>
+<defs><marker id="ar" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect x="150" y="80" width="580" height="64" rx="10" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="174.0" y="107.0" font-size="16" fill="#7ec8e3" text-anchor="start" font-weight="600">1  x_min 후보마다 α를 최대가능도로</text>
+<text x="174.0" y="129.0" font-size="13" fill="#e8e8e8" text-anchor="start">α̂ = n / Σ log(xᵢ / x_min), 꼬리만 쓴다</text>
+<line x1="440" y1="144" x2="440" y2="170" stroke="#888" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="150" y="170" width="580" height="64" rx="10" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="174.0" y="197.0" font-size="16" fill="#7ec8e3" text-anchor="start" font-weight="600">2  적합한 꼬리와 데이터의 KS 거리</text>
+<text x="174.0" y="219.0" font-size="13" fill="#e8e8e8" text-anchor="start">D = max |경험 생존 함수 − 적합 생존 함수|</text>
+<line x1="440" y1="234" x2="440" y2="260" stroke="#888" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="150" y="260" width="580" height="64" rx="10" fill="#111" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="174.0" y="287.0" font-size="16" fill="#7ec8e3" text-anchor="start" font-weight="600">3  D가 가장 작은 x_min을 고른다</text>
+<text x="174.0" y="309.0" font-size="13" fill="#e8e8e8" text-anchor="start">x_min이 정해지면 꼬리 표본 수와 α̂가 함께 정해진다</text>
+<line x1="440" y1="324" x2="440" y2="350" stroke="#888" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="150" y="350" width="580" height="64" rx="10" fill="#111" stroke="#7777cc" stroke-width="1.5"/>
+<text x="174.0" y="377.0" font-size="16" fill="#7777cc" text-anchor="start" font-weight="600">4  부트스트랩으로 적합도 p값</text>
+<text x="174.0" y="399.0" font-size="13" fill="#e8e8e8" text-anchor="start">적합한 모형에서 다시 뽑아 같은 절차의 D와 견준다</text>
+<line x1="440" y1="414" x2="440" y2="440" stroke="#888" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="150" y="440" width="580" height="64" rx="10" fill="#111" stroke="#7777cc" stroke-width="1.5"/>
+<text x="174.0" y="467.0" font-size="16" fill="#7777cc" text-anchor="start" font-weight="600">5  다른 꼬리와 우도비 비교</text>
+<text x="174.0" y="489.0" font-size="13" fill="#e8e8e8" text-anchor="start">로그정규 · 늘인 지수와 견줘 어느 쪽인지 가린다</text>
+<text x="752.0" y="202.0" font-size="13" fill="#7ec8e3" text-anchor="start">점 추정</text>
+<text x="752.0" y="427.0" font-size="13" fill="#7777cc" text-anchor="start">검증</text>
+</svg>

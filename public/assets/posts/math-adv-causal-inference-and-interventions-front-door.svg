@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" viewBox="0 0 880 480" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="ar" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker></defs>
+<rect x="0" y="0" width="880" height="480" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="44.0" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">프런트도어: 매개를 거쳐 두 단계로 잰다</text>
+<circle cx="440" cy="130" r="34" fill="none" stroke="#e05555" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="440.0" y="136.0" font-size="17" fill="#e8e8e8" text-anchor="middle" font-weight="700">Q</text>
+<text x="490.0" y="135.0" font-size="13" fill="#e05555" text-anchor="start">질문 유형 (관측 안 됨)</text>
+<circle cx="200" cy="300" r="34" fill="none" stroke="#7ec8e3" stroke-width="2"/>
+<text x="200.0" y="306.0" font-size="17" fill="#e8e8e8" text-anchor="middle" font-weight="700">G</text>
+<circle cx="440" cy="300" r="34" fill="none" stroke="#7ec8e3" stroke-width="2"/>
+<text x="440.0" y="306.0" font-size="17" fill="#e8e8e8" text-anchor="middle" font-weight="700">D</text>
+<circle cx="680" cy="300" r="34" fill="none" stroke="#7ec8e3" stroke-width="2"/>
+<text x="680.0" y="306.0" font-size="17" fill="#e8e8e8" text-anchor="middle" font-weight="700">Y</text>
+<text x="200.0" y="356.0" font-size="13" fill="#888" text-anchor="middle">검색 사용</text>
+<text x="440.0" y="356.0" font-size="13" fill="#888" text-anchor="middle">근거 문서가 맥락에</text>
+<text x="680.0" y="356.0" font-size="13" fill="#888" text-anchor="middle">정답</text>
+<line x1="412.3" y1="149.7" x2="227.7" y2="280.3" stroke="#e05555" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#ar)"/>
+<line x1="467.7" y1="149.7" x2="652.3" y2="280.3" stroke="#e05555" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#ar)"/>
+<line x1="234.0" y1="300.0" x2="406.0" y2="300.0" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="474.0" y1="300.0" x2="646.0" y2="300.0" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<text x="320.0" y="288.0" font-size="15" fill="#7ec8e3" text-anchor="middle" font-weight="700">①</text>
+<text x="560.0" y="288.0" font-size="15" fill="#7ec8e3" text-anchor="middle" font-weight="700">②</text>
+<text x="440.0" y="398.0" font-size="13" fill="#e8e8e8" text-anchor="middle">① P(d | g): G 와 D 사이에 뒷문이 없어 관측 그대로가 인과</text>
+<text x="440.0" y="422.0" font-size="13" fill="#e8e8e8" text-anchor="middle">② D → Y: 뒷문 D ← G ← Q → Y 를 G 로 막아 조정</text>
+<text x="440.0" y="452.0" font-size="13" fill="#888" text-anchor="middle">단순 비교 0.4560 · 프런트도어 0.2826 · 참 효과 0.2800</text>
+</svg>

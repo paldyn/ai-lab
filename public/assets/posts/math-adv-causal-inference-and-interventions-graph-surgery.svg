@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" viewBox="0 0 880 470" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="ar" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker></defs>
+<rect x="0" y="0" width="880" height="470" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="44.0" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">관측 분포와 개입 분포의 차이는 화살표 하나다</text>
+<rect x="60" y="72" width="360" height="380" rx="10" fill="none" stroke="#333" stroke-width="1"/>
+<text x="240.0" y="100.0" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">관측: T = t 인 질의만 고른다</text>
+<circle cx="240" cy="150" r="34" fill="none" stroke="#7ec8e3" stroke-width="2"/>
+<text x="240.0" y="156.0" font-size="17" fill="#e8e8e8" text-anchor="middle" font-weight="700">X</text>
+<text x="296.0" y="155.0" font-size="13" fill="#888" text-anchor="start">난이도</text>
+<circle cx="130" cy="310" r="34" fill="none" stroke="#7ec8e3" stroke-width="2"/>
+<text x="130.0" y="316.0" font-size="17" fill="#e8e8e8" text-anchor="middle" font-weight="700">T</text>
+<circle cx="350" cy="310" r="34" fill="none" stroke="#7ec8e3" stroke-width="2"/>
+<text x="350.0" y="316.0" font-size="17" fill="#e8e8e8" text-anchor="middle" font-weight="700">Y</text>
+<text x="130.0" y="366.0" font-size="13" fill="#888" text-anchor="middle">추론 모드</text>
+<text x="350.0" y="366.0" font-size="13" fill="#888" text-anchor="middle">성공</text>
+<line x1="164.0" y1="310.0" x2="316.0" y2="310.0" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="220.7" y1="178.0" x2="149.3" y2="282.0" stroke="#e05555" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="259.3" y1="178.0" x2="330.7" y2="282.0" stroke="#e05555" stroke-width="2" marker-end="url(#ar)"/>
+<text x="240.0" y="404.0" font-size="13" fill="#e05555" text-anchor="middle">뒷문 경로 T ← X → Y 가 열려 있다</text>
+<text x="240.0" y="428.0" font-size="14" fill="#e8e8e8" text-anchor="middle">Σ P(y | t, x) · P(x | t)</text>
+<rect x="460" y="72" width="360" height="380" rx="10" fill="none" stroke="#333" stroke-width="1"/>
+<text x="640.0" y="100.0" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="600">개입: do(T = t) 로 모두에 강제</text>
+<circle cx="640" cy="150" r="34" fill="none" stroke="#7ec8e3" stroke-width="2"/>
+<text x="640.0" y="156.0" font-size="17" fill="#e8e8e8" text-anchor="middle" font-weight="700">X</text>
+<text x="696.0" y="155.0" font-size="13" fill="#888" text-anchor="start">난이도</text>
+<circle cx="530" cy="310" r="34" fill="none" stroke="#e8e8e8" stroke-width="2"/>
+<text x="530.0" y="316.0" font-size="17" fill="#e8e8e8" text-anchor="middle" font-weight="700">T</text>
+<circle cx="750" cy="310" r="34" fill="none" stroke="#7ec8e3" stroke-width="2"/>
+<text x="750.0" y="316.0" font-size="17" fill="#e8e8e8" text-anchor="middle" font-weight="700">Y</text>
+<text x="530.0" y="366.0" font-size="13" fill="#888" text-anchor="middle">T := t</text>
+<text x="750.0" y="366.0" font-size="13" fill="#888" text-anchor="middle">성공</text>
+<line x1="564.0" y1="310.0" x2="716.0" y2="310.0" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="659.3" y1="178.0" x2="730.7" y2="282.0" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="620.7" y1="178.0" x2="549.3" y2="282.0" stroke="#444" stroke-width="2" stroke-dasharray="4,4"/>
+<path d="M 576.0 221.0 L 594.0 239.0 M 594.0 221.0 L 576.0 239.0" stroke="#e05555" stroke-width="2.5"/>
+<text x="640.0" y="404.0" font-size="13" fill="#55c555" text-anchor="middle">T 로 들어오는 화살표를 끊는다</text>
+<text x="640.0" y="428.0" font-size="14" fill="#e8e8e8" text-anchor="middle">Σ P(y | t, x) · P(x)</text>
+</svg>

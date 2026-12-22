@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" viewBox="0 0 880 500" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="ag" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker></defs>
+<rect x="0" y="0" width="880" height="500" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="44.0" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">활성값 패칭은 은닉 단위에 대한 do-개입이다</text>
+<text x="60.0" y="102.0" font-size="14" fill="#e8e8e8" text-anchor="start" font-weight="600">깨끗한 실행</text>
+<rect x="60" y="120" width="140" height="60" rx="8" fill="none" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="130.0" y="155.0" font-size="14" fill="#e8e8e8" text-anchor="middle">깨끗한 입력</text>
+<rect x="250" y="120" width="260" height="60" rx="8" fill="none" stroke="#444" stroke-width="1"/>
+<circle cx="275" cy="150" r="10" fill="none" fill-opacity="1" stroke="#7ec8e3" stroke-width="1.5"/>
+<circle cx="305" cy="150" r="10" fill="none" fill-opacity="1" stroke="#7ec8e3" stroke-width="1.5"/>
+<circle cx="335" cy="150" r="10" fill="#55c555" fill-opacity="0.35" stroke="#55c555" stroke-width="1.5"/>
+<circle cx="365" cy="150" r="10" fill="none" fill-opacity="1" stroke="#7ec8e3" stroke-width="1.5"/>
+<circle cx="395" cy="150" r="10" fill="none" fill-opacity="1" stroke="#7ec8e3" stroke-width="1.5"/>
+<circle cx="425" cy="150" r="10" fill="none" fill-opacity="1" stroke="#7ec8e3" stroke-width="1.5"/>
+<circle cx="455" cy="150" r="10" fill="none" fill-opacity="1" stroke="#7ec8e3" stroke-width="1.5"/>
+<circle cx="485" cy="150" r="10" fill="none" fill-opacity="1" stroke="#7ec8e3" stroke-width="1.5"/>
+<rect x="570" y="120" width="120" height="60" rx="8" fill="none" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="630.0" y="155.0" font-size="14" fill="#e8e8e8" text-anchor="middle">둘째 층</text>
+<rect x="740" y="120" width="80" height="60" rx="8" fill="none" stroke="#e8e8e8" stroke-width="1.5"/>
+<text x="780.0" y="155.0" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="700">6.147</text>
+<line x1="200" y1="150" x2="250" y2="150" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="510" y1="150" x2="570" y2="150" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="690" y1="150" x2="740" y2="150" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<text x="60.0" y="292.0" font-size="14" fill="#e8e8e8" text-anchor="start" font-weight="600">오염된 실행</text>
+<rect x="60" y="310" width="140" height="60" rx="8" fill="none" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="130.0" y="345.0" font-size="14" fill="#e8e8e8" text-anchor="middle">오염된 입력</text>
+<rect x="250" y="310" width="260" height="60" rx="8" fill="none" stroke="#444" stroke-width="1"/>
+<circle cx="275" cy="340" r="10" fill="none" fill-opacity="1" stroke="#7ec8e3" stroke-width="1.5"/>
+<circle cx="305" cy="340" r="10" fill="none" fill-opacity="1" stroke="#7ec8e3" stroke-width="1.5"/>
+<circle cx="335" cy="340" r="10" fill="#55c555" fill-opacity="0.35" stroke="#55c555" stroke-width="1.5"/>
+<circle cx="365" cy="340" r="10" fill="none" fill-opacity="1" stroke="#7ec8e3" stroke-width="1.5"/>
+<circle cx="395" cy="340" r="10" fill="none" fill-opacity="1" stroke="#7ec8e3" stroke-width="1.5"/>
+<circle cx="425" cy="340" r="10" fill="none" fill-opacity="1" stroke="#7ec8e3" stroke-width="1.5"/>
+<circle cx="455" cy="340" r="10" fill="none" fill-opacity="1" stroke="#7ec8e3" stroke-width="1.5"/>
+<circle cx="485" cy="340" r="10" fill="none" fill-opacity="1" stroke="#7ec8e3" stroke-width="1.5"/>
+<rect x="570" y="310" width="120" height="60" rx="8" fill="none" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="630.0" y="345.0" font-size="14" fill="#e8e8e8" text-anchor="middle">둘째 층</text>
+<rect x="740" y="310" width="80" height="60" rx="8" fill="none" stroke="#e8e8e8" stroke-width="1.5"/>
+<text x="780.0" y="345.0" font-size="15" fill="#e8e8e8" text-anchor="middle" font-weight="700">8.601</text>
+<line x1="200" y1="340" x2="250" y2="340" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="510" y1="340" x2="570" y2="340" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="690" y1="340" x2="740" y2="340" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<text x="380.0" y="108.0" font-size="13" fill="#888" text-anchor="middle">첫 층 h₁ · 단위 8개</text>
+<line x1="335" y1="160" x2="335" y2="330" stroke="#55c555" stroke-width="2.5" stroke-dasharray="5,3" marker-end="url(#ag)"/>
+<text x="352.0" y="240.0" font-size="14" fill="#55c555" text-anchor="start" font-weight="600">do(h₁[2] = 깨끗한 값)</text>
+<text x="352.0" y="262.0" font-size="13" fill="#888" text-anchor="start">나머지는 오염된 실행 그대로</text>
+<text x="440.0" y="416.0" font-size="13" fill="#e8e8e8" text-anchor="middle">총효과 6.147 − 8.601 = −2.454 · 단위 2 하나로 63% 회복</text>
+<text x="440.0" y="440.0" font-size="13" fill="#888" text-anchor="middle">단위별 회복률의 합 0.98 · 층 전체를 갈아 끼우면 1.00</text>
+<text x="440.0" y="464.0" font-size="13" fill="#888" text-anchor="middle">Y(x_오염, h₁(x_깨끗)) — 두 세계를 섞은 간접 효과를 직접 계산한다</text>
+</svg>
