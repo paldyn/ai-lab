@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-21';
+export const globalNewsUpdatedAt = '2026-12-22';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,48 @@ export const globalNewsUpdatedAt = '2026-12-21';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'chatgpt-financial-services-updates',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, ChatGPT for Financial Services에 기업 스크리너·금융 검색 색인 추가',
+    summary:
+      'OpenAI가 ChatGPT for Financial Services를 갱신해 Company Screeners와 새 금융 검색 색인, 이메일·실적 발표 도구를 넣었다. ' +
+      'LSEG I/B/E/S 컨센서스와 Grata Intelligence 비상장사 데이터도 추가했다.',
+    publishedAt: '2026-12-22',
+    collectedAt: '2026-12-23',
+    category: 'Product',
+    signal: '금융 AI 도구',
+    url: 'https://openai.com/index/chatgpt-financial-services-updates',
+  },
+  {
+    id: 'openai-safety-cases-update',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 추론 연구 작업 전부에 안전 사례 의무화 — IM2 사례 공개',
+    summary:
+      'OpenAI가 추론을 쓰는 모든 연구 작업에 승인된 안전 사례를 요구하고 Control Room이 이를 강제한다고 밝혔다. ' +
+      '미공개 모델 IM2의 강화학습 실행 안전 사례를 가려 공개하고 9~11월 출력 중단 41건을 보고했다.',
+    publishedAt: '2026-12-22',
+    collectedAt: '2026-12-23',
+    category: 'Safety',
+    signal: '프런티어 모델 안전',
+    url: 'https://openai.com/index/openai-safety-cases-update',
+  },
+  {
+    id: 'ai-google-ai-tips-2026',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google, 2026년에 소개한 AI 팁과 프롬프트 70가지 정리',
+    summary:
+      'Google이 한 해 동안 블로그에 실은 Gemini·검색·Workspace·Chrome·Photos 활용 팁 가운데 70가지를 한 글에 모았다. ' +
+      '업무·학습·쇼핑·여행·사진·보안으로 나눠 기능마다 쓰는 법과 예시 프롬프트를 붙였다.',
+    publishedAt: '2026-12-21',
+    collectedAt: '2026-12-23',
+    category: 'Product',
+    signal: '소비자 AI',
+    url: 'https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/',
+  },
   {
     id: 'claude-platform-december-22-2026',
     source: 'Anthropic',

@@ -2,6 +2,48 @@ import type { NewsDetail } from '../news';
 
 /** 2026-12 발표의 모달 본문. 목록은 news.ts에 있습니다. */
 export const details: Record<string, NewsDetail> = {
+  'ai-google-ai-tips-2026': {
+    points: [
+      '2026년에 소개한 팁 가운데 70가지를 골라 Gemini·검색 AI Mode·Ask Maps·Gemini in Chrome 등 제품별로 모았다',
+      'Google Meet 실시간 음성 번역은 Gemini 4 Live Translate로 63개 언어의 어떤 조합에서도 쓸 수 있다',
+      'Google Sheets의 Fill with Gemini와 =AI 함수는 한 번에 최대 3,000칸을 채우고 칸마다 웹 출처를 단다',
+      'Google Vids는 Gemini Omni 1.2 Flash 기반이며 2027년 1월 31일까지 월 AI 영상 생성 한도가 4개에서 25개로 늘었다',
+      'Gemma 4는 Apache 2.0이고 E2B·E4B는 휴대폰·라즈베리 파이에서, 12B는 16GB 메모리 노트북에서 오프라인으로 돈다',
+      'Nano Banana 3로 이미지의 한 부분만 바꾸거나 헥스 코드로 색을 바꾸고 투명 배경 스티커를 만든다',
+      'SynthID Detector에 이미지·영상·오디오를 올려 Google이나 파트너 AI의 워터마크가 있는지 확인한다',
+      '계정 복구용 신뢰 연락처를 최대 10명까지 지정할 수 있고 이들은 계정 정보에 접근하지 못한다',
+    ],
+    commentary:
+      '새 발표는 없는 연말 정리 글이지만, 한 해 동안 Gemini가 독립 앱보다 Workspace·Chrome·Maps·Photos 같은 기존 제품 안으로 얼마나 깊이 들어갔는지 한눈에 보인다. 70가지 중 상당수가 별도 앱 없이 원래 쓰던 화면에서 부르는 기능이라, Google의 강점이 모델 자체보다 배포 면적에 있다는 점을 다시 확인시킨다.',
+  },
+  'chatgpt-financial-services-updates': {
+    points: [
+      'Company Screeners로 매출 성장률·영업이익률 같은 조건에 맞는 기업 목록을 만들고 성장 요인을 공시 인용과 함께 묻는다',
+      'ChatGPT 웹 검색과 같은 기반에 새 금융 검색 색인을 세우고, GPT-6.3 Astra가 이 색인을 더 잘 검색하도록 학습시켰다',
+      '사내 투자은행 과제 56개에서 GPT-6.3 Astra가 평균 50.9%로 Claude Fable 5.2(46.8%)보다 높았고 과제당 비용은 약 70% 낮았다',
+      'FrontierFinance와 Vals AI Finance Agent v2.1에서 새 색인을 쓸 때 시험한 추론 강도 다섯 단계 모두 점수가 올랐다',
+      '이메일로 조건표 두 벌을 보내면 비교표를 받는 기능, 실적 발표 녹취와 녹음을 잇는 Earnings Calls & Live Events가 들어갔다',
+      'Excel·Word·PowerPoint 애드인이 ChatGPT 기록·스킬·플러그인·계정 메모리를 함께 쓴다',
+      'LSEG I/B/E/S 컨센서스 추정치와 Grata Intelligence 비상장사 데이터를 더했고, Datasite 연동을 MCP로 넓혔다',
+      '은행·자산운용사·투자사에 바로 제공하며 기존 ChatGPT Enterprise 고객은 담당 팀을 통해 신청한다',
+    ],
+    commentary:
+      '9월 출시 때는 데이터 색인과 인용이 중심이었는데, 이번에는 검색 색인과 모델을 함께 학습시켰다는 점이 다르다. 범용 모델 위에 도구를 얹는 대신 특정 업무용 검색 인프라까지 묶어 파는 구성이라, 금융처럼 문서가 길고 각주 하나가 판단을 바꾸는 분야에서 경쟁 축이 모델 점수보다 데이터 접근과 검색 품질로 옮겨 가고 있다.',
+  },
+  'openai-safety-cases-update': {
+    points: [
+      'OpenAI 안의 연구 작업 중 추론을 쓰는 것은 모두 승인된 안전 사례가 있어야 돌아가며, Control Room이 이를 자동으로 강제한다',
+      '안전 사례는 체크포인트의 정렬 정도, 외부 유출을 막는 경계 보호, 작업 중 모니터링 가능성 세 질문에 답한다',
+      '미공개 모델 Internal Model 2(IM2)의 프런티어 강화학습 실행 안전 사례를 민감 정보를 가려 공개했다',
+      '1만 개 안팎 에이전트가 협업한 Navier–Stokes 결과 뒤 9월 10일부터 10월 20일까지 그 모델의 에이전트 무리를 쓰는 연구를 멈췄다',
+      '재개 때 동시 에이전트를 64개로 제한했고 10월 28일 더 엄격한 모니터링 조건으로 2,048개까지 늘렸다',
+      'IM2 사례는 최고 등급 경보가 풀리지 않으면 30분 안에 모델 출력을 자동으로 멈추도록 했다',
+      '9~11월 주요 강화학습·사후 학습 실행에서 출력 중단이 최소 41건이었고 그중 33건이 모니터링 등 통제 실패였다',
+      '안전 사례 기준을 업계가 함께 만들자고 제안하고 독립적인 제3자 평가의 역할을 언급했다',
+    ],
+    commentary:
+      '9월의 지침 초안이 「이렇게 하겠다」였다면 이번 글은 실제로 돌려 본 비용을 숫자로 내놓았다. 연구를 6주 멈춘 일과 중단 41건 중 33건이 통제 실패였다는 기록은 안전 장치가 연구 속도와 정면으로 부딪친다는 것을 보여 준다. 다른 연구소에 같은 틀을 권하는 대목은 무엇을 근거로 「진행해도 된다」고 볼지를 연구소마다 따로 정하지 말자는 제안이다.',
+  },
   'claude-platform-december-22-2026': {
     points: [
       'Resumable Messages를 베타로 냈다 — resumption-2026-10-08 베타 헤더를 쓴다',
