@@ -1,90 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="480" viewBox="0 0 880 480">
-  <rect width="880" height="480" fill="#0a0a0a" rx="12"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450">
+  <rect width="880" height="450" fill="#0a0a0a" rx="12"/>
   <text x="440" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="middle">GGUF 양자화 레벨 비교</text>
-  <text x="440" y="72" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#888" text-anchor="middle">7B 모델 기준 파일 크기 vs 품질 점수 (MMLU 기준)</text>
-
-  <!-- Table header -->
+  <text x="440" y="72" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" fill="#888" text-anchor="middle">Llama 2 7B(6.74B 파라미터) 기준 · 실효 비트 = 파일 크기 × 8 ÷ 파라미터 수</text>
   <rect x="60" y="90" width="760" height="34" rx="4" fill="#151c24"/>
   <text x="130" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">레벨</text>
-  <text x="270" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">비트/가중치</text>
-  <text x="410" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">파일 크기</text>
-  <text x="570" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">품질 (FP16=100%)</text>
-  <text x="750" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">추천 용도</text>
-
-  <!-- Rows -->
-  <!-- Q2_K -->
-  <rect x="60" y="124" width="760" height="32" rx="0" fill="#111"/>
+  <text x="250" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">실효 비트</text>
+  <text x="370" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">파일 크기</text>
+  <text x="540" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">품질 손실</text>
+  <text x="720" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">쓰임</text>
+  <rect x="60" y="124" width="760" height="32" fill="#111111"/>
   <text x="130" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">Q2_K</text>
-  <text x="270" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">2.63</text>
-  <text x="410" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">2.8 GB</text>
-  <rect x="510" y="132" width="80" height="14" rx="3" fill="#1a0a0a"/>
-  <rect x="510" y="132" width="48" height="14" rx="3" fill="#e05555"/>
-  <text x="600" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e05555" text-anchor="start">~60%</text>
-  <text x="700" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">실험적 용도</text>
-
-  <!-- Q4_0 -->
-  <rect x="60" y="156" width="760" height="32" rx="0" fill="#0d0d0d"/>
-  <text x="130" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">Q4_0</text>
-  <text x="270" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">4.0</text>
-  <text x="410" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">3.8 GB</text>
-  <rect x="510" y="164" width="80" height="14" rx="3" fill="#1a0a0a"/>
-  <rect x="510" y="164" width="66" height="14" rx="3" fill="#e07740"/>
-  <text x="600" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#e07740" text-anchor="start">~82%</text>
-  <text x="700" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">저사양 환경</text>
-
-  <!-- Q4_K_M (recommended) -->
-  <rect x="60" y="188" width="760" height="32" rx="0" fill="#0f1a0f"/>
-  <rect x="60" y="188" width="4" height="32" fill="#55c555"/>
-  <text x="130" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="700" fill="#55c555" text-anchor="middle">Q4_K_M ★</text>
-  <text x="270" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">4.85</text>
-  <text x="410" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">4.1 GB</text>
-  <rect x="510" y="196" width="80" height="14" rx="3" fill="#1a0a0a"/>
-  <rect x="510" y="196" width="75" height="14" rx="3" fill="#55c555"/>
-  <text x="600" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="start">~94%</text>
-  <text x="700" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#55c555" text-anchor="middle">범용 권장</text>
-
-  <!-- Q5_K_M -->
-  <rect x="60" y="220" width="760" height="32" rx="0" fill="#111"/>
-  <text x="130" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">Q5_K_M</text>
-  <text x="270" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">5.68</text>
-  <text x="410" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">4.8 GB</text>
-  <rect x="510" y="228" width="80" height="14" rx="3" fill="#1a0a0a"/>
-  <rect x="510" y="228" width="78" height="14" rx="3" fill="#7ec8e3"/>
-  <text x="600" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#7ec8e3" text-anchor="start">~97%</text>
-  <text x="700" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">품질 우선</text>
-
-  <!-- Q6_K -->
-  <rect x="60" y="252" width="760" height="32" rx="0" fill="#0d0d0d"/>
-  <text x="130" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">Q6_K</text>
-  <text x="270" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">6.57</text>
-  <text x="410" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">5.5 GB</text>
-  <rect x="510" y="260" width="80" height="14" rx="3" fill="#1a0a0a"/>
-  <rect x="510" y="260" width="79" height="14" rx="3" fill="#7ec8e3"/>
-  <text x="600" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#7ec8e3" text-anchor="start">~98%</text>
-  <text x="700" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">고품질</text>
-
-  <!-- Q8_0 -->
-  <rect x="60" y="284" width="760" height="32" rx="0" fill="#111"/>
-  <text x="130" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">Q8_0</text>
-  <text x="270" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">8.0</text>
-  <text x="410" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">6.7 GB</text>
-  <rect x="510" y="292" width="80" height="14" rx="3" fill="#1a0a0a"/>
-  <rect x="510" y="292" width="80" height="14" rx="3" fill="#7777cc"/>
-  <text x="600" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#7777cc" text-anchor="start">~99.5%</text>
-  <text x="700" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888" text-anchor="middle">거의 무손실</text>
-
-  <!-- F16 -->
-  <rect x="60" y="316" width="760" height="32" rx="0" fill="#0d0d0d"/>
-  <text x="130" y="337" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">F16</text>
-  <text x="270" y="337" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">16.0</text>
-  <text x="410" y="337" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">13.5 GB</text>
-  <rect x="510" y="324" width="80" height="14" rx="3" fill="#333"/>
-  <text x="600" y="337" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#555" text-anchor="start">100% 기준</text>
-  <text x="700" y="337" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#555" text-anchor="middle">기준선</text>
-
-  <!-- K-quant 설명 -->
-  <rect x="60" y="376" width="760" height="80" rx="6" fill="#111" stroke="#222"/>
-  <text x="80" y="400" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="600" fill="#7ec8e3">K-Quant(_K) 이란?</text>
-  <text x="80" y="420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">중요도가 높은 레이어(attention, gate proj)에는 상위 비트(Q6/Q8)를, 나머지 레이어엔 Q4를 혼합 적용하는 전략.</text>
-  <text x="80" y="440" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" fill="#888">Q4_K_M = 중간 혼합(Medium), Q4_K_S = 소형 혼합(Small). 단순 Q4_0 대비 같은 크기에서 품질이 크게 향상됨.</text>
+  <text x="250" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">3.36</text>
+  <text x="370" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">2.83 GB</text>
+  <rect x="470" y="134" width="10" height="12" rx="2" fill="#e05555"/>
+  <rect x="484" y="134" width="10" height="12" rx="2" fill="#e05555"/>
+  <rect x="498" y="134" width="10" height="12" rx="2" fill="#e05555"/>
+  <rect x="512" y="134" width="10" height="12" rx="2" fill="#e05555"/>
+  <rect x="526" y="134" width="10" height="12" rx="2" fill="#e05555"/>
+  <text x="550" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e05555" text-anchor="start">크다</text>
+  <text x="720" y="145" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">실험·초저사양</text>
+  <rect x="60" y="156" width="760" height="32" fill="#0d0d0d"/>
+  <text x="130" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">Q3_K_M</text>
+  <text x="250" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">3.92</text>
+  <text x="370" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">3.30 GB</text>
+  <rect x="470" y="166" width="10" height="12" rx="2" fill="#e05555"/>
+  <rect x="484" y="166" width="10" height="12" rx="2" fill="#e05555"/>
+  <rect x="498" y="166" width="10" height="12" rx="2" fill="#e05555"/>
+  <rect x="512" y="166" width="10" height="12" rx="2" fill="#e05555"/>
+  <rect x="526" y="166" width="10" height="12" rx="2" fill="#262626"/>
+  <text x="550" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e05555" text-anchor="start">눈에 띈다</text>
+  <text x="720" y="177" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">메모리가 빠듯할 때</text>
+  <rect x="60" y="188" width="760" height="32" fill="#111111"/>
+  <text x="130" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">Q4_0</text>
+  <text x="250" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">4.55</text>
+  <text x="370" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">3.83 GB</text>
+  <rect x="470" y="198" width="10" height="12" rx="2" fill="#e0a055"/>
+  <rect x="484" y="198" width="10" height="12" rx="2" fill="#e0a055"/>
+  <rect x="498" y="198" width="10" height="12" rx="2" fill="#e0a055"/>
+  <rect x="512" y="198" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="526" y="198" width="10" height="12" rx="2" fill="#262626"/>
+  <text x="550" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e0a055" text-anchor="start">작지 않다</text>
+  <text x="720" y="209" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">옛 호환·단순 커널</text>
+  <rect x="60" y="220" width="760" height="32" fill="#0f1a0f"/>
+  <rect x="60" y="220" width="4" height="32" fill="#55c555"/>
+  <text x="130" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="700" fill="#55c555" text-anchor="middle">Q4_K_M</text>
+  <text x="250" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">4.84</text>
+  <text x="370" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">4.08 GB</text>
+  <rect x="470" y="230" width="10" height="12" rx="2" fill="#55c555"/>
+  <rect x="484" y="230" width="10" height="12" rx="2" fill="#55c555"/>
+  <rect x="498" y="230" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="512" y="230" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="526" y="230" width="10" height="12" rx="2" fill="#262626"/>
+  <text x="550" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555" text-anchor="start">작다</text>
+  <text x="720" y="241" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">범용 출발점</text>
+  <rect x="60" y="252" width="760" height="32" fill="#111111"/>
+  <text x="130" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">Q5_K_M</text>
+  <text x="250" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">5.67</text>
+  <text x="370" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">4.78 GB</text>
+  <rect x="470" y="262" width="10" height="12" rx="2" fill="#55c555"/>
+  <rect x="484" y="262" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="498" y="262" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="512" y="262" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="526" y="262" width="10" height="12" rx="2" fill="#262626"/>
+  <text x="550" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555" text-anchor="start">매우 작다</text>
+  <text x="720" y="273" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">품질 우선</text>
+  <rect x="60" y="284" width="760" height="32" fill="#0d0d0d"/>
+  <text x="130" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">Q6_K</text>
+  <text x="250" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">6.56</text>
+  <text x="370" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">5.53 GB</text>
+  <rect x="470" y="294" width="10" height="12" rx="2" fill="#55c555"/>
+  <rect x="484" y="294" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="498" y="294" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="512" y="294" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="526" y="294" width="10" height="12" rx="2" fill="#262626"/>
+  <text x="550" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#55c555" text-anchor="start">매우 작다</text>
+  <text x="720" y="305" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">여유가 있을 때</text>
+  <rect x="60" y="316" width="760" height="32" fill="#111111"/>
+  <text x="130" y="337" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">Q8_0</text>
+  <text x="250" y="337" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">8.50</text>
+  <text x="370" y="337" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">7.16 GB</text>
+  <rect x="470" y="326" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="484" y="326" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="498" y="326" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="512" y="326" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="526" y="326" width="10" height="12" rx="2" fill="#262626"/>
+  <text x="550" y="337" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#7ec8e3" text-anchor="start">거의 없다</text>
+  <text x="720" y="337" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">기준선·재양자화 원본</text>
+  <rect x="60" y="348" width="760" height="32" fill="#0d0d0d"/>
+  <text x="130" y="369" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">F16</text>
+  <text x="250" y="369" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">16.0</text>
+  <text x="370" y="369" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">13.5 GB</text>
+  <rect x="470" y="358" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="484" y="358" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="498" y="358" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="512" y="358" width="10" height="12" rx="2" fill="#262626"/>
+  <rect x="526" y="358" width="10" height="12" rx="2" fill="#262626"/>
+  <text x="550" y="369" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#7ec8e3" text-anchor="start">없음(기준)</text>
+  <text x="720" y="369" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">변환 중간 산출물</text>
+  <text x="440" y="414" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">손실 칸은 퍼플렉시티 증가의 상대적 크기다. 같은 레벨이라도 모델·imatrix 유무에 따라 달라진다.</text>
 </svg>

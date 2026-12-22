@@ -1,6 +1,6 @@
 ---
-title: "GGUF 완전 정복: llama.cpp의 양자화 포맷과 실전 사용법"
-description: "GGUF 파일 구조, Q4_K_M·Q5_K_S 등 양자화 레벨의 차이, Hugging Face에서 모델 다운로드·변환·추론까지 실전 가이드."
+title: "GGUF: llama.cpp의 양자화 포맷과 실전 사용법"
+description: "GGUF 파일 구조, K-quant 슈퍼블록과 Q4_K_M의 뜻, imatrix, 퍼플렉시티·KL 발산으로 품질 손실을 재는 법, 변환 함정과 AWQ·GPTQ와의 선택 기준까지 다룬다."
 author: "PALDYN Team"
 pubDate: "2026-05-17"
 category: "ml-ops"
@@ -9,198 +9,239 @@ tags: ["GGUF", "llama.cpp", "양자화", "LLM추론", "Q4_K_M", "로컬LLM"]
 featured: false
 draft: false
 ---
-[지난 글](/articles/quantization-basics)에서 INT8·INT4 양자화의 수학적 원리와 PTQ·QAT 전략을 다뤘다. 이론을 익혔다면 이제 실제 파일을 손에 쥐어야 한다. Hugging Face에서 "GGUF" 확장자 파일을 본 적 있을 것이다. 오늘은 그 GGUF가 정확히 무엇인지, 어떤 양자화 레벨을 골라야 하는지, 그리고 llama.cpp와 Python에서 어떻게 추론하는지를 처음부터 끝까지 다룬다.
+[지난 글](/articles/quantization-basics)에서 INT8·INT4 양자화의 수학적 원리와 PTQ·QAT 전략을 다뤘다. 양자화는 16비트 부동소수점 가중치를 4~8비트 정수와 그 정수를 원래 값으로 되돌리는 배율(scale)의 짝으로 바꿔 적는 일이었다. 이론을 익혔다면 이제 실제 파일을 손에 쥘 차례다. Hugging Face에서 모델을 찾다 보면 `Q4_K_M.gguf`, `Q5_K_S.gguf` 같은 이름이 줄줄이 달린 저장소를 만난다. 이 글은 그 파일 하나가 안에 무엇을 담고 있는지, 이름의 글자 하나하나가 무엇을 뜻하는지, 레벨을 바꿨을 때 품질이 얼마나 빠지는지를 어떻게 재는지, 그리고 직접 변환할 때 어디서 조용히 틀어지는지를 차례로 따라간다.
 
-## GGUF가 등장한 이유
+## GGUF 포맷
 
-2023년 8월 이전까지 llama.cpp는 **GGML** 포맷을 사용했다. GGML은 양자화 정보를 담을 수 있었지만 메타데이터(토크나이저, 아키텍처 정보, 컨텍스트 길이)를 저장하는 표준 방법이 없었고, 모델 구조가 바뀔 때마다 파일 레이아웃도 달라져 역호환성이 엉망이었다. GGUF(GPT-Generated Unified Format)는 이 문제를 해결하기 위해 Georgi Gerganov가 설계한 포맷이다. 핵심 설계 원칙 두 가지는 다음과 같다.
+### GGML의 한계
 
-**단일 파일에 모든 것을 담는다**: 토크나이저 어휘, BPE 병합 규칙, 모델 하이퍼파라미터, 양자화된 가중치까지 하나의 파일에 들어간다. 예전에는 `tokenizer_config.json`, `config.json`, 여러 개의 `.bin` 파일을 함께 배포해야 했다.
+**GGUF**는 llama.cpp가 모델을 읽고 쓰는 파일 포맷이고, 2023년 8월에 그 전의 GGML 계열 포맷을 대신해 들어왔다. llama.cpp는 C/C++로 쓴 LLM 추론 엔진으로, 처음부터 CPU와 노트북에서 큰 모델을 돌리는 것을 목표로 삼았다. 그 아래에서 텐서 연산을 맡는 라이브러리가 GGML이고, 옛 파일 포맷도 같은 이름으로 불렸다.
 
-**mmap으로 제로카피 접근**: 파일 내 텐서 데이터 영역이 페이지 경계에 정렬되어 있어, 운영체제의 메모리 맵(mmap)을 통해 디스크에서 GPU 메모리로 직접 로드할 수 있다. 대형 모델을 RAM에 전부 올리지 않고도 추론 가능하다.
+옛 포맷의 문제는 파일이 자기 자신을 설명하지 못한다는 데 있었다. 컨텍스트 길이나 RoPE 설정 같은 하이퍼파라미터는 고정된 자리에 숫자 몇 개로만 들어갔고, 새 아키텍처가 나와 값이 하나 늘 때마다 레이아웃을 바꿔야 했다. 그러면 예전 파일이 새 엔진에서 안 열리거나, 새 파일이 예전 엔진에서 안 열렸다. 2023년 상반기에 모델 저장소마다 「ggmlv3용」, 「GGJT용」 같은 꼬리표가 붙었던 것이 그 흔적이다.
+
+### 단일 파일
+
+GGUF의 첫 번째 설계 원칙은 **추론에 필요한 모든 것을 한 파일에 담는다**는 것이다. 하이퍼파라미터, 토크나이저 어휘와 BPE 병합 규칙, 특수 토큰 번호, 채팅 템플릿, 양자화된 가중치가 전부 들어간다. Hugging Face 형식으로 배포할 때는 `config.json`, `tokenizer.json`, `tokenizer_config.json`, 여러 개의 `.safetensors` 조각을 함께 받아야 했던 것과 대조된다.
+
+이 원칙을 지탱하는 것이 키-값으로 된 메타데이터다. 값이 고정된 자리에 놓이지 않고 이름표를 달고 들어가므로, 새 아키텍처가 키를 하나 더 쓰더라도 옛 엔진은 모르는 키를 건너뛰면 된다. 포맷을 바꾸지 않고 내용을 늘릴 수 있게 된 것이다. 단일 파일의 대가는 크기다 — 8B 모델의 4비트 파일도 5GB에 가깝고, 70B급은 한 파일이 너무 커서 `-00001-of-00002.gguf` 식으로 쪼개 배포하며 llama.cpp가 첫 조각만 가리키면 나머지를 이어 읽는다.
+
+### mmap 로딩
+
+두 번째 원칙은 텐서 데이터를 정렬된 자리에 두어 **mmap**으로 읽게 하는 것이다. mmap은 파일을 프로세스의 가상 메모리 주소에 그대로 붙여 두고, 실제로 그 주소를 읽을 때 운영체제가 해당 페이지만 디스크에서 가져오게 하는 시스템 호출이다. 파일을 읽어 버퍼에 복사하는 단계가 없으므로 로딩이 빠르고, 같은 파일을 여는 프로세스 여럿이 페이지 캐시를 나눠 쓴다.
+
+흔히 「RAM보다 큰 모델도 돌린다」로 오해되는 대목이 여기다. mmap은 안 쓰는 페이지를 메모리에 안 올릴 뿐, 추론 중에는 토큰 하나마다 모든 층의 가중치를 읽어야 하므로 결국 전부 읽힌다. RAM이 모자라면 운영체제가 페이지를 버렸다가 다시 읽기를 반복해 토큰당 몇 초씩 걸린다. 그리고 GPU에 층을 올리는 **오프로드**(offload)는 mmap과 별개로, 그 층의 가중치를 VRAM으로 복사하는 일이다.
 
 ![GGUF 파일 구조](/assets/posts/quantization-gguf-structure.svg)
 
-## GGUF 파일 구조 분해
+## 파일 구조
 
-바이너리 레이아웃을 이해하면 디버깅이 쉬워진다.
+### 헤더
 
-**헤더(24바이트 고정)**:
-- `magic`: `GGUF` ASCII 문자열 (0x47475546)
-- `version`: 현재 3 (하위 호환 유지)
-- `tensor_count`: 텐서 개수 (7B 모델은 약 291개)
-- `metadata_kv_count`: KV 쌍 개수
+파일의 앞 24바이트는 고정된 헤더다. 처음 4바이트는 ASCII로 `GGUF`인 매직 넘버이고, 그다음 4바이트가 포맷 버전(지금은 3), 이어서 8바이트씩 텐서 개수와 메타데이터 키-값 쌍의 개수가 온다. 4 + 4 + 8 + 8 = 24다. 파일이 깨졌는지 가장 먼저 보는 곳이 이 네 글자다 — 다운로드가 중간에 끊겨 HTML 오류 페이지를 받았거나 Git LFS 포인터 파일을 받았으면 여기서 바로 드러난다.
 
-**메타데이터 KV 쌍**: 키(문자열)와 값(다양한 타입)으로 구성된 딕셔너리다. 주요 키들은 다음과 같다.
+텐서 개수도 손으로 검산해 볼 수 있다. Llama 2 7B는 블록이 32개이고, 블록마다 어텐션의 Q·K·V·출력 투영 넷, FFN의 gate·up·down 셋, 정규화 가중치 둘로 아홉 개의 텐서가 있다. 32 × 9 = 288에 토큰 임베딩, 마지막 정규화, 출력층을 더해 291개다. 헤더의 숫자가 이와 다르면 변환 스크립트가 무언가를 빠뜨렸거나 다른 아키텍처로 읽은 것이다.
+
+### 메타데이터
+
+헤더 다음이 메타데이터 키-값 쌍이다. 키는 점으로 나눈 이름이고, 값은 정수·실수·불리언·문자열·배열 중 하나다. `general.`으로 시작하는 키는 아키텍처와 상관없이 공통이고, 아키텍처 이름으로 시작하는 키(`llama.`, `qwen2.` 등)가 그 구조의 하이퍼파라미터를 든다.
 
 ```python
-# 실제 GGUF 메타데이터 키 예시
-"general.architecture"    # "llama"
-"general.name"            # "Meta-Llama-3-8B"
-"llama.context_length"    # 8192
-"llama.embedding_length"  # 4096
-"llama.block_count"       # 32
-"tokenizer.ggml.model"    # "llama"
-"tokenizer.ggml.tokens"   # [...어휘 목록...]
+# Llama 3.1 8B GGUF의 메타데이터 키 예시
+"general.architecture"     # "llama"
+"llama.context_length"     # 131072
+"llama.embedding_length"   # 4096
+"llama.block_count"        # 32
+"tokenizer.ggml.model"     # "gpt2" — BPE 계열 토크나이저
+"tokenizer.ggml.tokens"    # [...어휘 128,256개...]
+"tokenizer.chat_template"  # Jinja 템플릿 문자열
 ```
 
-**텐서 정보 배열**: 각 텐서마다 이름, 차원 수, 형태, 양자화 타입, 파일 내 오프셋을 저장한다.
+`tokenizer.ggml.model`이 `"gpt2"`로 적힌 것은 오타가 아니다. Llama 3은 SentencePiece가 아니라 GPT-2 방식의 바이트 수준 BPE를 쓰므로 그 갈래 이름이 들어간다. 이 키가 어긋나면 모델은 멀쩡히 로드되는데 글자가 다른 토큰으로 쪼개져 출력이 이상해진다.
 
-**텐서 데이터**: 실제 양자화된 가중치 블록. `ALIGNMENT`(기본 32바이트) 단위로 정렬된 패딩 이후 시작한다.
+### 텐서 정보와 데이터
 
-## 양자화 레벨 해석법
+메타데이터 뒤에는 텐서마다 이름, 차원 수, 각 차원의 크기, 양자화 타입, 데이터 영역 안의 오프셋이 한 줄씩 적힌 표가 온다. 이 표가 끝나면 `general.alignment`(기본 32바이트)의 배수가 될 때까지 빈 바이트를 채우고 텐서 데이터가 시작된다. 파일 용량은 거의 전부 이 데이터 영역이다.
 
-GGUF 파일명에서 양자화 레벨을 읽는 패턴을 익혀야 한다.
+같은 파일 안에서도 텐서마다 양자화 타입이 다를 수 있다는 점이 중요하다. 정규화 가중치처럼 작은 1차원 텐서는 F32로 남고, 큰 행렬들만 4비트나 6비트로 눌린다. 그래서 파일 이름의 `Q4_K_M`은 「모든 가중치가 4비트」가 아니라 「이 조합 규칙으로 눌렀다」는 이름표다. 아래처럼 `gguf` 패키지로 열어 보면 그 조합이 그대로 보인다.
 
-- **Q숫자**: 비트 수. Q4는 4비트, Q8은 8비트.
-- **_K**: K-Quant 방식. 레이어 중요도에 따라 혼합 비트를 적용한다.
-- **_M / _S / _L**: K-Quant의 크기 변형. M(Medium), S(Small), L(Large). 같은 비트 수에서 중요 레이어에 할당하는 고비트 비율이 다르다.
-- **숫자만**: 단순 균일 양자화. Q4_0은 모든 가중치에 균일하게 4비트 적용.
+```python
+from gguf import GGUFReader
+from collections import Counter
+
+reader = GGUFReader("Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf")
+print(reader.fields["general.architecture"].parts[-1].tobytes().decode())
+
+types = Counter(t.tensor_type.name for t in reader.tensors)
+print(types)   # 예: Counter({'Q4_K': ..., 'F32': ..., 'Q6_K': ...})
+```
+
+## K-quant
+
+### 블록 양자화
+
+GGUF의 양자화는 텐서 전체에 배율 하나를 쓰지 않고, 가중치를 작은 묶음으로 나눠 묶음마다 배율을 따로 둔다. 이 묶음을 **블록**이라 부른다. 가장 단순한 `Q4_0`은 가중치 32개를 한 블록으로 묶고, 블록 안 절댓값 최대치로 FP16 배율 하나를 정한 뒤 각 가중치를 4비트 정수로 적는다.
+
+숫자로 따라가 보자. 한 블록의 최댓값이 0.8이면 배율은 대략 0.8 ÷ 8 = 0.1이 되고, 가중치 0.27은 정수 3으로, 복원하면 0.3이 된다. 오차 0.03은 배율의 절반 이하로 묶인다. 블록을 작게 나누는 이유는 이상치 때문이다. 텐서 전체에 배율 하나를 쓰면 어딘가의 큰 값 하나가 배율을 키워 나머지 작은 값들이 전부 0 근처 몇 칸에 몰린다. 블록이 32개면 그 이상치는 제 블록만 망친다. 대가는 배율을 저장하는 비트다 — 가중치 32개에 4비트씩 128비트, 여기에 FP16 배율 16비트가 붙어 144비트이므로 가중치당 4.5비트가 된다. 이름은 Q4지만 실제로는 4.5비트다.
+
+### 슈퍼블록
+
+**K-quant**는 2023년 중반 llama.cpp에 들어온 방식으로, 배율 자체를 한 번 더 양자화해 그 비용을 줄인다. 가중치 256개를 **슈퍼블록**으로 묶고, 그 안을 32개짜리 하위 블록 여덟으로 나눈다. 하위 블록마다 배율과 최솟값을 FP16이 아니라 6비트로 적고, 그 6비트 값들을 원래 크기로 되돌리는 FP16 값 둘(`d`, `dmin`)을 슈퍼블록에 한 번만 둔다.
+
+![Q4_K 슈퍼블록 구성](/assets/posts/quantization-gguf-superblock.svg)
+
+`Q4_K`의 비트를 세면 가중치 256 × 4 = 1,024비트, 하위 블록 여덟의 배율과 최솟값 16 × 6 = 96비트, FP16 둘 32비트로 1,152비트이고, 256으로 나누면 역시 4.5비트다. 같은 4.5비트인데 무엇이 나아졌는가 하면 최솟값이다. `Q4_0`은 0을 중심으로 대칭인 격자만 쓰지만 `Q4_K`는 하위 블록마다 오프셋을 가져, 값이 한쪽으로 치우친 블록에서도 열여섯 칸을 전부 쓴다. 같은 비트 예산으로 격자를 더 촘촘히 까는 셈이다.
+
+### S·M·L 변형
+
+이름 끝의 `_S`·`_M`·`_L`은 블록 방식이 아니라 **텐서별 조합 규칙**을 고른다. 모든 텐서가 양자화에 똑같이 민감하지 않기 때문이다. 경험적으로 어텐션의 V 투영과 FFN의 down 투영이 오차에 민감하고, 출력층도 그렇다. `Q4_K_M`은 대부분의 행렬을 `Q4_K`로 누르되 V와 down 투영의 일부를 `Q6_K`로 남긴다. `_S`는 그 몫을 줄이고, `_L`은 늘린다.
+
+그래서 Llama 2 7B 기준으로 `Q4_0` 파일이 3.83GB, `Q4_K_M`이 4.08GB다. 파일 크기 × 8 ÷ 파라미터 수 6.74B로 실효 비트를 계산하면 각각 4.55와 4.84가 나온다. `Q4_K_M`은 0.3비트를 더 쓰고 그만큼을 민감한 텐서에 몰아준 것이다.
+
+### 레벨 선택
 
 ![GGUF 양자화 레벨 비교](/assets/posts/quantization-gguf-levels.svg)
 
-**7B 모델 기준 실전 선택 가이드**:
+레벨은 메모리 예산에서 거꾸로 고른다. 필요한 메모리는 파일 크기만이 아니라 KV 캐시와 계산 버퍼를 더한 값이다. Llama 3.1 8B는 층 32개, KV 헤드 8개, 헤드 차원 128이므로 토큰 하나의 KV 캐시가 FP16으로 32 × 2 × 8 × 128 × 2바이트 = 128KiB다. 컨텍스트 8,192토큰이면 1GiB가 된다. `Q4_K_M` 파일 약 4.9GB에 이것과 버퍼를 더하면 8GB GPU가 꽉 찬다는 계산이 나온다.
 
-- 8~16GB VRAM GPU → **Q5_K_M** 또는 **Q6_K** (최고 품질)
-- 6~8GB VRAM GPU → **Q4_K_M** (품질과 크기의 황금 균형)
-- 4~6GB VRAM 또는 RAM 추론 → **Q4_K_S** 또는 **Q4_0**
-- 4GB 이하 초저사양 → **Q3_K_M** (품질 손실 감수)
+이 계산에서 출발점은 대개 다음과 같다.
 
-## llama.cpp로 추론하기
+- 메모리에 여유가 있으면 `Q6_K`나 `Q8_0` — 원본과 거의 구별되지 않는다
+- 보통은 `Q4_K_M`이나 `Q5_K_M` — 크기와 품질의 균형점으로 가장 많이 받는다
+- 빠듯하면 `Q3_K_M` — 품질 손실이 눈에 띄므로 측정해 보고 쓴다
+- `Q2_K` 이하는 imatrix 없이 쓰지 않는다
 
-먼저 llama.cpp를 빌드한다.
+레벨을 한 칸 낮추는 것과 한 단계 작은 모델을 쓰는 것 사이에서 고민한다면, 일반적으로 큰 모델의 4비트가 작은 모델의 8비트보다 낫다. 다만 3비트 아래로 내려가면 이 관계가 무너지기 시작하므로 그 영역에서는 직접 재야 한다.
+
+## 중요도 행렬
+
+### imatrix의 원리
+
+**imatrix**(importance matrix)는 양자화할 때 어느 가중치의 오차를 더 무겁게 볼지 알려 주는 표다. 기본 양자화는 블록 안 모든 가중치의 오차를 똑같이 보고 배율을 고른다. 그런데 실제 추론에서 가중치 $$w_{ij}$$가 출력에 미치는 영향은 그 가중치와 곱해지는 입력 활성값 $$x_j$$의 크기에 비례한다. 활성값이 늘 큰 채널의 가중치가 조금 틀리면 출력이 크게 흔들리고, 거의 0인 채널의 가중치는 많이 틀려도 별 영향이 없다.
+
+imatrix는 보정 텍스트를 모델에 흘려 보내며 채널마다 $$x_j^2$$의 평균을 모은다. 양자화할 때 이 값을 가중치로 삼아 가중 오차 $$\sum_j \overline{x_j^2}\,(w_j - \hat{w}_j)^2$$가 가장 작아지는 배율을 고른다. 비트 수는 그대로이고 배율을 고르는 기준만 바뀌므로 파일 크기는 달라지지 않는다. 활성값을 보고 중요한 채널을 지킨다는 발상은 다음 글에서 볼 AWQ와 같은 뿌리다.
 
 ```bash
-git clone https://github.com/ggerganov/llama.cpp
+# 1) F16 모델로 중요도 행렬 수집
+./build/bin/llama-imatrix -m my-model-f16.gguf -f calib.txt -o imatrix.dat
+
+# 2) 양자화할 때 함께 넘긴다
+./build/bin/llama-quantize --imatrix imatrix.dat \
+  my-model-f16.gguf my-model-Q4_K_M.gguf Q4_K_M
+```
+
+### 보정 데이터
+
+imatrix의 품질은 보정 텍스트가 정한다. 보정 데이터를 고르는 일반 원칙은 [보정 데이터를 다룬 글](/articles/quantization-calibration)에 정리돼 있고, 여기서는 GGUF에서 자주 밟는 두 가지만 짚는다. 하나는 언어다. 영어 위키 텍스트로만 모은 imatrix로 한국어 위주 모델을 누르면, 한국어를 처리할 때만 켜지는 채널이 「안 쓰는 채널」로 분류돼 오히려 거칠게 눌린다. 다른 하나는 형식이다. 채팅 모델이면 대화 형식 텍스트, 코드 모델이면 코드가 섞여야 그 활성 분포가 잡힌다. 수십만 토큰이면 충분하고, 그 이상 늘려도 이득이 빠르게 줄어든다.
+
+### 저비트 효과
+
+imatrix의 효과는 비트가 낮을수록 커진다. `Q8_0`이나 `Q6_K`는 격자가 촘촘해 배율을 어떻게 골라도 오차가 작으므로 차이가 거의 없다. 4비트 부근에서는 측정하면 보이는 정도이고, 2~3비트에서는 쓸 수 있는가 없는가를 가른다. llama.cpp의 `IQ2_XXS` 같은 매우 낮은 비트 타입은 imatrix 없이는 양자화 자체를 거부한다. Hugging Face 저장소에서 같은 모델의 GGUF가 여러 벌 있을 때 설명에 imatrix 사용 여부와 보정 데이터가 적혀 있는지 보는 것이 그래서다.
+
+## 품질 측정
+
+### 퍼플렉시티
+
+**퍼플렉시티**는 모델이 정답 다음 토큰에 준 확률의 기하평균을 뒤집은 값으로, 평가 텍스트를 얼마나 덜 놀라며 읽는지를 잰다. 낮을수록 좋다. llama.cpp에는 이를 재는 `llama-perplexity`가 들어 있어, F16과 각 양자화 레벨에 같은 텍스트를 넣고 값을 견주면 된다.
+
+```bash
+./build/bin/llama-perplexity -m my-model-Q4_K_M.gguf -f wiki.test.raw -c 512
+```
+
+비교할 때 지킬 것이 셋이다. 컨텍스트 길이(`-c`)와 평가 텍스트를 레벨끼리 똑같이 맞춰야 하고, 절대값이 아니라 F16 대비 증가분을 봐야 하며, 모델끼리 견주면 안 된다 — 토크나이저가 다르면 토큰 하나의 크기가 달라 퍼플렉시티의 눈금 자체가 다르다. F16 대비 증가가 1% 안쪽이면 대개 체감이 어렵고, 몇 %를 넘으면 긴 생성에서 반복이나 사실 오류로 드러나기 시작한다.
+
+### KL 발산
+
+퍼플렉시티는 평균이라 놓치는 것이 있다. 대부분의 토큰에서 원본과 같고 드문 자리에서 크게 틀리는 모델은 평균이 거의 안 움직인다. 그래서 원본과 양자화 모델의 출력 분포를 토큰마다 직접 견주는 **KL 발산**을 함께 본다. 두 분포가 같으면 0이고, 어긋날수록 커진다.
+
+```bash
+# 원본(F16)의 로짓을 저장해 두고
+./build/bin/llama-perplexity -m my-model-f16.gguf -f eval.txt \
+  --kl-divergence-base base.kld
+# 양자화 모델을 그 기준과 비교
+./build/bin/llama-perplexity -m my-model-Q4_K_M.gguf \
+  --kl-divergence-base base.kld --kl-divergence
+```
+
+출력에는 평균 KL과 함께 상위 백분위 값, 원본과 1순위 토큰이 같았던 비율이 나온다. 이 1순위 일치율이 실무에서 가장 읽기 쉽다 — 그리디 디코딩이면 이 비율만큼 원본과 같은 글을 쓴다는 뜻이기 때문이다.
+
+### 과제 정확도
+
+마지막으로 자기 과제로 잰다. 퍼플렉시티와 KL은 「원본과 얼마나 같은가」를 재지 「내 일을 얼마나 잘하는가」를 재지 않는다. 수학 풀이나 코드 생성처럼 한 토큰이 틀리면 답 전체가 틀리는 과제는 평균 지표가 작게 움직여도 정확도가 크게 떨어질 수 있다. 실무에서는 과제 문항 100~300개짜리 골든 세트를 두고 F16·`Q6_K`·`Q4_K_M`을 같은 설정(온도 0)으로 돌려 정확도를 표로 남긴다. 세 지표가 같은 방향을 가리키면 그 레벨을 쓰고, 퍼플렉시티는 괜찮은데 과제 정확도가 떨어지면 한 레벨 올리거나 imatrix를 과제 데이터로 다시 만든다.
+
+## 변환과 추론
+
+### 변환 절차
+
+Hugging Face 형식 모델을 GGUF로 바꾸는 일은 두 단계다. 먼저 `convert_hf_to_gguf.py`로 F16(또는 BF16) GGUF를 만들고, 그다음 `llama-quantize`로 원하는 레벨을 찍는다. 한 번에 바로 4비트로 가지 않는 이유는 F16 파일이 모든 레벨의 공통 원본이 되기 때문이다 — imatrix도 이 파일로 모으고, 레벨을 여러 개 찍을 때도 매번 여기서 출발한다. 이미 양자화된 파일을 다시 다른 레벨로 누르는 재양자화는 오차가 두 번 쌓이므로 피한다.
+
+```bash
+git clone https://github.com/ggml-org/llama.cpp
 cd llama.cpp
+cmake -B build -DGGML_CUDA=ON && cmake --build build -j8   # CPU만이면 옵션 없이
+pip install -r requirements.txt
 
-# CPU 전용
-cmake -B build && cmake --build build -j8
-
-# CUDA (NVIDIA GPU)
-cmake -B build -DGGML_CUDA=ON && cmake --build build -j8
+python convert_hf_to_gguf.py ./my-finetuned-model \
+  --outtype f16 --outfile ./my-model-f16.gguf
+./build/bin/llama-quantize ./my-model-f16.gguf ./my-model-Q4_K_M.gguf Q4_K_M
 ```
 
-Hugging Face에서 GGUF 파일을 다운로드한다.
+### 변환 함정
+
+변환은 대개 오류 없이 끝나는데, 그래서 틀어진 것이 안 보인다. 자주 밟는 자리는 셋이다.
+
+1. 토크나이저 메타데이터. 변환 스크립트는 토크나이저의 사전 분할 규칙을 알려진 목록과 대조해 이름을 붙인다. 목록에 없는 토크나이저면 경고와 함께 기본값으로 넘어가거나 멈추는데, 경고를 놓치면 숫자·공백·한글이 학습 때와 다르게 쪼개진다. 변환 직후 같은 문장을 원본 토크나이저와 GGUF 양쪽으로 토큰화해 번호가 똑같은지 대 보는 것이 가장 싸게 잡는 방법이다.
+2. 채팅 템플릿 누락. `tokenizer_config.json`에 `chat_template`이 없으면 GGUF에도 안 들어가고, 실행 도구는 다른 기본 템플릿을 씌운다. 모델은 답을 하긴 하지만 학습 때 본 적 없는 형식이라 말투가 이상하거나 멈출 자리를 못 찾는다. 파인튜닝 때 쓴 템플릿을 원본 저장소에 넣고 다시 변환한다.
+3. 어댑터 병합 순서. LoRA로 파인튜닝한 모델은 어댑터를 베이스에 먼저 병합해 F16으로 저장한 뒤 변환해야 한다. 4비트로 로드한 베이스 위에서 병합하면 반올림 오차가 한 번 더 들어간다. 병합하지 않고 어댑터만 GGUF로 바꿔 실행할 때 얹는 방법도 있지만, 그때는 베이스 GGUF와 어댑터가 정확히 같은 원본에서 나와야 한다.
+
+### llama.cpp 실행
+
+Hugging Face에서 이미 만들어진 GGUF를 받을 때는 저장소 전체가 아니라 필요한 레벨 파일 하나만 받는다. 레벨이 열 개 넘게 들어 있는 저장소가 흔해 전부 받으면 수십 GB가 된다.
 
 ```bash
-pip install huggingface-hub
-huggingface-cli download \
-  bartowski/Meta-Llama-3.1-8B-Instruct-GGUF \
-  Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf \
-  --local-dir ./models
+pip install -U huggingface_hub
+hf download bartowski/Meta-Llama-3.1-8B-Instruct-GGUF \
+  Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf --local-dir ./models
+
+./build/bin/llama-cli -m models/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf \
+  -ngl 99 -c 8192   # -ngl: GPU에 올릴 층 수, 크게 주면 전부
 ```
 
-명령줄에서 바로 추론한다.
+`-ngl`은 오프로드할 층 수다. VRAM이 모자라면 이 값을 줄여 앞쪽 층만 GPU에 두고 나머지는 CPU가 계산하게 할 수 있다. 이것이 GGUF가 다른 포맷과 갈리는 가장 큰 장점이다 — 8GB GPU에서 14B 모델을 층 절반만 올려 돌리는 식이다. 대신 CPU가 맡은 층이 병목이 되어 속도는 CPU 쪽에 크게 끌려간다. HTTP로 쓰려면 같은 인자로 `llama-server`를 띄우면 OpenAI 호환 엔드포인트가 열린다.
 
-```bash
-./build/bin/llama-cli \
-  -m models/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf \
-  -p "한국의 수도는?" \
-  -n 128 \
-  --temp 0.7 \
-  -ngl 33   # GPU 레이어 수 (전체 오프로드)
-```
+### Python 바인딩
 
-## Python에서 llama-cpp-python 활용
-
-Python 바인딩으로 애플리케이션에 직접 통합할 수 있다.
+애플리케이션에 직접 넣을 때는 `llama-cpp-python`을 쓴다. 인자 이름은 명령줄과 대응한다 — `n_gpu_layers`가 `-ngl`, `n_ctx`가 `-c`다. `create_chat_completion`은 파일 메타데이터의 채팅 템플릿을 읽어 메시지를 감싸므로, 위의 템플릿 누락 함정이 여기서 그대로 드러난다.
 
 ```python
 from llama_cpp import Llama
 
-llm = Llama(
-    model_path="models/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
-    n_gpu_layers=33,    # GPU에 올릴 레이어 수 (-1=전체)
-    n_ctx=4096,         # 컨텍스트 길이
-    n_batch=512,        # 배치 크기
-    verbose=False,
-)
-
-response = llm.create_chat_completion(
-    messages=[
-        {"role": "system", "content": "You are a helpful assistant."},
-        {"role": "user", "content": "Python의 GIL이란 무엇인가요?"},
-    ],
-    max_tokens=512,
-    temperature=0.7,
-    stream=False,
-)
-print(response["choices"][0]["message"]["content"])
+llm = Llama(model_path="models/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+            n_gpu_layers=-1, n_ctx=4096, verbose=False)
+out = llm.create_chat_completion(
+    messages=[{"role": "user", "content": "Python의 GIL이란 무엇인가요?"}],
+    max_tokens=256, temperature=0.7)
+print(out["choices"][0]["message"]["content"])
 ```
 
-스트리밍 응답도 간단하다.
+## 포맷 선택
 
-```python
-for chunk in llm.create_chat_completion(
-    messages=[{"role": "user", "content": "피타고라스 정리를 설명해줘"}],
-    stream=True,
-):
-    delta = chunk["choices"][0]["delta"]
-    if "content" in delta:
-        print(delta["content"], end="", flush=True)
-```
+### GGUF가 맞는 자리
 
-## 직접 GGUF로 변환하기
+GGUF는 한 장비에서 한 사람이나 소수가 쓰는 추론에 맞춰져 있다. CPU만 있는 서버, Apple Silicon 노트북, VRAM이 모델보다 작아 CPU와 나눠 돌려야 하는 GPU에서 다른 선택지보다 앞선다. 파일 하나만 옮기면 되므로 배포가 단순하고, llama.cpp와 그 위에 선 도구들, Ollama가 같은 파일을 읽는다. 레벨을 2비트부터 8비트까지 고르게 고를 수 있다는 것도 다른 포맷에 없는 폭이다.
 
-Hugging Face 형식 모델을 GGUF로 변환할 수 있다.
+### AWQ·GPTQ가 맞는 자리
 
-```bash
-# 의존성 설치
-pip install -r requirements.txt
+반대로 GPU 서버에서 동시 요청 수십 개를 받아 처리량을 뽑아야 한다면 AWQ·GPTQ로 누른 모델을 vLLM 같은 서빙 엔진에 올리는 구성이 흔하다. 이 엔진들은 여러 요청을 한 배치로 묶어 GPU를 꽉 채우는 데 최적화되어 있고, 그 커널들이 AWQ·GPTQ의 4비트 레이아웃을 기준으로 다듬어져 있다. GGUF도 일부 서빙 엔진에서 읽을 수는 있지만 주력 경로는 아니다. 기준을 한 줄로 줄이면, 모델보다 메모리가 작거나 장비가 GPU 서버가 아니면 GGUF, GPU가 넉넉하고 처리량이 목표면 AWQ·GPTQ다.
 
-# 변환 (F16 먼저)
-python convert_hf_to_gguf.py \
-  ./my-finetuned-model \
-  --outtype f16 \
-  --outfile ./my-model-f16.gguf
+### 핵심 정리
 
-# 양자화 적용
-./build/bin/llama-quantize \
-  ./my-model-f16.gguf \
-  ./my-model-Q4_K_M.gguf \
-  Q4_K_M
-```
+- GGUF는 하이퍼파라미터·토크나이저·채팅 템플릿·가중치를 한 파일에 담고 mmap으로 읽는다
+- `Q4_K_M`의 K는 슈퍼블록에 배율을 한 번 더 양자화하는 방식, M은 민감한 텐서를 더 높은 비트로 남기는 조합 규칙이다
+- 레벨은 파일 크기에 KV 캐시와 버퍼를 더한 메모리 예산에서 고른다
+- 3비트 아래는 imatrix가 필수이고, 보정 데이터의 언어와 형식이 품질을 가른다
+- 품질은 퍼플렉시티·KL 발산·과제 정확도 셋으로 재고, 변환 직후에는 토큰화와 채팅 템플릿부터 확인한다
 
-## GGUF 메타데이터 직접 읽기
-
-`gguf` Python 패키지로 파일을 열지 않고도 메타데이터를 확인할 수 있다.
-
-```bash
-pip install gguf
-```
-
-```python
-from gguf import GGUFReader
-
-reader = GGUFReader("Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf")
-
-# 주요 메타데이터 출력
-for key in ["general.name", "llama.context_length",
-            "llama.block_count", "llama.embedding_length"]:
-    if key in reader.fields:
-        print(f"{key}: {reader.fields[key].parts[-1]}")
-
-# 텐서 통계
-total_params = 0
-for t in reader.tensors:
-    params = 1
-    for d in t.shape:
-        params *= d
-    total_params += params
-print(f"총 파라미터: {total_params/1e9:.2f}B")
-```
-
-## 정리
-
-GGUF는 로컬 LLM 추론의 사실상 표준 포맷이다. 핵심을 요약하면:
-
-- **단일 파일**: 토크나이저부터 가중치까지 전부 포함
-- **K-Quant**: 중요 레이어에 상위 비트, 나머지에 하위 비트를 혼합해 같은 크기에서 더 높은 품질
-- **Q4_K_M**: 7B 모델에서 4GB대 크기에 94% 품질을 달성하는 범용 최선택
-- **mmap**: 대용량 모델도 디스크에서 직접 읽어 RAM 사용량 최적화
-
-다음 글에서는 GGUF와 함께 INT4 양자화의 양대 산맥인 **AWQ와 GPTQ**의 알고리즘 원리와 실전 비교를 다룬다.
+다음 글에서는 GPU 서빙 쪽의 두 4비트 방법, **AWQ와 GPTQ**가 각각 어떤 원리로 오차를 줄이는지 나란히 비교한다.
 
 ---
 

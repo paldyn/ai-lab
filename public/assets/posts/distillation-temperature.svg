@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="580" viewBox="0 0 880 580">
+<rect width="880" height="580" fill="#0a0a0a" rx="12"/>
+<text x="440" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="middle">온도에 따른 교사 분포</text>
+<text x="440" y="74" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">로짓 10 · 3 · 0.5 · 0.1을 T로 나눈 뒤 소프트맥스</text>
+<rect x="60" y="106" width="760" height="134" rx="8" fill="#111" stroke="#2a2a2a" stroke-width="1"/>
+<text x="84" y="164" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e05555">T = 1</text>
+<text x="84" y="190" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">2등부터 사실상 0 — 하드 레이블과 같다</text>
+<rect x="430" y="142.1" width="56" height="69.9" fill="#e05555" opacity="0.85"/>
+<text x="458" y="134.1" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.999</text>
+<text x="458" y="231" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">고양이</text>
+<rect x="526" y="210.0" width="56" height="2.0" fill="#e05555" opacity="0.85"/>
+<text x="554" y="202.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.0009</text>
+<text x="554" y="231" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">강아지</text>
+<rect x="622" y="210.0" width="56" height="2.0" fill="#e05555" opacity="0.85"/>
+<text x="650" y="202.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.0001</text>
+<text x="650" y="231" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">여우</text>
+<rect x="718" y="210.0" width="56" height="2.0" fill="#e05555" opacity="0.85"/>
+<text x="746" y="202.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.0001</text>
+<text x="746" y="231" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">자동차</text>
+<rect x="60" y="256" width="760" height="134" rx="8" fill="#111" stroke="#2a2a2a" stroke-width="1"/>
+<text x="84" y="314" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#7ec8e3">T = 3</text>
+<text x="84" y="340" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">강아지가 2등으로 드러난다</text>
+<rect x="430" y="302.5" width="56" height="59.5" fill="#7ec8e3" opacity="0.85"/>
+<text x="458" y="294.5" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.850</text>
+<text x="458" y="381" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">고양이</text>
+<rect x="526" y="356.2" width="56" height="5.8" fill="#7ec8e3" opacity="0.85"/>
+<text x="554" y="348.2" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.083</text>
+<text x="554" y="381" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">강아지</text>
+<rect x="622" y="359.5" width="56" height="2.5" fill="#7ec8e3" opacity="0.85"/>
+<text x="650" y="351.5" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.036</text>
+<text x="650" y="381" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">여우</text>
+<rect x="718" y="359.8" width="56" height="2.2" fill="#7ec8e3" opacity="0.85"/>
+<text x="746" y="351.8" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.031</text>
+<text x="746" y="381" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">자동차</text>
+<rect x="60" y="406" width="760" height="134" rx="8" fill="#111" stroke="#2a2a2a" stroke-width="1"/>
+<text x="84" y="464" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#55c555">T = 5</text>
+<text x="84" y="490" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888">순서는 그대로, 분포는 더 평평</text>
+<rect x="430" y="466.4" width="56" height="45.6" fill="#55c555" opacity="0.85"/>
+<text x="458" y="458.4" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.652</text>
+<text x="458" y="531" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">고양이</text>
+<rect x="526" y="500.7" width="56" height="11.3" fill="#55c555" opacity="0.85"/>
+<text x="554" y="492.7" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.161</text>
+<text x="554" y="531" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">강아지</text>
+<rect x="622" y="505.1" width="56" height="6.9" fill="#55c555" opacity="0.85"/>
+<text x="650" y="497.1" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.098</text>
+<text x="650" y="531" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">여우</text>
+<rect x="718" y="505.7" width="56" height="6.3" fill="#55c555" opacity="0.85"/>
+<text x="746" y="497.7" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#e8e8e8" text-anchor="middle">0.090</text>
+<text x="746" y="531" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" fill="#888" text-anchor="middle">자동차</text>
+</svg>
