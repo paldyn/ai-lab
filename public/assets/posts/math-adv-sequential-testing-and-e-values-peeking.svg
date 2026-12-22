@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect x="0" y="0" width="880" height="460" rx="12" fill="#0a0a0a"/>
+<text x="440" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">보는 횟수와 1종 오류</text>
+<text x="440" y="72" text-anchor="middle" font-size="14" fill="#888">귀무가설이 참일 때 한 번이라도 z &gt; 1.645 가 되는 비율 · 불일치 문항 1000개</text>
+<line x1="110" y1="380" x2="730" y2="380" stroke="#888" stroke-width="1.5"/>
+<line x1="110" y1="380" x2="110" y2="100" stroke="#888" stroke-width="1.5"/>
+<line x1="110" y1="326.0" x2="730" y2="326.0" stroke="#444" stroke-width="1"/>
+<text x="98.0" y="330.0" font-size="13" fill="#888" text-anchor="end">0.1</text>
+<line x1="110" y1="272.0" x2="730" y2="272.0" stroke="#444" stroke-width="1"/>
+<text x="98.0" y="276.0" font-size="13" fill="#888" text-anchor="end">0.2</text>
+<line x1="110" y1="218.0" x2="730" y2="218.0" stroke="#444" stroke-width="1"/>
+<text x="98.0" y="222.0" font-size="13" fill="#888" text-anchor="end">0.3</text>
+<line x1="110" y1="164.0" x2="730" y2="164.0" stroke="#444" stroke-width="1"/>
+<text x="98.0" y="168.0" font-size="13" fill="#888" text-anchor="end">0.4</text>
+<line x1="110" y1="110.0" x2="730" y2="110.0" stroke="#444" stroke-width="1"/>
+<text x="98.0" y="114.0" font-size="13" fill="#888" text-anchor="end">0.5</text>
+<text x="98.0" y="384.0" font-size="13" fill="#888" text-anchor="end">0</text>
+<rect x="123.3" y="355.1" width="62" height="24.9" fill="#7ec8e3" fill-opacity="0.8"/>
+<text x="154.3" y="345.1" font-size="13" fill="#e8e8e8" text-anchor="middle">0.046</text>
+<text x="154.3" y="402.0" font-size="13" fill="#888" text-anchor="middle">1번</text>
+<rect x="211.9" y="338.4" width="62" height="41.6" fill="#7ec8e3" fill-opacity="0.35"/>
+<text x="242.9" y="328.4" font-size="13" fill="#e8e8e8" text-anchor="middle">0.077</text>
+<text x="242.9" y="402.0" font-size="13" fill="#888" text-anchor="middle">2번</text>
+<rect x="300.4" y="310.2" width="62" height="69.8" fill="#7ec8e3" fill-opacity="0.35"/>
+<text x="331.4" y="300.2" font-size="13" fill="#e8e8e8" text-anchor="middle">0.129</text>
+<text x="331.4" y="402.0" font-size="13" fill="#888" text-anchor="middle">5번</text>
+<rect x="389.0" y="289.5" width="62" height="90.5" fill="#7ec8e3" fill-opacity="0.35"/>
+<text x="420.0" y="279.5" font-size="13" fill="#e8e8e8" text-anchor="middle">0.168</text>
+<text x="420.0" y="402.0" font-size="13" fill="#888" text-anchor="middle">10번</text>
+<rect x="477.6" y="263.9" width="62" height="116.1" fill="#7ec8e3" fill-opacity="0.35"/>
+<text x="508.6" y="253.9" font-size="13" fill="#e8e8e8" text-anchor="middle">0.215</text>
+<text x="508.6" y="402.0" font-size="13" fill="#888" text-anchor="middle">20번</text>
+<rect x="566.1" y="208.7" width="62" height="171.3" fill="#7ec8e3" fill-opacity="0.35"/>
+<text x="597.1" y="198.7" font-size="13" fill="#e8e8e8" text-anchor="middle">0.317</text>
+<text x="597.1" y="402.0" font-size="13" fill="#888" text-anchor="middle">100번</text>
+<rect x="654.7" y="141.9" width="62" height="238.1" fill="#7ec8e3" fill-opacity="0.35"/>
+<text x="685.7" y="131.9" font-size="13" fill="#e8e8e8" text-anchor="middle">0.441</text>
+<text x="685.7" y="402.0" font-size="13" fill="#888" text-anchor="middle">1000번</text>
+<line x1="110" y1="353.0" x2="730" y2="353.0" stroke="#e05555" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="740.0" y="357.0" font-size="13" fill="#e05555" text-anchor="start">α = 0.05</text>
+<text x="420.0" y="432.0" font-size="13" fill="#888" text-anchor="middle">같은 간격으로 엿보는 횟수</text>
+</svg>

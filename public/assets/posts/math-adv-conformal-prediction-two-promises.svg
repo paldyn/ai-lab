@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" viewBox="0 0 880 430" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker></defs>
+<rect x="0" y="0" width="880" height="430" rx="12" fill="#0a0a0a"/>
+<text x="440" y="42" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">같은 확률 출력, 두 가지 약속</text>
+<rect x="60" y="72" width="350" height="250" rx="10" fill="none" stroke="#7777cc" stroke-width="2"/>
+<text x="235" y="108" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">보정</text>
+<text x="235" y="132" font-size="13" fill="#7777cc" text-anchor="middle">확률값이 맞는가</text>
+<text x="235" y="182" font-size="14" fill="#e8e8e8" text-anchor="middle">「0.8」이라 말한 문의 1,000건</text>
+<text x="235" y="212" font-size="14" fill="#e8e8e8" text-anchor="middle">그중 정답이 약 800건</text>
+<text x="235" y="242" font-size="14" fill="#e8e8e8" text-anchor="middle">점마다 숫자 하나를 낸다</text>
+<line x1="90" y1="270" x2="380" y2="270" stroke="#444" stroke-width="1"/>
+<text x="235" y="300" font-size="13" fill="#888" text-anchor="middle">보장: 없다 — 재어 보고 고칠 뿐이다</text>
+<rect x="470" y="72" width="350" height="250" rx="10" fill="none" stroke="#55c555" stroke-width="2"/>
+<text x="645" y="108" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">적합 예측</text>
+<text x="645" y="132" font-size="13" fill="#55c555" text-anchor="middle">집합이 정답을 담는가</text>
+<text x="645" y="182" font-size="14" fill="#e8e8e8" text-anchor="middle">문의마다 후보 부서 집합 C(x)</text>
+<text x="645" y="212" font-size="14" fill="#e8e8e8" text-anchor="middle">정답이 C(x) 안에 있을 확률 ≥ 0.9</text>
+<text x="645" y="242" font-size="14" fill="#e8e8e8" text-anchor="middle">점마다 집합 하나를 낸다</text>
+<line x1="500" y1="270" x2="790" y2="270" stroke="#444" stroke-width="1"/>
+<text x="645" y="300" font-size="13" fill="#888" text-anchor="middle">가정: 교환가능성 하나</text>
+<text x="440" y="368" font-size="14" fill="#e8e8e8" text-anchor="middle">보정이 틀려도 적합 예측의 보장은 남는다 — 틀린 만큼 집합이 커질 뿐이다</text>
+<text x="440" y="396" font-size="13" fill="#888" text-anchor="middle">과신하는 모델(평균 최대확률 0.868, 정확도 0.773): 누적 0.9 집합은 87.9%, 적합 집합은 89.5%</text>
+</svg>

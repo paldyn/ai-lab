@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" viewBox="0 0 880 504" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker></defs>
+<rect x="0" y="0" width="880" height="504" rx="12" fill="#0a0a0a"/>
+<text x="440" y="42" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">분할 적합 예측으로 문의를 나누는 다섯 걸음</text>
+<rect x="60" y="80" width="200" height="70" rx="8" fill="none" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="160" y="110" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">① 보정 데이터 n건</text>
+<text x="160" y="132" font-size="12" fill="#888" text-anchor="middle">학습에 안 쓴 문의</text>
+<rect x="340" y="80" width="200" height="70" rx="8" fill="none" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="440" y="110" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">② 비적합 점수</text>
+<text x="440" y="132" font-size="12" fill="#888" text-anchor="middle">s = 1 − p̂(정답 부서)</text>
+<rect x="620" y="80" width="200" height="70" rx="8" fill="none" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="720" y="110" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">③ 분위수 q̂</text>
+<text x="720" y="132" font-size="12" fill="#888" text-anchor="middle">⌈(n+1)(1−α)⌉번째 점수</text>
+<rect x="340" y="220" width="200" height="70" rx="8" fill="none" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="440" y="250" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">④ 새 문의의 집합</text>
+<text x="440" y="272" font-size="12" fill="#888" text-anchor="middle">C(x) = {y : 1 − p̂(y) ≤ q̂}</text>
+<line x1="260" y1="115" x2="340" y2="115" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="540" y1="115" x2="620" y2="115" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<path d="M 720 150 L 720 185 L 440 185 L 440 220" fill="none" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<rect x="170" y="370" width="200" height="70" rx="8" fill="none" stroke="#55c555" stroke-width="1.5"/>
+<text x="270" y="400" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">⑤ 크기 1 → 자동 배정</text>
+<text x="270" y="422" font-size="12" fill="#888" text-anchor="middle">문의의 60.2%, 정답률 96.0%</text>
+<rect x="510" y="370" width="200" height="70" rx="8" fill="none" stroke="#e05555" stroke-width="1.5"/>
+<text x="610" y="400" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">⑤ 크기 2 이상 → 사람</text>
+<text x="610" y="422" font-size="12" fill="#888" text-anchor="middle">후보 부서 목록을 함께 넘긴다</text>
+<path d="M 440 290 L 440 330 L 270 330 L 270 370" fill="none" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<path d="M 440 330 L 610 330 L 610 370" fill="none" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<text x="440" y="478" font-size="13" fill="#888" text-anchor="middle">보장은 집합 전체에 걸린다 — 크기 1인 집합만 골라 낸 정답률은 보장의 대상이 아니다</text>
+</svg>

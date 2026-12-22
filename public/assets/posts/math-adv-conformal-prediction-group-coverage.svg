@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" viewBox="0 0 880 444" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker></defs>
+<rect x="0" y="0" width="880" height="444" rx="12" fill="#0a0a0a"/>
+<text x="440" y="42" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">전체 90%가 감춘 것: 문의 난이도별 커버리지</text>
+<line x1="130" y1="340" x2="820" y2="340" stroke="#888" stroke-width="1.5"/>
+<line x1="130" y1="340" x2="130" y2="80" stroke="#888" stroke-width="1.5"/>
+<line x1="125" y1="340.0" x2="130" y2="340.0" stroke="#444" stroke-width="1.5"/>
+<text x="120" y="344.0" font-size="13" fill="#888" text-anchor="end">0.5</text>
+<line x1="125" y1="290.0" x2="130" y2="290.0" stroke="#444" stroke-width="1.5"/>
+<text x="120" y="294.0" font-size="13" fill="#888" text-anchor="end">0.6</text>
+<line x1="125" y1="240.0" x2="130" y2="240.0" stroke="#444" stroke-width="1.5"/>
+<text x="120" y="244.0" font-size="13" fill="#888" text-anchor="end">0.7</text>
+<line x1="125" y1="190.0" x2="130" y2="190.0" stroke="#444" stroke-width="1.5"/>
+<text x="120" y="194.0" font-size="13" fill="#888" text-anchor="end">0.8</text>
+<line x1="125" y1="140.0" x2="130" y2="140.0" stroke="#444" stroke-width="1.5"/>
+<text x="120" y="144.0" font-size="13" fill="#888" text-anchor="end">0.9</text>
+<line x1="125" y1="90.0" x2="130" y2="90.0" stroke="#444" stroke-width="1.5"/>
+<text x="120" y="94.0" font-size="13" fill="#888" text-anchor="end">1.0</text>
+<line x1="130" y1="140.0" x2="820" y2="140.0" stroke="#e05555" stroke-width="2" stroke-dasharray="4,4"/>
+<text x="818" y="132.0" font-size="13" fill="#e05555" text-anchor="end">목표 0.9</text>
+<rect x="180" y="92.7" width="56" height="247.3" fill="#7ec8e3" fill-opacity="0.75"/>
+<text x="208" y="84.7" font-size="12" fill="#e8e8e8" text-anchor="middle">0.995</text>
+<text x="208" y="360" font-size="12" fill="#888" text-anchor="middle">크기 1.31</text>
+<rect x="250" y="259.0" width="56" height="81.0" fill="#7777cc" fill-opacity="0.75"/>
+<text x="278" y="251.0" font-size="12" fill="#e8e8e8" text-anchor="middle">0.662</text>
+<text x="278" y="360" font-size="12" fill="#888" text-anchor="middle">크기 2.99</text>
+<text x="243" y="386" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">LAC</text>
+<rect x="400" y="101.6" width="56" height="238.4" fill="#7ec8e3" fill-opacity="0.75"/>
+<text x="428" y="93.6" font-size="12" fill="#e8e8e8" text-anchor="middle">0.977</text>
+<text x="428" y="360" font-size="12" fill="#888" text-anchor="middle">크기 1.35</text>
+<rect x="470" y="233.8" width="56" height="106.2" fill="#7777cc" fill-opacity="0.75"/>
+<text x="498" y="225.8" font-size="12" fill="#e8e8e8" text-anchor="middle">0.712</text>
+<text x="498" y="360" font-size="12" fill="#888" text-anchor="middle">크기 3.56</text>
+<text x="463" y="386" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">APS</text>
+<rect x="620" y="141.1" width="56" height="198.9" fill="#7ec8e3" fill-opacity="0.75"/>
+<text x="648" y="133.1" font-size="12" fill="#e8e8e8" text-anchor="middle">0.898</text>
+<text x="648" y="360" font-size="12" fill="#888" text-anchor="middle">크기 0.91</text>
+<rect x="690" y="141.4" width="56" height="198.6" fill="#7777cc" fill-opacity="0.75"/>
+<text x="718" y="133.4" font-size="12" fill="#e8e8e8" text-anchor="middle">0.897</text>
+<text x="718" y="360" font-size="12" fill="#888" text-anchor="middle">크기 6.13</text>
+<text x="683" y="386" font-size="14" fill="#e8e8e8" text-anchor="middle" font-weight="600">몬드리안 LAC</text>
+<rect x="250" y="404" width="14" height="14" fill="#7ec8e3" fill-opacity="0.75"/>
+<text x="272" y="416" font-size="13" fill="#e8e8e8" text-anchor="start">쉬운 문의 (70%)</text>
+<rect x="460" y="404" width="14" height="14" fill="#7777cc" fill-opacity="0.75"/>
+<text x="482" y="416" font-size="13" fill="#e8e8e8" text-anchor="start">어려운 문의 (30%)</text>
+</svg>

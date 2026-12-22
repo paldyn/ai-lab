@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="560" viewBox="0 0 880 560" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect x="0" y="0" width="880" height="560" rx="12" fill="#0a0a0a"/>
+<text x="440" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">표본 비용</text>
+<text x="440" y="72" text-anchor="middle" font-size="14" fill="#888">고정 표본(검정력 80%)과 순차 검정의 평균 정지 시각 · 시뮬레이션 2만 번</text>
+<text x="80.0" y="172.0" font-size="16" fill="#e8e8e8" text-anchor="start" font-weight="600">p = 0.55</text>
+<text x="238.0" y="135.0" font-size="13" fill="#888" text-anchor="end">고정 n</text>
+<rect x="250" y="123" width="262.2" height="16" fill="#888" fill-opacity="0.75"/>
+<text x="520.2" y="136.0" font-size="13" fill="#e8e8e8" text-anchor="start">617</text>
+<text x="238.0" y="161.0" font-size="13" fill="#888" text-anchor="end">혼합</text>
+<rect x="250" y="149" width="457.5" height="16" fill="#7ec8e3" fill-opacity="0.75"/>
+<text x="715.5" y="162.0" font-size="13" fill="#e8e8e8" text-anchor="start">1076.5</text>
+<text x="238.0" y="187.0" font-size="13" fill="#888" text-anchor="end">SPRT 0.6</text>
+<rect x="250" y="175" width="481.4" height="16" fill="#7777cc" fill-opacity="0.75"/>
+<text x="739.4" y="188.0" font-size="13" fill="#e8e8e8" text-anchor="start">1132.6</text>
+<text x="238.0" y="213.0" font-size="13" fill="#888" text-anchor="end">SPRT 0.55</text>
+<rect x="250" y="201" width="256.1" height="16" fill="#55c555" fill-opacity="0.75"/>
+<text x="514.1" y="214.0" font-size="13" fill="#e8e8e8" text-anchor="start">602.6</text>
+<text x="80.0" y="302.0" font-size="16" fill="#e8e8e8" text-anchor="start" font-weight="600">p = 0.6</text>
+<text x="238.0" y="265.0" font-size="13" fill="#888" text-anchor="end">고정 n</text>
+<rect x="250" y="253" width="65.0" height="16" fill="#888" fill-opacity="0.75"/>
+<text x="323.0" y="266.0" font-size="13" fill="#e8e8e8" text-anchor="start">153</text>
+<text x="238.0" y="291.0" font-size="13" fill="#888" text-anchor="end">혼합</text>
+<rect x="250" y="279" width="102.8" height="16" fill="#7ec8e3" fill-opacity="0.75"/>
+<text x="360.8" y="292.0" font-size="13" fill="#e8e8e8" text-anchor="start">241.8</text>
+<text x="238.0" y="317.0" font-size="13" fill="#888" text-anchor="end">SPRT 0.6</text>
+<rect x="250" y="305" width="64.9" height="16" fill="#7777cc" fill-opacity="0.75"/>
+<text x="322.9" y="318.0" font-size="13" fill="#e8e8e8" text-anchor="start">152.8</text>
+<text x="238.0" y="343.0" font-size="13" fill="#888" text-anchor="end">SPRT 0.55</text>
+<rect x="250" y="331" width="85.9" height="16" fill="#55c555" fill-opacity="0.75"/>
+<text x="343.9" y="344.0" font-size="13" fill="#e8e8e8" text-anchor="start">202.2</text>
+<text x="80.0" y="432.0" font-size="16" fill="#e8e8e8" text-anchor="start" font-weight="600">p = 0.7</text>
+<text x="238.0" y="395.0" font-size="13" fill="#888" text-anchor="end">고정 n</text>
+<rect x="250" y="383" width="15.7" height="16" fill="#888" fill-opacity="0.75"/>
+<text x="273.7" y="396.0" font-size="13" fill="#e8e8e8" text-anchor="start">37</text>
+<text x="238.0" y="421.0" font-size="13" fill="#888" text-anchor="end">혼합</text>
+<rect x="250" y="409" width="23.2" height="16" fill="#7ec8e3" fill-opacity="0.75"/>
+<text x="281.2" y="422.0" font-size="13" fill="#e8e8e8" text-anchor="start">54.7</text>
+<text x="238.0" y="447.0" font-size="13" fill="#888" text-anchor="end">SPRT 0.6</text>
+<rect x="250" y="435" width="21.6" height="16" fill="#7777cc" fill-opacity="0.75"/>
+<text x="279.6" y="448.0" font-size="13" fill="#e8e8e8" text-anchor="start">50.8</text>
+<text x="238.0" y="473.0" font-size="13" fill="#888" text-anchor="end">SPRT 0.55</text>
+<rect x="250" y="461" width="36.9" height="16" fill="#55c555" fill-opacity="0.75"/>
+<text x="294.9" y="474.0" font-size="13" fill="#e8e8e8" text-anchor="start">86.8</text>
+<line x1="250" y1="110" x2="250" y2="496" stroke="#888" stroke-width="1.5"/>
+<text x="440.0" y="524.0" font-size="13" fill="#888" text-anchor="middle">평균 문항 수 · SPRT 0.6은 p = 0.55에서 22.6%가 3000에서 잘린 값을 포함</text>
+</svg>

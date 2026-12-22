@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs>
+  <marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker>
+  <marker id="arrb" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker>
+  <marker id="arrr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker>
+</defs>
+<rect width="880" height="500" rx="12" fill="#0a0a0a"/>
+<text x="440" y="44" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">세 그림자로 부피를 묶는다: |V| ≤ √(|A|·|B|·|C|)</text>
+<polygon points="300.0,265.0 404.4,325.0 326.1,370.0 221.7,310.0" fill="#55c555" fill-opacity="0.25" stroke="#55c555" stroke-width="1.5"/>
+<polygon points="300.0,115.0 404.4,175.0 326.1,220.0 221.7,160.0" fill="#7ec8e3" fill-opacity="0.22" stroke="#7ec8e3" stroke-width="1.5"/>
+<polygon points="404.4,325.0 326.1,370.0 326.1,220.0 404.4,175.0" fill="#7777cc" fill-opacity="0.30" stroke="#7777cc" stroke-width="1.5"/>
+<polygon points="221.7,310.0 326.1,370.0 326.1,220.0 221.7,160.0" fill="#e05555" fill-opacity="0.25" stroke="#e05555" stroke-width="1.5"/>
+<text x="300" y="405" font-size="13" fill="#e8e8e8" text-anchor="middle">V: 이 구간에서 한 곱셈 (i, j, k)의 모임</text>
+<rect x="590" y="110" width="230" height="68" rx="8" fill="#141414" stroke="#e05555" stroke-width="1.5"/>
+<text x="705" y="138" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">A 그림자 (i, k)</text>
+<text x="705" y="160" font-size="13" fill="#888" text-anchor="middle">a_ik를 쓰는 곱셈의 자리</text>
+<rect x="590" y="202" width="230" height="68" rx="8" fill="#141414" stroke="#7777cc" stroke-width="1.5"/>
+<text x="705" y="230" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">B 그림자 (k, j)</text>
+<text x="705" y="252" font-size="13" fill="#888" text-anchor="middle">b_kj를 쓰는 곱셈의 자리</text>
+<rect x="590" y="294" width="230" height="68" rx="8" fill="#141414" stroke="#55c555" stroke-width="1.5"/>
+<text x="705" y="322" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">C 그림자 (i, j)</text>
+<text x="705" y="344" font-size="13" fill="#888" text-anchor="middle">부분합 c_ij가 받는 자리</text>
+<text x="440" y="440" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">한 구간에서 |A|, |B| ≤ 2M, |C| ≤ 7M → |V| ≤ √(28 M³) = 2√7 · M^1.5 ≈ 5.29 M^1.5</text>
+<text x="440" y="468" font-size="13" fill="#888" text-anchor="middle">총곱셈 n³을 이것으로 나누면 구간 수가 나오고, I/O ≥ n³ / (2√7 · √M) − M</text>
+
+</svg>

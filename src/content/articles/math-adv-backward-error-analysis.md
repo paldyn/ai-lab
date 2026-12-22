@@ -494,3 +494,5 @@ LU 2×2 (작은 피벗) 피벗팅 True : ‖PA−LU‖/‖A‖ 0.0e+00  성장 1
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [표현의 기하: 내재 차원, 유효 차원, 그리고 표현 비교의 함정](/articles/math-adv-representation-geometry-and-intrinsic-dimension)
+
+**다음 글:** [I/O 복잡도와 하한: FlashAttention이 최적이라는 논증](/articles/math-adv-io-complexity-and-lower-bounds)

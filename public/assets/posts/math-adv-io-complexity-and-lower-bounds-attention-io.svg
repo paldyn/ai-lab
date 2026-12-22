@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs>
+  <marker id="arr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker>
+  <marker id="arrb" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker>
+  <marker id="arrr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker>
+</defs>
+<rect width="880" height="520" rx="12" fill="#0a0a0a"/>
+<text x="440" y="44" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">어텐션의 HBM 이동량: N = 4096, d = 64, M = 65,536 원소</text>
+<text x="70" y="96" font-size="16" fill="#e05555" text-anchor="start" font-weight="600">표준 어텐션</text>
+<rect x="70" y="112" width="150" height="64" rx="8" fill="#141414" stroke="#e05555" stroke-width="1.5"/>
+<text x="145.0" y="140.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">S = QKᵀ</text>
+<text x="145.0" y="162.0" font-size="13" fill="#888" text-anchor="middle">N² 쓰기</text>
+<line x1="220" y1="144" x2="250" y2="144" stroke="#e8e8e8" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="250" y="112" width="150" height="64" rx="8" fill="#141414" stroke="#e05555" stroke-width="1.5"/>
+<text x="325.0" y="140.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">softmax</text>
+<text x="325.0" y="162.0" font-size="13" fill="#888" text-anchor="middle">N² 읽기 · N² 쓰기</text>
+<line x1="400" y1="144" x2="430" y2="144" stroke="#e8e8e8" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="430" y="112" width="150" height="64" rx="8" fill="#141414" stroke="#e05555" stroke-width="1.5"/>
+<text x="505.0" y="140.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">O = PV</text>
+<text x="505.0" y="162.0" font-size="13" fill="#888" text-anchor="middle">N² 읽기</text>
+<line x1="580" y1="144" x2="610" y2="144" stroke="#e8e8e8" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="610" y="112" width="150" height="64" rx="8" fill="#141414" stroke="#888" stroke-width="1.5"/>
+<text x="685.0" y="140.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">합계</text>
+<text x="685.0" y="162.0" font-size="13" fill="#888" text-anchor="middle">4N² + 4Nd</text>
+<text x="70" y="222" font-size="16" fill="#55c555" text-anchor="start" font-weight="600">타일 어텐션 (온라인 softmax)</text>
+<rect x="70" y="238" width="230" height="64" rx="8" fill="#141414" stroke="#55c555" stroke-width="1.5"/>
+<text x="185.0" y="266.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">Q 블록 b_r × d</text>
+<text x="185.0" y="288.0" font-size="13" fill="#888" text-anchor="middle">SRAM에 붙잡는다</text>
+<rect x="360" y="238" width="230" height="64" rx="8" fill="#141414" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="475.0" y="266.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">K·V 조각 16 × d</text>
+<text x="475.0" y="288.0" font-size="13" fill="#888" text-anchor="middle">HBM에서 흘려 읽는다</text>
+<rect x="650" y="238" width="160" height="64" rx="8" fill="#141414" stroke="#55c555" stroke-width="1.5"/>
+<text x="730.0" y="266.0" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">O 블록</text>
+<text x="730.0" y="288.0" font-size="13" fill="#888" text-anchor="middle">마지막에 한 번 쓴다</text>
+<line x1="360" y1="270" x2="302" y2="270" stroke="#7ec8e3" stroke-width="2" marker-end="url(#arrb)"/>
+<line x1="590" y1="270" x2="648" y2="270" stroke="#e8e8e8" stroke-width="2" marker-end="url(#arr)"/>
+<text x="70" y="362" font-size="16" fill="#e8e8e8" text-anchor="start" font-weight="600">이동량 (원소)</text>
+<text x="70" y="400" font-size="13" fill="#e8e8e8" text-anchor="start">표준</text>
+<rect x="230" y="386" width="520" height="22" fill="#e05555"/>
+<text x="760" y="402" font-size="13" fill="#e8e8e8" text-anchor="start">68.2M</text>
+<text x="70" y="442" font-size="13" fill="#e8e8e8" text-anchor="start">타일 (b_r = 440)</text>
+<rect x="230" y="428" width="44.0" height="22" fill="#55c555"/>
+<text x="284.0" y="444" font-size="13" fill="#e8e8e8" text-anchor="start">5.77M  (11.8배 적다)</text>
+<text x="440" y="490" font-size="13" fill="#888" text-anchor="middle">하한의 꼴 Θ(N²d²/M)를 따른다: M을 두 배로 하면 이동량이 거의 반이 된다</text>
+
+</svg>

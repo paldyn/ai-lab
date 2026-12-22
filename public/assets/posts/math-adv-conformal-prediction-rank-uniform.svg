@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" viewBox="0 0 880 384" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker></defs>
+<rect x="0" y="0" width="880" height="384" rx="12" fill="#0a0a0a"/>
+<text x="440" y="42" font-size="22" fill="#e8e8e8" text-anchor="middle" font-weight="700">보정 점수 19개와 새 점수 하나: 순위는 20자리에 고르게</text>
+<rect x="80" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="96.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="116" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="132.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">2</text>
+<rect x="152" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="168.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">3</text>
+<rect x="188" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="204.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">4</text>
+<rect x="224" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="240.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">5</text>
+<rect x="260" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="276.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">6</text>
+<rect x="296" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="312.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">7</text>
+<rect x="332" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="348.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">8</text>
+<rect x="368" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="384.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">9</text>
+<rect x="404" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="420.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">10</text>
+<rect x="440" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="456.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">11</text>
+<rect x="476" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="492.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">12</text>
+<rect x="512" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="528.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">13</text>
+<rect x="548" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="564.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">14</text>
+<rect x="584" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="600.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">15</text>
+<rect x="620" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="636.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">16</text>
+<rect x="656" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="672.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">17</text>
+<rect x="692" y="110" width="32" height="48" rx="5" fill="#55c555" fill-opacity="0.18" stroke="#55c555" stroke-width="1.5"/>
+<text x="708.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">18</text>
+<rect x="728" y="110" width="32" height="48" rx="5" fill="#e05555" fill-opacity="0.18" stroke="#e05555" stroke-width="1.5"/>
+<text x="744.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">19</text>
+<rect x="764" y="110" width="32" height="48" rx="5" fill="#e05555" fill-opacity="0.18" stroke="#e05555" stroke-width="1.5"/>
+<text x="780.0" y="139" font-size="13" fill="#e8e8e8" text-anchor="middle">20</text>
+<text x="80" y="96" font-size="13" fill="#888" text-anchor="start">작은 점수</text>
+<text x="796" y="96" font-size="13" fill="#888" text-anchor="end">큰 점수</text>
+<line x1="708.0" y1="230" x2="708.0" y2="172" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<text x="708.0" y="252" font-size="13" fill="#7ec8e3" text-anchor="middle">q̂ = 18번째 보정 점수</text>
+<text x="708.0" y="272" font-size="13" fill="#888" text-anchor="middle">k = ⌈(19+1)(1 − 0.1)⌉ = 18</text>
+<text x="402.0" y="196" font-size="13" fill="#55c555" text-anchor="middle">새 점수가 1~18번째 → 집합이 정답을 담는다</text>
+<text x="762" y="196" font-size="13" fill="#e05555" text-anchor="middle">19·20번째</text>
+<text x="440" y="322" font-size="16" fill="#e8e8e8" text-anchor="middle" font-weight="600">교환가능하면 새 점수의 순위는 1부터 20까지 각각 1/20</text>
+<text x="440" y="350" font-size="14" fill="#e8e8e8" text-anchor="middle">P(정답 ∈ C) = 18/20 = 0.90 ≥ 1 − α,  동점이 없으면 &lt; 1 − α + 1/(n+1) = 0.95</text>
+</svg>
