@@ -2,6 +2,42 @@ import type { NewsDetail } from '../news';
 
 /** 2026-12 발표의 모달 본문. 목록은 news.ts에 있습니다. */
 export const details: Record<string, NewsDetail> = {
+  'claude-platform-december-22-2026': {
+    points: [
+      'Resumable Messages를 베타로 냈다 — resumption-2026-10-08 베타 헤더를 쓴다',
+      'max_tokens에 닿거나 서버 타임아웃에 걸리거나 pause_turn으로 멈춘 응답이 재개 토큰을 돌려줄 수 있다',
+      '클라이언트는 받은 블록을 빠짐없이 토큰과 함께 다시 보낸다',
+      '그러면 Claude가 멈춘 자리부터 이어서 응답을 쓴다',
+      '자세한 사용법은 Resumable Messages 문서에 따로 실었다',
+    ],
+    commentary:
+      '긴 출력이 타임아웃이나 토큰 한도에 잘리면 지금까지는 처음부터 다시 부르거나 「이어서 써 달라」는 새 턴을 붙여야 했다. 재개 토큰은 그 이음새를 API가 맡는 방식이라, 장문 생성·대형 코드 편집처럼 한 응답이 긴 작업에서 재시도 비용과 이음매 오류를 함께 줄일 수 있다.',
+  },
+  'blog-bringing-real-time-security-oversight-to-ai-agents': {
+    points: [
+      '자율 에이전트가 실행하기 전에 실제 행동을 검사하는 보안 감독 에이전트의 초기 평가와 프롬프트 인젝션 방어 백서를 공개했다',
+      '판단 대부분은 코드로 내리고 필요한 때만 AI를 부르는 혼합 방식이며, Open Source Insights 같은 Google 도구로 알려진 악성 코드를 막는다',
+      '평범한 작업은 그대로 통과하고, 낯선 사이트로 데이터 전송·저장 안 한 작업 삭제 같은 고위험 행동은 승인을 기다리거나 멈춘다',
+      '외부 공격 프레임워크 시험에서 AI 단독 감시보다 공격 성공이 4분의 1로 줄었다',
+      'Gray Swan AI 평가(Gemini 3.8 Flash 에이전트)에서 기존 안전장치만 쓸 때보다 인젝션 성공이 3배 가까이 줄었고, 자동 레드팀 공격 성공은 절반이 됐다',
+      'Google 사내 실사용 워크플로에서 행동의 99% 가까이가 방해 없이 통과한다',
+      'Google 사내 개발자 행동 수천만 건을 보호 중이며, Antigravity Auto mode(명령 실행·웹 링크 접근)와 Gemini 앱 코드 실행에 배포를 시작했다',
+    ],
+    commentary:
+      '프롬프트와 출력만 보던 방어에서 「행동 직전」을 지키는 쪽으로 무게가 옮겨 가고 있다. 결정 대부분을 규칙 코드로 두고 AI는 좁게만 부르는 설계는 감시 모델 자체가 인젝션에 속는 문제를 피하는 실용적인 답이라, 자체 에이전트에 권한 검사를 붙이려는 팀에도 그대로 참고가 된다.',
+  },
+  'opening-an-openai-office-in-canada': {
+    points: [
+      '캐나다 토론토에 새 사무소를 열고 현지 채용을 시작했다',
+      '캐나다는 OpenAI API 개발자 기준 세계 상위 10개 시장에 든다',
+      'Loblaw는 OpenAI 모델로 매장 관리자를 돕는 AI 비서 Robin을 만들었다',
+      'KPMG 캐나다는 3,000명 넘는 직원에게 ChatGPT Enterprise를 배포했고, 딜 자문 팀이 Codex로 재무·거래 문서를 검토한다',
+      'Creative Destruction Lab 제휴로 창업자에게 OpenAI 크레딧과 기술 지원을 준다',
+      '지역 뉴스망 Village Media와 손잡고 지역 정보와 생활 서비스 연결 도구 Open Door를 지원한다',
+    ],
+    commentary:
+      '런던·싱가포르에 이은 지역 거점 확장으로, 「OpenAI for Countries」 책임자가 직접 발표한 점에서 정부 대화와 현지 고용을 묶는 국가 단위 전략의 일부로 읽힌다. 토론토는 딥러닝 연구 인력이 두꺼운 곳이라 영업 거점을 넘어 채용 경쟁에도 영향을 줄 수 있다.',
+  },
   'updating-claudes-constitution': {
     points: [
       '2026년 1월에 낸 v1에 이은 Claude 헌법 v2를 공개했고, 일상 행동이 크게 바뀌지는 않는다고 밝혔다',

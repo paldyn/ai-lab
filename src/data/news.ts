@@ -172,6 +172,48 @@ export const globalNewsUpdatedAt = '2026-12-21';
  */
 const entries: NewsItem[] = [
   {
+    id: 'claude-platform-december-22-2026',
+    source: 'Anthropic',
+    kind: 'company',
+    title: 'Claude API, 끊긴 응답을 이어 받는 Resumable Messages 베타 출시',
+    summary:
+      'Anthropic이 Resumable Messages를 베타로 냈다. max_tokens·서버 타임아웃·pause_turn으로 멈춘 응답이 재개 토큰을 돌려주고, ' +
+      '클라이언트가 블록과 토큰을 다시 보내면 Claude가 멈춘 자리부터 이어 쓴다.',
+    publishedAt: '2026-12-22',
+    collectedAt: '2026-12-23',
+    category: 'Product',
+    signal: '플랫폼 변경',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview#december-22-2026',
+  },
+  {
+    id: 'blog-bringing-real-time-security-oversight-to-ai-agents',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google DeepMind, 에이전트 행동을 실행 전에 거르는 보안 감독 에이전트 공개',
+    summary:
+      'Google DeepMind가 자율 에이전트의 실제 행동을 실행 전에 검사하는 보안 감독 에이전트의 초기 평가와 백서를 내놓았다. ' +
+      '사내 개발자 행동 수천만 건에 적용 중이며 Google Antigravity Auto mode와 Gemini 앱 코드 실행에 배포를 시작했다.',
+    publishedAt: '2026-12-22',
+    collectedAt: '2026-12-23',
+    category: 'Safety',
+    signal: '에이전트 보안',
+    url: 'https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents',
+  },
+  {
+    id: 'opening-an-openai-office-in-canada',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 캐나다 토론토에 사무소 개소하고 현지 채용',
+    summary:
+      'OpenAI가 캐나다 토론토에 새 사무소를 열고 현지 채용을 시작했다. ' +
+      '캐나다가 API 개발자 기준 상위 10개 시장에 들었다며 Loblaw·KPMG 캐나다 활용 사례와 Creative Destruction Lab·Village Media 제휴를 소개했다.',
+    publishedAt: '2026-12-22',
+    collectedAt: '2026-12-23',
+    category: 'Corporate',
+    signal: '지역 확장',
+    url: 'https://openai.com/index/opening-an-openai-office-in-canada',
+  },
+  {
     id: 'updating-claudes-constitution',
     source: 'Anthropic',
     kind: 'company',
