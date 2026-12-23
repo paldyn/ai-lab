@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-22';
+export const globalNewsUpdatedAt = '2026-12-23';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,20 @@ export const globalNewsUpdatedAt = '2026-12-22';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'animating-worlds',
+    source: 'OpenAI',
+    kind: 'model',
+    title: 'OpenAI, GPT-Ada로 편집 가능한 3D 애니메이션을 만드는 과정 공개',
+    summary:
+      'OpenAI가 GPT-Ada로 만든 애니메이션 습작을 공개했다. 모델이 코드와 전문 3D 도구로 캐릭터·배경·카메라 움직임을 만들고, ' +
+      '작가는 요소마다 따로 고치거나 대화로 장면을 다듬는다.',
+    publishedAt: '2026-12-23',
+    collectedAt: '2026-12-24',
+    category: 'Frontier',
+    signal: '창작 워크플로',
+    url: 'https://openai.com/index/animating-worlds',
+  },
   {
     id: 'chatgpt-financial-services-updates',
     source: 'OpenAI',
