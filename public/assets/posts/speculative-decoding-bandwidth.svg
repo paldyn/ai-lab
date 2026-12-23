@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="370" viewBox="0 0 880 370" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect width="880" height="370" rx="12" fill="#0a0a0a"/>
+<text x="60" y="50" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">읽는 시간은 그대로이고 계산만 조금 는다</text>
+<text x="60" y="78" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="start">70B 모델을 8비트로 H100에 올렸을 때의 어림. 배치 1, 최대 성능 기준</text>
+<text x="60" y="146" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">토큰 1개 생성</text>
+<rect x="220" y="116" width="504" height="48" rx="3" fill="#17303c" stroke="#7ec8e3" stroke-width="1.2"/>
+<text x="472" y="145" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">가중치 70GB 읽기 — 20.9ms</text>
+<rect x="724" y="116" width="3.4" height="48" rx="0" fill="#55c555" stroke="#55c555" stroke-width="0"/>
+<text x="737.4" y="145" font-size="13" font-weight="600" fill="#55c555" text-anchor="start">계산 0.14ms</text>
+<text x="60" y="226" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">토큰 6자리 확인</text>
+<rect x="220" y="196" width="504" height="48" rx="3" fill="#17303c" stroke="#7ec8e3" stroke-width="1.2"/>
+<text x="472" y="225" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">가중치 70GB 읽기 — 20.9ms</text>
+<rect x="724" y="196" width="20.5" height="48" rx="0" fill="#55c555" stroke="#55c555" stroke-width="0"/>
+<text x="754.5" y="225" font-size="13" font-weight="600" fill="#55c555" text-anchor="start">계산 0.85ms</text>
+<text x="60" y="290" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">계산은 여섯 배로 늘었지만 전체 시간은 21.0ms에서 21.7ms로 3% 남짓 는다.</text>
+<text x="60" y="314" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="start">읽어 온 김에 여러 자리를 확인할 수 있으면 토큰당 시간이 크게 준다.</text>
+<text x="60" y="338" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="start">실제 커널은 최대 성능에 못 미치므로 계산 몫은 이보다 크다.</text>
+</svg>

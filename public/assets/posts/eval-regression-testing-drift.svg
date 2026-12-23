@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect width="880" height="420" rx="12" fill="#0a0a0a"/>
+<text x="60" y="50" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">매일 덮어쓰면 열흘 동안 9점이 떨어져도 조용하다</text>
+<text x="60" y="78" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="start">날마다 1점씩 떨어지는 경우, 기준선과의 차이로 보이는 값. 경고선은 4점</text>
+<text x="60" y="122" font-size="15" font-weight="600" fill="#e05555" text-anchor="start">실행할 때마다 덮어쓰기</text>
+<line x1="60" y1="340" x2="400" y2="340" stroke="#555" stroke-width="1.5"/>
+<text x="76" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">1</text>
+<rect x="98" y="320" width="24" height="20" rx="2" fill="#222" stroke="#888" stroke-width="1.2"/>
+<text x="110" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">2</text>
+<text x="110" y="313" font-size="12" font-weight="600" fill="#a0a0a0" text-anchor="middle">1</text>
+<rect x="132" y="320" width="24" height="20" rx="2" fill="#222" stroke="#888" stroke-width="1.2"/>
+<text x="144" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">3</text>
+<text x="144" y="313" font-size="12" font-weight="600" fill="#a0a0a0" text-anchor="middle">1</text>
+<rect x="166" y="320" width="24" height="20" rx="2" fill="#222" stroke="#888" stroke-width="1.2"/>
+<text x="178" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">4</text>
+<text x="178" y="313" font-size="12" font-weight="600" fill="#a0a0a0" text-anchor="middle">1</text>
+<rect x="200" y="320" width="24" height="20" rx="2" fill="#222" stroke="#888" stroke-width="1.2"/>
+<text x="212" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">5</text>
+<text x="212" y="313" font-size="12" font-weight="600" fill="#a0a0a0" text-anchor="middle">1</text>
+<rect x="234" y="320" width="24" height="20" rx="2" fill="#222" stroke="#888" stroke-width="1.2"/>
+<text x="246" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">6</text>
+<text x="246" y="313" font-size="12" font-weight="600" fill="#a0a0a0" text-anchor="middle">1</text>
+<rect x="268" y="320" width="24" height="20" rx="2" fill="#222" stroke="#888" stroke-width="1.2"/>
+<text x="280" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">7</text>
+<text x="280" y="313" font-size="12" font-weight="600" fill="#a0a0a0" text-anchor="middle">1</text>
+<rect x="302" y="320" width="24" height="20" rx="2" fill="#222" stroke="#888" stroke-width="1.2"/>
+<text x="314" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">8</text>
+<text x="314" y="313" font-size="12" font-weight="600" fill="#a0a0a0" text-anchor="middle">1</text>
+<rect x="336" y="320" width="24" height="20" rx="2" fill="#222" stroke="#888" stroke-width="1.2"/>
+<text x="348" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">9</text>
+<text x="348" y="313" font-size="12" font-weight="600" fill="#a0a0a0" text-anchor="middle">1</text>
+<rect x="370" y="320" width="24" height="20" rx="2" fill="#222" stroke="#888" stroke-width="1.2"/>
+<text x="382" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">10</text>
+<text x="382" y="313" font-size="12" font-weight="600" fill="#a0a0a0" text-anchor="middle">1</text>
+<line x1="60" y1="260" x2="400" y2="260" stroke="#e05555" stroke-width="2" stroke-dasharray="4,4"/>
+<text x="480" y="122" font-size="15" font-weight="600" fill="#55c555" text-anchor="start">첫날을 기준선으로 고정</text>
+<line x1="480" y1="340" x2="820" y2="340" stroke="#555" stroke-width="1.5"/>
+<text x="496" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">1</text>
+<rect x="518" y="320" width="24" height="20" rx="2" fill="#222" stroke="#888" stroke-width="1.2"/>
+<text x="530" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">2</text>
+<text x="530" y="313" font-size="12" font-weight="600" fill="#a0a0a0" text-anchor="middle">1</text>
+<rect x="552" y="300" width="24" height="40" rx="2" fill="#222" stroke="#888" stroke-width="1.2"/>
+<text x="564" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">3</text>
+<text x="564" y="293" font-size="12" font-weight="600" fill="#a0a0a0" text-anchor="middle">2</text>
+<rect x="586" y="280" width="24" height="60" rx="2" fill="#222" stroke="#888" stroke-width="1.2"/>
+<text x="598" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">4</text>
+<text x="598" y="273" font-size="12" font-weight="600" fill="#a0a0a0" text-anchor="middle">3</text>
+<rect x="620" y="260" width="24" height="80" rx="2" fill="#4a3515" stroke="#d9a05b" stroke-width="1.2"/>
+<text x="632" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">5</text>
+<text x="632" y="253" font-size="12" font-weight="600" fill="#d9a05b" text-anchor="middle">4</text>
+<rect x="654" y="240" width="24" height="100" rx="2" fill="#4a3515" stroke="#d9a05b" stroke-width="1.2"/>
+<text x="666" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">6</text>
+<text x="666" y="233" font-size="12" font-weight="600" fill="#d9a05b" text-anchor="middle">5</text>
+<rect x="688" y="220" width="24" height="120" rx="2" fill="#4a3515" stroke="#d9a05b" stroke-width="1.2"/>
+<text x="700" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">7</text>
+<text x="700" y="213" font-size="12" font-weight="600" fill="#d9a05b" text-anchor="middle">6</text>
+<rect x="722" y="200" width="24" height="140" rx="2" fill="#4a3515" stroke="#d9a05b" stroke-width="1.2"/>
+<text x="734" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">8</text>
+<text x="734" y="193" font-size="12" font-weight="600" fill="#d9a05b" text-anchor="middle">7</text>
+<rect x="756" y="180" width="24" height="160" rx="2" fill="#4a3515" stroke="#d9a05b" stroke-width="1.2"/>
+<text x="768" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">9</text>
+<text x="768" y="173" font-size="12" font-weight="600" fill="#d9a05b" text-anchor="middle">8</text>
+<rect x="790" y="160" width="24" height="180" rx="2" fill="#4a3515" stroke="#d9a05b" stroke-width="1.2"/>
+<text x="802" y="360" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">10</text>
+<text x="802" y="153" font-size="12" font-weight="600" fill="#d9a05b" text-anchor="middle">9</text>
+<line x1="480" y1="260" x2="820" y2="260" stroke="#e05555" stroke-width="2" stroke-dasharray="4,4"/>
+<text x="60" y="248" font-size="12" font-weight="600" fill="#e05555" text-anchor="start">경고선</text>
+<text x="60" y="394" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">왼쪽은 늘 1점 차이라 흔들림으로 읽힌다. 오른쪽은 다섯째 날에 4점이 벌어져 경고가 뜬다.</text>
+</svg>

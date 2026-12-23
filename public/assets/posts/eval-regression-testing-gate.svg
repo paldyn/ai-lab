@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect width="880" height="470" rx="12" fill="#0a0a0a"/>
+<text x="60" y="50" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">막을 것만 막고 나머지는 알린다</text>
+<text x="60" y="78" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="start">변경을 합치기 전에 평가 결과가 지나는 순서</text>
+<rect x="60" y="110" width="320" height="54" rx="6" fill="#17303c" stroke="#7ec8e3" stroke-width="1.2"/>
+<text x="220.0" y="142.0" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">기준선과 짝지어 깨진 문제를 뽑는다</text>
+<line x1="220" y1="164" x2="220" y2="200" stroke="#888" stroke-width="2" marker-end="url(#a)"/>
+<rect x="60" y="200" width="320" height="60" rx="6" fill="#141414" stroke="#3a3a3a" stroke-width="1.2"/>
+<text x="220.0" y="235.0" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">필수 문제가 하나라도 깨졌나</text>
+<line x1="220" y1="260" x2="220" y2="300" stroke="#888" stroke-width="2" marker-end="url(#a)"/>
+<text x="234" y="285" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="start">아니오</text>
+<rect x="60" y="300" width="320" height="60" rx="6" fill="#141414" stroke="#3a3a3a" stroke-width="1.2"/>
+<text x="220.0" y="324.5" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">재실행까지 거친 회귀가</text>
+<text x="220.0" y="345.5" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">정해 둔 수를 넘었나</text>
+<line x1="220" y1="360" x2="220" y2="396" stroke="#888" stroke-width="2" marker-end="url(#a)"/>
+<text x="234" y="383" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="start">아니오</text>
+<line x1="380" y1="230" x2="560" y2="230" stroke="#888" stroke-width="2" marker-end="url(#a)"/>
+<text x="470" y="220" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">예</text>
+<line x1="380" y1="330" x2="560" y2="330" stroke="#888" stroke-width="2" marker-end="url(#a)"/>
+<text x="470" y="320" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">예</text>
+<rect x="560" y="200" width="260" height="60" rx="6" fill="#2c1414" stroke="#e05555" stroke-width="1.2"/>
+<text x="690.0" y="224.5" font-size="15" font-weight="700" fill="#e05555" text-anchor="middle">막는다</text>
+<text x="690.0" y="245.5" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">회귀 수와 무관하다</text>
+<rect x="560" y="300" width="260" height="60" rx="6" fill="#2c1414" stroke="#e05555" stroke-width="1.2"/>
+<text x="690.0" y="324.5" font-size="15" font-weight="700" fill="#e05555" text-anchor="middle">막는다</text>
+<text x="690.0" y="345.5" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">깨진 문제 목록을 붙인다</text>
+<rect x="60" y="396" width="760" height="48" rx="6" fill="#132813" stroke="#55c555" stroke-width="1.2"/>
+<text x="440.0" y="425.0" font-size="14" font-weight="600" fill="#55c555" text-anchor="middle">합칠 수 있다. 남은 회귀 · 격리 목록의 증가 · 평균 하락은 검토 화면에 알린다</text>
+</svg>

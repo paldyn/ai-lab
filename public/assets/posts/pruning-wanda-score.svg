@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect width="880" height="420" rx="12" fill="#0a0a0a"/>
+<text x="60" y="50" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">가장 작은 가중치가 가장 중요할 수 있다</text>
+<text x="60" y="78" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="start">입력 차원 넷 중 둘을 지운다. 초록이 남는 자리, 붉은색이 지워지는 자리</text>
+<text x="60" y="146" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">가중치의 절댓값</text>
+<text x="60" y="218" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">활성값의 크기</text>
+<text x="60" y="290" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">곱한 점수</text>
+<text x="60" y="166" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="start">절댓값 기준</text>
+<text x="60" y="310" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="start">Wanda 기준</text>
+<text x="290" y="116" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="middle">차원 1</text>
+<rect x="230" y="126" width="120" height="46" rx="6" fill="#1d4a1d" stroke="#55c555" stroke-width="1.2"/>
+<text x="290" y="155" font-size="17" font-weight="700" fill="#55c555" text-anchor="middle">0.8</text>
+<rect x="230" y="198" width="120" height="46" rx="6" fill="#141414" stroke="#444" stroke-width="1.2"/>
+<text x="290" y="227" font-size="17" font-weight="700" fill="#e8e8e8" text-anchor="middle">0.5</text>
+<rect x="230" y="270" width="120" height="46" rx="6" fill="#1d4a1d" stroke="#55c555" stroke-width="1.2"/>
+<text x="290" y="299" font-size="17" font-weight="700" fill="#55c555" text-anchor="middle">0.40</text>
+<text x="290" y="190" font-size="16" font-weight="600" fill="#a0a0a0" text-anchor="middle">×</text>
+<text x="290" y="262" font-size="16" font-weight="600" fill="#a0a0a0" text-anchor="middle">=</text>
+<text x="440" y="116" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="middle">차원 2</text>
+<rect x="380" y="126" width="120" height="46" rx="6" fill="#3a1a1a" stroke="#e05555" stroke-width="1.2"/>
+<text x="440" y="155" font-size="17" font-weight="700" fill="#e05555" text-anchor="middle">0.3</text>
+<rect x="380" y="198" width="120" height="46" rx="6" fill="#141414" stroke="#444" stroke-width="1.2"/>
+<text x="440" y="227" font-size="17" font-weight="700" fill="#e8e8e8" text-anchor="middle">1.2</text>
+<rect x="380" y="270" width="120" height="46" rx="6" fill="#3a1a1a" stroke="#e05555" stroke-width="1.2"/>
+<text x="440" y="299" font-size="17" font-weight="700" fill="#e05555" text-anchor="middle">0.36</text>
+<text x="440" y="190" font-size="16" font-weight="600" fill="#a0a0a0" text-anchor="middle">×</text>
+<text x="440" y="262" font-size="16" font-weight="600" fill="#a0a0a0" text-anchor="middle">=</text>
+<text x="590" y="116" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="middle">차원 3</text>
+<rect x="530" y="126" width="120" height="46" rx="6" fill="#3a1a1a" stroke="#e05555" stroke-width="1.2"/>
+<text x="590" y="155" font-size="17" font-weight="700" fill="#e05555" text-anchor="middle">0.1</text>
+<rect x="530" y="198" width="120" height="46" rx="6" fill="#141414" stroke="#444" stroke-width="1.2"/>
+<text x="590" y="227" font-size="17" font-weight="700" fill="#e8e8e8" text-anchor="middle">9.0</text>
+<rect x="530" y="270" width="120" height="46" rx="6" fill="#1d4a1d" stroke="#55c555" stroke-width="1.2"/>
+<text x="590" y="299" font-size="17" font-weight="700" fill="#55c555" text-anchor="middle">0.90</text>
+<text x="590" y="190" font-size="16" font-weight="600" fill="#a0a0a0" text-anchor="middle">×</text>
+<text x="590" y="262" font-size="16" font-weight="600" fill="#a0a0a0" text-anchor="middle">=</text>
+<text x="740" y="116" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="middle">차원 4</text>
+<rect x="680" y="126" width="120" height="46" rx="6" fill="#1d4a1d" stroke="#55c555" stroke-width="1.2"/>
+<text x="740" y="155" font-size="17" font-weight="700" fill="#55c555" text-anchor="middle">0.5</text>
+<rect x="680" y="198" width="120" height="46" rx="6" fill="#141414" stroke="#444" stroke-width="1.2"/>
+<text x="740" y="227" font-size="17" font-weight="700" fill="#e8e8e8" text-anchor="middle">0.4</text>
+<rect x="680" y="270" width="120" height="46" rx="6" fill="#3a1a1a" stroke="#e05555" stroke-width="1.2"/>
+<text x="740" y="299" font-size="17" font-weight="700" fill="#e05555" text-anchor="middle">0.20</text>
+<text x="740" y="190" font-size="16" font-weight="600" fill="#a0a0a0" text-anchor="middle">×</text>
+<text x="740" y="262" font-size="16" font-weight="600" fill="#a0a0a0" text-anchor="middle">=</text>
+<text x="60" y="356" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">차원 3의 가중치는 0.1로 가장 작지만, 들어오는 값이 커서 출력에 0.90을 보탠다.</text>
+<text x="60" y="380" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="start">절댓값만 보면 이 자리를 지우고, 점수로 보면 가장 먼저 남긴다.</text>
+</svg>

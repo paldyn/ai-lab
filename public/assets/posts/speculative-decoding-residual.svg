@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect width="880" height="440" rx="12" fill="#0a0a0a"/>
+<text x="60" y="50" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">넘친 만큼 거부하고, 거부한 몫으로 모자란 곳을 채운다</text>
+<text x="60" y="78" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="start">토큰이 셋뿐인 어휘에서 본 한 자리</text>
+<line x1="60" y1="330" x2="820" y2="330" stroke="#555" stroke-width="1.5"/>
+<rect x="110" y="134.0" width="60" height="196.0" rx="0" fill="#17303c" stroke="#7ec8e3" stroke-width="1.2"/>
+<text x="140" y="124.0" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">초안 0.7</text>
+<rect x="200" y="190.0" width="60" height="140.0" rx="0" fill="#1d4a1d" stroke="#55c555" stroke-width="1.2"/>
+<rect x="200" y="134.0" width="60" height="55.999999999999986" rx="0" fill="#2c1414" stroke="#e05555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<text x="272" y="167.0" font-size="13" font-weight="600" fill="#e05555" text-anchor="start">거부 0.2</text>
+<text x="272" y="265.0" font-size="13" font-weight="600" fill="#55c555" text-anchor="start">수락 0.5</text>
+<text x="185" y="354" font-size="15" font-weight="700" fill="#e8e8e8" text-anchor="middle">가</text>
+<text x="185" y="376" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="middle">최종 0.5 = 목표 0.5</text>
+<rect x="355" y="274.0" width="60" height="56.0" rx="0" fill="#17303c" stroke="#7ec8e3" stroke-width="1.2"/>
+<text x="385" y="264.0" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">초안 0.2</text>
+<rect x="445" y="274.0" width="60" height="56.0" rx="0" fill="#1d4a1d" stroke="#55c555" stroke-width="1.2"/>
+<rect x="445" y="246.0" width="60" height="27.999999999999993" rx="0" fill="#4a3515" stroke="#d9a05b" stroke-width="1.2"/>
+<text x="517" y="265.0" font-size="13" font-weight="600" fill="#d9a05b" text-anchor="start">채움 0.1</text>
+<text x="517" y="307.0" font-size="13" font-weight="600" fill="#55c555" text-anchor="start">수락 0.2</text>
+<text x="430" y="354" font-size="15" font-weight="700" fill="#e8e8e8" text-anchor="middle">나</text>
+<text x="430" y="376" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="middle">최종 0.3 = 목표 0.3</text>
+<rect x="600" y="302.0" width="60" height="28.0" rx="0" fill="#17303c" stroke="#7ec8e3" stroke-width="1.2"/>
+<text x="630" y="292.0" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">초안 0.1</text>
+<rect x="690" y="302.0" width="60" height="28.0" rx="0" fill="#1d4a1d" stroke="#55c555" stroke-width="1.2"/>
+<rect x="690" y="274.0" width="60" height="28.0" rx="0" fill="#4a3515" stroke="#d9a05b" stroke-width="1.2"/>
+<text x="762" y="293.0" font-size="13" font-weight="600" fill="#d9a05b" text-anchor="start">채움 0.1</text>
+<text x="762" y="321.0" font-size="13" font-weight="600" fill="#55c555" text-anchor="start">수락 0.1</text>
+<text x="675" y="354" font-size="15" font-weight="700" fill="#e8e8e8" text-anchor="middle">다</text>
+<text x="675" y="376" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="middle">최종 0.2 = 목표 0.2</text>
+<text x="60" y="416" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">붉은 0.2가 「나」와 「다」로 0.1씩 옮겨 가면 세 토큰의 확률이 목표 모델과 같아진다.</text>
+</svg>

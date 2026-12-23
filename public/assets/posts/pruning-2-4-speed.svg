@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect width="880" height="400" rx="12" fill="#0a0a0a"/>
+<text x="60" y="50" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">2배는 이론값이고 전체 지연은 1.24배였다</text>
+<text x="60" y="78" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="start">연속한 가중치 넷마다 둘을 0으로 두는 2:4 희소성</text>
+<rect x="60" y="106" width="50" height="44" rx="4" fill="#17303c" stroke="#7ec8e3" stroke-width="1.2"/>
+<text x="85" y="133" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">0.8</text>
+<rect x="116" y="106" width="50" height="44" rx="4" fill="#0f0f0f" stroke="#333" stroke-width="1.2"/>
+<text x="141" y="133" font-size="13" font-weight="600" fill="#777" text-anchor="middle">0</text>
+<rect x="172" y="106" width="50" height="44" rx="4" fill="#17303c" stroke="#7ec8e3" stroke-width="1.2"/>
+<text x="197" y="133" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">0.5</text>
+<rect x="228" y="106" width="50" height="44" rx="4" fill="#0f0f0f" stroke="#333" stroke-width="1.2"/>
+<text x="253" y="133" font-size="13" font-weight="600" fill="#777" text-anchor="middle">0</text>
+<rect x="316" y="106" width="50" height="44" rx="4" fill="#0f0f0f" stroke="#333" stroke-width="1.2"/>
+<text x="341" y="133" font-size="13" font-weight="600" fill="#777" text-anchor="middle">0</text>
+<rect x="372" y="106" width="50" height="44" rx="4" fill="#17303c" stroke="#7ec8e3" stroke-width="1.2"/>
+<text x="397" y="133" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">-0.6</text>
+<rect x="428" y="106" width="50" height="44" rx="4" fill="#0f0f0f" stroke="#333" stroke-width="1.2"/>
+<text x="453" y="133" font-size="13" font-weight="600" fill="#777" text-anchor="middle">0</text>
+<rect x="484" y="106" width="50" height="44" rx="4" fill="#17303c" stroke="#7ec8e3" stroke-width="1.2"/>
+<text x="509" y="133" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">0.9</text>
+<rect x="572" y="106" width="50" height="44" rx="4" fill="#17303c" stroke="#7ec8e3" stroke-width="1.2"/>
+<text x="597" y="133" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">-0.4</text>
+<rect x="628" y="106" width="50" height="44" rx="4" fill="#0f0f0f" stroke="#333" stroke-width="1.2"/>
+<text x="653" y="133" font-size="13" font-weight="600" fill="#777" text-anchor="middle">0</text>
+<rect x="684" y="106" width="50" height="44" rx="4" fill="#0f0f0f" stroke="#333" stroke-width="1.2"/>
+<text x="709" y="133" font-size="13" font-weight="600" fill="#777" text-anchor="middle">0</text>
+<rect x="740" y="106" width="50" height="44" rx="4" fill="#17303c" stroke="#7ec8e3" stroke-width="1.2"/>
+<text x="765" y="133" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">0.7</text>
+<text x="60" y="180" font-size="13" font-weight="400" fill="#a0a0a0" text-anchor="start">묶음마다 정확히 둘만 남으므로 하드웨어가 살아 있는 자리만 골라 곱할 수 있다.</text>
+<text x="60" y="234" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="start">이론값</text>
+<rect x="240" y="214" width="440" height="30" rx="4" fill="#222" stroke="#a0a0a0" stroke-width="1.2"/>
+<text x="694" y="234" font-size="14" font-weight="700" fill="#a0a0a0" text-anchor="start">2.00배</text>
+<text x="60" y="280" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="start">행렬 곱만 (OPT-175B)</text>
+<rect x="240" y="260" width="367" height="30" rx="4" fill="#17303c" stroke="#7ec8e3" stroke-width="1.2"/>
+<text x="621" y="280" font-size="14" font-weight="700" fill="#7ec8e3" text-anchor="start">1.54~1.79배</text>
+<text x="60" y="326" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="start">모델 전체 (LLaMA-7B)</text>
+<rect x="240" y="306" width="273" height="30" rx="4" fill="#1d4a1d" stroke="#55c555" stroke-width="1.2"/>
+<text x="527" y="326" font-size="14" font-weight="700" fill="#55c555" text-anchor="start">1.24배</text>
+<line x1="460" y1="206" x2="460" y2="344" stroke="#666" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="460" y="364" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle">원본 속도 1배</text>
+</svg>
