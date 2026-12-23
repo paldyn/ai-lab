@@ -389,3 +389,5 @@ E를 안다   : α 평균 0.340 표준편차 0.015 | L(1e11) 5~95% 1.7601~1.7878
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [무거운 꼬리와 극단값: 평균이 의미를 잃는 곳](/articles/math-adv-heavy-tails-and-extreme-values)
+
+**다음 글:** [차등 프라이버시의 수학: (ε,δ)·레니 발산·모멘트 회계](/articles/math-adv-differential-privacy-accounting)

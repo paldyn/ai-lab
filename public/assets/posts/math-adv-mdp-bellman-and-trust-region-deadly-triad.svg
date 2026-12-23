@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a7ec8e3" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="a7777cc" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7777cc"/></marker><marker id="ae05555" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker><marker id="a55c555" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker><marker id="ae8e8e8" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker><marker id="a888" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect x="0" y="0" width="880" height="470" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="40.0" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">같은 갱신식, 다른 방문 빈도</text>
+<text x="440.0" y="66.0" text-anchor="middle" font-size="14" font-weight="400" fill="#888">특징 1과 2로 가치를 w와 2w로 나타내고, 보상은 어디서나 0이라 정답은 w = 0</text>
+<circle cx="130.0" cy="210.0" r="38" fill="#111" stroke="#7ec8e3" stroke-width="2"/>
+<text x="130.0" y="206.0" text-anchor="middle" font-size="14" font-weight="600" fill="#e8e8e8">상태 1</text>
+<text x="130.0" y="226.0" text-anchor="middle" font-size="13" font-weight="400" fill="#7ec8e3">V = w</text>
+<circle cx="300.0" cy="210.0" r="38" fill="#111" stroke="#7777cc" stroke-width="2"/>
+<text x="300.0" y="206.0" text-anchor="middle" font-size="14" font-weight="600" fill="#e8e8e8">상태 2</text>
+<text x="300.0" y="226.0" text-anchor="middle" font-size="13" font-weight="400" fill="#7777cc">V = 2w</text>
+<line x1="168.0" y1="210.0" x2="262.0" y2="210.0" stroke="#888" stroke-width="2" marker-end="url(#a888)"/>
+<path d="M 318 176 C 330 120 270 120 282 176" fill="none" stroke="#888" stroke-width="2" marker-end="url(#a888)"/>
+<text x="300.0" y="122.0" text-anchor="middle" font-size="13" font-weight="400" fill="#888">항상 제자리</text>
+<text x="215.0" y="300.0" text-anchor="middle" font-size="14" font-weight="400" fill="#e8e8e8">상태 1의 목표값 γ·2w = 1.8w</text>
+<text x="215.0" y="324.0" text-anchor="middle" font-size="13" font-weight="400" fill="#888">지금 값 w보다 크므로 w가 커지고,</text>
+<text x="215.0" y="344.0" text-anchor="middle" font-size="13" font-weight="400" fill="#888">상태 2의 값도 따라 커져 목표가 다시 달아난다</text>
+<text x="490.0" y="394.0" text-anchor="end" font-size="12" font-weight="400" fill="#888">0</text>
+<line x1="500.0" y1="322.5" x2="750.0" y2="322.5" stroke="#2a2a2a" stroke-width="1"/>
+<text x="490.0" y="326.5" text-anchor="end" font-size="12" font-weight="400" fill="#888">3</text>
+<line x1="500.0" y1="255.0" x2="750.0" y2="255.0" stroke="#2a2a2a" stroke-width="1"/>
+<text x="490.0" y="259.0" text-anchor="end" font-size="12" font-weight="400" fill="#888">6</text>
+<line x1="500.0" y1="187.5" x2="750.0" y2="187.5" stroke="#2a2a2a" stroke-width="1"/>
+<text x="490.0" y="191.5" text-anchor="end" font-size="12" font-weight="400" fill="#888">9</text>
+<line x1="500.0" y1="120.0" x2="750.0" y2="120.0" stroke="#2a2a2a" stroke-width="1"/>
+<text x="490.0" y="124.0" text-anchor="end" font-size="12" font-weight="400" fill="#888">12</text>
+<line x1="500.0" y1="390.0" x2="500.0" y2="396.0" stroke="#888" stroke-width="1.5"/>
+<text x="500.0" y="413.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">0</text>
+<line x1="562.5" y1="390.0" x2="562.5" y2="396.0" stroke="#888" stroke-width="1.5"/>
+<text x="562.5" y="413.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">10</text>
+<line x1="625.0" y1="390.0" x2="625.0" y2="396.0" stroke="#888" stroke-width="1.5"/>
+<text x="625.0" y="413.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">20</text>
+<line x1="687.5" y1="390.0" x2="687.5" y2="396.0" stroke="#888" stroke-width="1.5"/>
+<text x="687.5" y="413.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">30</text>
+<line x1="750.0" y1="390.0" x2="750.0" y2="396.0" stroke="#888" stroke-width="1.5"/>
+<text x="750.0" y="413.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">40</text>
+<line x1="500.0" y1="390.0" x2="750.0" y2="390.0" stroke="#888" stroke-width="1.5"/>
+<line x1="500.0" y1="120.0" x2="500.0" y2="390.0" stroke="#888" stroke-width="1.5"/>
+<text x="625.0" y="436.0" text-anchor="middle" font-size="13" font-weight="400" fill="#888">갱신 횟수</text>
+<text x="494.0" y="106.0" text-anchor="start" font-size="13" font-weight="400" fill="#888">파라미터 w</text>
+<polyline points="500.0,367.5 506.2,365.7 512.5,363.8 518.8,361.7 525.0,359.4 531.2,356.9 537.5,354.3 543.8,351.4 550.0,348.4 556.2,345.0 562.5,341.4 568.8,337.5 575.0,333.3 581.2,328.8 587.5,323.9 593.8,318.6 600.0,312.9 606.2,306.7 612.5,300.1 618.8,292.9 625.0,285.1 631.2,276.7 637.5,267.7 643.8,257.9 650.0,247.3 656.2,235.9 662.5,223.6 668.8,210.3 675.0,195.9 681.2,180.4 687.5,163.6 693.8,145.5 700.0,125.9" fill="none" stroke="#e05555" stroke-width="2.5"/>
+<polyline points="500.0,367.5 506.2,368.1 512.5,368.7 518.8,369.3 525.0,369.9 531.2,370.5 537.5,371.0 543.8,371.6 550.0,372.1 556.2,372.6 562.5,373.1 568.8,373.5 575.0,374.0 581.2,374.4 587.5,374.9 593.8,375.3 600.0,375.7 606.2,376.1 612.5,376.5 618.8,376.9 625.0,377.3 631.2,377.6 637.5,378.0 643.8,378.3 650.0,378.6 656.2,378.9 662.5,379.2 668.8,379.5 675.0,379.8 681.2,380.1 687.5,380.4 693.8,380.7 700.0,380.9 706.2,381.2 712.5,381.4 718.8,381.7 725.0,381.9 731.2,382.1 737.5,382.4 743.8,382.6 750.0,382.8" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<text x="688.0" y="133.9" text-anchor="end" font-size="13" font-weight="400" fill="#e05555">상태 1만 갱신</text>
+<text x="746.0" y="360.8" text-anchor="end" font-size="13" font-weight="400" fill="#7ec8e3">방문 빈도대로</text>
+</svg>
