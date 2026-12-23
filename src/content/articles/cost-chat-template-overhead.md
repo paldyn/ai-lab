@@ -240,3 +240,5 @@ Mistral 7B의 1.48, GLM-4.5의 3.48, phi-4의 3.98·3.97은 정수가 아니다.
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [평가 데이터셋의 약관: 우리가 쓴 데이터로 점수를 내걸어도 되는가 — BeIR 저장소 열넷이 모두 CC BY-SA 4.0이라 적었고, 원 출처와 같은 값은 HotpotQA 하나였다](/articles/spec-eval-dataset-licenses)
+
+**다음 글:** [fastembed를 끝까지 당기면: 병렬 프로세스·양자화 모델·CPU 전용 torch — 프로세스 넷은 메모리 네댓 배에 처리량 1.0~1.2배였고, 이름에 Q가 붙은 모델 셋 중 int8은 하나였다](/articles/bench-fastembed-parallel-quantized)
