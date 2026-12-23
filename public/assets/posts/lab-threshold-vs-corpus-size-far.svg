@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500">
+<rect width="880" height="500" fill="#0a0a0a" rx="12"/>
+<text x="60.0" y="52.0" text-anchor="start" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8">480편에서 맞춘 임계값을 그대로 두면</text>
+<text x="60.0" y="78.0" text-anchor="start" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#888">KorQuAD · multilingual-e5-small · 답 없는 질의의 거짓 응답률 · 시드 10개 평균</text>
+<text x="60.0" y="122.0" text-anchor="start" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#888">거짓 응답률 %</text>
+<line x1="140" y1="400" x2="700" y2="400" stroke="#242424" stroke-width="1"/>
+<text x="126.0" y="404.0" text-anchor="end" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#888">0</text>
+<line x1="140" y1="325" x2="700" y2="325" stroke="#242424" stroke-width="1"/>
+<text x="126.0" y="329.0" text-anchor="end" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#888">5</text>
+<line x1="140" y1="250" x2="700" y2="250" stroke="#7777cc" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="126.0" y="254.0" text-anchor="end" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#888">10</text>
+<line x1="140" y1="175" x2="700" y2="175" stroke="#242424" stroke-width="1"/>
+<text x="126.0" y="179.0" text-anchor="end" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#888">15</text>
+<text x="140.0" y="426.0" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#888">480</text>
+<text x="246.7" y="426.0" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#888">960</text>
+<text x="366.7" y="426.0" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#888">1,500</text>
+<text x="477.8" y="426.0" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#888">2,000</text>
+<text x="700.0" y="426.0" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#888">3,000</text>
+<text x="420.0" y="456.0" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#888">코퍼스 문서 수</text>
+<text x="712.0" y="254.0" text-anchor="start" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#7777cc">판정선 10%</text>
+<polyline fill="none" stroke="#e05555" stroke-width="2.5" points="140.0,324.7 246.7,284.2 366.7,241.9 477.8,213.1 700.0,169.1"/>
+<circle cx="140.0" cy="324.7" r="4" fill="#e05555"/>
+<circle cx="246.7" cy="284.2" r="4" fill="#e05555"/>
+<circle cx="366.7" cy="241.9" r="4" fill="#e05555"/>
+<circle cx="477.8" cy="213.1" r="4" fill="#e05555"/>
+<circle cx="700.0" cy="169.1" r="4" fill="#e05555"/>
+<text x="712.0" y="173.1" text-anchor="start" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#e8e8e8">15.39%</text>
+<polyline fill="none" stroke="#7ec8e3" stroke-width="2.5" points="140.0,324.9 246.7,323.2 366.7,320.4 477.8,317.8 700.0,314.1"/>
+<circle cx="140.0" cy="324.9" r="4" fill="#7ec8e3"/>
+<circle cx="246.7" cy="323.2" r="4" fill="#7ec8e3"/>
+<circle cx="366.7" cy="320.4" r="4" fill="#7ec8e3"/>
+<circle cx="477.8" cy="317.8" r="4" fill="#7ec8e3"/>
+<circle cx="700.0" cy="314.1" r="4" fill="#7ec8e3"/>
+<text x="712.0" y="318.1" text-anchor="start" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#e8e8e8">5.73%</text>
+<text x="346.7" y="217.0" text-anchor="end" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e05555">주제째 없는 질의</text>
+<text x="477.8" y="357.0" text-anchor="middle" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#7ec8e3">주제가 남은 질의</text>
+</svg>
