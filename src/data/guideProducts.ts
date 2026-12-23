@@ -281,8 +281,6 @@ export const guideProducts: Product[] = [
       'gpt-6-1-terra',
       'gpt-6-astra',
       'gpt-6-sol',
-      'gpt-5-6-sol',
-      'gpt-5-6-terra',
       'gpt-6-luna',
       'gpt-5-6-luna',
     ],
@@ -300,10 +298,10 @@ export const guideProducts: Product[] = [
       ChatGPT web이 true인데 은퇴일로 걸러 뺐습니다 — 페이지가 말한 사실이 아니라
       우리가 내린 판단이라 여기 적어 둡니다. 되살릴지 말지는 다시 훑을 때 정합니다.
 
-      **GPT-5.6 Sol · Terra는 2026-12-23에 빠질 예정입니다**(2026-12-08 확인). 모델 릴리스 노트(9624314)
-      「We’re targeting December 23 to retire GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in ChatGPT Work and
-      Codex. GPT-5.6 Luna will remain available in Work and Codex.」 Codex 선택기에서는 12-02에 이미 빠져 거기서만
-      뺐고, Work는 그날까지 둡니다 — 12-23 뒤에 다시 열어 뺍니다.
+      **2026-12-24에 GPT-5.6 Sol · Terra를 뺐습니다.** 모델 릴리스 노트(9624314) 2026-12-23 「We’ve retired GPT-5.6 Sol in
+      Chat and GPT-5.6 Sol and Terra in Work for eligible paid users.」 같은 글이 「GPT-5.6 Luna remains available in
+      Work and Codex.」라 적어 Luna는 남깁니다. 예외(Daybreak Blue, UAE 추론 상주 워크스페이스의 Terra)는 일부 계정의
+      일이라 안 따릅니다. Codex 선택기에서는 12-02에 먼저 빠졌습니다.
       **GPT-6.3 Astra를 더했습니다**(2026-12-15, 2026-12-11 출시). 릴리스 노트 2026-12-11 「Open Work and choose GPT-6.3
       Astra from the model picker.」, 모델 카드 「ChatGPT | Web, mobile, and desktop」. 세대가 가장 새것이라 맨 앞입니다.
       GPT-6.2 Astra는 카드가 남아 있어 그대로 둡니다(「On Plus and Pro, GPT-6.3 Astra can replace a saved GPT-6.2 Astra
