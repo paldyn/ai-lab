@@ -576,8 +576,11 @@ export const playbookClaims: Claim[] = [
     **Google AI 개인 요금제는 넷이다**(2026-09-29) — 싼 것부터 Plus · Pro · Ultra 5x · Ultra 20x.
     그동안 Pro와 「Ultra 월 $99.99부터」 둘만 세워 Plus가 없었고, 2026-05-19에 두 단으로 갈린
     Ultra가 한 카드에 뭉쳐 있었다. 이름은 Google One 도움말의 「Choose between Google AI Ultra 5x
-    (20 TB of storage) and Google AI Ultra 20x (30 TB of storage)」를 따른다. 사용량은 구독 페이지가
-    요금제마다 적는 배수다 — Plus · Pro는 Free 대비, Ultra 둘은 Pro 대비로 적는다(Claude와 같은 꼴).
+    (20 TB of storage) and Google AI Ultra 20x (30 TB of storage)」를 따른다. 사용량은 요금제마다의
+    배수다 — Plus · Pro는 Free 대비, Ultra 둘은 Pro 대비로 적는다(Claude와 같은 꼴). **배수의 출처는
+    도움말이다**(2026-12-24) — 구독 페이지가 개편되며 배수가 두 줄로 갈린 표 칸(「Two times / (non-AI plans)」)에만
+    남아 원문 한 줄을 못 옮겼다. 도움말은 「2x higher than standard limits」 · 「4x higher than standard limits」 ·
+    「5x or 20x higher than AI Pro limits depending on your subscription」을 한 줄씩 적는다.
     값은 미국 경로(`/us/`)의 달러다.
   */
   {
@@ -600,7 +603,7 @@ export const playbookClaims: Claim[] = [
     planCell: { plan: 'Google AI Plus', facet: 'usage', note: 'Gemini 앱 사용 한도' },
     tier: 'vendor',
     volatility: 'limit',
-    source: { label: 'Gemini 구독', url: 'https://gemini.google/us/subscriptions/?hl=en' },
+    source: { label: 'Gemini 앱 도움말 — 사용 한도', url: 'https://support.google.com/gemini/answer/16275805?hl=en' },
   },
   {
     id: 'gemini-ai-pro-price',
@@ -622,7 +625,7 @@ export const playbookClaims: Claim[] = [
     planCell: { plan: 'Google AI Pro', facet: 'usage', note: 'Gemini 앱 사용 한도' },
     tier: 'vendor',
     volatility: 'limit',
-    source: { label: 'Gemini 구독', url: 'https://gemini.google/us/subscriptions/?hl=en' },
+    source: { label: 'Gemini 앱 도움말 — 사용 한도', url: 'https://support.google.com/gemini/answer/16275805?hl=en' },
   },
   {
     id: 'gemini-ai-ultra-price',
@@ -645,7 +648,7 @@ export const playbookClaims: Claim[] = [
     planCell: { plan: 'Google AI Ultra 5x', facet: 'usage', note: 'Gemini 앱 사용 한도' },
     tier: 'vendor',
     volatility: 'limit',
-    source: { label: 'Gemini 구독', url: 'https://gemini.google/us/subscriptions/?hl=en' },
+    source: { label: 'Gemini 앱 도움말 — 사용 한도', url: 'https://support.google.com/gemini/answer/16275805?hl=en' },
   },
   {
     id: 'gemini-ai-ultra-20x-price',
@@ -667,7 +670,7 @@ export const playbookClaims: Claim[] = [
     planCell: { plan: 'Google AI Ultra 20x', facet: 'usage', note: 'Gemini 앱 사용 한도' },
     tier: 'vendor',
     volatility: 'limit',
-    source: { label: 'Gemini 구독', url: 'https://gemini.google/us/subscriptions/?hl=en' },
+    source: { label: 'Gemini 앱 도움말 — 사용 한도', url: 'https://support.google.com/gemini/answer/16275805?hl=en' },
   },
   {
     id: 'claude-max-price',
