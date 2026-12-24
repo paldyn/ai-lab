@@ -80,8 +80,8 @@ ls src/data/playbook-checks/
 | | `learn.chatgpt.com/docs/pricing` | Work·Codex 사용량 표(GPT-6 Astra 행) |
 | | `help.openai.com/en/articles/6950777` · `…/9793128` · `…/11989085` · `…/6825453` | Plus · Pro 두 단 · Go · 릴리스 노트(달러 한 줄, 판매 상태) |
 | Google | `ai.google.dev/gemini-api/docs/models` · `…/pricing` | 모델 목록 · 소개 구절 · 단가 |
-| | `gemini.google/us/subscriptions/?hl=en` | AI Plus · Pro · Ultra 5x · 20x 값과 배수 |
-| | `support.google.com/gemini/answer/13275745` · `…/16275805` | 앱 모델 · 한도 |
+| | `gemini.google/us/subscriptions/?hl=en` | AI Plus · Pro · Ultra 5x · 20x 구독료 · 한도 초기화 기준 |
+| | `support.google.com/gemini/answer/13275745` · `…/16275805?hl=en` | 앱 모델 · 요금제별 한도 배수(「2x higher than standard limits」 줄) |
 | | `antigravity.google/docs/models` | Antigravity 선택기 목록 |
 
 **나이로 고르는 곳.** 그 밖의 주장(모델 컨텍스트 창 등)은 `source.url`을 **마지막 확인이 7일을
@@ -161,7 +161,7 @@ vitest가 콘솔 출력을 삼키므로 파일로 쓰고 읽는다.
 같은 잣대로 적는다(`CLAUDE.md`의 세 회사 표).
 
 **사람이 정할 것은 고치지 말고 보고한다.** 새 제품(레일 줄) · 새 회사 · 화면 코드 · 검사 임계
-(여는 페이지 예산 12 등) · 라벨 문구. 예산을 넘길 것 같으면 값을 더하지 말고 보고한다.
+(여는 페이지 예산 13 등) · 라벨 문구. 예산을 넘길 것 같으면 값을 더하지 말고 보고한다.
 
 ## STEP 5 — 검증
 
