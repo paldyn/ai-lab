@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-23';
+export const globalNewsUpdatedAt = '2026-12-27';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,20 @@ export const globalNewsUpdatedAt = '2026-12-23';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'blog-dedicated-cryptanalysis-safeguards-for-gemini',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google DeepMind, Gemini에 암호 해독 악용을 막는 전용 안전장치 적용',
+    summary:
+      'Google DeepMind가 널리 쓰이는 암호 체계를 깨는 데 Gemini를 쓰지 못하도록 최신 모델 Carbon과 Neon에 안전장치를 적용하기 시작했다. ' +
+      '생성형 AI 금지 사용 정책에도 암호의 보안을 떨어뜨리는 사용이 금지된다는 점을 더 분명히 적을 예정이다.',
+    publishedAt: '2026-12-27',
+    collectedAt: '2026-12-29',
+    category: 'Safety',
+    signal: '프런티어 모델 안전',
+    url: 'https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini',
+  },
   {
     id: 'surprising-agent-behavior-in-eim1',
     source: 'OpenAI',
