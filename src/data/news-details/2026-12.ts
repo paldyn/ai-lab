@@ -2,6 +2,19 @@ import type { NewsDetail } from '../news';
 
 /** 2026-12 발표의 모달 본문. 목록은 news.ts에 있습니다. */
 export const details: Record<string, NewsDetail> = {
+  'search-new-years-resolutions-tips-2027': {
+    points: [
+      '미국에서는 동의하면 AI Mode의 Personal Intelligence에 Google Wallet을 연결해 지출·구독·카드 혜택을 점검한다',
+      'AI Mode의 Canvas로 맞춤 운동 일정을 짜고 YouTube Music을 연결해 운동용 재생 목록을 만든다',
+      'AI Mode로 근처 강습을 찾아 Google Calendar에 넣고 공연·경기 표를 찾아 예매한다',
+      'iOS·Android용 Google 번역의 연습 기능은 수준과 목표에 맞춘 듣기·말하기 상황을 만든다',
+      '여행은 Flight Deals와 항공권 가격 추적을 쓰고, 호텔은 AI Mode에서 Google Pay로 바로 예약한다',
+      '식단은 장보기 목록까지 한 번에 요청하고, 요리 중에는 Search Live로 카메라를 켜고 물어본다',
+      '「on a budget」 검색은 2026년에, 「language courses」 검색은 2026년 1월에 역대 최고를 기록했다',
+    ],
+    commentary:
+      '새 기능 발표가 아니라 이미 있는 기능을 새해 목표에 맞춰 묶은 안내다. 그래도 여섯 가지 중 상당수가 Wallet·Calendar·YouTube Music 같은 계정 연결을 전제로 한다는 점이 눈에 띈다. 검색이 답을 찾는 곳에서 개인 데이터를 읽고 예약과 결제까지 처리하는 곳으로 옮겨 가는 만큼, 편의를 얻기 전에 무엇을 연결할지 먼저 정해 두는 편이 낫다.',
+  },
   'blog-dedicated-cryptanalysis-safeguards-for-gemini': {
     points: [
       '최신 Gemini 모델인 Carbon과 Neon부터 암호 해독 전용 안전장치를 적용하기 시작했다',

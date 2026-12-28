@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-27';
+export const globalNewsUpdatedAt = '2026-12-28';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,20 @@ export const globalNewsUpdatedAt = '2026-12-27';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'search-new-years-resolutions-tips-2027',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google, 새해 결심을 지키는 데 쓰는 검색 AI Mode 활용법 6가지 소개',
+    summary:
+      'Google이 절약·운동·취미·외국어·여행·집밥 여섯 가지 새해 목표에 검색과 AI Mode를 쓰는 방법을 정리했다. ' +
+      '미국에서는 Google Wallet을 Personal Intelligence에 연결해 지출과 구독을 점검할 수 있다.',
+    publishedAt: '2026-12-28',
+    collectedAt: '2026-12-29',
+    category: 'Product',
+    signal: '소비자 AI',
+    url: 'https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027',
+  },
   {
     id: 'blog-dedicated-cryptanalysis-safeguards-for-gemini',
     source: 'Google DeepMind',
