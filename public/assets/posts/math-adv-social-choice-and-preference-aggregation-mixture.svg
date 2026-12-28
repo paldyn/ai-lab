@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a7ec8e3" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="a7777cc" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7777cc"/></marker><marker id="ae05555" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker><marker id="a55c555" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker><marker id="ae8e8e8" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker><marker id="a888" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect x="0" y="0" width="880" height="450" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="40.0" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">한 점수로 접은 두 집단</text>
+<text x="440.0" y="66.0" text-anchor="middle" font-size="14" font-weight="400" fill="#888">순위 4,000개에서 추정한 플래킷–루스 점수</text>
+<line x1="245.0" y1="105.0" x2="245.0" y2="365.0" stroke="#2a2a2a" stroke-width="1"/>
+<text x="245.0" y="388.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">−2</text>
+<line x1="360.0" y1="105.0" x2="360.0" y2="365.0" stroke="#2a2a2a" stroke-width="1"/>
+<text x="360.0" y="388.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">−1</text>
+<line x1="475.0" y1="105.0" x2="475.0" y2="365.0" stroke="#555" stroke-width="1"/>
+<text x="475.0" y="388.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">0</text>
+<line x1="590.0" y1="105.0" x2="590.0" y2="365.0" stroke="#2a2a2a" stroke-width="1"/>
+<text x="590.0" y="388.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">1</text>
+<line x1="705.0" y1="105.0" x2="705.0" y2="365.0" stroke="#2a2a2a" stroke-width="1"/>
+<text x="705.0" y="388.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">2</text>
+<text x="48.0" y="155.0" text-anchor="start" font-size="14" font-weight="600" fill="#e8e8e8">집단 1, 무게 0.594</text>
+<line x1="233.5" y1="150.0" x2="768.2" y2="150.0" stroke="#444" stroke-width="1"/>
+<circle cx="747.5" cy="150.0" r="13" fill="#0a0a0a" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="747.5" y="155.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7ec8e3">A</text>
+<circle cx="498.0" cy="150.0" r="13" fill="#0a0a0a" stroke="#55c555" stroke-width="1.5"/>
+<text x="498.0" y="155.0" text-anchor="middle" font-size="14" font-weight="700" fill="#55c555">B</text>
+<circle cx="387.6" cy="150.0" r="13" fill="#0a0a0a" stroke="#7777cc" stroke-width="1.5"/>
+<text x="387.6" y="155.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7777cc">C</text>
+<circle cx="266.9" cy="150.0" r="13" fill="#0a0a0a" stroke="#888" stroke-width="1.5"/>
+<text x="266.9" y="155.0" text-anchor="middle" font-size="14" font-weight="700" fill="#888">D</text>
+<text x="778.2" y="155.0" text-anchor="start" font-size="14" font-weight="600" fill="#e8e8e8">1위 A</text>
+<text x="48.0" y="240.0" text-anchor="start" font-size="14" font-weight="600" fill="#e8e8e8">집단 2, 무게 0.406</text>
+<line x1="233.5" y1="235.0" x2="768.2" y2="235.0" stroke="#444" stroke-width="1"/>
+<circle cx="266.9" cy="235.0" r="13" fill="#0a0a0a" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="266.9" y="240.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7ec8e3">A</text>
+<circle cx="657.9" cy="235.0" r="13" fill="#0a0a0a" stroke="#55c555" stroke-width="1.5"/>
+<text x="657.9" y="240.0" text-anchor="middle" font-size="14" font-weight="700" fill="#55c555">B</text>
+<circle cx="545.1" cy="235.0" r="13" fill="#0a0a0a" stroke="#7777cc" stroke-width="1.5"/>
+<text x="545.1" y="240.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7777cc">C</text>
+<circle cx="431.3" cy="235.0" r="13" fill="#0a0a0a" stroke="#888" stroke-width="1.5"/>
+<text x="431.3" y="240.0" text-anchor="middle" font-size="14" font-weight="700" fill="#888">D</text>
+<text x="778.2" y="240.0" text-anchor="start" font-size="14" font-weight="600" fill="#e8e8e8">1위 B</text>
+<text x="48.0" y="325.0" text-anchor="start" font-size="14" font-weight="600" fill="#e8e8e8">모두를 한 집단으로</text>
+<line x1="233.5" y1="320.0" x2="768.2" y2="320.0" stroke="#444" stroke-width="1"/>
+<circle cx="486.5" cy="306.0" r="13" fill="#0a0a0a" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="486.5" y="311.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7ec8e3">A</text>
+<circle cx="547.5" cy="320.0" r="13" fill="#0a0a0a" stroke="#55c555" stroke-width="1.5"/>
+<text x="547.5" y="325.0" text-anchor="middle" font-size="14" font-weight="700" fill="#55c555">B</text>
+<circle cx="473.9" cy="334.0" r="13" fill="#0a0a0a" stroke="#7777cc" stroke-width="1.5"/>
+<text x="473.9" y="339.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7777cc">C</text>
+<circle cx="391.1" cy="320.0" r="13" fill="#0a0a0a" stroke="#888" stroke-width="1.5"/>
+<text x="391.1" y="325.0" text-anchor="middle" font-size="14" font-weight="700" fill="#888">D</text>
+<text x="778.2" y="325.0" text-anchor="start" font-size="14" font-weight="600" fill="#e8e8e8">1위 B</text>
+<text x="440.0" y="424.0" text-anchor="middle" font-size="13" font-weight="400" fill="#888">아랫줄의 점수는 두 집단 어느 쪽의 순서도 아니다</text>
+</svg>

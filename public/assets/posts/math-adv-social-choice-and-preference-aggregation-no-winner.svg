@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a7ec8e3" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="a7777cc" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7777cc"/></marker><marker id="ae05555" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker><marker id="a55c555" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker><marker id="ae8e8e8" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker><marker id="a888" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect x="0" y="0" width="880" height="450" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="40.0" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">후보가 늘면 콩도르세 승자가 사라진다</text>
+<text x="440.0" y="66.0" text-anchor="middle" font-size="14" font-weight="400" fill="#888">평가자 201명이 순서를 무작위로 매길 때, 10,000번 모의</text>
+<line x1="110.0" y1="370.0" x2="690.0" y2="370.0" stroke="#2a2a2a" stroke-width="1"/>
+<text x="100.0" y="374.0" text-anchor="end" font-size="12" font-weight="400" fill="#888">0%</text>
+<line x1="110.0" y1="305.0" x2="690.0" y2="305.0" stroke="#2a2a2a" stroke-width="1"/>
+<text x="100.0" y="309.0" text-anchor="end" font-size="12" font-weight="400" fill="#888">20%</text>
+<line x1="110.0" y1="240.0" x2="690.0" y2="240.0" stroke="#2a2a2a" stroke-width="1"/>
+<text x="100.0" y="244.0" text-anchor="end" font-size="12" font-weight="400" fill="#888">40%</text>
+<line x1="110.0" y1="175.0" x2="690.0" y2="175.0" stroke="#2a2a2a" stroke-width="1"/>
+<text x="100.0" y="179.0" text-anchor="end" font-size="12" font-weight="400" fill="#888">60%</text>
+<line x1="110.0" y1="110.0" x2="690.0" y2="110.0" stroke="#2a2a2a" stroke-width="1"/>
+<text x="100.0" y="114.0" text-anchor="end" font-size="12" font-weight="400" fill="#888">80%</text>
+<path d="M 139.5 342.1 L 198.4 288.4 L 286.8 234.2 L 404.7 196.5 L 640.5 150.0" fill="none" stroke="#7ec8e3" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="139.5" cy="342.1" r="5" fill="#e8e8e8" stroke="none" stroke-width="1.5"/>
+<text x="133.5" y="328.1" text-anchor="middle" font-size="13" font-weight="400" fill="#e8e8e8">8.6%</text>
+<text x="139.5" y="392.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">3</text>
+<circle cx="198.4" cy="288.4" r="5" fill="#e8e8e8" stroke="none" stroke-width="1.5"/>
+<text x="192.4" y="274.4" text-anchor="middle" font-size="13" font-weight="400" fill="#e8e8e8">25.1%</text>
+<text x="198.4" y="392.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">5</text>
+<circle cx="286.8" cy="234.2" r="5" fill="#e8e8e8" stroke="none" stroke-width="1.5"/>
+<text x="280.8" y="220.2" text-anchor="middle" font-size="13" font-weight="400" fill="#e8e8e8">41.8%</text>
+<text x="286.8" y="392.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">8</text>
+<circle cx="404.7" cy="196.5" r="5" fill="#e8e8e8" stroke="none" stroke-width="1.5"/>
+<text x="398.7" y="182.5" text-anchor="middle" font-size="13" font-weight="400" fill="#e8e8e8">53.4%</text>
+<text x="404.7" y="392.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">12</text>
+<circle cx="640.5" cy="150.0" r="5" fill="#e8e8e8" stroke="none" stroke-width="1.5"/>
+<text x="634.5" y="136.0" text-anchor="middle" font-size="13" font-weight="400" fill="#e8e8e8">67.7%</text>
+<text x="640.5" y="392.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">20</text>
+<line x1="110.0" y1="370.0" x2="690.0" y2="370.0" stroke="#888" stroke-width="1.5"/>
+<text x="400.0" y="420.0" text-anchor="middle" font-size="13" font-weight="400" fill="#888">후보 수</text>
+<text x="706.0" y="154.0" text-anchor="start" font-size="13" font-weight="400" fill="#7ec8e3">승자가 없는 비율</text>
+</svg>

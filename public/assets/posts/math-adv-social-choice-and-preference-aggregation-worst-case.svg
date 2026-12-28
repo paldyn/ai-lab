@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a7ec8e3" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="a7777cc" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7777cc"/></marker><marker id="ae05555" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker><marker id="a55c555" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker><marker id="ae8e8e8" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker><marker id="a888" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect x="0" y="0" width="880" height="420" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="40.0" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">가장 불리한 상대를 만났을 때의 승률</text>
+<text x="440.0" y="66.0" text-anchor="middle" font-size="14" font-weight="400" fill="#888">세 집단 40 대 35 대 25, 다수 선호가 순환하는 경우</text>
+<text x="60.0" y="132.0" text-anchor="start" font-size="16" font-weight="600" fill="#e8e8e8">점수 1위 B</text>
+<text x="60.0" y="154.0" text-anchor="start" font-size="13" font-weight="400" fill="#888">Bradley–Terry, 보르다</text>
+<rect x="310.0" y="114.0" width="315.0" height="44.0" rx="4" fill="#55c555" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="637.0" y="142.0" text-anchor="start" font-size="16" font-weight="700" fill="#e8e8e8">35%</text>
+<text x="60.0" y="212.0" text-anchor="start" font-size="16" font-weight="600" fill="#e8e8e8">최소최대 승자 A</text>
+<text x="60.0" y="234.0" text-anchor="start" font-size="13" font-weight="400" fill="#888">최악의 패배가 가장 작은 하나</text>
+<rect x="310.0" y="194.0" width="360.0" height="44.0" rx="4" fill="#7ec8e3" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="682.0" y="222.0" text-anchor="start" font-size="16" font-weight="700" fill="#e8e8e8">40%</text>
+<text x="60.0" y="292.0" text-anchor="start" font-size="16" font-weight="600" fill="#e8e8e8">폰 노이만 승자</text>
+<text x="60.0" y="314.0" text-anchor="start" font-size="13" font-weight="400" fill="#888">A 50%, B 20%, C 30%로 섞기</text>
+<rect x="310.0" y="274.0" width="450.0" height="44.0" rx="4" fill="#e8e8e8" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="772.0" y="302.0" text-anchor="start" font-size="16" font-weight="700" fill="#e8e8e8">50%</text>
+<line x1="760.0" y1="96.0" x2="760.0" y2="340.0" stroke="#888" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="810.0" y="366.0" text-anchor="end" font-size="13" font-weight="400" fill="#888">50%: 어떤 상대에게도 지지 않는 선</text>
+</svg>

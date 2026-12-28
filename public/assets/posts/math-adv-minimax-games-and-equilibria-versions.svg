@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a7ec8e3" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="a7777cc" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7777cc"/></marker><marker id="ae05555" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker><marker id="a55c555" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker><marker id="ae8e8e8" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker><marker id="a888" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect x="0" y="0" width="880" height="470" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="40.0" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">버전마다 직전 버전을 이기는데 허점은 줄지 않는다</text>
+<text x="440.0" y="66.0" text-anchor="middle" font-size="14" font-weight="400" fill="#888">열네 번의 자기대전 갱신, 버전 0에서 버전 14까지</text>
+<line x1="100.0" y1="372.7" x2="674.0" y2="372.7" stroke="#2a2a2a" stroke-width="1"/>
+<text x="90.0" y="376.7" text-anchor="end" font-size="12" font-weight="400" fill="#888">0.50</text>
+<line x1="100.0" y1="304.5" x2="674.0" y2="304.5" stroke="#2a2a2a" stroke-width="1"/>
+<text x="90.0" y="308.5" text-anchor="end" font-size="12" font-weight="400" fill="#888">0.55</text>
+<line x1="100.0" y1="236.4" x2="674.0" y2="236.4" stroke="#2a2a2a" stroke-width="1"/>
+<text x="90.0" y="240.4" text-anchor="end" font-size="12" font-weight="400" fill="#888">0.60</text>
+<line x1="100.0" y1="168.2" x2="674.0" y2="168.2" stroke="#2a2a2a" stroke-width="1"/>
+<text x="90.0" y="172.2" text-anchor="end" font-size="12" font-weight="400" fill="#888">0.65</text>
+<line x1="100.0" y1="100.0" x2="674.0" y2="100.0" stroke="#2a2a2a" stroke-width="1"/>
+<text x="90.0" y="104.0" text-anchor="end" font-size="12" font-weight="400" fill="#888">0.70</text>
+<text x="100.0" y="424.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">0</text>
+<text x="182.0" y="424.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">2</text>
+<text x="264.0" y="424.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">4</text>
+<text x="346.0" y="424.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">6</text>
+<text x="428.0" y="424.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">8</text>
+<text x="510.0" y="424.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">10</text>
+<text x="592.0" y="424.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">12</text>
+<text x="674.0" y="424.0" text-anchor="middle" font-size="12" font-weight="400" fill="#888">14</text>
+<line x1="100.0" y1="400.0" x2="674.0" y2="400.0" stroke="#888" stroke-width="1.5"/>
+<line x1="100.0" y1="400.0" x2="100.0" y2="96.0" stroke="#888" stroke-width="1.5"/>
+<text x="387.0" y="450.0" text-anchor="middle" font-size="13" font-weight="400" fill="#888">버전</text>
+<path d="M 141.0 363.9 L 182.0 364.2 L 223.0 361.4 L 264.0 356.7 L 305.0 354.9 L 346.0 348.2 L 387.0 298.1 L 428.0 259.2 L 469.0 310.7 L 510.0 279.1 L 551.0 295.4 L 592.0 346.4 L 633.0 366.5 L 674.0 370.9" fill="none" stroke="#55c555" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 100.0 345.5 L 141.0 328.6 L 182.0 303.9 L 223.0 304.5 L 264.0 291.7 L 305.0 192.1 L 346.0 140.6 L 387.0 202.0 L 428.0 183.5 L 469.0 172.5 L 510.0 261.3 L 551.0 304.7 L 592.0 252.0 L 633.0 240.1 L 674.0 238.1" fill="none" stroke="#e05555" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 100.0 345.5 L 141.0 350.6 L 182.0 335.1 L 223.0 327.4 L 264.0 326.4 L 305.0 330.3 L 346.0 340.1 L 387.0 326.9 L 428.0 328.5 L 469.0 338.6 L 510.0 343.0 L 551.0 342.7 L 592.0 344.4 L 633.0 346.4 L 674.0 348.2" fill="none" stroke="#7ec8e3" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="141.0" cy="363.9" r="3.5" fill="#55c555" stroke="none" stroke-width="1.5"/>
+<circle cx="182.0" cy="364.2" r="3.5" fill="#55c555" stroke="none" stroke-width="1.5"/>
+<circle cx="223.0" cy="361.4" r="3.5" fill="#55c555" stroke="none" stroke-width="1.5"/>
+<circle cx="264.0" cy="356.7" r="3.5" fill="#55c555" stroke="none" stroke-width="1.5"/>
+<circle cx="305.0" cy="354.9" r="3.5" fill="#55c555" stroke="none" stroke-width="1.5"/>
+<circle cx="346.0" cy="348.2" r="3.5" fill="#55c555" stroke="none" stroke-width="1.5"/>
+<circle cx="387.0" cy="298.1" r="3.5" fill="#55c555" stroke="none" stroke-width="1.5"/>
+<circle cx="428.0" cy="259.2" r="3.5" fill="#55c555" stroke="none" stroke-width="1.5"/>
+<circle cx="469.0" cy="310.7" r="3.5" fill="#55c555" stroke="none" stroke-width="1.5"/>
+<circle cx="510.0" cy="279.1" r="3.5" fill="#55c555" stroke="none" stroke-width="1.5"/>
+<circle cx="551.0" cy="295.4" r="3.5" fill="#55c555" stroke="none" stroke-width="1.5"/>
+<circle cx="592.0" cy="346.4" r="3.5" fill="#55c555" stroke="none" stroke-width="1.5"/>
+<circle cx="633.0" cy="366.5" r="3.5" fill="#55c555" stroke="none" stroke-width="1.5"/>
+<circle cx="674.0" cy="370.9" r="3.5" fill="#55c555" stroke="none" stroke-width="1.5"/>
+<circle cx="100.0" cy="345.5" r="3.5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<circle cx="141.0" cy="328.6" r="3.5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<circle cx="182.0" cy="303.9" r="3.5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<circle cx="223.0" cy="304.5" r="3.5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<circle cx="264.0" cy="291.7" r="3.5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<circle cx="305.0" cy="192.1" r="3.5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<circle cx="346.0" cy="140.6" r="3.5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<circle cx="387.0" cy="202.0" r="3.5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<circle cx="428.0" cy="183.5" r="3.5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<circle cx="469.0" cy="172.5" r="3.5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<circle cx="510.0" cy="261.3" r="3.5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<circle cx="551.0" cy="304.7" r="3.5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<circle cx="592.0" cy="252.0" r="3.5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<circle cx="633.0" cy="240.1" r="3.5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<circle cx="674.0" cy="238.1" r="3.5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<text x="690.0" y="234.1" text-anchor="start" font-size="13" font-weight="400" fill="#e05555">가장 잘 받아치는</text>
+<text x="690.0" y="252.1" text-anchor="start" font-size="13" font-weight="400" fill="#e05555">상대의 승률 0.599</text>
+<text x="690.0" y="327.7" text-anchor="start" font-size="13" font-weight="400" fill="#7ec8e3">0에서 t까지 평균의</text>
+<text x="690.0" y="345.7" text-anchor="start" font-size="13" font-weight="400" fill="#7ec8e3">허점 0.518</text>
+<text x="690.0" y="378.9" text-anchor="start" font-size="13" font-weight="400" fill="#55c555">직전 버전을 상대한</text>
+<text x="690.0" y="396.9" text-anchor="start" font-size="13" font-weight="400" fill="#55c555">승률 0.501</text>
+</svg>

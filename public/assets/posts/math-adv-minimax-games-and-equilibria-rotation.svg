@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="480" viewBox="0 0 880 480" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a7ec8e3" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="a7777cc" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7777cc"/></marker><marker id="ae05555" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker><marker id="a55c555" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker><marker id="ae8e8e8" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker><marker id="a888" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect x="0" y="0" width="880" height="480" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="40.0" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">f(x, y) = xy 에서 네 가지 걸음</text>
+<text x="440.0" y="66.0" text-anchor="middle" font-size="14" font-weight="400" fill="#888">(1, 0)에서 출발, 학습률 0.2, 균형은 가운데 한 점</text>
+<line x1="50.0" y1="250.0" x2="230.0" y2="250.0" stroke="#444" stroke-width="1"/>
+<line x1="140.0" y1="340.0" x2="140.0" y2="160.0" stroke="#444" stroke-width="1"/>
+<path d="M 182.0 250.0 L 182.0 241.6 L 180.3 233.2 L 177.0 225.1 L 172.0 217.7 L 165.5 211.3 L 157.8 206.2 L 149.1 202.7 L 139.6 200.9 L 129.8 200.9 L 120.0 203.0 L 110.6 207.0 L 102.0 212.9 L 94.5 220.5 L 88.6 229.6 L 84.6 239.9 L 82.5 251.0 L 82.7 262.5 L 85.2 273.9 L 90.0 284.9 L 97.0 294.9 L 105.9 303.5 L 116.6 310.3 L 128.7 315.0 L 141.7 317.2 L 155.1 316.9 L 168.5 313.9 L 181.3 308.2 L 192.9 299.9 L 202.9 289.3 L 210.8 276.7 L 216.1 262.6 L 218.6 247.4" fill="none" stroke="#e05555" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="182.0" cy="250.0" r="4" fill="#e8e8e8" stroke="none" stroke-width="1.5"/>
+<circle cx="140.0" cy="250.0" r="4" fill="#e8e8e8" stroke="none" stroke-width="1.5"/>
+<circle cx="218.6" cy="247.4" r="5" fill="#e05555" stroke="none" stroke-width="1.5"/>
+<text x="140.0" y="124.0" text-anchor="middle" font-size="16" font-weight="600" fill="#e8e8e8">동시 경사법</text>
+<text x="140.0" y="382.0" text-anchor="middle" font-size="13" font-weight="400" fill="#e05555">32걸음, 거리 1.87</text>
+<text x="226.0" y="266.0" text-anchor="start" font-size="12" font-weight="400" fill="#888">x</text>
+<text x="146.0" y="170.0" text-anchor="start" font-size="12" font-weight="400" fill="#888">y</text>
+<line x1="250.0" y1="250.0" x2="430.0" y2="250.0" stroke="#444" stroke-width="1"/>
+<line x1="340.0" y1="340.0" x2="340.0" y2="160.0" stroke="#444" stroke-width="1"/>
+<path d="M 382.0 250.0 L 382.0 241.6 L 380.3 233.5 L 377.0 226.1 L 372.3 219.7 L 366.2 214.4 L 359.1 210.6 L 351.2 208.4 L 342.9 207.8 L 334.4 208.9 L 326.2 211.7 L 318.6 216.0 L 311.8 221.6 L 306.1 228.4 L 301.8 236.0 L 299.0 244.3 L 297.8 252.7 L 298.4 261.0 L 300.6 268.9 L 304.3 276.0 L 309.5 282.1 L 316.0 286.9 L 323.4 290.3 L 331.4 292.0 L 339.8 292.0 L 348.2 290.4 L 356.3 287.1 L 363.7 282.4 L 370.2 276.3 L 375.5 269.2 L 379.3 261.4 L 381.6 253.1 L 382.2 244.6 L 381.1 236.4 L 378.4 228.7 L 374.1 221.9 L 368.5 216.2 L 361.8 211.8 L 354.1 209.0 L 345.9 207.8 L 337.5 208.3 L 329.2 210.5 L 321.3 214.2 L 314.1 219.4 L 308.0 225.8 L 303.2 233.2 L 299.8 241.2 L 298.0 249.6 L 298.0 258.0 L 299.6 266.1 L 302.8 273.6 L 307.5 280.1 L 313.5 285.4 L 320.6 289.2 L 328.4 291.5 L 336.7 292.2 L 345.2 291.2 L 353.4 288.5 L 361.1 284.3 L 368.0 278.7 L 373.7 271.9" fill="none" stroke="#7777cc" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="382.0" cy="250.0" r="4" fill="#e8e8e8" stroke="none" stroke-width="1.5"/>
+<circle cx="340.0" cy="250.0" r="4" fill="#e8e8e8" stroke="none" stroke-width="1.5"/>
+<circle cx="373.7" cy="271.9" r="5" fill="#7777cc" stroke="none" stroke-width="1.5"/>
+<text x="340.0" y="124.0" text-anchor="middle" font-size="16" font-weight="600" fill="#e8e8e8">교대 경사법</text>
+<text x="340.0" y="382.0" text-anchor="middle" font-size="13" font-weight="400" fill="#7777cc">60걸음, 닫힌 궤도</text>
+<text x="426.0" y="266.0" text-anchor="start" font-size="12" font-weight="400" fill="#888">x</text>
+<text x="346.0" y="170.0" text-anchor="start" font-size="12" font-weight="400" fill="#888">y</text>
+<line x1="450.0" y1="250.0" x2="630.0" y2="250.0" stroke="#444" stroke-width="1"/>
+<line x1="540.0" y1="340.0" x2="540.0" y2="160.0" stroke="#444" stroke-width="1"/>
+<path d="M 582.0 250.0 L 580.3 241.6 L 577.0 233.9 L 572.3 227.1 L 566.5 221.6 L 559.7 217.4 L 552.4 214.8 L 544.9 213.7 L 537.4 214.2 L 530.3 216.1 L 524.0 219.4 L 518.5 223.9 L 514.1 229.2 L 511.0 235.2 L 509.2 241.6 L 508.7 248.1 L 509.6 254.4 L 511.7 260.3 L 514.9 265.6 L 519.0 270.0 L 523.9 273.4 L 529.2 275.7 L 534.7 276.8 L 540.3 276.8 L 545.7 275.6 L 550.6 273.5 L 554.8 270.4 L 558.3 266.6 L 560.9 262.3 L 562.5 257.6 L 563.2 252.8 L 562.8 248.1 L 561.5 243.6 L 559.4 239.5 L 556.5 236.1 L 553.1 233.3 L 549.2 231.4 L 545.1 230.3 L 541.0 230.1 L 537.0 230.7 L 533.2 232.0 L 529.9 234.1 L 527.1 236.8 L 525.0 239.9 L 523.6 243.3 L 522.9 246.9 L 522.9 250.4 L 523.7 253.8 L 525.1 256.9 L 527.1 259.6 L 529.5 261.8 L 532.3 263.4 L 535.3 264.4 L 538.4 264.8 L 541.4 264.5 L 544.2 263.7 L 546.8 262.3 L 549.0 260.4 L 550.7 258.2 L 551.9 255.7 L 552.6 253.1" fill="none" stroke="#7ec8e3" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="582.0" cy="250.0" r="4" fill="#e8e8e8" stroke="none" stroke-width="1.5"/>
+<circle cx="540.0" cy="250.0" r="4" fill="#e8e8e8" stroke="none" stroke-width="1.5"/>
+<circle cx="552.6" cy="253.1" r="5" fill="#7ec8e3" stroke="none" stroke-width="1.5"/>
+<text x="540.0" y="124.0" text-anchor="middle" font-size="16" font-weight="600" fill="#e8e8e8">외삽</text>
+<text x="540.0" y="382.0" text-anchor="middle" font-size="13" font-weight="400" fill="#7ec8e3">60걸음, 거리 0.31</text>
+<text x="626.0" y="266.0" text-anchor="start" font-size="12" font-weight="400" fill="#888">x</text>
+<text x="546.0" y="170.0" text-anchor="start" font-size="12" font-weight="400" fill="#888">y</text>
+<line x1="650.0" y1="250.0" x2="830.0" y2="250.0" stroke="#444" stroke-width="1"/>
+<line x1="740.0" y1="340.0" x2="740.0" y2="160.0" stroke="#444" stroke-width="1"/>
+<path d="M 782.0 250.0 L 782.0 241.6 L 778.6 233.2 L 773.6 226.1 L 767.4 220.4 L 760.4 216.2 L 752.7 213.5 L 744.9 212.5 L 737.2 213.1 L 729.9 215.2 L 723.4 218.6 L 717.8 223.3 L 713.4 228.8 L 710.3 235.0 L 708.5 241.6 L 708.2 248.2 L 709.1 254.7 L 711.4 260.7 L 714.7 265.9 L 718.9 270.3 L 723.9 273.7 L 729.3 275.9 L 734.9 277.0 L 740.5 276.9 L 745.9 275.7 L 750.8 273.4 L 755.0 270.3 L 758.4 266.4 L 761.0 262.1 L 762.5 257.4 L 763.0 252.6 L 762.6 247.8 L 761.2 243.4 L 759.0 239.5 L 756.1 236.1 L 752.6 233.5 L 748.8 231.6 L 744.8 230.6 L 740.7 230.5 L 736.8 231.2 L 733.1 232.6 L 729.9 234.7 L 727.3 237.3 L 725.3 240.4 L 724.0 243.8 L 723.4 247.2 L 723.5 250.7 L 724.4 253.9 L 725.8 256.9 L 727.8 259.4 L 730.2 261.5 L 732.9 263.0 L 735.8 263.9 L 738.7 264.1 L 741.6 263.8 L 744.3 262.9 L 746.7 261.5 L 748.7 259.7 L 750.3 257.5 L 751.4 255.2 L 751.9 252.7" fill="none" stroke="#55c555" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="782.0" cy="250.0" r="4" fill="#e8e8e8" stroke="none" stroke-width="1.5"/>
+<circle cx="740.0" cy="250.0" r="4" fill="#e8e8e8" stroke="none" stroke-width="1.5"/>
+<circle cx="751.9" cy="252.7" r="5" fill="#55c555" stroke="none" stroke-width="1.5"/>
+<text x="740.0" y="124.0" text-anchor="middle" font-size="16" font-weight="600" fill="#e8e8e8">낙관적 갱신</text>
+<text x="740.0" y="382.0" text-anchor="middle" font-size="13" font-weight="400" fill="#55c555">60걸음, 거리 0.29</text>
+<text x="826.0" y="266.0" text-anchor="start" font-size="12" font-weight="400" fill="#888">x</text>
+<text x="746.0" y="170.0" text-anchor="start" font-size="12" font-weight="400" fill="#888">y</text>
+<text x="440.0" y="430.0" text-anchor="middle" font-size="13" font-weight="400" fill="#888">한 걸음마다 원점까지의 거리: 동시는 1.020배, 외삽은 0.981배, 낙관적 갱신은 0.979배</text>
+</svg>

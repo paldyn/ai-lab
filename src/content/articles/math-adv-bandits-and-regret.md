@@ -370,3 +370,5 @@ $$T = 1000$$ 까지의 후회와 끝의 후회를 견주면 기울기가 나옵�
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [MDP와 벨만 작용소: 축약 사상 하나로 증명되는 것들](/articles/math-adv-mdp-bellman-and-trust-region)
+
+**다음 글:** [최소최대 게임과 균형: 자기대전이 수렴한다는 말](/articles/math-adv-minimax-games-and-equilibria)

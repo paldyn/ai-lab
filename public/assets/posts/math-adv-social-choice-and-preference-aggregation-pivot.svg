@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a7ec8e3" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="a7777cc" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7777cc"/></marker><marker id="ae05555" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker><marker id="a55c555" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker><marker id="ae8e8e8" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e8e8e8"/></marker><marker id="a888" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+<rect x="0" y="0" width="880" height="420" rx="12" fill="#0a0a0a"/>
+<text x="440.0" y="40.0" text-anchor="middle" font-size="22" font-weight="700" fill="#e8e8e8">애로 정리의 한 걸음, 결정을 뒤집는 한 사람</text>
+<text x="440.0" y="66.0" text-anchor="middle" font-size="14" font-weight="400" fill="#888">평가자를 차례로 바꿔 답 b를 맨 아래에서 맨 위로 올린다</text>
+<text x="70.0" y="160.0" text-anchor="start" font-size="14" font-weight="600" fill="#e8e8e8">앞의 셋만 바꿈</text>
+<rect x="200.0" y="112.0" width="46.0" height="88.0" rx="6" fill="#141414" fill-opacity="1" stroke="#3a3a3a" stroke-width="1.5"/>
+<rect x="207.0" y="120.0" width="32.0" height="22.0" rx="4" fill="#55c555" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="223.0" y="136.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0a0a0a">b</text>
+<rect x="262.0" y="112.0" width="46.0" height="88.0" rx="6" fill="#141414" fill-opacity="1" stroke="#3a3a3a" stroke-width="1.5"/>
+<rect x="269.0" y="120.0" width="32.0" height="22.0" rx="4" fill="#55c555" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="285.0" y="136.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0a0a0a">b</text>
+<rect x="324.0" y="112.0" width="46.0" height="88.0" rx="6" fill="#141414" fill-opacity="1" stroke="#3a3a3a" stroke-width="1.5"/>
+<rect x="331.0" y="120.0" width="32.0" height="22.0" rx="4" fill="#55c555" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="347.0" y="136.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0a0a0a">b</text>
+<rect x="386.0" y="112.0" width="46.0" height="88.0" rx="6" fill="#141414" fill-opacity="1" stroke="#e8e8e8" stroke-width="2"/>
+<rect x="393.0" y="170.0" width="32.0" height="22.0" rx="4" fill="#e05555" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="409.0" y="186.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0a0a0a">b</text>
+<rect x="448.0" y="112.0" width="46.0" height="88.0" rx="6" fill="#141414" fill-opacity="1" stroke="#3a3a3a" stroke-width="1.5"/>
+<rect x="455.0" y="170.0" width="32.0" height="22.0" rx="4" fill="#e05555" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="471.0" y="186.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0a0a0a">b</text>
+<rect x="510.0" y="112.0" width="46.0" height="88.0" rx="6" fill="#141414" fill-opacity="1" stroke="#3a3a3a" stroke-width="1.5"/>
+<rect x="517.0" y="170.0" width="32.0" height="22.0" rx="4" fill="#e05555" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="533.0" y="186.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0a0a0a">b</text>
+<rect x="572.0" y="112.0" width="46.0" height="88.0" rx="6" fill="#141414" fill-opacity="1" stroke="#3a3a3a" stroke-width="1.5"/>
+<rect x="579.0" y="170.0" width="32.0" height="22.0" rx="4" fill="#e05555" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="595.0" y="186.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0a0a0a">b</text>
+<text x="660.0" y="160.0" text-anchor="start" font-size="15" font-weight="700" fill="#e05555">집단 순위: b가 맨 아래</text>
+<text x="70.0" y="300.0" text-anchor="start" font-size="14" font-weight="600" fill="#e8e8e8">넷째까지 바꿈</text>
+<rect x="200.0" y="252.0" width="46.0" height="88.0" rx="6" fill="#141414" fill-opacity="1" stroke="#3a3a3a" stroke-width="1.5"/>
+<rect x="207.0" y="260.0" width="32.0" height="22.0" rx="4" fill="#55c555" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="223.0" y="276.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0a0a0a">b</text>
+<rect x="262.0" y="252.0" width="46.0" height="88.0" rx="6" fill="#141414" fill-opacity="1" stroke="#3a3a3a" stroke-width="1.5"/>
+<rect x="269.0" y="260.0" width="32.0" height="22.0" rx="4" fill="#55c555" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="285.0" y="276.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0a0a0a">b</text>
+<rect x="324.0" y="252.0" width="46.0" height="88.0" rx="6" fill="#141414" fill-opacity="1" stroke="#3a3a3a" stroke-width="1.5"/>
+<rect x="331.0" y="260.0" width="32.0" height="22.0" rx="4" fill="#55c555" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="347.0" y="276.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0a0a0a">b</text>
+<rect x="386.0" y="252.0" width="46.0" height="88.0" rx="6" fill="#141414" fill-opacity="1" stroke="#e8e8e8" stroke-width="2"/>
+<rect x="393.0" y="260.0" width="32.0" height="22.0" rx="4" fill="#55c555" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="409.0" y="276.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0a0a0a">b</text>
+<rect x="448.0" y="252.0" width="46.0" height="88.0" rx="6" fill="#141414" fill-opacity="1" stroke="#3a3a3a" stroke-width="1.5"/>
+<rect x="455.0" y="310.0" width="32.0" height="22.0" rx="4" fill="#e05555" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="471.0" y="326.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0a0a0a">b</text>
+<rect x="510.0" y="252.0" width="46.0" height="88.0" rx="6" fill="#141414" fill-opacity="1" stroke="#3a3a3a" stroke-width="1.5"/>
+<rect x="517.0" y="310.0" width="32.0" height="22.0" rx="4" fill="#e05555" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="533.0" y="326.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0a0a0a">b</text>
+<rect x="572.0" y="252.0" width="46.0" height="88.0" rx="6" fill="#141414" fill-opacity="1" stroke="#3a3a3a" stroke-width="1.5"/>
+<rect x="579.0" y="310.0" width="32.0" height="22.0" rx="4" fill="#e05555" fill-opacity="0.8" stroke="none" stroke-width="1.5"/>
+<text x="595.0" y="326.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0a0a0a">b</text>
+<text x="660.0" y="300.0" text-anchor="start" font-size="15" font-weight="700" fill="#55c555">집단 순위: b가 맨 위</text>
+<text x="409.0" y="386.0" text-anchor="middle" font-size="14" font-weight="600" fill="#e8e8e8">n* : 이 사람이 바꾸는 순간 결과가 뒤집힌다</text>
+</svg>
