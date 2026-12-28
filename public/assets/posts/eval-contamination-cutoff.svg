@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="420" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8">각자 자기 마감 뒤에 꺾인다</text>
+  <text x="60" y="72" font-size="13" fill="#888">문제를 공개된 분기로 갈라 두 모델에 풀린 점수. 숫자는 예시다.</text>
+  <line x1="100" y1="320.0" x2="800" y2="320.0" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="90" y="324.0" font-size="12" fill="#888" text-anchor="end">40</text>
+  <line x1="100" y1="276.0" x2="800" y2="276.0" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="90" y="280.0" font-size="12" fill="#888" text-anchor="end">50</text>
+  <line x1="100" y1="232.0" x2="800" y2="232.0" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="90" y="236.0" font-size="12" fill="#888" text-anchor="end">60</text>
+  <line x1="100" y1="188.0" x2="800" y2="188.0" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="90" y="192.0" font-size="12" fill="#888" text-anchor="end">70</text>
+  <line x1="100" y1="144.0" x2="800" y2="144.0" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="90" y="148.0" font-size="12" fill="#888" text-anchor="end">80</text>
+  <line x1="100" y1="99.99999999999997" x2="800" y2="99.99999999999997" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="90" y="104.0" font-size="12" fill="#888" text-anchor="end">90</text>
+  <line x1="305.0" y1="104" x2="305.0" y2="320" stroke="#7ec8e3" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="305.0" y="96" font-size="12" fill="#7ec8e3" text-anchor="middle">가 모델의 마감</text>
+  <line x1="525.0" y1="104" x2="525.0" y2="320" stroke="#55c555" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="525.0" y="96" font-size="12" fill="#55c555" text-anchor="middle">나 모델의 마감</text>
+  <polyline points="140,148.4 250,152.8 360,223.2 470,227.6 580,232.0 690,227.6" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+  <circle cx="140" cy="148.4" r="5" fill="#7ec8e3"/>
+  <text x="140" y="170.4" font-size="12" font-weight="600" fill="#7ec8e3" text-anchor="middle">79</text>
+  <circle cx="250" cy="152.8" r="5" fill="#7ec8e3"/>
+  <text x="250" y="174.8" font-size="12" font-weight="600" fill="#7ec8e3" text-anchor="middle">78</text>
+  <circle cx="360" cy="223.2" r="5" fill="#7ec8e3"/>
+  <text x="360" y="245.2" font-size="12" font-weight="600" fill="#7ec8e3" text-anchor="middle">62</text>
+  <circle cx="470" cy="227.6" r="5" fill="#7ec8e3"/>
+  <text x="470" y="249.6" font-size="12" font-weight="600" fill="#7ec8e3" text-anchor="middle">61</text>
+  <circle cx="580" cy="232.0" r="5" fill="#7ec8e3"/>
+  <text x="580" y="254.0" font-size="12" font-weight="600" fill="#7ec8e3" text-anchor="middle">60</text>
+  <circle cx="690" cy="227.6" r="5" fill="#7ec8e3"/>
+  <text x="690" y="249.6" font-size="12" font-weight="600" fill="#7ec8e3" text-anchor="middle">61</text>
+  <text x="714" y="239.6" font-size="13" font-weight="600" fill="#7ec8e3">가 모델</text>
+  <polyline points="140,135.2 250,139.6 360,135.2 470,144.0 580,210.0 690,214.4" fill="none" stroke="#55c555" stroke-width="2.5"/>
+  <circle cx="140" cy="135.2" r="5" fill="#55c555"/>
+  <text x="140" y="123.2" font-size="12" font-weight="600" fill="#55c555" text-anchor="middle">82</text>
+  <circle cx="250" cy="139.6" r="5" fill="#55c555"/>
+  <text x="250" y="127.6" font-size="12" font-weight="600" fill="#55c555" text-anchor="middle">81</text>
+  <circle cx="360" cy="135.2" r="5" fill="#55c555"/>
+  <text x="360" y="123.2" font-size="12" font-weight="600" fill="#55c555" text-anchor="middle">82</text>
+  <circle cx="470" cy="144.0" r="5" fill="#55c555"/>
+  <text x="470" y="132.0" font-size="12" font-weight="600" fill="#55c555" text-anchor="middle">80</text>
+  <circle cx="580" cy="210.0" r="5" fill="#55c555"/>
+  <text x="580" y="198.0" font-size="12" font-weight="600" fill="#55c555" text-anchor="middle">65</text>
+  <circle cx="690" cy="214.4" r="5" fill="#55c555"/>
+  <text x="690" y="202.4" font-size="12" font-weight="600" fill="#55c555" text-anchor="middle">64</text>
+  <text x="714" y="214.4" font-size="13" font-weight="600" fill="#55c555">나 모델</text>
+  <text x="140" y="344" font-size="12" fill="#888" text-anchor="middle">1분기</text>
+  <text x="250" y="344" font-size="12" fill="#888" text-anchor="middle">2분기</text>
+  <text x="360" y="344" font-size="12" fill="#888" text-anchor="middle">3분기</text>
+  <text x="470" y="344" font-size="12" fill="#888" text-anchor="middle">4분기</text>
+  <text x="580" y="344" font-size="12" fill="#888" text-anchor="middle">5분기</text>
+  <text x="690" y="344" font-size="12" fill="#888" text-anchor="middle">6분기</text>
+  <text x="60" y="384" font-size="13" fill="#e8e8e8">문제가 어려워진 탓이라면 두 선이 같은 분기에 함께 꺾여야 한다.</text>
+</svg>

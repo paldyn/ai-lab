@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="420" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8">매일 보는 세트만 오른다</text>
+  <text x="60" y="72" font-size="13" fill="#888">배포할 때마다 두 세트로 잰 점수. 숫자는 예시다.</text>
+  <line x1="110" y1="320" x2="760" y2="320" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="100" y="324" font-size="12" fill="#888" text-anchor="end">64</text>
+  <line x1="110" y1="272" x2="760" y2="272" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="100" y="276" font-size="12" fill="#888" text-anchor="end">68</text>
+  <line x1="110" y1="224" x2="760" y2="224" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="100" y="228" font-size="12" fill="#888" text-anchor="end">72</text>
+  <line x1="110" y1="176" x2="760" y2="176" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="100" y="180" font-size="12" fill="#888" text-anchor="end">76</text>
+  <line x1="110" y1="128" x2="760" y2="128" stroke="#1f1f1f" stroke-width="1"/>
+  <text x="100" y="132" font-size="12" fill="#888" text-anchor="end">80</text>
+  <polyline points="150,248 260,224 370,200 480,176 590,152 700,140" fill="none" stroke="#e05555" stroke-width="2.5"/>
+  <circle cx="150" cy="248" r="5" fill="#e05555"/>
+  <text x="150" y="236" font-size="12" font-weight="600" fill="#e05555" text-anchor="middle">70</text>
+  <circle cx="260" cy="224" r="5" fill="#e05555"/>
+  <text x="260" y="212" font-size="12" font-weight="600" fill="#e05555" text-anchor="middle">72</text>
+  <circle cx="370" cy="200" r="5" fill="#e05555"/>
+  <text x="370" y="188" font-size="12" font-weight="600" fill="#e05555" text-anchor="middle">74</text>
+  <circle cx="480" cy="176" r="5" fill="#e05555"/>
+  <text x="480" y="164" font-size="12" font-weight="600" fill="#e05555" text-anchor="middle">76</text>
+  <circle cx="590" cy="152" r="5" fill="#e05555"/>
+  <text x="590" y="140" font-size="12" font-weight="600" fill="#e05555" text-anchor="middle">78</text>
+  <circle cx="700" cy="140" r="5" fill="#e05555"/>
+  <text x="700" y="128" font-size="12" font-weight="600" fill="#e05555" text-anchor="middle">79</text>
+  <polyline points="150,248 260,236 370,224 480,236 590,224 700,224" fill="none" stroke="#55c555" stroke-width="2.5"/>
+  <circle cx="150" cy="248" r="5" fill="#55c555"/>
+  <text x="150" y="272" font-size="12" font-weight="600" fill="#55c555" text-anchor="middle">70</text>
+  <circle cx="260" cy="236" r="5" fill="#55c555"/>
+  <text x="260" y="260" font-size="12" font-weight="600" fill="#55c555" text-anchor="middle">71</text>
+  <circle cx="370" cy="224" r="5" fill="#55c555"/>
+  <text x="370" y="248" font-size="12" font-weight="600" fill="#55c555" text-anchor="middle">72</text>
+  <circle cx="480" cy="236" r="5" fill="#55c555"/>
+  <text x="480" y="260" font-size="12" font-weight="600" fill="#55c555" text-anchor="middle">71</text>
+  <circle cx="590" cy="224" r="5" fill="#55c555"/>
+  <text x="590" y="248" font-size="12" font-weight="600" fill="#55c555" text-anchor="middle">72</text>
+  <circle cx="700" cy="224" r="5" fill="#55c555"/>
+  <text x="700" y="248" font-size="12" font-weight="600" fill="#55c555" text-anchor="middle">72</text>
+  <line x1="724" y1="140" x2="724" y2="224" stroke="#c58a55" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="736" y="186" font-size="13" font-weight="600" fill="#c58a55">7점</text>
+  <text x="356" y="178" font-size="13" font-weight="600" fill="#e05555" text-anchor="end">개발용 세트</text>
+  <text x="480" y="288" font-size="13" font-weight="600" fill="#55c555" text-anchor="middle">홀드아웃</text>
+  <text x="150" y="344" font-size="12" fill="#888" text-anchor="middle">배포 1</text>
+  <text x="260" y="344" font-size="12" fill="#888" text-anchor="middle">배포 2</text>
+  <text x="370" y="344" font-size="12" fill="#888" text-anchor="middle">배포 3</text>
+  <text x="480" y="344" font-size="12" fill="#888" text-anchor="middle">배포 4</text>
+  <text x="590" y="344" font-size="12" fill="#888" text-anchor="middle">배포 5</text>
+  <text x="700" y="344" font-size="12" fill="#888" text-anchor="middle">배포 6</text>
+  <text x="60" y="384" font-size="13" fill="#e8e8e8">실제로 나아진 것은 2점이고, 벌어진 7점은 자주 보던 문제에 맞춰 간 몫이다.</text>
+</svg>

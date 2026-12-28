@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="410" viewBox="0 0 880 410" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="410" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8">길이를 맞추면 우위가 사라진다</text>
+  <text x="60" y="72" font-size="13" fill="#888">A와 B를 200번 견준 기록을 답의 길이 차이로 갈랐다. 숫자는 예시다.</text>
+  <line x1="100" y1="310.0" x2="800" y2="310.0" stroke="#555" stroke-width="1.5"/>
+  <rect x="120" y="159.2" width="120" height="150.8" rx="4" fill="#1c1c33" stroke="#7777cc" stroke-width="1.5"/>
+  <text x="180" y="149.2" font-size="15" font-weight="600" fill="#7777cc" text-anchor="middle">58%</text>
+  <text x="180" y="334" font-size="13" fill="#e8e8e8" text-anchor="middle">전체</text>
+  <text x="180" y="353" font-size="12" fill="#888" text-anchor="middle">200짝 중 116승</text>
+  <rect x="300" y="141.0" width="120" height="169.0" rx="4" fill="#3a1f1f" stroke="#e05555" stroke-width="1.5"/>
+  <text x="360" y="131.0" font-size="15" font-weight="600" fill="#e05555" text-anchor="middle">65%</text>
+  <text x="360" y="334" font-size="13" fill="#e8e8e8" text-anchor="middle">A가 더 길었다</text>
+  <text x="360" y="353" font-size="12" fill="#888" text-anchor="middle">120짝 중 78승</text>
+  <rect x="480" y="174.8" width="120" height="135.2" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="540" y="164.8" font-size="15" font-weight="600" fill="#7ec8e3" text-anchor="middle">52%</text>
+  <text x="540" y="334" font-size="13" fill="#e8e8e8" text-anchor="middle">길이가 비슷했다</text>
+  <text x="540" y="353" font-size="12" fill="#888" text-anchor="middle">50짝 중 26승</text>
+  <rect x="660" y="206.0" width="120" height="104.0" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="720" y="196.0" font-size="15" font-weight="600" fill="#7ec8e3" text-anchor="middle">40%</text>
+  <text x="720" y="334" font-size="13" fill="#e8e8e8" text-anchor="middle">A가 더 짧았다</text>
+  <text x="720" y="353" font-size="12" fill="#888" text-anchor="middle">30짝 중 12승</text>
+  <line x1="100" y1="180.0" x2="800" y2="180.0" stroke="#c58a55" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="812" y="184.0" font-size="12" fill="#c58a55">50%</text>
+  <text x="60" y="388" font-size="13" fill="#e8e8e8">왼쪽 막대만 보면 A가 낫다. 갈라 보면 긴 답이 이긴 것이다.</text>
+</svg>

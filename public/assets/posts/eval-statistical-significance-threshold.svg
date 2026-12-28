@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="440" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8">구간 하나로 두 질문에 답한다</text>
+  <text x="60" y="72" font-size="13" fill="#888">B가 A보다 얼마나 나은지의 95% 신뢰구간. 문턱은 3%p로 정했다.</text>
+  <line x1="416" y1="108" x2="416" y2="350" stroke="#888" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="416" y="100" font-size="12" fill="#aaa" text-anchor="middle">차이 0</text>
+  <line x1="503" y1="108" x2="503" y2="350" stroke="#c58a55" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="503" y="100" font-size="12" fill="#c58a55" text-anchor="middle">문턱 3%p</text>
+  <text x="60" y="143" font-size="13" font-weight="600" fill="#e8e8e8">문턱까지 넘었다</text>
+  <text x="60" y="162" font-size="12" fill="#55c555">갈아탄다</text>
+  <line x1="532" y1="146" x2="619" y2="146" stroke="#55c555" stroke-width="3"/>
+  <line x1="532" y1="137" x2="532" y2="155" stroke="#55c555" stroke-width="3"/>
+  <line x1="619" y1="137" x2="619" y2="155" stroke="#55c555" stroke-width="3"/>
+  <circle cx="575.5" cy="146" r="5" fill="#e8e8e8"/>
+  <text x="60" y="199" font-size="13" font-weight="600" fill="#e8e8e8">0만 넘었다</text>
+  <text x="60" y="218" font-size="12" fill="#7ec8e3">낫지만 바꿀 값은 못 된다</text>
+  <line x1="433.4" y1="202" x2="485.6" y2="202" stroke="#7ec8e3" stroke-width="3"/>
+  <line x1="433.4" y1="193" x2="433.4" y2="211" stroke="#7ec8e3" stroke-width="3"/>
+  <line x1="485.6" y1="193" x2="485.6" y2="211" stroke="#7ec8e3" stroke-width="3"/>
+  <circle cx="459.5" cy="202" r="5" fill="#e8e8e8"/>
+  <text x="60" y="255" font-size="13" font-weight="600" fill="#e8e8e8">0을 품고 좁다</text>
+  <text x="60" y="274" font-size="12" fill="#888">문턱만큼의 차이는 없다</text>
+  <line x1="387" y1="258" x2="450.8" y2="258" stroke="#888" stroke-width="3"/>
+  <line x1="387" y1="249" x2="387" y2="267" stroke="#888" stroke-width="3"/>
+  <line x1="450.8" y1="249" x2="450.8" y2="267" stroke="#888" stroke-width="3"/>
+  <circle cx="418.9" cy="258" r="5" fill="#e8e8e8"/>
+  <text x="60" y="311" font-size="13" font-weight="600" fill="#e8e8e8">0과 문턱을 다 품는다</text>
+  <text x="60" y="330" font-size="12" fill="#e05555">아직 모른다</text>
+  <line x1="343.5" y1="314" x2="633.5" y2="314" stroke="#e05555" stroke-width="3"/>
+  <line x1="343.5" y1="305" x2="343.5" y2="323" stroke="#e05555" stroke-width="3"/>
+  <line x1="633.5" y1="305" x2="633.5" y2="323" stroke="#e05555" stroke-width="3"/>
+  <circle cx="488.5" cy="314" r="5" fill="#e8e8e8"/>
+  <line x1="280" y1="356" x2="820" y2="356" stroke="#555" stroke-width="1.5"/>
+  <text x="300" y="376" font-size="12" fill="#888" text-anchor="middle">-4</text>
+  <text x="358" y="376" font-size="12" fill="#888" text-anchor="middle">-2</text>
+  <text x="416" y="376" font-size="12" fill="#888" text-anchor="middle">0</text>
+  <text x="474" y="376" font-size="12" fill="#888" text-anchor="middle">+2</text>
+  <text x="532" y="376" font-size="12" fill="#888" text-anchor="middle">+4</text>
+  <text x="590" y="376" font-size="12" fill="#888" text-anchor="middle">+6</text>
+  <text x="648" y="376" font-size="12" fill="#888" text-anchor="middle">+8</text>
+  <text x="706" y="376" font-size="12" fill="#888" text-anchor="middle">+10</text>
+  <text x="764" y="376" font-size="12" fill="#888" text-anchor="middle">+12</text>
+  <text x="60" y="416" font-size="13" fill="#e8e8e8">세 번째는 재고 나서 내린 결론이고, 네 번째는 자가 거칠어 결론을 못 낸 것이다.</text>
+</svg>

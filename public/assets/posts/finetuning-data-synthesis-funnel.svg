@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="440" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8">다섯 단계를 지나며 줄어드는 수</text>
+  <text x="60" y="72" font-size="13" fill="#888">프롬프트 2만 개에서 시작했다. 숫자는 예시다.</text>
+  <text x="190" y="121" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="end">만든 프롬프트</text>
+  <rect x="210" y="100" width="480.0" height="32" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="226" y="121" font-size="13" font-weight="600" fill="#7ec8e3">20,000</text>
+  <text x="190" y="169" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="end">검증 통과</text>
+  <rect x="210" y="148" width="403.2" height="32" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="226" y="169" font-size="13" font-weight="600" fill="#7ec8e3">16,800</text>
+  <text x="625.2" y="169" font-size="12" fill="#e05555">−3,200</text>
+  <text x="190" y="217" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="end">형식</text>
+  <rect x="210" y="196" width="388.8" height="32" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="226" y="217" font-size="13" font-weight="600" fill="#7ec8e3">16,200</text>
+  <text x="610.8" y="217" font-size="12" fill="#e05555">−600</text>
+  <text x="190" y="265" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="end">중복 제거</text>
+  <rect x="210" y="244" width="218.4" height="32" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="226" y="265" font-size="13" font-weight="600" fill="#7ec8e3">9,100</text>
+  <text x="440.4" y="265" font-size="12" fill="#e05555">−7,100</text>
+  <text x="190" y="313" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="end">난이도</text>
+  <rect x="210" y="292" width="177.6" height="32" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="226" y="313" font-size="13" font-weight="600" fill="#7ec8e3">7,400</text>
+  <text x="399.6" y="313" font-size="12" fill="#e05555">−1,700</text>
+  <text x="190" y="361" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="end">오염</text>
+  <rect x="210" y="340" width="176.4" height="32" rx="4" fill="#17331a" stroke="#55c555" stroke-width="1.5"/>
+  <text x="226" y="361" font-size="13" font-weight="600" fill="#55c555">7,350</text>
+  <text x="398.4" y="361" font-size="12" fill="#e05555">−50</text>
+  <text x="60" y="414" font-size="13" fill="#e8e8e8">가장 많이 사라지는 곳은 중복이다. 마지막 50개는 적지만 빠뜨리면 점수가 거짓이 된다.</text>
+</svg>

@@ -35,5 +35,5 @@
   <text x="696" y="360" font-size="12" fill="#888" text-anchor="middle">+10</text>
   <text x="799" y="360" font-size="12" fill="#888" text-anchor="middle">+15</text>
 
-  <text x="60" y="396" font-size="13" fill="#e8e8e8">구간이 0을 품으면 「B가 낫다」고 말할 수 없다. 두 세트를 따로 뽑아 쟀을 때의 이야기이고, 같은 문제로 짝지어 재면 훨씬 적은 수로 갈린다.</text>
+  <text x="60" y="396" font-size="13" fill="#e8e8e8">서로 다른 두 세트로 쟀을 때다. 같은 문제로 짝지어 재면 훨씬 적은 수로 갈린다.</text>
 </svg>

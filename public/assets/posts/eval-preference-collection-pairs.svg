@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="440" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8">기준 하나를 두면 45짝이 9짝이 된다</text>
+  <text x="60" y="72" font-size="13" fill="#888">후보 열 개. 선 하나가 견줄 짝 하나이고 짝마다 20번 묻는다.</text>
+  <line x1="440" y1="96" x2="440" y2="386" stroke="#333" stroke-width="1"/>
+  <text x="240" y="112" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">모든 짝</text>
+  <text x="640" y="112" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">기준 하나와만</text>
+  <line x1="294.1" y1="155.6" x2="240.0" y2="138.0" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="327.5" y1="201.6" x2="240.0" y2="138.0" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="327.5" y1="201.6" x2="294.1" y2="155.6" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="327.5" y1="258.4" x2="240.0" y2="138.0" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="327.5" y1="258.4" x2="294.1" y2="155.6" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="327.5" y1="258.4" x2="327.5" y2="201.6" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="294.1" y1="304.4" x2="240.0" y2="138.0" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="294.1" y1="304.4" x2="294.1" y2="155.6" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="294.1" y1="304.4" x2="327.5" y2="201.6" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="294.1" y1="304.4" x2="327.5" y2="258.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="240.0" y1="322.0" x2="240.0" y2="138.0" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="240.0" y1="322.0" x2="294.1" y2="155.6" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="240.0" y1="322.0" x2="327.5" y2="201.6" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="240.0" y1="322.0" x2="327.5" y2="258.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="240.0" y1="322.0" x2="294.1" y2="304.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="185.9" y1="304.4" x2="240.0" y2="138.0" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="185.9" y1="304.4" x2="294.1" y2="155.6" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="185.9" y1="304.4" x2="327.5" y2="201.6" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="185.9" y1="304.4" x2="327.5" y2="258.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="185.9" y1="304.4" x2="294.1" y2="304.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="185.9" y1="304.4" x2="240.0" y2="322.0" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="152.5" y1="258.4" x2="240.0" y2="138.0" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="152.5" y1="258.4" x2="294.1" y2="155.6" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="152.5" y1="258.4" x2="327.5" y2="201.6" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="152.5" y1="258.4" x2="327.5" y2="258.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="152.5" y1="258.4" x2="294.1" y2="304.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="152.5" y1="258.4" x2="240.0" y2="322.0" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="152.5" y1="258.4" x2="185.9" y2="304.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="152.5" y1="201.6" x2="240.0" y2="138.0" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="152.5" y1="201.6" x2="294.1" y2="155.6" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="152.5" y1="201.6" x2="327.5" y2="201.6" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="152.5" y1="201.6" x2="327.5" y2="258.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="152.5" y1="201.6" x2="294.1" y2="304.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="152.5" y1="201.6" x2="240.0" y2="322.0" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="152.5" y1="201.6" x2="185.9" y2="304.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="152.5" y1="201.6" x2="152.5" y2="258.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="185.9" y1="155.6" x2="240.0" y2="138.0" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="185.9" y1="155.6" x2="294.1" y2="155.6" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="185.9" y1="155.6" x2="327.5" y2="201.6" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="185.9" y1="155.6" x2="327.5" y2="258.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="185.9" y1="155.6" x2="294.1" y2="304.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="185.9" y1="155.6" x2="240.0" y2="322.0" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="185.9" y1="155.6" x2="185.9" y2="304.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="185.9" y1="155.6" x2="152.5" y2="258.4" stroke="#3f6b7a" stroke-width="1"/>
+  <line x1="185.9" y1="155.6" x2="152.5" y2="201.6" stroke="#3f6b7a" stroke-width="1"/>
+  <circle cx="240.0" cy="138.0" r="8" fill="#7ec8e3"/>
+  <circle cx="294.1" cy="155.6" r="8" fill="#7ec8e3"/>
+  <circle cx="327.5" cy="201.6" r="8" fill="#7ec8e3"/>
+  <circle cx="327.5" cy="258.4" r="8" fill="#7ec8e3"/>
+  <circle cx="294.1" cy="304.4" r="8" fill="#7ec8e3"/>
+  <circle cx="240.0" cy="322.0" r="8" fill="#7ec8e3"/>
+  <circle cx="185.9" cy="304.4" r="8" fill="#7ec8e3"/>
+  <circle cx="152.5" cy="258.4" r="8" fill="#7ec8e3"/>
+  <circle cx="152.5" cy="201.6" r="8" fill="#7ec8e3"/>
+  <circle cx="185.9" cy="155.6" r="8" fill="#7ec8e3"/>
+  <line x1="640" y1="230" x2="640.0" y2="138.0" stroke="#3f7a48" stroke-width="1.5"/>
+  <line x1="640" y1="230" x2="699.1" y2="159.5" stroke="#3f7a48" stroke-width="1.5"/>
+  <line x1="640" y1="230" x2="730.6" y2="214.0" stroke="#3f7a48" stroke-width="1.5"/>
+  <line x1="640" y1="230" x2="719.7" y2="276.0" stroke="#3f7a48" stroke-width="1.5"/>
+  <line x1="640" y1="230" x2="671.5" y2="316.5" stroke="#3f7a48" stroke-width="1.5"/>
+  <line x1="640" y1="230" x2="608.5" y2="316.5" stroke="#3f7a48" stroke-width="1.5"/>
+  <line x1="640" y1="230" x2="560.3" y2="276.0" stroke="#3f7a48" stroke-width="1.5"/>
+  <line x1="640" y1="230" x2="549.4" y2="214.0" stroke="#3f7a48" stroke-width="1.5"/>
+  <line x1="640" y1="230" x2="580.9" y2="159.5" stroke="#3f7a48" stroke-width="1.5"/>
+  <circle cx="640.0" cy="138.0" r="8" fill="#7ec8e3"/>
+  <circle cx="699.1" cy="159.5" r="8" fill="#7ec8e3"/>
+  <circle cx="730.6" cy="214.0" r="8" fill="#7ec8e3"/>
+  <circle cx="719.7" cy="276.0" r="8" fill="#7ec8e3"/>
+  <circle cx="671.5" cy="316.5" r="8" fill="#7ec8e3"/>
+  <circle cx="608.5" cy="316.5" r="8" fill="#7ec8e3"/>
+  <circle cx="560.3" cy="276.0" r="8" fill="#7ec8e3"/>
+  <circle cx="549.4" cy="214.0" r="8" fill="#7ec8e3"/>
+  <circle cx="580.9" cy="159.5" r="8" fill="#7ec8e3"/>
+  <circle cx="640" cy="230" r="13" fill="#55c555"/>
+  <text x="640" y="234" font-size="10" font-weight="700" fill="#0a0a0a" text-anchor="middle">지금</text>
+  <text x="240" y="360" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">45짝 × 20번 = 900번</text>
+  <text x="240" y="382" font-size="12" fill="#888" text-anchor="middle">1분씩 15시간</text>
+  <text x="640" y="360" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">9짝 × 20번 = 180번</text>
+  <text x="640" y="382" font-size="12" fill="#888" text-anchor="middle">1분씩 3시간</text>
+  <text x="60" y="418" font-size="13" fill="#e8e8e8">오른쪽은 「지금보다 나은가」에 바로 답한다. 후보끼리의 순위는 그만큼 흐릿하다.</text>
+</svg>
