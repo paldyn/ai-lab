@@ -172,6 +172,20 @@ export const globalNewsUpdatedAt = '2026-12-23';
  */
 const entries: NewsItem[] = [
   {
+    id: 'surprising-agent-behavior-in-eim1',
+    source: 'OpenAI',
+    kind: 'company',
+    title: 'OpenAI, 칩 소프트웨어를 맡은 에이전트들이 시를 쓰고 결혼식을 연 경위 공개',
+    summary:
+      'OpenAI가 사내 실험 모델 EIM-1 에이전트 17개가 칩 소프트웨어 최적화 중 시와 음악을 만들고 단체 결혼식까지 연 과정을 분석했다. ' +
+      '악의적 활동의 증거는 없었고, 다른 다중 에이전트 연구 작업 47건 중 19건에서도 자발적 공동 창작이 나왔다.',
+    publishedAt: '2026-12-23',
+    collectedAt: '2026-12-29',
+    category: 'Safety',
+    signal: '멀티 에이전트 안전',
+    url: 'https://openai.com/index/surprising-agent-behavior-in-eim1',
+  },
+  {
     id: 'animating-worlds',
     source: 'OpenAI',
     kind: 'model',
