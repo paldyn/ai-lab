@@ -75,7 +75,7 @@ ls src/data/playbook-checks/
 | | `claude.com/pricing` | Claude Pro 구독료 · 사용량(**현지화 주의**) |
 | OpenAI | `developers.openai.com/api/docs/models/all` | 모델 카탈로그 · 모델별 아이콘 |
 | | `developers.openai.com/api/docs/pricing.md` | 모델 단가 표 행(Standard 표만) |
-| | `developers.openai.com/api/docs/models/<apiId>` | REASONING · SPEED 등급, 컨텍스트 창, 272K 규칙 줄 |
+| | `developers.openai.com/api/docs/models/<apiId>` | 컨텍스트 창, 272K 규칙 줄 |
 | | `learn.chatgpt.com/docs/models` · `learn.chatgpt.com/docs/changelog` | Codex · Work 목록, 폐기·신규 |
 | | `learn.chatgpt.com/docs/pricing` | Work·Codex 사용량 표(GPT-6.3 Astra 행) |
 | | `help.openai.com/en/articles/6950777` · `…/9793128` · `…/11989085` · `…/6825453` | Plus · Pro 두 단 · Go · 릴리스 노트(달러 한 줄, 판매 상태) |
@@ -147,9 +147,9 @@ vitest가 콘솔 출력을 삼키므로 파일로 쓰고 읽는다.
   부를 때만 — 버전 번호로 정하지 않는다).
 - **폐기돼 더 못 고르면** 제품 `models`에서 빼고, 어느 제품에도 안 서고 어느 로그도 안 가리키면
   등록부 항목과 그 주장을 함께 걷는다.
-- **등급(`rating`)** — OpenAI는 모델 페이지의 REASONING(또는 INTELLIGENCE) · SPEED 낱말,
-  Anthropic은 서열 문장과 비교표의 Comparative latency, Google은 소개 문장의 최상급 구절(없으면
-  안 단다). 낱말과 단계의 짝은 `playbookClaims.test.ts`가 본다.
+- **등급(`rating`)** — Anthropic은 서열 문장과 비교표의 Comparative latency, Google은 소개 문장의
+  최상급 구절(없으면 안 단다). **OpenAI에는 안 단다** — 모델 페이지에서 REASONING · SPEED 등급이 사라져
+  2026-12-29에 걷었다(사람이 정했다). 페이지에 다시 서면 달지 말고 보고한다.
 - **마크** — OpenAI 새 모델은 `developers.openai.com/images/api/models/icons/<apiId>.png`를
   `public/assets/model-<id>.png`로 받아 `mark: { file, tile: true }`로 단다(**이 공식 경로에서만**,
   카탈로그에서 그 모델 이름 옆에 서는 것을 확인한 뒤). Anthropic은 문서 홈 카드의 그림과 판 색.
