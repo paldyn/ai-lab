@@ -160,7 +160,7 @@ export interface NewsDetail {
   commentary: string;
 }
 
-export const globalNewsUpdatedAt = '2026-12-28';
+export const globalNewsUpdatedAt = '2026-12-29';
 
 /**
  * 공식 발표 한 건 = 항목 한 개. 2026년 1월부터 쌓는 아카이브이며 오래된 항목을
@@ -171,6 +171,34 @@ export const globalNewsUpdatedAt = '2026-12-28';
  * 목록에서 파생됩니다. 갱신 시 globalNewsUpdatedAt도 함께 올립니다.
  */
 const entries: NewsItem[] = [
+  {
+    id: 'ai-google-ai-updates-december-2026',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google이 정리한 12월 AI 발표 — Gemini Helium·Titanium과 Nano Banana 3',
+    summary:
+      'Google이 12월에 내놓은 AI 발표를 한데 정리했다. ' +
+      'Gemini Helium·Titanium, Nano Banana 3, Lyria 4, Gemini Live Duplex 1, Gemini Decision 2, 새 Gemini 에이전트, 스마트 안경 판매 시작, CellGemma, MedGemma 2가 들어갔다.',
+    publishedAt: '2026-12-29',
+    collectedAt: '2026-12-30',
+    category: 'Product',
+    signal: '월간 발표 정리',
+    url: 'https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026',
+  },
+  {
+    id: 'ai-google-announcements-recap-2026',
+    source: 'Google DeepMind',
+    kind: 'company',
+    title: 'Google, 2026년 주요 발표 60가지를 월별로 정리',
+    summary:
+      'Google이 2026년에 내놓은 주요 발표 60가지를 매달 다섯 개씩 골라 정리했다. ' +
+      '1월 Gmail의 Gemini 기능에서 시작해 5월 I/O의 Gemini 3.5, 9월 Gemini Argon을 거쳐 12월 Gemini Titanium·Helium으로 끝난다.',
+    publishedAt: '2026-12-29',
+    collectedAt: '2026-12-30',
+    category: 'Product',
+    signal: '연간 결산',
+    url: 'https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026',
+  },
   {
     id: 'search-new-years-resolutions-tips-2027',
     source: 'Google DeepMind',

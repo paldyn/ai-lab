@@ -2,6 +2,33 @@ import type { NewsDetail } from '../news';
 
 /** 2026-12 발표의 모달 본문. 목록은 news.ts에 있습니다. */
 export const details: Record<string, NewsDetail> = {
+  'ai-google-ai-updates-december-2026': {
+    points: [
+      'Gemini Helium은 Hydrogen의 최고 지능 점수와 같으면서 출력 토큰을 40% 넘게 덜 쓴다고 밝혔다',
+      '보안 모델 Gemini Titanium은 같은 급 경쟁 모델보다 검증된 취약점을 5배 많이 찾았고 Fairwind Beacon 등급의 승인 파트너에게 열린다',
+      'Nano Banana 3는 개체별 편집과 레이어 분리, 최대 8K 업스케일을 지원하고 Lyria 4는 곡을 구간별로 나눠 고친다',
+      'Gemini Live Duplex 1은 동시에 보고 듣고 말하는 첫 전이중 모델이고, Gemini Live 1은 모바일 Gemini 앱의 음성을 맡는다',
+      'Gemini Decision 2는 확률 점수를 바로 내놓으며 입력 100만 토큰당 $0.10이고 출력 토큰 요금이 없다',
+      '업무용 Gemini 에이전트를 웹·모바일로 전 세계에 넓히고 관리자가 Anthropic·OpenAI 모델도 넣을 수 있게 했다',
+      'Gentle Monster·Warby Parker가 디자인하고 Samsung과 협업한 스마트 안경이 온라인과 매장에서 판매를 시작했다',
+      '세포의 약물 반응을 예측하는 CellGemma와 오프라인으로 도는 의료용 MedGemma 2를 오픈 모델로 냈다',
+    ],
+    commentary:
+      '11월이 Gemini 4의 주력 라인업을 채운 달이라면 12월은 용도별로 쪼갠 달이다. 보안·판정·음성·전사·의료가 저마다 제 모델을 갖게 되면서, 고르는 기준이 가장 똑똑한 모델에서 일에 맞는 모델로 옮겨 간다. 업무용 에이전트가 경쟁사 모델까지 받아들인 것은 모델보다 업무 창구를 잡겠다는 선택으로 읽힌다. 다만 여기 실린 성능 수치는 대부분 Google 자체 시험이라 도입 전에 따로 재 봐야 한다.',
+  },
+  'ai-google-announcements-recap-2026': {
+    points: [
+      '1월부터 12월까지 매달 다섯 개씩 모두 60개 발표를 골라 원문 링크와 함께 실었다',
+      '상반기에는 2월 Gemini 3.1 Pro, 4월 Gemma 4와 8세대 TPU 두 종, 5월 I/O의 Gemini 3.5와 Gemini Omni가 들어갔다',
+      '7월에는 Gemini 3.6 Flash 등 모델 넷을 내고 NotebookLM의 이름을 Gemini Notebook으로 바꿨다',
+      '9월 Gemini Argon으로 Gemini 4 시리즈를 시작해 10월 Carbon, 11월 Neon·Hydrogen, 12월 Titanium·Helium으로 이어 갔다',
+      '하드웨어로는 Googlebook, Tensor G6를 넣은 Pixel 11, Google Fitbit Edge를 꼽았다',
+      '연구·과학 쪽에서는 산불을 찾는 FireSat 위성 셋, 우주에서 AI 칩을 시험하는 Project Suncatcher, CellGemma를 골랐다',
+      '맡긴 일을 처리하는 Gemini의 Tasks는 11월에 6개국에서 무료로 풀렸다',
+    ],
+    commentary:
+      '새 소식은 없지만 한 해를 한 줄로 세우면 속도가 보인다. 2월의 Gemini 3.1 Pro에서 12월의 Helium까지 세대가 여러 번 바뀌었고, 특히 9월 이후 넉 달 동안은 Gemini 4 계열이 다달이 나왔다. 특정 모델 이름에 맞춰 짠 제품이라면 분기마다 다시 평가할 각오가 필요하다는 뜻이다. 회사가 직접 고른 목록이라 지연되거나 접은 것은 나오지 않는다는 점은 감안해서 읽어야 한다.',
+  },
   'search-new-years-resolutions-tips-2027': {
     points: [
       '미국에서는 동의하면 AI Mode의 Personal Intelligence에 Google Wallet을 연결해 지출·구독·카드 혜택을 점검한다',
