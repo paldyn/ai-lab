@@ -1,6 +1,6 @@
 ---
 title: "ML CI/CD: 자동화된 모델 배포 파이프라인"
-description: "ML 시스템에서 CI/CD를 구현하는 방법, 테스트 피라미드 전략, GitHub Actions와 Kubeflow Pipelines 실전 패턴을 다룹니다."
+description: "코드뿐 아니라 데이터가 바뀔 때도 모델을 다시 학습하고 검증해 배포하는 자동화입니다. 테스트 네 층, 성능 게이트의 기준 잡기, 트리거를 나누는 법, 카나리와 롤백을 숫자로 따라갑니다."
 author: "PALDYN Team"
 pubDate: "2026-05-23"
 category: "ml-ops"
@@ -9,471 +9,251 @@ tags: ["ML-CI-CD", "GitHub-Actions", "Kubeflow", "모델테스트", "자동배�
 featured: false
 draft: false
 ---
-[지난 글](/articles/mlops-model-registry)에서 모델 레지스트리로 모델 생애주기를 관리하는 방법을 살펴보았다. 이번에는 모델을 자동으로 검증·배포하는 **ML CI/CD 파이프라인** 구축을 다룬다.
+[지난 글](/articles/mlops-model-registry)에서 모델 레지스트리로 모델의 버전과 상태를 관리하는 방법을 살펴봤다. 이번에는 레지스트리에 모델이 올라가기까지의 과정과 거기서 서비스로 나가는 과정을 자동으로 잇는다.
 
-소프트웨어 엔지니어링에서 CI/CD는 이미 표준 관행이다. 코드를 푸시하면 테스트가 실행되고, 통과하면 자동으로 배포된다. ML 시스템에도 같은 원칙을 적용하고 싶지만, 실제로는 훨씬 복잡하다. 데이터가 바뀌어도 모델이 다시 학습되어야 하고, 모델 성능을 측정하는 "테스트"는 단순한 통과/실패가 아닌 연속적인 지표다.
+소프트웨어 개발에서 이 자동화는 이미 표준이다. 코드를 올리면 테스트가 돌고, 통과하면 배포된다. 앞을 **CI**(지속적 통합), 뒤를 **CD**(지속적 배포)라고 부른다. ML에도 같은 틀을 쓰고 싶지만 그대로는 맞지 않는다. 코드를 한 줄도 안 고쳐도 데이터가 바뀌면 모델을 다시 만들어야 하고, 「정확도 91.3%」는 통과인지 실패인지가 저절로 정해지지 않는다.
 
----
-
-## 왜 ML에 CI/CD가 어려운가
+## ML의 CI
 
 ### 데이터 의존성
 
-일반 소프트웨어에서 코드 변경은 결정론적이다. 같은 입력에 같은 출력이 나온다. 하지만 ML 모델은 코드뿐만 아니라 **학습 데이터**에도 의존한다. 다음과 같은 상황을 생각해보자.
+일반 프로그램은 코드가 같으면 동작이 같다. 모델은 코드와 학습 데이터가 함께 만든다. 그래서 코드 저장소가 조용한 동안에도 문제가 생긴다. 쇼핑몰 추천 모델이라면 새 카테고리가 하나 열린 것만으로 정확도가 떨어진다. 결제 회사가 금액의 단위를 원에서 천 원으로 바꿔 보내면, 코드는 멀쩡히 돌면서 엉뚱한 모델을 만들어 낸다.
 
-- 코드는 변경되지 않았는데, 새로 수집된 데이터가 분포가 달라져 모델 성능이 하락한다
-- 데이터 전처리 버그를 수정했더니, 오히려 이전에 학습한 모델과 성능 비교가 어렵다
-- 피처 엔지니어링을 바꿨더니 재학습이 필요한데, 재학습 시간이 8시간이다
+그러니 파이프라인을 깨우는 신호가 둘이어야 한다. 하나는 코드의 변경이고 다른 하나는 데이터의 변경이다. 그리고 모델 하나를 다시 만들려면 코드의 버전만이 아니라 어느 데이터로 학습했는지도 남아 있어야 한다. 이 기록이 없으면 성능이 떨어졌을 때 무엇이 원인인지 비교할 대상이 없다.
 
-이 때문에 ML CI/CD는 단순히 "코드 변경에 반응"하는 것을 넘어서 "데이터 변경에도 반응"해야 한다.
+### 비결정성
 
-### 비결정성 (Non-Determinism)
+같은 코드와 같은 데이터로 두 번 학습해도 결과는 조금 다르다. 가중치의 시작값과 데이터를 섞는 순서가 무작위이고, GPU의 병렬 계산은 더하는 순서에 따라 끝자리가 달라진다. 정확도가 0.3%p쯤 오르내리는 일은 흔하다.
 
-딥러닝 모델 학습은 GPU의 병렬 연산 순서, 랜덤 시드, 배치 순서 등에 의해 결과가 달라질 수 있다. 같은 코드와 데이터로 두 번 학습해도 정확도가 0.3% 정도 차이날 수 있다. 이는 전통적인 CI/CD의 "재현 가능성" 원칙과 충돌한다.
+이 상태에서 「91.0% 이상이면 통과」라는 기준을 두면, 아무것도 안 바꿨는데 어떤 날은 통과하고 어떤 날은 떨어진다. 사람들은 곧 다시 돌리기 버튼을 누르기 시작하고, 게이트는 의미를 잃는다. 대응은 셋이다.
 
-실무에서는 다음과 같이 대응한다.
+- 시드를 고정한다. 완전히 같아지지는 않아도 흔들림이 준다
+- 중요한 모델은 세 번 학습해 평균을 쓴다. 흔들리는 폭이 0.3%p에서 0.17%p쯤으로 준다
+- 기준을 선 하나가 아니라 범위로 둔다. 뒤의 게이트 절에서 다룬다
 
-- **랜덤 시드 고정**: `torch.manual_seed(42)`, `np.random.seed(42)` 등
-- **성능 범위(band)로 평가**: 단일 임계값 대신 ±0.5% 범위 허용
-- **여러 번 실행 후 평균**: 중요한 모델은 3회 학습 후 평균 성능으로 판단
+### 학습 시간
 
-### 학습 시간의 문제
+단위 테스트는 수십 초면 끝나지만 재학습은 몇 시간이 걸린다. 한 번에 GPU로 8시간이 드는 모델이 있고 하루에 변경 요청이 20건 올라온다고 하자. 전부 재학습을 걸면 하루에 160 GPU시간이다. 문서의 오타를 고친 변경까지 8시간을 기다리게 되면 아무도 이 파이프라인을 좋아하지 않는다.
 
-단위 테스트는 수십 초 내에 끝나지만, 대형 모델 재학습은 수 시간이 걸린다. 모든 PR마다 전체 재학습을 트리거하면 비용이 폭발한다. ML CI/CD는 어떤 변경이 재학습을 필요로 하는지 **똑똑하게 감지**해야 한다.
+그래서 어떤 변경이 재학습을 부르는지를 미리 나눈다. 나머지 변경에는 몇 분짜리 축소 학습으로 「돌아가는가」만 확인한다. 어떻게 나누는지는 트리거 절에서 본다.
 
----
+## CI·CD·CT
 
-## ML CI/CD의 3요소
+### 세 가지 자동화
 
-구글의 MLOps 실천 가이드에서는 ML 자동화를 세 단계로 정의한다.
+ML에는 세 번째가 하나 더 붙는다. 새 데이터로 모델을 다시 학습시키는 **CT**(지속적 학습)다. 셋은 무엇에 반응하고 무엇을 내놓는지가 다르다.
 
-### CI — Continuous Integration
+| | 깨우는 것 | 하는 일 | 내놓는 것 |
+| --- | --- | --- | --- |
+| CI | 코드나 스키마의 변경 | 코드 테스트, 데이터 검사, 축소 학습 | 합쳐도 되는 코드 |
+| CT | 새 데이터, 일정, 성능 하락 | 전체 학습과 평가 | 검증된 모델 후보 |
+| CD | 승인된 모델이나 서빙 코드 | 스테이징, 카나리, 전체 배포 | 사용자가 쓰는 모델 |
 
-코드와 데이터가 변경될 때 자동으로 테스트를 실행한다.
+![코드의 변경과 데이터의 변경은 다른 문으로 들어와 같은 게이트를 지난다](/assets/posts/mlops-ci-cd-pipeline.svg)
 
-- 피처 변환 함수 단위 테스트
-- 데이터 스키마 유효성 검사
-- 모델 코드 통합 테스트
-- 파이프라인 컴포넌트 연결 검증
+CI가 내놓는 것은 모델이 아니라 학습 파이프라인이라는 점이 일반 소프트웨어와 가장 다르다. 배포하는 대상도 둘이다. 가끔은 파이프라인 자체를 배포하고, 훨씬 자주 그 파이프라인이 만든 모델을 배포한다.
 
-### CD — Continuous Delivery / Deployment
+### 재학습 방아쇠
 
-검증된 모델을 자동으로 배포한다.
+CT를 깨우는 방법은 셋이고, 저마다 다른 방식으로 오작동한다.
 
-- 모델 레지스트리 등록
-- 스테이징 환경 배포
-- 카나리 릴리스 (5% → 50% → 100% 트래픽)
-- 프로덕션 전체 롤아웃
+일정으로 돌리면 단순하다. 매주 월요일 새벽 두 시에 학습하면 된다. 대신 데이터가 거의 안 바뀐 주에도 돈을 쓰고, 화요일에 큰 변화가 생기면 엿새를 기다린다.
 
-### CT — Continuous Training
+입력 데이터의 분포가 달라진 것을 감지해 돌리는 방법도 있다. 이런 변화를 드리프트라고 한다. 이쪽은 거짓 경보가 문제다. 피처 50개를 매일 따로 검사하면서 유의수준을 5%로 두면, 아무 변화가 없어도 하루에 평균 2.5개가 걸린다. 하나라도 걸릴 확률은 92%다. 그대로 재학습에 연결하면 거의 매일 돈다. 중요한 피처 몇 개만 보고, 사흘 연속으로 걸릴 때만 깨우는 식으로 조인다.
 
-데이터나 모델 성능 변화에 따라 자동으로 재학습한다. 이것이 ML CI/CD에만 존재하는 세 번째 요소다.
+정확도가 떨어지면 돌리는 방법이 가장 직접적이지만 정답이 늦게 온다. 대출이 연체될지를 맞히는 모델이라면 답을 몇 달 뒤에 안다. 그래서 실무에서는 일정을 기본으로 두고 드리프트와 성능을 보조로 쓴다.
 
-- 스케줄 기반: 매주 월요일 새벽 2시 재학습
-- 드리프트 기반: 데이터 분포 변화가 감지되면 즉시 재학습
-- 성능 기반: 모델 정확도가 기준치 이하로 떨어지면 재학습
+### 학습의 위임
 
-![ML CI/CD 파이프라인](/assets/posts/mlops-ci-cd-pipeline.svg)
+GitHub Actions의 기본 러너에는 GPU가 없고 작업 하나의 실행 시간도 6시간으로 제한된다. 러너는 지휘만 하고 학습은 클라우드의 학습 작업이나 쿠버네티스 위의 Kubeflow Pipelines 같은 도구에 넘긴다.
 
----
+넘긴 뒤에 기다리는 방법도 정해야 한다. 러너가 몇 시간 동안 상태를 물으며 서 있으면 그 시간만큼 요금이 나간다. 학습 작업이 끝날 때 다음 단계를 불러 주는 쪽이 낫다. 어느 쪽이든 시간 상한을 건다. 상한이 없으면 멈춰 버린 학습 작업이 주말 내내 GPU를 잡고 있는 일이 생긴다.
 
-## 테스트 피라미드 전략
+## 테스트 네 층
 
-소프트웨어 공학의 테스트 피라미드를 ML 시스템에 맞게 재구성하면 4계층이 된다.
+![아래로 갈수록 많고 빠르며 위로 갈수록 적고 느리다](/assets/posts/mlops-ci-cd-tests.svg)
 
-![ML 시스템 테스트 피라미드](/assets/posts/mlops-ci-cd-tests.svg)
+### 단위 테스트
 
-### 1계층: 단위 테스트 (Unit Tests)
-
-가장 빠르고 가장 많아야 한다. 수백 개의 테스트가 수십 초 안에 완료되어야 한다.
+가장 많고 가장 빠른 층이다. 대상은 모델이 아니라 피처를 만드는 함수와 데이터 검사 함수다. 수백 개가 수십 초 안에 끝나야 한다.
 
 ```python
-# tests/unit/test_features.py
-import pytest
-import numpy as np
-from src.features import normalize_price, encode_category
-
-def test_normalize_price_범위_검증():
-    """정규화 후 값이 0-1 사이에 있어야 한다"""
-    prices = np.array([100, 500, 1000, 2000, 5000])
-    normalized = normalize_price(prices)
-    assert normalized.min() >= 0.0
-    assert normalized.max() <= 1.0
-
-def test_normalize_price_단일값():
-    """단일 값은 0으로 정규화되어야 한다"""
+def test_normalize_single_value():
+    """최솟값과 최댓값이 같아도 0으로 나누지 않는다"""
     result = normalize_price(np.array([500]))
     assert result[0] == 0.0
 
-def test_encode_category_알수없는_카테고리():
-    """학습 시 없던 카테고리는 'unknown'으로 처리"""
-    result = encode_category("존재하지않는카테고리")
-    assert result == encode_category("unknown")
-
-def test_encode_category_대소문자_무시():
-    """카테고리 인코딩은 대소문자를 구분하지 않아야 한다"""
-    assert encode_category("Electronics") == encode_category("electronics")
+def test_encode_unseen_category():
+    """학습 때 없던 카테고리는 unknown으로 처리한다"""
+    assert encode_category("처음보는값") == encode_category("unknown")
 ```
 
-### 2계층: 통합 테스트 (Integration Tests)
+둘 다 실제로 자주 터지는 자리다. 평소 데이터에서는 멀쩡하다가 값이 하나뿐인 묶음이나 새 카테고리가 들어온 날 오류가 난다. 데이터의 스키마 검사도 여기에 둔다. 열의 이름과 자료형, 값의 범위, 빈 값의 비율을 본다. 앞에서 든 원과 천 원 사고는 「금액의 중앙값은 1,000 이상」이라는 검사 한 줄이면 잡힌다.
 
-파이프라인 전체를 소규모 데이터로 실행한다. 수십 개, 수분 내 완료.
+### 통합 테스트
+
+작은 데이터로 파이프라인을 처음부터 끝까지 돌려 본다. 천 행쯤 되는 고정 데이터로 전처리, 학습, 저장, 불러오기, 예측까지 간다. 정확도는 보지 않는다. 끊기지 않고 끝나는지, 저장한 모델을 서빙 코드가 읽을 수 있는지를 본다.
+
+여기서 잡히는 대표적인 사고가 학습과 서빙의 불일치다. 학습 코드는 결측값을 평균으로 채우고 서빙 코드는 0으로 채우면, 두 쪽 테스트는 각각 통과하는데 예측이 틀린다. 같은 입력을 두 경로에 넣어 결과가 같은지 비교하는 테스트를 하나 둔다.
+
+### 모델 테스트
+
+학습이 끝난 모델의 성능을 본다. 전체 정확도가 지금 쓰는 모델보다 떨어지지 않았는지, 그리고 데이터를 조각으로 나눴을 때 무너진 곳이 없는지다.
+
+조각을 보는 이유는 평균이 감추기 때문이다. 가입한 지 7일이 안 된 사용자가 전체의 5%라면, 이 집단의 정확도가 80%에서 60%로 무너져도 전체는 1%p만 떨어진다. 신규 사용자, 지역, 성별처럼 사업에서 중요한 조각을 다섯에서 열 개 정해 각각 하한을 둔다. 조각이 작으면 우연히 흔들리는 폭도 크니, 표본이 수백 건은 되는 조각만 자동으로 막고 나머지는 사람이 본다.
+
+### 섀도 테스트
+
+마지막 층은 실제 트래픽이다. 들어온 요청을 새 모델에도 똑같이 보내되 그 답은 사용자에게 주지 않고 기록만 한다. 이 방식을 **섀도** 배포라고 한다. 시험 데이터에 없던 입력, 몰리는 시각의 지연, 오류율이 드러난다.
+
+정답이 없으니 정확도는 알 수 없다. 대신 두 모델의 답이 갈리는 비율을 본다. 평소 5%쯤 갈리던 것이 30%로 뛰었다면 배포하기 전에 이유를 알아야 한다. 추론 비용이 두 배로 들므로 전체 요청이 아니라 일부만 흘려보내기도 한다. 새 모델의 호출은 응답 경로와 떼어 놓는다. 새 모델이 느려졌다고 사용자의 응답까지 늦어지면 섀도가 아니다.
+
+## 성능 게이트
+
+### 고정 임계값
+
+성능 게이트는 기준을 못 넘긴 모델이 배포로 넘어가지 못하게 막는 단계다. 가장 단순한 것은 「정확도 92% 이상」이다. 처음 석 달은 잘 돈다.
+
+그 뒤로 두 방향으로 어긋난다. 모델이 좋아져 95%가 되면 93%짜리 나쁜 후보도 통과한다. 반대로 데이터가 어려워져 지금 쓰는 모델조차 91%가 되면 모든 후보가 막힌다. 급해진 누군가가 기준을 90%로 내리고, 그 숫자는 다시 올라가지 않는다.
+
+### 평가 데이터
+
+게이트가 믿을 만하려면 채점에 쓰는 데이터부터 지켜야 한다. 학습 데이터와 겹치면 점수가 부풀어 오른다. 같은 사용자의 기록이 양쪽에 나뉘어 들어가도 마찬가지다. 시간이 있는 데이터라면 앞쪽으로 학습하고 뒤쪽으로 평가한다. 겹치는 행이 있는지는 파이프라인이 매번 자동으로 세고, 하나라도 나오면 채점하지 않고 멈춘다. 같은 평가 세트에 후보를 수십 번 견주는 것도 조심한다. 그 세트에만 잘 맞는 모델이 우연히 뽑힐 수 있다.
+
+평가 데이터도 늙는다. 1년 전 데이터로만 채점하면 지금은 없는 상품을 잘 맞히는 모델이 이긴다. 최근 몇 주의 데이터로 매달 갈아 주되, 고정된 옛 세트도 하나 남겨 둔다. 새 세트는 지금의 실력을, 옛 세트는 지난달 점수와의 비교를 맡는다.
+
+### 챔피언 비교
+
+그래서 지금 서비스 중인 모델과 견준다. 이 모델을 챔피언, 새 후보를 챌린저라고 부른다. 둘을 같은 평가 데이터로 그 자리에서 함께 채점한다. 챔피언이 석 달 전에 받은 점수를 가져오면 안 된다. 그 점수는 석 달 전 데이터에서 나온 것이다.
+
+얼마나 떨어지면 막을지는 우연히 흔들리는 폭에서 나온다. 평가 문항이 10,000건이고 두 모델의 답이 맞고 틀림에서 갈린 문항이 600건이라고 하자. 실력이 똑같아도 정확도 차이는 0.5%p쯤까지 벌어질 수 있다. 0.2%p 떨어졌다고 막는 게이트는 동전 던지기에 가깝다.
+
+![게이트의 경계는 우연히 흔들리는 폭 바깥에 둔다](/assets/posts/mlops-ci-cd-gate.svg)
+
+가운데 구간의 처리가 중요하다. 구별되지 않는다고 매번 통과시키면 0.4%p씩 조금 나쁜 모델이 열 번 이어져 4%p를 잃을 수 있다. 비슷하면 챔피언을 그대로 두는 것이 기본이다. 데이터를 새것으로 바꾸는 것이 목적인 정기 재학습이라면 통과시키되, 석 달 전 모델과의 차이도 함께 본다.
 
 ```python
-# tests/integration/test_pipeline.py
-def test_training_pipeline_전체_실행():
-    """소규모 데이터로 파이프라인 전체가 오류 없이 실행되어야 한다"""
-    # 소규모 테스트 데이터 준비
-    test_data = load_fixture("tests/fixtures/small_dataset.csv")
+from mlflow import MlflowClient
 
-    # 파이프라인 실행
-    pipeline = TrainingPipeline(config="tests/config/test.yaml")
-    result = pipeline.run(data=test_data)
+def gate(name: str, challenger: dict, champion: dict) -> str:
+    """같은 평가 데이터로 방금 채점한 두 결과를 받는다"""
+    required = ["accuracy", "latency_p99_ms", "new_user_accuracy"]
+    missing = [k for k in required if challenger.get(k) is None]
+    if missing:
+        return f"fail: 기록되지 않은 지표 {missing}"
+    if challenger["latency_p99_ms"] > 100:
+        return "fail: p99 지연 초과"
+    if challenger["new_user_accuracy"] < 0.80:
+        return "fail: 신규 사용자 하한 미달"
 
-    # 결과 검증
-    assert result.model is not None
-    assert result.metrics["val_accuracy"] > 0.0
-    assert "model_path" in result.artifacts
+    delta = challenger["accuracy"] - champion["accuracy"]
+    if delta < -0.005:
+        return "fail: 챔피언보다 나쁨"
+    return "promote" if delta > 0.005 else "hold"
 
-def test_api_서빙_예측_포맷():
-    """API 응답이 정의된 스키마와 일치해야 한다"""
-    client = TestClient(app)
-    response = client.post("/predict", json={"user_id": 123, "item_id": 456})
-
-    assert response.status_code == 200
-    data = response.json()
-    assert "prediction" in data
-    assert "confidence" in data
-    assert 0.0 <= data["confidence"] <= 1.0
+# 지금 챔피언이 어느 버전인지는 레지스트리의 별칭으로 찾는다
+champion = MlflowClient().get_model_version_by_alias("recommend", "champion")
 ```
 
-### 3계층: 모델 테스트 (Model Tests)
+### 여러 지표
 
-실제 모델 성능을 검증한다. 몇 개의 핵심 테스트만, 수십 분 소요.
+정확도만 보면 다른 곳이 뚫린다. 모델을 두 배로 키워 정확도를 1%p 올렸는데 응답이 40ms에서 180ms로 늘어난 후보가 그렇다. 지표마다 방향이 다르니 정확도에는 하한을, 지연과 메모리에는 상한을 적는다.
 
-```python
-# tests/model/test_performance.py
-def test_성능_회귀_검사():
-    """현재 모델이 베이스라인보다 성능이 낮아지면 실패"""
-    baseline_accuracy = 0.913  # 프로덕션 챔피언 모델
-    current_accuracy = evaluate_model(current_model, test_dataset)
-    assert current_accuracy >= baseline_accuracy - 0.005  # 0.5% 허용 범위
+여러 지표를 가중 평균해 점수 하나로 합치는 것은 피한다. 정확도가 조금 높다는 이유로 지연 초과가 묻힌다. 넘으면 안 되는 것은 각각 따로 막고, 승격을 정하는 비교에는 지표 하나만 쓴다.
 
-def test_공정성_검사_성별():
-    """남성/여성 그룹 간 정확도 차이가 5% 이내여야 한다"""
-    male_acc = evaluate_on_slice(model, test_data, gender="male")
-    female_acc = evaluate_on_slice(model, test_data, gender="female")
-    assert abs(male_acc - female_acc) < 0.05
+앞의 코드에서 가장 먼저 검사하는 것은 지표가 있는지다. 평가 단계가 중간에 죽어 값이 기록되지 않았을 때, 기본값 0이나 「검사할 것 없음」으로 처리하면 게이트가 조용히 열린다. 지연 시간의 기본값이 0이면 상한 검사를 가볍게 통과한다. 값이 없으면 실패다. 이 규칙 하나가 게이트 사고의 상당수를 막는다.
 
-def test_슬라이스_분석_신규_사용자():
-    """신규 사용자 세그먼트에서 최소 80% 정확도"""
-    new_user_data = test_data[test_data["user_age_days"] < 7]
-    accuracy = evaluate_model(model, new_user_data)
-    assert accuracy >= 0.80
-```
+## 트리거
 
-### 4계층: E2E / 섀도우 테스트
+### 경로별 실행
 
-실제 프로덕션 트래픽으로 테스트. 1-2개의 테스트, 실시간 병렬 실행.
+어떤 파일이 바뀌었는지에 따라 돌릴 것을 나눈다.
 
-```python
-# 섀도우 모드: 실제 요청을 새 모델에도 동시에 보내되 응답은 사용하지 않음
-class ShadowProxy:
-    def __init__(self, production_model, shadow_model):
-        self.prod = production_model
-        self.shadow = shadow_model
+| 바뀐 것 | 돌릴 것 | 걸리는 시간 |
+| --- | --- | --- |
+| 문서 | 없음 | 0 |
+| 서빙 코드 | 단위, 통합 테스트 | 몇 분 |
+| 피처 코드, 데이터 스키마 | 위에 더해 데이터 검사와 전체 재학습 | 몇 시간 |
+| 모델 코드, 학습 설정 | 위에 더해 축소 학습. 전체 재학습은 합칠 때 한 번 | 몇 시간 |
 
-    def predict(self, request):
-        # 프로덕션 결과 반환 (사용자에게)
-        prod_result = self.prod.predict(request)
-
-        # 섀도우 결과는 비동기로 로깅만 (사용자에게 영향 없음)
-        asyncio.create_task(
-            self._log_shadow(request, prod_result)
-        )
-
-        return prod_result
-
-    async def _log_shadow(self, request, prod_result):
-        shadow_result = self.shadow.predict(request)
-        metrics.log_comparison(prod_result, shadow_result)
-```
-
----
-
-## GitHub Actions로 ML 파이프라인 구축
-
-GitHub Actions는 가장 진입 장벽이 낮은 ML CI/CD 도구다. 다음은 실전에서 사용하는 전체 파이프라인이다.
+GitHub Actions에서는 `paths`로 거르는데, 이 필터는 워크플로 전체에 걸린다. 한 파일에 경로 네 개를 적는다고 경로마다 다른 일을 하지는 않는다. 파일을 나눠야 한다.
 
 ```yaml
-# .github/workflows/ml-pipeline.yml
-name: ML Pipeline
-
+# .github/workflows/retrain.yml
+name: retrain
 on:
   push:
+    branches: [main]
     paths:
-      - 'src/**'
-      - 'data/**'
-
-jobs:
-  test-and-train:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: 데이터 유효성 검사
-        run: python scripts/validate_data.py
-
-      - name: 단위 테스트
-        run: pytest tests/unit/ -v
-
-      - name: 모델 재학습
-        run: python train.py --config config/prod.yaml
-
-      - name: 성능 게이트
-        run: |
-          python evaluate.py --threshold 0.92
-          # 기준 미달시 파이프라인 중단
-
-      - name: 모델 레지스트리 등록
-        run: python register_model.py
+      - "src/features/**"
+      - "src/model/**"
+      - "data/schema.yaml"
+  schedule:
+    - cron: "0 17 * * 0"   # UTC 일요일 17시 = 한국 월요일 02시
+concurrency:
+  group: retrain
+  cancel-in-progress: false
 ```
 
-### 실전 팁: 트리거 조건 세분화
+`concurrency`는 재학습이 겹치지 않게 한다. 없으면 한 시간 사이에 세 번 합쳤을 때 8시간짜리 학습 셋이 나란히 돌고, 늦게 끝난 옛 코드의 모델이 마지막에 등록될 수 있다.
 
-모든 변경에 전체 파이프라인을 돌리면 비용이 크다. 변경 유형에 따라 다른 파이프라인을 트리거하는 것이 좋다.
+### 결과 재사용
 
-```yaml
-on:
-  push:
-    paths:
-      - 'src/features/**'  # 피처 변경 → 단위 테스트 + 재학습
-      - 'src/model/**'     # 모델 아키텍처 변경 → 전체 파이프라인
-      - 'data/schema.yaml' # 스키마 변경 → 데이터 검증 + 재학습
-      - 'config/**'        # 설정 변경 → 통합 테스트만
-```
+파이프라인은 전처리, 학습, 평가로 이어지고 단계마다 결과물이 있다. 입력이 같으면 지난번 결과를 그대로 쓴다. 학습률만 바꿨다면 두 시간짜리 전처리를 다시 할 이유가 없다.
 
-### 실전 팁: 재학습을 클라우드 잡으로 오프로딩
+판단의 열쇠는 그 단계의 코드와 입력 데이터와 설정의 해시다. 셋 가운데 하나라도 빠뜨리면 바뀐 데이터에 옛 결과를 쓰는 사고가 난다. 이 사고는 오류 없이 지나가므로 발견이 늦다. 확신이 없으면 매주 한 번은 재사용을 끄고 처음부터 돌려 결과를 비교한다.
 
-GitHub Actions 러너는 GPU가 없다. 실제 모델 학습은 별도 클라우드 잡으로 위임한다.
+### 실패의 흔적
 
-```yaml
-- name: Vertex AI 학습 잡 트리거
-  run: |
-    gcloud ai custom-jobs create \
-      --region=us-central1 \
-      --display-name="ci-train-${{ github.sha }}" \
-      --config=vertex_config.yaml \
-      --args="--config=config/prod.yaml,--run-id=${{ github.sha }}"
+여섯 시간째에 죽은 학습이 남긴 것이 「exit code 1」 한 줄이면 여섯 시간을 다시 써야 한다. 실패할 때도 남길 것을 정한다. 학습 로그, 마지막 체크포인트, 그때의 데이터 버전과 설정이다. 체크포인트가 있으면 다섯 시간 지점에서 이어 갈 수 있다.
 
-- name: 학습 완료 대기
-  run: python scripts/wait_for_job.py --job-id $JOB_ID --timeout 7200
-```
+치우는 것도 파이프라인의 일이다. 앞 단계가 죽어도 정리 단계는 늘 돌게 해서 띄워 둔 GPU 서버와 임시 저장소를 지운다. 지난달 요금에 정체 모를 GPU가 있다면 대개 실패한 파이프라인이 두고 간 것이다.
 
----
+## 배포와 롤백
 
-## 성능 게이트 구현
+### 스테이징
 
-**성능 게이트**(Performance Gate)는 ML CI/CD에서 가장 핵심적인 컴포넌트다. 새 모델이 기존 챔피언 모델보다 성능이 좋을 때만 배포를 진행한다.
+게이트를 통과한 모델은 먼저 스테이징 환경에 올린다. 실제 서비스와 같은 구성이지만 사용자가 없는 곳이다. 여기서 보는 것은 모델의 실력이 아니라 배포 자체다. 서버가 새 모델 파일을 읽는지, 메모리가 넘치지 않는지, 예측 요청 100건에 정해진 형식으로 답하는지를 확인한다.
 
-```python
-import mlflow
-import sys
+이 단계에서 걸리는 것은 대개 환경 차이다. 학습할 때 쓴 라이브러리와 서빙 서버의 라이브러리 버전이 달라 파일을 못 읽거나, 읽기는 하는데 결과가 미세하게 다르다. 레지스트리에 모델을 등록할 때 라이브러리 버전 목록과 입력 예시 몇 건, 그 예시의 정답 출력을 함께 넣어 두면 스테이징에서 그대로 비교할 수 있다.
 
-def performance_gate(run_id: str, threshold: float = 0.92):
-    client = mlflow.tracking.MlflowClient()
-    run = client.get_run(run_id)
-    accuracy = float(run.data.metrics["val_accuracy"])
+### 카나리
 
-    if accuracy < threshold:
-        print(f"FAIL: accuracy {accuracy:.4f} < {threshold}")
-        sys.exit(1)  # CI 실패 처리
+스테이징을 지난 모델도 한 번에 내보내지 않는다. 트래픽의 5%에 먼저 주고, 괜찮으면 50%, 100%로 늘린다. 이 방식이 **카나리** 배포다.
 
-    print(f"PASS: accuracy {accuracy:.4f} >= {threshold}")
-```
+「30분 뒤에 다음 단계」처럼 시간으로 넘기면 새벽에는 요청 몇십 건만 보고 넘어간다. 요청 수와 지표로 넘긴다. 하루 요청이 10만 건이면 5%는 5,000건이다. 오류율이 1%에서 2%로 올랐다면 50건이 100건이 되니 뚜렷이 보인다. 구매 전환율이 4.0%에서 3.9%로 떨어진 것은 200건과 195건의 차이라 보이지 않는다. 카나리는 고장을 잡는 단계이지 모델이 더 나은지 재는 단계가 아니다. 후자는 A/B 테스트로 잰다.
 
-### 챔피언/챌린저 비교
+### GitOps
 
-단순 임계값보다 더 견고한 방법은 현재 프로덕션 모델(챔피언)과 직접 비교하는 것이다.
+어느 버전이 배포돼 있는지를 Git에 적어 두고 클러스터가 그것을 따라가게 하는 방식이 **GitOps**다. 파이프라인은 서버에 직접 손대지 않고 설정 파일의 모델 경로를 `v41`에서 `v42`로 바꿔 커밋한다. Argo CD 같은 도구가 변경을 보고 클러스터를 맞춘다.
 
-```python
-def champion_challenger_gate(challenger_run_id: str,
-                              champion_model_name: str = "prod-recommendation"):
-    client = mlflow.tracking.MlflowClient()
+누가 언제 무엇을 배포했는지가 커밋 기록으로 남고, 되돌리기는 커밋을 되돌리는 일이 된다. 처음 쓰는 팀이 놀라는 자리도 여기에 있다. 장애가 나서 서버 수를 손으로 늘렸는데 몇 분 뒤 도구가 Git에 적힌 수로 되돌려 놓는다. 급할 때도 Git을 고치거나, 자동 동기화를 잠시 멈추는 절차를 미리 정해 둔다.
 
-    # 현재 프로덕션 챔피언의 성능 조회
-    champion_version = client.get_latest_versions(
-        champion_model_name, stages=["Production"]
-    )[0]
-    champion_run = client.get_run(champion_version.run_id)
-    champion_acc = float(champion_run.data.metrics["val_accuracy"])
+### 자동 롤백
 
-    # 챌린저 성능 조회
-    challenger_run = client.get_run(challenger_run_id)
-    challenger_acc = float(challenger_run.data.metrics["val_accuracy"])
+되돌리는 조건은 배포하기 전에 적는다. 배포하고 나서 그래프를 보며 정하면 「조금 더 지켜보자」가 이긴다. 예를 들면 5분 동안 오류율이 2%를 넘거나, p99 지연이 150ms를 넘거나, 예측값의 평균이 평소의 두 배를 벗어나면 바로 되돌린다.
 
-    delta = challenger_acc - champion_acc
-    print(f"챔피언: {champion_acc:.4f}")
-    print(f"챌린저: {challenger_acc:.4f}")
-    print(f"개선율: {delta:+.4f} ({delta/champion_acc*100:+.2f}%)")
+모델만 되돌려서는 안 되는 때가 있다. 새 모델이 새 피처를 쓴다면 피처를 만드는 코드도 함께 돌아가야 한다. 그래서 모델과 피처 코드의 버전을 한 묶음으로 배포하고, 직전 버전은 바로 켤 수 있게 남겨 둔다. 석 달에 한 번은 일부러 되돌려 본다. 써 본 적 없는 롤백은 대개 필요한 날 동작하지 않는다.
 
-    if delta < -0.002:  # 챔피언보다 0.2% 이상 성능 저하 시 실패
-        print("FAIL: 챌린저가 챔피언보다 성능이 낮습니다")
-        sys.exit(1)
+## 사람의 몫
 
-    if delta >= 0.005:  # 0.5% 이상 개선 시 적극 배포 권고
-        print("EXCELLENT: 유의미한 성능 개선 확인!")
-    else:
-        print("PASS: 성능 유지 확인, 배포 진행")
-```
+### 승격 승인
 
-### 다중 메트릭 게이트
+전부 자동으로 이을 수 있어도 어디엔가는 사람을 둔다. 기준은 틀렸을 때 되돌릴 수 있느냐다. 추천 순서를 정하는 모델은 잘못 나가도 몇 분 만에 되돌리면 그만이니 자동으로 승격해도 된다. 대출 심사나 의료 판독처럼 잘못된 결정이 사람에게 남는 모델은 승인을 거친다.
 
-단일 정확도 지표만 보는 것은 위험하다. 실무에서는 여러 메트릭을 종합적으로 평가한다.
+승인하는 사람에게는 버튼만이 아니라 판단할 거리를 준다. 챔피언과의 차이, 조각별 성능, 답이 달라진 사례 20건을 한 화면에 모은다. 사례가 특히 중요하다. 숫자는 비슷한데 달라진 방식이 이상한 모델을 사람은 몇 분이면 알아본다.
 
-```python
-GATES = {
-    "val_accuracy":  {"min": 0.92,  "weight": 0.4},
-    "val_f1":        {"min": 0.88,  "weight": 0.3},
-    "val_auc":       {"min": 0.95,  "weight": 0.2},
-    "inference_p99": {"max": 100.0, "weight": 0.1},  # ms
-}
+### 실패 알림
 
-def multi_metric_gate(run_id: str) -> bool:
-    client = mlflow.tracking.MlflowClient()
-    metrics = client.get_run(run_id).data.metrics
-    passed = True
+파이프라인이 실패하면 알림이 간다. 석 달이 지나면 아무도 그 채널을 안 보는 것이 흔한 결말이다. 거짓 경보가 섞여 있고, 누가 봐야 하는지가 안 정해져 있기 때문이다.
 
-    for metric_name, gate in GATES.items():
-        value = metrics.get(metric_name, None)
-        if value is None:
-            print(f"ERROR: {metric_name} 메트릭이 기록되지 않았습니다")
-            return False
+실패마다 담당이 있어야 한다. 스키마 검사 실패는 데이터 팀, 학습 실패는 모델 팀, 배포 실패는 그 주의 당번에게 간다. 그리고 성공하지 않은 것도 알린다. 매주 돌던 재학습이 3주째 시작조차 안 했다면 실패 알림은 한 번도 울리지 않는다. 「마지막 성공이 8일 전」을 경보로 둔다.
 
-        if "min" in gate and value < gate["min"]:
-            print(f"FAIL [{metric_name}]: {value:.4f} < {gate['min']}")
-            passed = False
-        elif "max" in gate and value > gate["max"]:
-            print(f"FAIL [{metric_name}]: {value:.4f} > {gate['max']}")
-            passed = False
-        else:
-            print(f"PASS [{metric_name}]: {value:.4f}")
+### 게이트 시험
 
-    return passed
-```
+게이트도 코드이니 고장 난다. 몇 달 동안 모든 후보가 통과했다면 모델이 늘 좋았거나 게이트가 열려 있거나 둘 중 하나다. 확인하려면 일부러 나쁜 모델을 흘려보낸다. 라벨을 섞어 학습한 모델, 지연을 일부러 200ms 늘린 모델, 지표를 기록하지 않은 모델 셋이면 앞에서 정한 규칙을 대부분 건드린다. 셋 다 막혀야 정상이다. 분기에 한 번 돌리면 충분하다.
 
----
-
-## Kubeflow Pipelines와의 통합
-
-대규모 ML 시스템에서는 GitHub Actions 대신 Kubeflow Pipelines나 Vertex AI Pipelines를 사용한다. GitHub Actions는 오케스트레이터 역할만 하고, 실제 ML 작업은 쿠버네티스 클러스터에서 실행된다.
-
-```python
-# pipeline.py — Kubeflow Pipeline 정의
-from kfp import dsl
-from kfp.components import func_to_container_op
-
-@dsl.pipeline(
-    name="ML Training Pipeline",
-    description="데이터 검증 → 학습 → 평가 → 등록"
-)
-def ml_training_pipeline(
-    data_path: str,
-    model_name: str,
-    accuracy_threshold: float = 0.92
-):
-    # 컴포넌트 1: 데이터 검증
-    validate_op = validate_data_component(data_path=data_path)
-
-    # 컴포넌트 2: 학습 (검증 통과 후)
-    train_op = train_model_component(
-        data_path=data_path,
-        config="config/prod.yaml"
-    ).after(validate_op)
-
-    # GPU 리소스 요청
-    train_op.set_gpu_limit(1)
-    train_op.set_memory_limit("16Gi")
-
-    # 컴포넌트 3: 평가 및 게이트
-    evaluate_op = evaluate_model_component(
-        model_path=train_op.outputs["model_path"],
-        threshold=accuracy_threshold
-    ).after(train_op)
-
-    # 컴포넌트 4: 조건부 등록 (성능 게이트 통과 시에만)
-    with dsl.Condition(evaluate_op.outputs["passed"] == "true"):
-        register_op = register_model_component(
-            model_path=train_op.outputs["model_path"],
-            model_name=model_name,
-            metrics=evaluate_op.outputs["metrics"]
-        )
-```
-
-### GitOps 패턴: 코드로 인프라 관리
-
-ML CI/CD에서 GitOps는 모델 배포 설정도 Git으로 관리한다는 원칙이다.
-
-```yaml
-# model-deployment.yaml (Git으로 버전 관리)
-apiVersion: serving.kserve.io/v1beta1
-kind: InferenceService
-metadata:
-  name: recommendation-model
-  namespace: ml-serving
-spec:
-  predictor:
-    model:
-      modelFormat:
-        name: mlflow
-      storageUri: "gs://my-bucket/models/recommendation/v42"
-      resources:
-        requests:
-          cpu: "2"
-          memory: "4Gi"
-        limits:
-          nvidia.com/gpu: "1"
-```
-
-CI/CD 파이프라인은 이 파일을 자동으로 업데이트하고 `git commit`한다. ArgoCD 같은 도구가 Git 변경을 감지해 자동으로 클러스터에 적용한다.
-
----
-
-## 실전 체크리스트
-
-ML CI/CD 파이프라인을 구축할 때 반드시 확인해야 할 항목들이다.
-
-**데이터 검증**
-- [ ] 스키마 유효성 검사 (컬럼, 타입, 범위)
-- [ ] 결측치/이상치 비율 임계값 설정
-- [ ] 학습/서빙 피처 분포 일치 확인
-
-**모델 학습**
-- [ ] 랜덤 시드 고정
-- [ ] 하이퍼파라미터 버전 관리 (config 파일)
-- [ ] 학습 로그 및 메트릭 중앙 수집
-
-**성능 게이트**
-- [ ] 다중 메트릭 평가 (정확도, F1, AUC)
-- [ ] 챔피언 대비 성능 회귀 방지
-- [ ] 슬라이스별 공정성 검사
-
-**배포**
-- [ ] 카나리 릴리스 (트래픽 점진적 전환)
-- [ ] 자동 롤백 조건 설정
-- [ ] 배포 후 모니터링 알림 연결
-
----
-
-## 정리
-
-ML CI/CD는 전통적인 CI/CD에 **Continuous Training(CT)** 이라는 세 번째 요소가 추가된다. 핵심은 데이터 변경도 코드 변경처럼 자동화 파이프라인을 트리거해야 한다는 점이다.
-
-테스트 피라미드의 원칙을 ML에 적용하면 빠른 단위 테스트가 기반을 이루고, 느리지만 중요한 모델 성능 테스트가 그 위에 올라간다. 성능 게이트는 단순 임계값보다 챔피언/챌린저 비교가 더 견고하다.
-
-GitHub Actions는 소규모 팀의 시작점으로 적합하고, 스케일이 커지면 Kubeflow Pipelines나 Vertex AI Pipelines로 이전하는 것이 자연스러운 경로다.
-
-다음 글에서는 배포 이후 프로덕션에서 모델을 감시하는 **모델 모니터링**을 다룬다.
+처음부터 이 모두를 만들 필요는 없다. 단위 테스트와 스키마 검사, 챔피언 비교, 손으로 누르는 롤백까지가 첫 달의 분량이다. 재학습을 자동으로 돌리는 것은 그 셋을 믿을 수 있게 된 다음이다. 배포한 뒤에 모델이 조용히 틀려 가는 것을 잡는 모니터링은 다음 글에서 다룬다.
 
 ---
 

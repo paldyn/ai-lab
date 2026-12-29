@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="350" viewBox="0 0 880 350">
+<defs></defs>
+<rect width="880" height="350" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">문맥은 자리를 쓰고 압축은 자리를 돌려준다</text>
+<text x="60" y="76" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">KV 캐시 크기 · 층 28 · 헤드 8 · 헤드 크기 128</text>
+<text x="60" y="128" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">4k · 16비트</text>
+<rect x="200" y="106" width="126.89999999999999" height="34" rx="3" fill="#101820" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="340.9" y="128" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">0.47GB</text>
+<text x="60" y="176" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">16k · 16비트</text>
+<rect x="200" y="154" width="507.59999999999997" height="34" rx="3" fill="#1c1010" stroke="#e05555" stroke-width="1.5"/>
+<text x="721.5999999999999" y="176" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">1.88GB</text>
+<text x="60" y="224" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">16k · 8비트</text>
+<rect x="200" y="202" width="253.79999999999998" height="34" rx="3" fill="#1c1410" stroke="#e0a055" stroke-width="1.5"/>
+<text x="467.79999999999995" y="224" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">0.94GB</text>
+<text x="60" y="272" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">16k · 4비트</text>
+<rect x="200" y="250" width="126.89999999999999" height="34" rx="3" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="340.9" y="272" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">0.47GB</text>
+<line x1="605.0" y1="98" x2="605.0" y2="292" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="4,4"/>
+<text x="615.0" y="216" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">3B 모델 자체 1.5GB</text>
+<text x="60" y="328" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">16k를 16비트로 담으면 캐시가 모델보다 커진다. 4비트로 담으면 4k 때와 같은 자리로 돌아온다.</text>
+</svg>

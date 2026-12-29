@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330">
+<defs></defs>
+<rect width="880" height="330" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">평균은 좋아지고 승격된 요청은 느려진다</text>
+<text x="60" y="76" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">작은 모델 0.4초 · 검사 0.1초 · 큰 모델 2초</text>
+<text x="60" y="122" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="start">큰 모델로 직행</text>
+<text x="60" y="141" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">기준</text>
+<text x="60" y="184" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="start">통과한 요청</text>
+<text x="60" y="203" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">85%</text>
+<text x="60" y="246" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="start">승격된 요청</text>
+<text x="60" y="265" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">15%</text>
+<rect x="200" y="104" width="440" height="40" rx="3" fill="#1c1410" stroke="#e0a055" stroke-width="1.5"/>
+<text x="420.0" y="129" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">큰 모델</text>
+<text x="654" y="130" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="start">2.0초</text>
+<rect x="200" y="166" width="88.0" height="40" rx="3" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="244.0" y="191" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">작은 모델</text>
+<rect x="288.0" y="166" width="22.0" height="40" rx="3" fill="#101820" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="324.0" y="192" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#55c555" text-anchor="start">0.5초</text>
+<rect x="200" y="228" width="88.0" height="40" rx="3" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="244.0" y="253" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">작은 모델</text>
+<rect x="288.0" y="228" width="22.0" height="40" rx="3" fill="#101820" stroke="#7ec8e3" stroke-width="1.5"/>
+<rect x="310.0" y="228" width="440" height="40" rx="3" fill="#1c1410" stroke="#e0a055" stroke-width="1.5"/>
+<text x="530.0" y="253" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">큰 모델</text>
+<text x="764.0" y="254" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="16" font-weight="600" fill="#e05555" text-anchor="start">2.5초</text>
+<text x="60" y="304" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">파란 칸이 검사다. 평균은 0.8초지만 실제로 0.8초를 기다리는 사용자는 없다.</text>
+</svg>

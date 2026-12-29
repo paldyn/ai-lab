@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320">
+<defs></defs>
+<rect width="880" height="320" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">구별되지 않는 차이로 판정하지 않는다</text>
+<text x="60" y="76" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">챔피언과의 정확도 차이 · 평가 10,000건 가운데 600건에서 답이 갈렸을 때</text>
+<rect x="60" y="120" width="235" height="90" rx="8" fill="#1c1010" stroke="#e05555" stroke-width="1.5"/>
+<text x="177.5" y="160.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">막는다</text>
+<text x="177.5" y="181.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="middle">챔피언보다 나쁘다</text>
+<rect x="295" y="120" width="290" height="90" rx="8" fill="#12161c" stroke="#555555" stroke-width="1.5"/>
+<text x="440.0" y="150.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">보류</text>
+<text x="440.0" y="171.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="middle">우연히 벌어질 수 있는 폭</text>
+<text x="440.0" y="191.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="middle">챔피언을 그대로 둔다</text>
+<rect x="585" y="120" width="235" height="90" rx="8" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="702.5" y="160.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">승격한다</text>
+<text x="702.5" y="181.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="middle">챔피언보다 낫다</text>
+<line x1="60" y1="234" x2="820" y2="234" stroke="#444444" stroke-width="1.5"/>
+<line x1="295" y1="228" x2="295" y2="240" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="295" y="260" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">−0.5%p</text>
+<line x1="440" y1="228" x2="440" y2="240" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="440" y="260" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">0</text>
+<line x1="585" y1="228" x2="585" y2="240" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="585" y="260" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">+0.5%p</text>
+<text x="60" y="298" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">평가 문항이 늘면 가운데 칸이 좁아진다. 네 배로 늘리면 폭이 절반이 된다.</text>
+</svg>

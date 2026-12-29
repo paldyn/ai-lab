@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="370" viewBox="0 0 880 370">
+<defs></defs>
+<rect width="880" height="370" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">검사기는 두 방향으로 틀린다</text>
+<text x="60" y="76" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">요청 1,000건 · 작은 모델의 정답률 82% · 승격률 20%</text>
+<text x="350" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">통과 800건</text>
+<text x="670" y="112" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">승격 200건</text>
+<text x="60" y="166" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="start">맞은 답</text>
+<text x="60" y="187" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">820건</text>
+<text x="60" y="262" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="start">틀린 답</text>
+<text x="60" y="283" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">180건</text>
+<rect x="200" y="130" width="300" height="80" rx="8" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="350.0" y="165.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">750건</text>
+<text x="350.0" y="186.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="middle">싸고 빠르게 끝났다</text>
+<rect x="520" y="130" width="300" height="80" rx="8" fill="#1c1410" stroke="#e0a055" stroke-width="1.5"/>
+<text x="670.0" y="165.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">70건</text>
+<text x="670.0" y="186.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="middle">돈과 시간만 더 썼다</text>
+<rect x="200" y="226" width="300" height="80" rx="8" fill="#1c1010" stroke="#e05555" stroke-width="1.5"/>
+<text x="350.0" y="261.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">50건</text>
+<text x="350.0" y="282.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="middle">틀린 답이 사용자에게 나갔다</text>
+<rect x="520" y="226" width="300" height="80" rx="8" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="670.0" y="261.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">130건</text>
+<text x="670.0" y="282.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="middle">큰 모델이 다시 풀었다</text>
+<text x="60" y="342" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">50건은 비교할 답이 없어 기록에 안 남는다. 통과한 요청에서도 표본을 뽑아야 보인다.</text>
+</svg>

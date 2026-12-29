@@ -40,7 +40,7 @@
   <rect x="706" y="232" width="108" height="46" rx="6" fill="#12261a" stroke="#55c555" stroke-width="1.5"/>
   <text x="760" y="259" font-size="13" fill="#e8e8e8" text-anchor="middle">답변</text>
 
-  <text x="60" y="312" font-size="13" fill="#888">정답 · 5단계 · 도구 3회 · 11,600토큰 · 둘째 걸음에서 도구를 잘못 골랐다</text>
+  <text x="60" y="312" font-size="13" fill="#888">정답 · 5단계 · 도구 2회 · 11,600토큰 · 둘째 걸음에서 도구를 잘못 골랐다</text>
 
   <line x1="60" y1="340" x2="820" y2="340" stroke="#333" stroke-width="1"/>
   <text x="60" y="368" font-size="13" fill="#e8e8e8">궤적을 안 보면 B가 왜 2.8배 비싼지, 다음에 또 그럴지 알 방법이 없다.</text>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="390" viewBox="0 0 880 390">
+<defs></defs>
+<rect width="880" height="390" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">합치면 안 보이고 나누면 보인다</text>
+<text x="60" y="76" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">도구 설명을 고치기 전과 고친 뒤의 실패율</text>
+<rect x="90" y="130" width="54" height="180" rx="3" fill="#12161c" stroke="#555555" stroke-width="1.5"/>
+<rect x="156" y="136" width="54" height="174" rx="3" fill="#12161c" stroke="#555555" stroke-width="1.5"/>
+<text x="117" y="121" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">30%</text>
+<text x="183" y="127" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">29%</text>
+<text x="150" y="336" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">전체</text>
+<rect x="285" y="202" width="54" height="108" rx="3" fill="#12161c" stroke="#555555" stroke-width="1.5"/>
+<rect x="351" y="262" width="54" height="48" rx="3" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="312" y="193" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">18%</text>
+<text x="378" y="253" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#55c555" text-anchor="middle">8%</text>
+<text x="345" y="336" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">인자 오류</text>
+<rect x="480" y="256" width="54" height="54" rx="3" fill="#12161c" stroke="#555555" stroke-width="1.5"/>
+<rect x="546" y="256" width="54" height="54" rx="3" fill="#12161c" stroke="#555555" stroke-width="1.5"/>
+<text x="507" y="247" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">9%</text>
+<text x="573" y="247" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">9%</text>
+<text x="540" y="336" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">멈춤 실패</text>
+<rect x="675" y="292" width="54" height="18" rx="3" fill="#12161c" stroke="#555555" stroke-width="1.5"/>
+<rect x="741" y="238" width="54" height="72" rx="3" fill="#1c1010" stroke="#e05555" stroke-width="1.5"/>
+<text x="702" y="283" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">3%</text>
+<text x="768" y="229" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e05555" text-anchor="middle">12%</text>
+<text x="735" y="336" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">도구 오선택</text>
+<line x1="60" y1="310" x2="820" y2="310" stroke="#444444" stroke-width="1.5"/>
+<line x1="258" y1="110" x2="258" y2="330" stroke="#444444" stroke-width="2" stroke-dasharray="4,4"/>
+<text x="60" y="366" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">묶음마다 왼쪽이 고치기 전, 오른쪽이 고친 뒤다. 전체는 1%p 차이인데 안에서는 두 갈래가 크게 움직였다.</text>
+</svg>

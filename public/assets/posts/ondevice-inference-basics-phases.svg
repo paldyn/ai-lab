@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320">
+<defs></defs>
+<rect width="880" height="320" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">입력이 길면 침묵이 길어진다</text>
+<text x="60" y="76" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">3B 모델 · 답 120토큰 · 초당 25토큰으로 생성</text>
+<text x="60" y="130" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="start">짧은 입력</text>
+<text x="60" y="150" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">200토큰</text>
+<rect x="220" y="110" width="24.8" height="46" rx="3" fill="#1c1410" stroke="#e0a055" stroke-width="1.5"/>
+<rect x="244.8" y="110" width="297.59999999999997" height="46" rx="3" fill="#101820" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="393.6" y="138" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">디코드 4.8초</text>
+<text x="554.4000000000001" y="138" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="start">5.2초</text>
+<text x="60" y="208" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="start">긴 입력</text>
+<text x="60" y="228" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">2,000토큰</text>
+<rect x="220" y="188" width="248" height="46" rx="3" fill="#1c1410" stroke="#e0a055" stroke-width="1.5"/>
+<rect x="468" y="188" width="297.59999999999997" height="46" rx="3" fill="#101820" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="344.0" y="216" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">프리필 4초</text>
+<text x="616.8" y="216" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">디코드 4.8초</text>
+<text x="777.6" y="216" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="start">8.8초</text>
+<text x="220" y="174" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">프리필 0.4초</text>
+<text x="60" y="282" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">글자가 흐르는 속도는 같다. 사용자가 느리다고 말하는 것은 주황색 구간이다.</text>
+</svg>

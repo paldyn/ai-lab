@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="390" viewBox="0 0 880 390">
+<defs><marker id="a55c555" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker><marker id="a7ec8e3" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="a9a9a9a" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#9a9a9a"/></marker><marker id="ae0a055" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e0a055"/></marker></defs>
+<rect width="880" height="390" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">도구를 부르는 대신 녹화를 돌려준다</text>
+<text x="60" y="76" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">한 번만 실제로 부르고, 평가는 몇 번이든 되풀이한다</text>
+<text x="60" y="136" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#7ec8e3" text-anchor="start">녹화할 때</text>
+<text x="60" y="236" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#55c555" text-anchor="start">평가할 때</text>
+<rect x="180" y="100" width="150" height="60" rx="8" fill="#101820" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="255.0" y="135.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">에이전트</text>
+<rect x="410" y="100" width="150" height="60" rx="8" fill="#1c1410" stroke="#e0a055" stroke-width="1.5"/>
+<text x="485.0" y="135.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">실제 도구</text>
+<rect x="650" y="100" width="170" height="60" rx="8" fill="#12161c" stroke="#555555" stroke-width="1.5"/>
+<text x="735.0" y="135.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">응답 저장</text>
+<rect x="180" y="200" width="150" height="60" rx="8" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="255.0" y="235.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">에이전트</text>
+<rect x="410" y="200" width="150" height="60" rx="8" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="485.0" y="235.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">가짜 도구</text>
+<rect x="410" y="300" width="150" height="60" rx="8" fill="#12161c" stroke="#555555" stroke-width="1.5"/>
+<text x="485.0" y="335.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">시험용 DB</text>
+<rect x="650" y="270" width="170" height="90" rx="8" fill="#12161c" stroke="#555555" stroke-width="1.5"/>
+<text x="735.0" y="300.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">기록만 남긴다</text>
+<text x="735.0" y="321.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="middle">쓰기 도구</text>
+<text x="735.0" y="341.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="middle">성공 응답을 돌려준다</text>
+<path d="M 330 130 L 410 130" fill="none" stroke="#7ec8e3" stroke-width="2" marker-end="url(#a7ec8e3)"/>
+<path d="M 560 130 L 650 130" fill="none" stroke="#e0a055" stroke-width="2" marker-end="url(#ae0a055)"/>
+<path d="M 330 230 L 410 230" fill="none" stroke="#55c555" stroke-width="2" marker-end="url(#a55c555)"/>
+<path d="M 735 160 L 735 216 L 560 216" fill="none" stroke="#55c555" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#a55c555)"/>
+<text x="612" y="204" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="middle">도구 이름 + 인자</text>
+<path d="M 485 260 L 485 300" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<text x="473" y="285" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="end">녹화에 없는 조회</text>
+<path d="M 560 244 L 605 244 L 605 315 L 650 315" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+</svg>
