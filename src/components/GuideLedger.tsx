@@ -49,8 +49,6 @@ import type {
   AnthropicLatency,
   Claim,
   ModelInfo,
-  OpenAiReasoning,
-  OpenAiSpeed,
   PlanFacet,
   Product,
   Role,
@@ -515,17 +513,9 @@ function RefHead({
 /**
  * 벤더 낱말 → 화면 낱말. 표에 없는 낱말은 타입(`ModelRating`)이 막습니다.
  *
- * **두 회사 다 「성능」·「속도」로 부릅니다**(2026-09-29). 처음에는 OpenAI를 벤더 말 그대로
- * 「추론」, Anthropic을 「성능 4종 중 1위」로 세웠는데, 한 화면에 서는 말이 제각각이라 무엇을
+ * 칩 이름은 「성능」·「속도」입니다(2026-09-29). 처음에는 「성능 4종 중 1위」로 세웠는데 무엇을
  * 견주는지가 먼저 안 읽혔습니다(「좀 더 직관적으로」). 벤더의 원래 낱말은 칩에 올리면 뜹니다.
  */
-const PERF_KO: Record<OpenAiReasoning, string> = {
-  Average: '보통',
-  High: '높음',
-  Higher: '매우 높음',
-  Highest: '최고',
-};
-const SPEED_KO: Record<OpenAiSpeed, string> = { Medium: '보통', Fast: '빠름', 'Very fast': '매우 빠름' };
 const LATENCY_KO: Record<AnthropicLatency, string> = {
   Slower: '느림',
   Moderate: '보통',
@@ -549,7 +539,7 @@ function Bar({ level, of }: { level: number; of: number }) {
 }
 
 /**
- * 등급 칩 하나 — 「성능 ▰▰▰▰▰ 최고」. 칩 전체가 그 등급이 실린 공식 페이지로 가는
+ * 등급 칩 하나 — 「성능 ▰▰▰▰ 1위」. 칩 전체가 그 등급이 실린 공식 페이지로 가는
  * 링크이고, 올리면 벤더의 원래 표기가 뜹니다(`title`). 링크 이름은 「모델 이름 + 화면 글자
  * 그대로 + 괄호 보충」 꼴입니다 — 음성 제어로 「성능」을 말해 누를 수 있어야 합니다(WCAG 2.5.3).
  */
@@ -590,37 +580,13 @@ function RateChip({
  * 회사가 매긴 성능 자리 — 이름 아래 칩 둘(2026-09-29). 열을 하나 더 세우면 이름 열이 또
  * 좁아집니다(641~1023px에서 이미 한 번 밟았습니다).
  *
- * - OpenAI: 성능 = API 모델 페이지의 REASONING(추론) 등급 다섯 칸, 속도 = SPEED 다섯 칸.
  * - Anthropic: 성능 = 현행 넷의 서열(1위가 네 칸 다 참), 속도 = 비교표의 상대 속도 네 칸.
  * - Google: 등급이 없어 소개 문장의 최상급 구절 칩 하나.
+ * - OpenAI: 없음 — 모델 페이지에서 등급이 사라져 2026-12-29에 걷었습니다.
  */
 function RatingLine({ model }: { model: ModelInfo }) {
   const r = model.rating;
   if (!r) return null;
-  if (r.kind === 'scale') {
-    return (
-      <p className="gl-model-rate">
-        <RateChip
-          model={model}
-          href={r.url}
-          name="성능"
-          level={r.reasoning.level}
-          of={5}
-          word={PERF_KO[r.reasoning.label]}
-          detail={`OpenAI 추론 등급 ${r.reasoning.label}, 5단계 중 ${r.reasoning.level}`}
-        />
-        <RateChip
-          model={model}
-          href={r.url}
-          name="속도"
-          level={r.speed.level}
-          of={5}
-          word={SPEED_KO[r.speed.label]}
-          detail={`OpenAI 속도 등급 ${r.speed.label}, 5단계 중 ${r.speed.level}`}
-        />
-      </p>
-    );
-  }
   if (r.kind === 'order') {
     return (
       <p className="gl-model-rate">

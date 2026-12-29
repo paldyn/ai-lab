@@ -342,6 +342,11 @@ const models: ModelInfo[] = [
 
   /* ── OpenAI ── */
   /*
+    **OpenAI 모델에는 등급(`rating`)을 안 답니다**(2026-12-29, 사람이 정했다). 모델 페이지 머리에 있던
+    REASONING · SPEED 등급이 2026-12-02부터 사라져 칩이 가리키는 페이지에 근거가 없다. 아래 주석들이 부르는
+    「Reasoning Highest · Speed Fast」는 그때 본 기록이다.
+  */
+  /*
     **GPT-6.3 Astra**(2026-12-15에 더했다, 2026-12-11 출시). API 변경 기록 Dec 11 「GPT-6.3 Astra is available in
     the Responses API and Chat Completions for complex coding, visual design, and research.」, ChatGPT 릴리스 노트
     2026-12-11 「Open Work and choose GPT-6.3 Astra from the model picker. In Codex, choose the model in the app or
@@ -388,12 +393,6 @@ const models: ModelInfo[] = [
       text: '코딩과 컴퓨터 사용, 문서 편집에',
       url: 'https://developers.openai.com/api/docs/models/gpt-6.2-astra',
     },
-    rating: {
-      kind: 'scale',
-      reasoning: { level: 5, label: 'Highest' },
-      speed: { level: 4, label: 'Fast' },
-      url: 'https://developers.openai.com/api/docs/models/gpt-6.2-astra',
-    },
     current: true,
     sourceUrl: 'https://developers.openai.com/api/docs/models/gpt-6.2-astra',
   },
@@ -406,12 +405,6 @@ const models: ModelInfo[] = [
     useWhen: {
       text: '지능과 비용의 균형이 필요한 일에',
       url: 'https://developers.openai.com/api/docs/models',
-    },
-    rating: {
-      kind: 'scale',
-      reasoning: { level: 5, label: 'Highest' },
-      speed: { level: 4, label: 'Fast' },
-      url: 'https://developers.openai.com/api/docs/models/gpt-6.2-sol',
     },
     current: true,
     sourceUrl: 'https://developers.openai.com/api/docs/models/gpt-6.2-sol',
@@ -436,12 +429,6 @@ const models: ModelInfo[] = [
       text: '복잡한 코딩과 컴퓨터 사용, 전문 업무에',
       url: 'https://developers.openai.com/api/docs/models/gpt-6.1-sol',
     },
-    rating: {
-      kind: 'scale',
-      reasoning: { level: 5, label: 'Highest' },
-      speed: { level: 4, label: 'Fast' },
-      url: 'https://developers.openai.com/api/docs/models/gpt-6.1-sol',
-    },
     current: true,
     sourceUrl: 'https://developers.openai.com/api/docs/models/gpt-6.1-sol',
   },
@@ -462,12 +449,6 @@ const models: ModelInfo[] = [
       text: '글쓰기·시각 이해·컴퓨터 사용에',
       url: 'https://learn.chatgpt.com/docs/models',
     },
-    rating: {
-      kind: 'scale',
-      reasoning: { level: 5, label: 'Highest' },
-      speed: { level: 4, label: 'Fast' },
-      url: 'https://developers.openai.com/api/docs/models/gpt-6.1-terra',
-    },
     current: true,
     sourceUrl: 'https://developers.openai.com/api/docs/models/gpt-6.1-terra',
   },
@@ -485,12 +466,6 @@ const models: ModelInfo[] = [
     apiId: 'gpt-6-astra',
     useWhen: {
       text: '복잡한 추론·코딩과 컴퓨터 사용, 조사·문서 작성에',
-      url: 'https://developers.openai.com/api/docs/models/gpt-6-astra',
-    },
-    rating: {
-      kind: 'scale',
-      reasoning: { level: 5, label: 'Highest' },
-      speed: { level: 4, label: 'Fast' },
       url: 'https://developers.openai.com/api/docs/models/gpt-6-astra',
     },
     current: true,
@@ -519,12 +494,6 @@ const models: ModelInfo[] = [
       text: '복잡한 코딩·에이전트 워크플로에',
       url: 'https://developers.openai.com/api/docs/models/gpt-6-sol',
     },
-    rating: {
-      kind: 'scale',
-      reasoning: { level: 5, label: 'Highest' },
-      speed: { level: 4, label: 'Fast' },
-      url: 'https://developers.openai.com/api/docs/models/gpt-6-sol',
-    },
     current: true,
     sourceUrl: 'https://developers.openai.com/api/docs/models/gpt-6-sol',
   },
@@ -537,12 +506,6 @@ const models: ModelInfo[] = [
     useWhen: {
       text: '비용에 민감한 대량 작업에',
       url: 'https://developers.openai.com/api/docs/models',
-    },
-    rating: {
-      kind: 'scale',
-      reasoning: { level: 3, label: 'High' },
-      speed: { level: 4, label: 'Fast' },
-      url: 'https://developers.openai.com/api/docs/models/gpt-6-luna',
     },
     current: true,
     sourceUrl: 'https://developers.openai.com/api/docs/models/gpt-6-luna',
@@ -562,12 +525,6 @@ const models: ModelInfo[] = [
       text: '복잡한 전문 업무에(5.6의 대표 모델)',
       url: 'https://developers.openai.com/api/docs/models',
     },
-    rating: {
-      kind: 'scale',
-      reasoning: { level: 5, label: 'Highest' },
-      speed: { level: 4, label: 'Fast' },
-      url: 'https://developers.openai.com/api/docs/models/gpt-5.6-sol',
-    },
     current: true,
     sourceUrl: 'https://developers.openai.com/api/docs/models',
   },
@@ -581,12 +538,6 @@ const models: ModelInfo[] = [
       text: '지능과 비용의 균형이 필요한 일에',
       url: 'https://developers.openai.com/api/docs/models',
     },
-    rating: {
-      kind: 'scale',
-      reasoning: { level: 4, label: 'Higher' },
-      speed: { level: 4, label: 'Fast' },
-      url: 'https://developers.openai.com/api/docs/models/gpt-5.6-terra',
-    },
     current: true,
     sourceUrl: 'https://developers.openai.com/api/docs/models',
   },
@@ -599,12 +550,6 @@ const models: ModelInfo[] = [
     useWhen: {
       text: '비용에 민감한 대량 작업에',
       url: 'https://developers.openai.com/api/docs/models',
-    },
-    rating: {
-      kind: 'scale',
-      reasoning: { level: 3, label: 'High' },
-      speed: { level: 4, label: 'Fast' },
-      url: 'https://developers.openai.com/api/docs/models/gpt-5.6-luna',
     },
     current: true,
     sourceUrl: 'https://developers.openai.com/api/docs/models',
@@ -635,12 +580,6 @@ const models: ModelInfo[] = [
     apiId: 'gpt-oss-120b',
     useWhen: {
       text: '자유롭게 고쳐 쓰고 상업적으로 배포할 일에',
-      url: 'https://developers.openai.com/api/docs/models/gpt-oss-120b',
-    },
-    rating: {
-      kind: 'scale',
-      reasoning: { level: 4, label: 'Higher' },
-      speed: { level: 3, label: 'Medium' },
       url: 'https://developers.openai.com/api/docs/models/gpt-oss-120b',
     },
     current: true,

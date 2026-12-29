@@ -355,8 +355,7 @@ export const guideProducts: Product[] = [
       **2026-10-15에 GPT-5.5를 뺐습니다** — 「Effective October 14, 2026, at noon PDT (19:00 UTC),
       GPT-5.5 retires from Codex for users signed in with ChatGPT.」 API 키로 로그인한 Codex에는
       남지만, GPT-5.4를 뺄 때와 같이 ChatGPT 로그인 기준으로 적습니다.
-      **차례는 회사 등급입니다** — API 모델 페이지의 추론 등급이 높은 것부터, 같으면 세대가
-      새것부터, 같은 세대 안에서는 단가가 높은 것부터(GPT-6 Astra $10 > GPT-6 Sol $2).
+      **차례는 세대가 새것부터입니다**(추론 등급은 2026-12-29에 등급 칩과 함께 걷었습니다) — 같은 세대 안에서는 단가가 높은 것부터(GPT-6 Astra $10 > GPT-6 Sol $2).
       ChatGPT Work도 같은 차례입니다.
 
       learn.chatgpt.com/codex/models(→ /docs/models). 근거는 각 모델 카드의 표면 행입니다 —

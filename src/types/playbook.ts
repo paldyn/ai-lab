@@ -223,7 +223,7 @@ export interface ModelInfo {
    * 있으니까」에 답한 자리이고, `useWhen`처럼 **등록부**입니다 — 수가 아니라 회사가 그
    * 모델을 줄 세운 자리라 값이 틀리는 것이 아니라 라인업이 바뀔 때 자리가 바뀝니다.
    *
-   * **회사마다 매기는 방식이 달라 모양이 셋이고, 회사끼리는 못 견줍니다.** 화면이 캡션으로
+   * **회사마다 매기는 방식이 달라 모양이 둘이고, 회사끼리는 못 견줍니다.** 화면이 캡션으로
    * 그렇게 말합니다. 벤치마크 수치를 안 쓴 이유는 판(버전)이 회사·모델마다 달라 같은 표에
    * 못 세우고, 벤치마크 순위가 회사 서열과 어긋나기도 해서입니다(Terminal-Bench 4.0에서
    * Sonnet 5.5 > Opus 5.5 > Fable 5.1).
@@ -236,26 +236,18 @@ export interface ModelInfo {
 /**
  * 회사가 제 모델에 매긴 성능 자리. 모양이 회사마다 다릅니다.
  *
- * - `scale` — **OpenAI**. API 모델 페이지 머리의 추론·속도 등급(아이콘 개수 + 낱말).
- *   OpenAI는 채운 아이콘만 그리고 「N of 5」를 안 적습니다 — 다섯 단계는 여러 모델
- *   페이지를 대조해 얻은 것입니다(Average 2 · High 3 · Higher 4 · Highest 5, Medium 3 ·
- *   Fast 4 · Very fast 5). 추론 모델이 아니면 페이지가 Reasoning 대신 Intelligence라
- *   적습니다.
  * - `order` — **Anthropic**. 등급이 없고, 현행 모델을 「싼 것·약한 것부터」 줄 세운 문장이
  *   있습니다(`rank`/`of`, 1이 가장 강함). 속도는 모델 비교표의 Comparative latency 네 단계.
  * - `phrase` — **Google**. 등급도 서열도 없어, 소개 문장의 **최상급 한 구절**만 옮깁니다
  *   (「Our most intelligent Flash model」 → 「가장 똑똑한 Flash」). 최상급이 없으면 안 답니다.
  *
- * 낱말(`label`·`speed`)은 **벤더의 영어 그대로** 담고 화면이 한국어로 옮깁니다 — 옮김 표는
+ * **OpenAI는 없습니다**(2026-12-29에 걷었습니다). 모델 페이지 머리의 추론·속도 등급이
+ * 2026-12-02부터 사라져 근거가 없어졌습니다.
+ *
+ * 낱말(`speed`)은 **벤더의 영어 그대로** 담고 화면이 한국어로 옮깁니다 — 옮김 표는
  * `GuideLedger.tsx`에 있고, 표에 없는 낱말이 들어오면 타입이 막습니다.
  */
 export type ModelRating =
-  | {
-      kind: 'scale';
-      reasoning: { level: 1 | 2 | 3 | 4 | 5; label: OpenAiReasoning };
-      speed: { level: 1 | 2 | 3 | 4 | 5; label: OpenAiSpeed };
-      url: string;
-    }
   | {
       kind: 'order';
       /** 1이 가장 강합니다. */
@@ -269,8 +261,6 @@ export type ModelRating =
     }
   | { kind: 'phrase'; text: string; url: string };
 
-export type OpenAiReasoning = 'Average' | 'High' | 'Higher' | 'Highest';
-export type OpenAiSpeed = 'Medium' | 'Fast' | 'Very fast';
 export type AnthropicLatency = 'Slower' | 'Moderate' | 'Fast' | 'Fastest';
 
 /**

@@ -177,31 +177,13 @@ describe('AI 가이드 — 주장', () => {
   });
 
   /*
-    **OpenAI 등급의 낱말과 단계가 짝이 맞는다**(2026-09-29). OpenAI는 채운 아이콘만 그려
-    단계 수를 안 적고, 우리는 여러 모델 페이지를 대조해 다섯 단계로 세웠다. 낱말과 점 수가
-    어긋나면(「Highest」인데 점 넷) 화면의 점과 글자가 서로 다른 말을 한다.
-  */
-  it('OpenAI 등급의 낱말과 단계가 짝이 맞는다', () => {
-    const REASONING = { Average: 2, High: 3, Higher: 4, Highest: 5 } as const;
-    const SPEED = { Medium: 3, Fast: 4, 'Very fast': 5 } as const;
-    const bad = guideModels.flatMap((m) =>
-      m.rating?.kind === 'scale' &&
-      (REASONING[m.rating.reasoning.label] !== m.rating.reasoning.level ||
-        SPEED[m.rating.speed.label] !== m.rating.speed.level)
-        ? [m.id]
-        : [],
-    );
-    expect(bad).toEqual([]);
-  });
-
-  /*
-    **등급의 모양은 회사를 따른다**(2026-09-29) — OpenAI는 점 척도(`scale`), Anthropic은
-    서열(`order`), Google은 소개 구절(`phrase`). 회사마다 매기는 방식이 달라 모양을 갈랐는데,
+    **등급의 모양은 회사를 따른다**(2026-09-29) — Anthropic은 서열(`order`), Google은
+    소개 구절(`phrase`), OpenAI는 없다(2026-12-29에 걷었다 — 모델 페이지에서 등급이 사라졌다). 회사마다 매기는 방식이 달라 모양을 갈랐는데,
     한 회사 안에서 모양이 섞이면 같은 목록에 두 잣대가 선다. 그리고 Anthropic 서열은 현행
     모델끼리 자리가 겹치지 않고 `of` 안에 든다.
   */
   it('등급의 모양이 회사를 따르고 Anthropic 서열이 겹치지 않는다', () => {
-    const KIND = { openai: 'scale', anthropic: 'order', google: 'phrase' } as const;
+    const KIND = { openai: null, anthropic: 'order', google: 'phrase' } as const;
     const wrongKind = guideModels
       .filter((m) => m.rating && m.rating.kind !== KIND[m.vendorId])
       .map((m) => m.id);
