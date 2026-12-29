@@ -3,16 +3,19 @@ import type { CheckEntry } from '../../types/playbook';
 /**
  * 2026-12-29에 연 공식 페이지들 — 값 갱신 루틴(`GUIDE-REFRESH-ROUTINE.md`). **세 회사 페이지가 다
  * 열렸습니다**(curl 200, `.md`·`.md.txt` 원고 위주). 표 칸이 여러 줄로 갈리는 곳(Gemini 가격 표의 Carbon ·
- * Hydrogen 행, Gemini 모델 페이지의 토큰 한도 칸, `learn.chatgpt.com/docs/pricing`의 GPT-6 Astra 행)은 그 행·칸의
+ * Hydrogen 행, Gemini 모델 페이지의 토큰 한도 칸, `learn.chatgpt.com/docs/pricing`의 GPT-6.3 Astra 행)은 그 행·칸의
  * 글자를 화면에 서는 대로 옮겼습니다.
  *
- * **101줄이고 바뀐 값은 하나입니다**(`gemini-4-argon-token-price`). 나머지 100줄은 그대로입니다 — 지난 로그(12-24)의 줄이 오늘 받은 페이지에 그대로 있는지 하나씩 대조했습니다.
+ * **101줄이고 바뀐 값은 둘입니다**(`gemini-4-argon-token-price` · `chatgpt-astra-limit`). 나머지 99줄은 그대로입니다 — 지난 로그(12-24)의 줄이 오늘 받은 페이지에 그대로 있는지 하나씩 대조했습니다.
  *
  * - `gemini-ai-plus-usage` · `gemini-ai-pro-usage` · `gemini-ai-ultra-usage` · `gemini-ai-ultra-20x-usage`를 **다시
  *   확인했습니다** — 12-24에 출처를 도움말 16275805로 옮긴 뒤 첫 로그입니다. 요금제마다 한 줄로 적혀 있습니다.
  * - `gemini-4-argon-token-price`를 **`null`로 내렸습니다** — 단가 표에 Argon 절이 없습니다(12-22부터). 모델 페이지는
  *   요청이 Carbon 단가로 라우팅된다고 적습니다. 아침 확인에서는 사람에게 넘겼고, 같은 날 사람이 내리기로 정해
  *   페이지를 다시 열어 보고 이 줄을 더했습니다.
+ * - `chatgpt-astra-limit`의 **잣대를 GPT-6 Astra에서 GPT-6.3 Astra로 옮겼습니다**(같은 날 사람이 정했습니다). 벤더가
+ *   한도를 바꾼 것이 아니라 보는 행이 바뀐 것입니다 — 페이지를 다시 열어 보니 6 Astra 행은 「5-45」 그대로이고 6.3
+ *   Astra 행이 「18-150」입니다.
  * - Gemini 가격 원고에 Gemini 3.7 Flash · 2.5 Pro · 2.5 Flash 절이 여전히 없습니다. 세 단가는 `null` 그대로입니다.
  * - Gemini 3.8 Flash · 3.6 Flash는 예고대로 2027-01-01에 $1.50 / $7.50이 됩니다. 그날부터 두 값을 갈아야 합니다.
  *
@@ -328,8 +331,9 @@ const entries: CheckEntry[] = [
   },
   {
     claimId: 'chatgpt-astra-limit',
-    result: '그대로',
-    excerpt: 'GPT-6 Astra\t5-45\t5-45',
+    result: '바뀜',
+    changedTo: '18~150회(추정) — 잣대를 GPT-6.3 Astra 행으로 옮겼다',
+    excerpt: 'GPT-6.3 Astra\t18-150\t18-150',
   },
   {
     claimId: 'chatgpt-pro-5x-astra-limit',

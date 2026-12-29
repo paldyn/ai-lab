@@ -492,7 +492,7 @@ export const playbookClaims: Claim[] = [
     /*
       달러가 한 줄에 적힌 곳이 발표 글뿐이다 — 요금 페이지 카드는 「$8」과 「/month」가 두 줄이고
       한국에서 「₩13,000」으로 그려지며, Go 도움말은 값을 안 적는다. **사용량 칸은 안 세운다** —
-      Plus · Pro가 쓰는 잣대(Work·Codex의 GPT-6 Astra)에 Go 열이 없고, Go 도움말의 「Free and Go
+      Plus · Pro가 쓰는 잣대(Work·Codex의 GPT-6.3 Astra)에 Go 열이 없고, Go 도움말의 「Free and Go
       users both have unlimited everyday text chats.」는 Free와 같다는 말이라 견줄 값이 아니다.
     */
     value: '월 $8',
@@ -711,15 +711,19 @@ export const playbookClaims: Claim[] = [
     id: 'chatgpt-astra-limit',
     subject: { kind: 'vendor', id: 'openai' },
     topic: 'limit',
-    statement: 'ChatGPT Plus의 GPT-6 Astra 사용량(Work·Codex, 5시간당)',
+    statement: 'ChatGPT Plus의 GPT-6.3 Astra 사용량(Work·Codex, 5시간당)',
     /*
       **이름을 고쳤다**(2026-09-29). 요금 페이지의 사용량 표는 Chat이 아니라 Work·Codex의
       「local messages per five-hour period」 **추정치**다(「These estimates are not fixed
       message limits」). Plus의 Chat에는 Astra가 없다 — 도움말 「Plus includes Astra in Work
-      and Codex, but not GPT-6 Pro in Chat.」 표의 Plus 칸이 「5-45」라 범위 그대로 싣고
+      and Codex, but not GPT-6 Pro in Chat.」 표의 Plus 칸이 범위라 그대로 싣고
       추정이라고 붙인다. 주간 한도가 따로 걸릴 수 있다(「Weekly limits may also apply.」).
+
+      **잣대를 GPT-6.3 Astra로 옮겼다**(2026-12-29, 사람이 정했다). 그 전에는 GPT-6 Astra 행(「5-45」)이었는데
+      대표 모델이 6.3으로 바뀌었다. 한도가 는 것이 아니라 보는 행이 바뀐 것이다(6 Astra 행은 그대로 「5-45」).
+      Pro 셋은 모델을 안 가리는 문장이 근거라 이름만 함께 옮겼다.
     */
-    value: '5~45회(추정)',
+    value: '18~150회(추정)',
     planCell: { plan: 'ChatGPT Plus', facet: 'usage', note: 'Astra · Work·Codex 5시간당' },
     tier: 'vendor',
     volatility: 'limit',
@@ -729,7 +733,7 @@ export const playbookClaims: Claim[] = [
     id: 'chatgpt-pro-5x-astra-limit',
     subject: { kind: 'vendor', id: 'openai' },
     topic: 'limit',
-    statement: 'ChatGPT Pro 100의 GPT-6 Astra 사용량(Work·Codex, 5시간당)',
+    statement: 'ChatGPT Pro 100의 GPT-6.3 Astra 사용량(Work·Codex, 5시간당)',
     /*
       2026-09-29까지는 Plus와 같은 표 행의 Pro 5x 칸(「25-225」)이었다. **2026-10-01에 표에서 Pro 열이
       사라졌다** — 표 위 문장이 「The estimates below show local messages per five-hour period for Plus
@@ -748,7 +752,7 @@ export const playbookClaims: Claim[] = [
     id: 'chatgpt-pro-20x-astra-limit',
     subject: { kind: 'vendor', id: 'openai' },
     topic: 'limit',
-    statement: 'ChatGPT Pro 200의 GPT-6 Astra 사용량(Work·Codex, 5시간당)',
+    statement: 'ChatGPT Pro 200의 GPT-6.3 Astra 사용량(Work·Codex, 5시간당)',
     value: '5시간 한도 없음',
     planCell: { plan: 'ChatGPT Pro 200', facet: 'usage', note: 'Astra · Work·Codex 5시간당' },
     tier: 'vendor',
@@ -759,7 +763,7 @@ export const playbookClaims: Claim[] = [
     id: 'chatgpt-pro-500-astra-limit',
     subject: { kind: 'vendor', id: 'openai' },
     topic: 'limit',
-    statement: 'ChatGPT Pro 500의 GPT-6 Astra 사용량(Work·Codex, 5시간당)',
+    statement: 'ChatGPT Pro 500의 GPT-6.3 Astra 사용량(Work·Codex, 5시간당)',
     value: '5시간 한도 없음',
     planCell: { plan: 'ChatGPT Pro 500', facet: 'usage', note: 'Astra · Work·Codex 5시간당' },
     tier: 'vendor',
