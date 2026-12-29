@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <defs></defs>
+  <rect x="0" y="0" width="880" height="400" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">종료 신호부터 마지막 토큰까지</text>
+  <text x="60" y="72" font-size="13" font-weight="400" fill="#888" text-anchor="start">유예 시간 135초. 가장 긴 생성을 120초로 본다. 가로축은 어림이다.</text>
+  <text x="60" y="140" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">새 요청</text>
+  <rect x="170" y="120" width="23.3333" height="32" rx="3" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="203.333" y="141" font-size="12" font-weight="400" fill="#888" text-anchor="start">5초. 목록에서 빠질 때까지 오는 것은 받는다</text>
+  <text x="60" y="196" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">하던 생성</text>
+  <rect x="170" y="176" width="583.333" height="32" rx="6" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="461.667" y="197" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">가장 긴 답변도 끝까지 보낸다</text>
+  <text x="60" y="252" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">기본값 30초</text>
+  <rect x="170" y="232" width="140" height="32" rx="6" fill="#3a1c1e" stroke="#e05555" stroke-width="1.5"/>
+  <text x="320" y="253" font-size="12" font-weight="400" fill="#e05555" text-anchor="start">여기서 강제 종료된다. 30초 넘게 걸리는 답변은 잘린다</text>
+  <line x1="170" y1="300" x2="800" y2="300" stroke="#444" stroke-width="1.5"/>
+  <line x1="170" y1="294" x2="170" y2="306" stroke="#888" stroke-width="2"/>
+  <text x="170" y="324" font-size="12" font-weight="400" fill="#888" text-anchor="middle">0초</text>
+  <line x1="193.333" y1="294" x2="193.333" y2="306" stroke="#888" stroke-width="2"/>
+  <line x1="310" y1="294" x2="310" y2="306" stroke="#888" stroke-width="2"/>
+  <text x="310" y="324" font-size="12" font-weight="400" fill="#888" text-anchor="middle">30초</text>
+  <line x1="753.333" y1="294" x2="753.333" y2="306" stroke="#888" stroke-width="2"/>
+  <text x="753.333" y="324" font-size="12" font-weight="400" fill="#888" text-anchor="middle">125초</text>
+  <line x1="800" y1="294" x2="800" y2="306" stroke="#888" stroke-width="2"/>
+  <text x="800" y="324" font-size="12" font-weight="400" fill="#888" text-anchor="middle">135초</text>
+  <text x="197.333" y="290" font-size="12" font-weight="400" fill="#888" text-anchor="start">5초에 종료 신호</text>
+  <text x="60" y="366" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">쉬는 시간 5초 + 가장 긴 생성 120초 + 여유 10초 = 135초</text>
+</svg>

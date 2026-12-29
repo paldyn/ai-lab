@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <defs></defs>
+  <rect x="0" y="0" width="880" height="360" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">CPU는 쪽지만 넣고 지나간다</text>
+  <text x="60" y="72" font-size="13" font-weight="400" fill="#888" text-anchor="start">행렬 곱 세 번을 시킨 뒤의 시간. 길이는 예시다.</text>
+  <text x="60" y="135" font-size="15" font-weight="700" fill="#7ec8e3" text-anchor="start">CPU</text>
+  <text x="60" y="205" font-size="15" font-weight="700" fill="#55c555" text-anchor="start">GPU</text>
+  <rect x="130" y="114" width="30" height="34" rx="6" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="145" y="135.68" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">1</text>
+  <rect x="164" y="114" width="30" height="34" rx="6" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="179" y="135.68" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">2</text>
+  <rect x="198" y="114" width="30" height="34" rx="6" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="213" y="135.68" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">3</text>
+  <rect x="190" y="184" width="184" height="34" rx="6" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="282" y="205.68" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">곱셈 1</text>
+  <rect x="380" y="184" width="184" height="34" rx="6" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="472" y="205.68" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">곱셈 2</text>
+  <rect x="570" y="184" width="184" height="34" rx="6" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="662" y="205.68" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">곱셈 3</text>
+  <rect x="232" y="114" width="532" height="34" rx="6" fill="#141414" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="498" y="136" font-size="13" font-weight="400" fill="#888" text-anchor="middle">synchronize()로 기다린다</text>
+  <line x1="232" y1="160" x2="232" y2="240" stroke="#e05555" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="238" y="256" font-size="12" font-weight="400" fill="#e05555" text-anchor="start">여기서 시각을 찍으면</text>
+  <text x="238" y="274" font-size="12" font-weight="400" fill="#e05555" text-anchor="start">쪽지를 쓴 시간만 잰다</text>
+  <line x1="764" y1="160" x2="764" y2="240" stroke="#55c555" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="764" y="256" font-size="12" font-weight="400" fill="#55c555" text-anchor="middle">여기서 찍어야</text>
+  <text x="764" y="274" font-size="12" font-weight="400" fill="#55c555" text-anchor="middle">계산한 시간이다</text>
+  <text x="60" y="324" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">loss.item()이나 print(loss)도 CPU를 이렇게 세운다. 반복문 안에 있으면 스텝마다 선다.</text>
+</svg>

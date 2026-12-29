@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <defs></defs>
+  <rect x="0" y="0" width="880" height="360" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">이웃이 바빠지면 토큰 간격이 얼마나 느는가</text>
+  <text x="60" y="72" font-size="13" font-weight="400" fill="#888" text-anchor="start">혼자 돌 때 15밀리초인 모델. 앞에서 셈한 어림값이고 실제 값은 카드에서 잰다.</text>
+  <text x="60" y="137" font-size="15" font-weight="600" fill="#c98a55" text-anchor="start">시분할</text>
+  <rect x="200" y="112" width="480" height="38" rx="4" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <text x="692" y="136" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">30밀리초 · 두 배</text>
+  <text x="60" y="193" font-size="15" font-weight="600" fill="#7ec8e3" text-anchor="start">MPS</text>
+  <rect x="200" y="168" width="256" height="38" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <rect x="456" y="168" width="192" height="38" rx="4" fill="#0f1a20" stroke="#7ec8e3" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="660" y="192" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">커널이 겹치는 정도에 따라</text>
+  <text x="60" y="249" font-size="15" font-weight="600" fill="#55c555" text-anchor="start">MIG</text>
+  <rect x="200" y="224" width="248" height="38" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="460" y="248" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">거의 그대로</text>
+  <line x1="440" y1="98" x2="440" y2="280" stroke="#e8e8e8" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="440" y="296" font-size="12" font-weight="400" fill="#888" text-anchor="middle">혼자 돌 때 15밀리초</text>
+  <text x="60" y="334" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">결정에 쓸 것은 이 비율이다. 이웃을 붙이기 전과 뒤에 p95를 재서 나눈다.</text>
+</svg>

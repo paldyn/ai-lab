@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="340" viewBox="0 0 880 340" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <defs><marker id="project-deploy-d" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+  <rect x="0" y="0" width="880" height="340" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">자리 일곱, 줄 스물하나, 그 뒤는 거절</text>
+  <text x="60" y="72" font-size="13" font-weight="400" fill="#888" text-anchor="start">API 서버 한 대가 요청을 받는 모습. 요청 하나에 10초가 걸린다고 본다.</text>
+  <text x="60" y="112" font-size="14" font-weight="600" fill="#55c555" text-anchor="start">처리 중 7</text>
+  <rect x="60" y="126" width="16" height="44" rx="3" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="82" y="126" width="16" height="44" rx="3" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="104" y="126" width="16" height="44" rx="3" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="126" y="126" width="16" height="44" rx="3" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="148" y="126" width="16" height="44" rx="3" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="170" y="126" width="16" height="44" rx="3" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="192" y="126" width="16" height="44" rx="3" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="250" y="112" font-size="14" font-weight="600" fill="#c98a55" text-anchor="start">기다리는 중 21</text>
+  <rect x="250" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="269" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="288" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="307" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="326" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="345" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="364" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="383" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="402" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="421" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="440" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="459" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="478" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="497" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="516" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="535" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="554" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="573" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="592" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="611" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <rect x="630" y="126" width="13" height="44" rx="3" fill="#33270f" stroke="#c98a55" stroke-width="1.5"/>
+  <text x="690" y="112" font-size="14" font-weight="600" fill="#e05555" text-anchor="start">스물두 번째부터</text>
+  <rect x="690" y="126" width="130" height="44" rx="6" fill="#3a1c1e" stroke="#e05555" stroke-width="1.5"/>
+  <text x="755" y="152.68" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">503 바로 거절</text>
+  <line x1="370" y1="200" x2="370" y2="174" stroke="#888" stroke-width="2" marker-end="url(#project-deploy-d)"/>
+  <text x="370" y="218" font-size="12" font-weight="400" fill="#888" text-anchor="middle">10초 뒤 시작</text>
+  <line x1="503" y1="200" x2="503" y2="174" stroke="#888" stroke-width="2" marker-end="url(#project-deploy-d)"/>
+  <text x="503" y="218" font-size="12" font-weight="400" fill="#888" text-anchor="middle">20초 뒤</text>
+  <line x1="636" y1="200" x2="636" y2="174" stroke="#888" stroke-width="2" marker-end="url(#project-deploy-d)"/>
+  <text x="636" y="218" font-size="12" font-weight="400" fill="#888" text-anchor="middle">30초 뒤</text>
+  <text x="60" y="264" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">14를 넘으면 준비 신호를 내려 새 요청을 옆 서버로 보내고, 21이 차면 그 자리에서 거절한다.</text>
+  <text x="60" y="288" font-size="12" font-weight="400" fill="#888" text-anchor="start">줄의 끝에 선 사람이 기다리는 시간이 곧 상한을 정하는 기준이다.</text>
+</svg>

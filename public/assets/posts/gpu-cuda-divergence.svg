@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <defs></defs>
+  <rect x="0" y="0" width="880" height="400" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">한 스레드만 달라도 두 갈래를 다 돈다</text>
+  <text x="60" y="72" font-size="13" font-weight="400" fill="#888" text-anchor="start">워프의 서른두 칸 가운데 여덟을 그렸다. 색이 찬 칸만 그 순간에 일한다.</text>
+  <text x="60" y="112" font-size="15" font-weight="600" fill="#55c555" text-anchor="start">모두 같은 쪽으로 갈 때</text>
+  <text x="60" y="145" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="start">이쪽 갈래</text>
+  <rect x="250" y="126" width="36" height="28" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="294" y="126" width="36" height="28" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="338" y="126" width="36" height="28" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="382" y="126" width="36" height="28" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="426" y="126" width="36" height="28" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="470" y="126" width="36" height="28" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="514" y="126" width="36" height="28" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="558" y="126" width="36" height="28" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="630" y="145" font-size="13" font-weight="400" fill="#55c555" text-anchor="start">한 번이면 끝난다</text>
+  <text x="60" y="204" font-size="15" font-weight="600" fill="#e05555" text-anchor="start">하나가 다른 쪽으로 갈 때</text>
+  <text x="60" y="237" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="start">먼저 이쪽 갈래</text>
+  <rect x="250" y="218" width="36" height="28" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="294" y="218" width="36" height="28" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="338" y="218" width="36" height="28" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="382" y="218" width="36" height="28" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="426" y="218" width="36" height="28" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="470" y="218" width="36" height="28" rx="4" fill="#0f0f0f" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <rect x="514" y="218" width="36" height="28" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="558" y="218" width="36" height="28" rx="4" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="60" y="275" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="start">그다음 저쪽 갈래</text>
+  <rect x="250" y="256" width="36" height="28" rx="4" fill="#0f0f0f" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <rect x="294" y="256" width="36" height="28" rx="4" fill="#0f0f0f" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <rect x="338" y="256" width="36" height="28" rx="4" fill="#0f0f0f" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <rect x="382" y="256" width="36" height="28" rx="4" fill="#0f0f0f" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <rect x="426" y="256" width="36" height="28" rx="4" fill="#0f0f0f" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <rect x="470" y="256" width="36" height="28" rx="4" fill="#3a1c1e" stroke="#e05555" stroke-width="1.5"/>
+  <rect x="514" y="256" width="36" height="28" rx="4" fill="#0f0f0f" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <rect x="558" y="256" width="36" height="28" rx="4" fill="#0f0f0f" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="630" y="237" font-size="13" font-weight="400" fill="#888" text-anchor="start">한 칸이 기다리고</text>
+  <text x="630" y="275" font-size="13" font-weight="400" fill="#e05555" text-anchor="start">일곱 칸이 기다린다</text>
+  <text x="60" y="330" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">갈림길이 있어서가 아니라 한 워프 안에서 섞여서 느려진다.</text>
+  <text x="60" y="354" font-size="12" font-weight="400" fill="#888" text-anchor="start">서른둘이 통째로 한쪽으로 가면 다른 갈래는 돌지 않는다.</text>
+</svg>

@@ -1,6 +1,6 @@
 ---
 title: "GPU와 CUDA: 딥러닝 연산의 심장을 이해하다"
-description: "CPU와 GPU의 구조적 차이, CUDA 프로그래밍 모델, PyTorch에서의 GPU 활용, 메모리 계층 구조를 딥러닝 관점에서 완전 정복한다."
+description: "GPU가 왜 빠르고 언제 느린지를 SM과 워프, 메모리 계층, 비동기 실행으로 따라갑니다. 시간 재는 법, 혼합 정밀도, 메모리 지표 읽기와 자주 만나는 CUDA 오류까지 정리합니다."
 author: "PALDYN Team"
 pubDate: "2026-05-29"
 category: "ml-ops"
@@ -9,286 +9,223 @@ tags: ["GPU", "CUDA", "딥러닝", "PyTorch", "병렬컴퓨팅", "NVIDIA"]
 featured: false
 draft: false
 ---
-[지난 글](/articles/data-deduplication)에서 해시 기반 정확 매칭부터 퍼지 매칭, MinHash LSH, 임베딩 기반 시맨틱 디덥까지 학습 데이터의 중복을 걸러내는 방법을 살펴봤다. 이번에는 그렇게 정리한 데이터로 실제 훈련이 얼마나 빨리 돌아가느냐를 결정하는 핵심 하드웨어인 **GPU와 CUDA**를 파고든다. "GPU를 쓰면 빠르다"는 사실은 누구나 알지만, 왜 빠른지, 어떤 원리로 병렬 연산을 수행하는지, PyTorch가 CUDA와 어떻게 대화하는지를 이해하면 OOM 에러 해결부터 연산 최적화까지 훨씬 깊은 수준에서 대응할 수 있다.
+[지난 글](/articles/data-deduplication)에서 학습 데이터의 중복을 걸러 냈다. 이제 그 데이터로 실제 계산을 하는 쪽을 본다. 딥러닝 코드에 `.to("cuda")` 한 줄을 붙이면 수십 배가 빨라지는데, 그 한 줄 뒤에서 무슨 일이 벌어지는지 모르면 막히는 자리가 정해져 있다. GPU 사용률은 99%인데 느리고, 시간을 재면 0초가 나오고, 메모리가 남았다는데 부족하다는 오류가 뜬다.
 
-## CPU vs GPU: 근본적인 설계 철학의 차이
+셋 다 GPU가 고장 나서가 아니라 CPU와 다르게 일해서 생긴다. **CUDA**는 NVIDIA GPU에 일을 시키는 프로그래밍 방식과 도구를 통틀어 부르는 이름이고, PyTorch는 우리 대신 CUDA를 부른다. 여기서는 그 아래층이 어떻게 움직이는지를 코드를 고칠 때 쓸모 있는 만큼만 따라간다.
 
-CPU와 GPU는 목표 자체가 다르다. CPU는 **지연시간(Latency)** 최소화에 최적화되어 있다. 복잡한 분기 예측, 비순서 실행(OOO Execution), 거대한 캐시 계층이 그 증거다. 한 번의 복잡한 연산을 최대한 빨리 끝내야 하는 OS 스케줄링, 웹 서버, 데이터베이스 쿼리 처리에 이상적이다.
+## 지연과 처리량
 
-GPU는 반대로 **처리량(Throughput)** 최적화를 추구한다. 단순한 연산을 동시에 수천 개 처리하는 구조다.
+### CPU의 설계
 
-![CPU vs GPU 아키텍처 비교](/assets/posts/gpu-cuda-architecture.svg)
+CPU는 한 가지 일을 빨리 끝내도록 만들어졌다. 프로그램에는 「만약 이러면 저리로」가 끝없이 나오므로, 어느 쪽으로 갈지 미리 짐작해 앞서 실행하고(분기 예측), 기다리는 명령을 제쳐 두고 뒤의 명령부터 처리하고(비순서 실행), 곧 쓸 데이터를 가까이 쌓아 둔다(캐시). 칩 면적의 상당 부분이 계산이 아니라 이런 준비에 쓰인다. 덕분에 코어 하나가 무척 똑똑하고, 대신 코어를 많이 넣을 수 없다.
 
-딥러닝의 핵심 연산인 **행렬 곱셈**(GEMM)은 독립적인 곱셈-덧셈 연산의 집합이다. 1000×1000 행렬 두 개를 곱하면 10억 번의 독립 연산이 발생한다. CPU의 16개 코어로 이를 처리하는 것보다, GPU의 수천 개 작은 코어가 병렬 처리하는 것이 압도적으로 유리하다. NVIDIA A100 기준 FP16 행렬 연산 성능은 약 312 TFLOPS — CPU의 수백 배다.
+일 하나를 시작해 끝내는 데 걸리는 시간이 **지연**이고, 일정 시간에 끝내는 일의 양이 **처리량**이다. CPU는 앞의 것을 줄이는 쪽이다.
 
-## CUDA 아키텍처: SM, Warp, Thread
+### GPU의 설계
 
-CUDA GPU는 **Streaming Multiprocessor**(SM)라는 단위로 구성된다. SM은 독립적인 연산 유닛 묶음으로, 각각 CUDA 코어(FP32/INT32), Tensor Core(행렬 연산 전용), Shared Memory, Warp Scheduler를 포함한다. H100 기준 132개 SM, 각 SM에 128개 CUDA 코어 → 총 16,896개 CUDA 코어.
+GPU는 반대로 처리량을 택했다. 준비하는 장치를 거의 걷어 내고 그 자리를 단순한 계산기로 채운다. 계산기 하나하나는 느리고 요령도 없지만 수천 개가 함께 움직인다. 데이터를 기다리느라 한 무리가 멈추면 다른 무리를 곧바로 들여보내 빈 시간을 메운다.
 
-GPU 실행의 기본 단위는 **Warp**다. Warp는 동시에 실행되는 32개 스레드의 묶음이다. Warp 내 모든 스레드는 동일한 명령어를 실행한다(SIMT: Single Instruction, Multiple Thread). 스레드가 서로 다른 분기(if/else)를 탈 경우 **Warp Divergence**가 발생해 직렬화되므로 성능이 저하된다.
+![한 흐름을 빨리 끝내는 칩과 많은 흐름을 함께 미는 칩](/assets/posts/gpu-cuda-architecture.svg)
 
-```python
-# CUDA 프로그래밍 모델 개념 (C++ CUDA 커널 예시)
-# 딥러닝 프레임워크가 내부적으로 이 구조를 사용
+그러니 GPU가 언제나 빠른 것은 아니다. 숫자 열 개를 더하는 일이라면 CPU가 이긴다. GPU에는 일을 보내고 시작시키는 데만 몇 마이크로초가 들어서, 그 사이에 CPU는 이미 끝낸다. 똑같은 계산이 수만 번 이상 되풀이될 때 비로소 수가 뒤집힌다.
 
-# Grid: 커널 실행 단위 전체
-# Block: 스레드 블록 (SM 하나에 배정)
-# Thread: 가장 작은 실행 단위 (Warp 32개씩 묶임)
+### 행렬 곱의 계산량
 
-# Python에서 확인
-import torch
+딥러닝이 마침 그런 일이다. 1000×1000 행렬 둘을 곱하면 결과의 칸이 100만 개이고, 칸마다 곱하고 더하기를 1,000번 한다. 모두 10억 번이다. 게다가 어느 칸도 다른 칸의 결과를 기다리지 않는다. 100만 칸을 아무 순서로나, 한꺼번에 계산해도 된다.
 
-print(f"CUDA 사용 가능: {torch.cuda.is_available()}")
-print(f"GPU 수: {torch.cuda.device_count()}")
-print(f"현재 GPU: {torch.cuda.get_device_name(0)}")
-print(f"Compute Capability: {torch.cuda.get_device_capability(0)}")
-# → Compute Capability: (9, 0) → H100 (SM 9.0)
-```
+A100의 최고 성능은 16비트 행렬 곱에서 312 TFLOPS, 곧 1초에 312조 번이다. 곱하기와 더하기를 따로 세어 20억 번인 위의 일을 6마이크로초 남짓에 끝낸다는 계산이 나온다. 다만 이 수에는 조건이 여럿 붙는다. 16비트여야 하고, 행렬 곱이어야 하고, 데이터가 이미 계산기 옆에 와 있어야 한다. 같은 카드가 32비트로 보통의 계산을 하면 19.5 TFLOPS로, 16분의 1이다. 뒤의 절들은 결국 이 조건을 하나씩 맞추는 이야기다.
 
-## CUDA 메모리 계층 구조
+## SM과 워프
 
-딥러닝 성능 최적화에서 메모리가 연산보다 더 중요한 병목인 경우가 많다. CUDA는 용도별로 여러 계층의 메모리를 제공한다.
+### 연산 묶음
 
-![CUDA 메모리 계층 구조](/assets/posts/gpu-cuda-memory.svg)
+GPU의 계산기는 낱개로 흩어져 있지 않고 묶음으로 산다. 이 묶음을 **SM**(Streaming Multiprocessor)이라 한다. SM 하나에는 숫자 하나씩을 계산하는 CUDA 코어, 작은 행렬 곱을 통째로 처리하는 **텐서 코어**, 묶음 안에서 나눠 쓰는 공유 메모리, 일을 나눠 주는 스케줄러가 함께 들어 있다.
 
-- **Register File**: 컴파일러가 자동 할당하는 가장 빠른 메모리. 스레드 전용.
-- **Shared Memory / L1 Cache**: `__shared__` 키워드로 명시적 할당. SM 내 스레드 블록이 공유. 행렬 타일링 최적화의 핵심.
-- **L2 Cache**: 자동 관리. GPU 전체 SM이 공유.
-- **Global Memory (HBM/DRAM)**: `cudaMalloc` 또는 PyTorch 텐서가 여기 위치. 대용량이지만 레이턴시가 높다. **Coalesced Access**가 매우 중요.
-- **Host RAM**: PCIe를 통해 GPU와 통신. 대역폭이 HBM 대비 ~30배 낮으므로 H2D/D2H 복사를 최소화해야 한다.
+H100(SXM)에는 SM이 132개, SM마다 CUDA 코어가 128개라 모두 16,896개다. A100은 108개에 64개씩, 6,912개다. A100의 312 TFLOPS는 CUDA 코어가 아니라 텐서 코어에서 나온다. SM마다 텐서 코어가 넷이고 하나가 한 박자에 16비트 곱셈-덧셈을 256번 하므로, 108 × 4 × 256 × 2에 1초 14억 1천만 박자를 곱하면 312조가 된다. 텐서 코어를 못 쓰는 계산은 이 수와 아무 상관이 없다.
 
-PyTorch는 이 모든 메모리 관리를 자동화하지만, 원리를 알아야 OOM을 피할 수 있다.
+### 워프
 
-## PyTorch에서 GPU 다루기
+GPU에서 돌리는 함수를 **커널**이라 하고, 커널을 실행하는 가장 작은 흐름이 스레드다. 백만 칸짜리 텐서 둘을 더하는 커널이라면 스레드 백만 개가 한 칸씩 맡는다. 스레드는 256개 안팎의 블록으로 나뉘고, 블록 하나는 SM 하나에 통째로 배정된다.
 
-### 기본 Device 관리
+그런데 스레드가 따로따로 움직이지는 않는다. 서른두 개씩 묶여 같은 명령을 같은 순간에 실행하는데, 이 서른둘을 **워프**라 부른다. 명령 하나로 여러 스레드가 각자의 데이터를 처리하는 이 방식을 SIMT라 한다. 명령을 읽고 해석하는 장치를 서른둘이 나눠 쓰므로 그만큼 계산기를 더 넣을 수 있다.
 
-```python
-import torch
+백만 칸 덧셈을 H100에 올려 보자. 256개씩 묶으면 블록이 3,907개다. SM 하나에는 스레드가 2,048개까지 올라가므로 블록 여덟 개가 들어가고, 132개 SM에 1,056개가 한 번에 올라간다. 네 번에 나눠 들어가면 끝이다. 반면 천 칸짜리라면 블록 넷이 SM 넷에만 앉고 128개는 논다.
 
-# Device 설정 (MPS는 Apple Silicon)
-device = (
-    "cuda" if torch.cuda.is_available()
-    else "mps" if torch.backends.mps.is_available()
-    else "cpu"
-)
-print(f"Using device: {device}")
+`nvidia-smi`의 GPU 사용률이 99%인데 느린 일이 여기서 생긴다. 그 숫자는 커널이 하나라도 돌고 있던 시간의 비율이지, SM이 얼마나 찼는지가 아니다. SM 넷만 쓰는 커널이 쉬지 않고 돌아도 99%가 찍힌다.
 
-# 텐서를 GPU로 이동
-x = torch.randn(1000, 1000)
-x_gpu = x.to(device)           # 또는 x.cuda()
-x_gpu = x.to("cuda:1")         # 두 번째 GPU 지정
+### 워프 발산
 
-# 모델을 GPU로 이동
-model = MyModel()
-model = model.to(device)
+같은 워프의 서른둘은 같은 명령을 실행해야 한다. 그러면 「값이 0보다 크면 이것, 아니면 저것」에서 갈라질 때는 어떻게 되는가. 둘을 차례로 다 돈다. 먼저 한쪽 스레드만 켜서 이것을 하고, 나머지를 켜서 저것을 한다. 이것을 **워프 발산**이라 한다.
 
-# GPU에서 CPU로 (결과 추출 시)
-result = x_gpu.cpu().numpy()   # NumPy는 CPU 텐서만 지원
-```
+![갈림길을 만난 워프가 두 갈래를 차례로 도는 모습](/assets/posts/gpu-cuda-divergence.svg)
 
-### Device 정보 확인 및 메모리 모니터링
+단 한 스레드만 다른 쪽으로 가도 서른둘 전부가 두 갈래의 시간을 쓴다. 서른둘이 모두 같은 쪽으로 가면 손해가 없으니, 갈림길 자체보다 한 워프 안에서 섞이는 것이 문제다.
 
-```python
-import torch
+PyTorch를 쓰는 동안 이걸 직접 고칠 일은 드물다. 기본 연산은 이미 갈림길 없이 짜여 있다. 대신 습관 하나는 가져올 만하다. 원소마다 `if`를 도는 대신 `torch.where`나 마스크 곱으로 전체를 한 번에 계산한다. 양쪽을 다 계산하니 낭비처럼 보여도, 파이썬 반복문으로 커널을 원소 수만큼 띄우는 것과는 비교가 안 된다.
 
-# 현재 GPU 메모리 상태 (바이트 단위)
-allocated = torch.cuda.memory_allocated(0) / 1e9
-reserved  = torch.cuda.memory_reserved(0) / 1e9
-print(f"Allocated: {allocated:.2f} GB")
-print(f"Reserved:  {reserved:.2f} GB")
+## 메모리 계층
 
-# 메모리 정리 (캐시 해제)
-torch.cuda.empty_cache()
+### 층별 용량과 속도
 
-# 메모리 스냅샷 (디버깅)
-torch.cuda.reset_peak_memory_stats()
-# ... 연산 ...
-peak = torch.cuda.max_memory_allocated() / 1e9
-print(f"Peak memory: {peak:.2f} GB")
-```
+계산기가 아무리 많아도 데이터가 오지 않으면 논다. 딥러닝에서 느린 연산은 계산이 아니라 배달이 밀린 것일 때가 많다. GPU의 메모리는 계산기에서 멀어질수록 크고 느려진다.
 
-### cuda.synchronize(): 비동기 실행 이해하기
+![계산기에서 멀어질수록 크고 느려지는 메모리](/assets/posts/gpu-cuda-memory.svg)
 
-PyTorch GPU 연산은 기본적으로 **비동기**(asynchronous)다. CPU는 GPU 작업을 큐에 올리고 바로 다음 코드로 넘어간다. 정확한 시간 측정을 위해서는 동기화가 필요하다.
+맨 위의 레지스터는 스레드가 지금 쓰는 값을 쥐고 있는 자리다. 그다음 공유 메모리는 SM 안의 스레드끼리 나눠 쓰고, L2 캐시는 모든 SM이 함께 쓴다. 우리가 「GPU 메모리 80GB」라 부르는 것은 그 아래의 **HBM**으로, 텐서가 사는 곳이다. 맨 아래 호스트 램은 CPU 쪽 메모리이고 PCIe라는 통로를 건너야 닿는다.
+
+### 병합 접근
+
+HBM에서는 한 숫자만 꺼내 올 수 없다. 최소 32바이트씩 묶음으로 온다. 워프의 서른두 스레드가 32비트 숫자를 나란한 자리에서 읽으면 128바이트, 네 묶음이면 끝난다. 이렇게 이웃한 스레드의 읽기를 한 번에 모으는 것이 **병합 접근**이다.
+
+같은 서른두 개를 1,024칸씩 건너뛰며 읽으면 숫자마다 다른 묶음에 들어 있다. 서른두 묶음, 1,024바이트를 나르고 128바이트만 쓴다. 대역폭의 8분의 7을 버린 셈이다.
+
+PyTorch에서는 텐서의 축을 바꿀 때 이 모양이 된다. `transpose`나 `permute`는 데이터를 옮기지 않고 건너뛰는 간격만 바꿔 적으므로 그 자체는 공짜지만, 뒤의 연산이 띄엄띄엄 읽게 된다. 그런 텐서를 여러 번 읽을 거라면 `contiguous()`로 한 번 나란히 옮겨 놓는 편이 빠를 때가 있다. 한 번만 읽을 거라면 옮기는 값이 더 든다. 재 보고 정한다.
+
+### 호스트와의 복사
+
+A100의 HBM은 1초에 약 2TB를 나른다. PCIe 4.0은 한 방향에 약 32GB다. 예순 배가 넘게 차이 난다. 그래서 CPU와 GPU 사이를 오가는 횟수를 줄이는 것이 가장 값싼 최적화다.
+
+224×224 컬러 이미지 256장을 32비트로 보내면 154MB이고, PCIe로 5밀리초쯤 걸린다. 한 스텝이 50밀리초라면 참을 만하다. 이미지를 8비트 정수로 보내고 GPU에서 실수로 바꾸면 4분의 1로 준다. 반대로 학습 반복문 안에서 `.cpu()`나 `.numpy()`를 무심코 부르면, 옮기는 양은 작아도 GPU가 일을 다 끝낼 때까지 CPU가 멈춰 서는 값을 치른다.
+
+### 행렬 타일링
+
+앞에서 행렬 곱의 조건 하나가 「데이터가 계산기 옆에 와 있을 것」이었다. 1000×1000 행렬은 32비트로 4MB라 192KB짜리 공유 메모리에 안 들어간다. 그래서 행렬을 작은 타일로 자른다. 96×96 타일이면 37KB이고, 곱할 둘과 결과 하나를 합쳐 110KB라 SM 하나의 공유 메모리에 다 올라간다.
+
+타일 하나를 올려 두면 그 안의 9,216개 숫자를 각각 아흔여섯 번씩 다시 쓴다. HBM에서 한 번 가져와 아흔여섯 번 쓰니 배달이 계산을 따라잡는다. 이 일은 NVIDIA의 행렬 라이브러리가 알아서 하고 우리는 손대지 않는다. 다만 행렬 곱이 원소별 덧셈보다 GPU에 훨씬 잘 맞는 이유가 여기 있다. 덧셈은 가져온 숫자를 한 번 쓰고 버리므로 아무리 계산기가 많아도 HBM의 속도에 묶인다.
+
+## 비동기 실행
+
+### 명령 대기열
+
+파이썬에서 `z = x @ y`가 다음 줄로 넘어갔다고 곱셈이 끝난 것은 아니다. CPU는 「이 둘을 곱하라」는 쪽지를 GPU의 대기열에 넣고 바로 다음 줄로 간다. GPU는 쪽지를 순서대로 처리한다. 이렇게 시켜 놓고 기다리지 않는 것이 **비동기 실행**이다.
+
+덕분에 CPU가 다음 쪽지들을 미리 써 둘 수 있어 GPU가 쉬지 않는다. 결과가 꼭 필요한 순간에만 CPU가 멈춰 기다린다. `print(loss)`, `loss.item()`, `.cpu()`, 텐서 값으로 가르는 `if`가 그 순간이다. 매 스텝 손실을 찍는 코드는 매 스텝 대기열이 빌 때까지 서 있는 코드다. 손실은 GPU에 모아 두었다가 백 스텝에 한 번만 꺼낸다.
+
+### 시간 측정
+
+그러니 앞뒤로 시각을 찍어 빼면 쪽지를 쓰는 시간이 나온다.
+
+![쪽지를 넣은 시간과 실제로 계산한 시간](/assets/posts/gpu-cuda-async.svg)
+
+두 가지로 바로잡는다. `torch.cuda.synchronize()`로 GPU가 다 끝낼 때까지 기다린 뒤 시각을 찍거나, GPU 스스로 시각을 적게 하는 `Event`를 쓴다.
 
 ```python
 import torch
-import time
 
-x = torch.randn(10000, 10000, device='cuda')
-y = torch.randn(10000, 10000, device='cuda')
+x = torch.randn(8192, 8192, device="cuda")
+for _ in range(5):                 # 워밍업
+    x @ x
 
-# 잘못된 측정 (GPU가 실제로 끝나기 전에 시간 기록)
-start = time.time()
-z = torch.matmul(x, y)
-print(f"Wrong: {time.time() - start:.4f}s")  # 거의 0초로 나옴
-
-# 올바른 측정
-torch.cuda.synchronize()  # 이전 작업 완료 대기
-start = time.time()
-z = torch.matmul(x, y)
-torch.cuda.synchronize()  # 완료까지 대기
-print(f"Correct: {time.time() - start:.4f}s")
+start = torch.cuda.Event(enable_timing=True)
+end = torch.cuda.Event(enable_timing=True)
+start.record()
+for _ in range(20):
+    x @ x
+end.record()
+torch.cuda.synchronize()           # 기록이 끝나기를 기다린다
+print(start.elapsed_time(end) / 20, "ms")
 ```
 
-## Mixed Precision: torch.cuda.amp
+처음 몇 번을 버리는 데는 이유가 있다. 첫 실행에는 메모리를 새로 잡고, 라이브러리를 읽어 들이고, 커널을 고르는 시간이 섞인다. 컴파일을 쓰는 모델이라면 첫 번이 몇십 초일 수도 있다. 몇 번 돌려 시간이 평평해진 뒤부터 잰다.
 
-FP32(32비트 부동소수점) 대신 FP16(16비트) 연산을 사용하면 메모리가 절반으로 줄고, Tensor Core의 FP16 행렬 연산 가속을 받을 수 있다. PyTorch `torch.cuda.amp`는 자동으로 적합한 연산을 FP16으로 전환하면서 수치 안정성을 유지한다.
+반대 방향의 실수도 있다. 한 모델의 층마다 `synchronize()`를 넣어 재면 평소에 겹쳐 돌던 일이 줄줄이 서서 합계가 실제보다 길어진다. 층별로 볼 때는 프로파일러를 쓰고, 전체 시간은 끝에서 한 번만 맞춘다.
+
+### 고정 메모리
+
+운영체제는 램이 모자라면 데이터를 디스크로 옮겨 둘 수 있어서, GPU가 CPU 메모리를 직접 읽으려면 옮기지 못하게 못 박은 자리가 필요하다. 이것이 **고정 메모리**(pinned memory)다. `DataLoader(pin_memory=True)`로 배치를 거기에 올려 두고 `x.to("cuda", non_blocking=True)`로 보내면, CPU는 복사가 끝나기를 기다리지 않고 다음 일을 한다.
+
+흔한 오해가 하나 있다. 이것만으로 복사와 계산이 GPU 안에서 겹쳐 돌지는 않는다. 같은 대기열에 들어간 일은 여전히 차례로 처리된다. 아끼는 것은 CPU가 서 있던 시간이다. 복사 5밀리초를 계산 50밀리초 뒤에 완전히 숨기려면 복사용 대기열을 따로 만들어 다음 배치를 미리 보내야 한다. 데이터 로딩이 병목이 아니라면 거기까지 갈 일은 드물다. 거꾸로 GPU에서 CPU로 올 때 `non_blocking`을 쓰면, 기다리지 않고 읽는 순간 아직 덜 온 값을 볼 수 있다. 읽기 전에 반드시 맞춘다.
+
+## 혼합 정밀도
+
+### 자동 형 변환
+
+32비트 실수 대신 16비트를 쓰면 옮기는 양이 절반이 되고 텐서 코어를 제대로 쓴다. 그렇다고 전부 16비트로 바꾸면 정밀도가 모자라 학습이 무너지는 자리가 있다. 연산마다 맞는 쪽을 골라 섞는 것이 **혼합 정밀도**다.
+
+`torch.autocast`가 그 고르기를 한다. 행렬 곱과 합성곱처럼 오래 걸리고 오차에 둔한 것은 16비트로, 소프트맥스와 로그와 손실처럼 작은 차이가 중요한 것은 32비트로 돌린다. 모델의 가중치 자체는 32비트로 남는다. 그래서 메모리가 통째로 절반이 되지는 않고, 순전파의 중간 결과가 차지하던 몫이 준다.
+
+### 손실 스케일링
+
+16비트 실수에는 두 종류가 있다. fp16은 크기를 적는 데 5비트를 써서 가장 작게는 1,700만분의 1쯤까지만 적을 수 있다. 그래디언트에는 그보다 작은 값이 흔하고, 그런 값은 0이 되어 사라진다.
+
+`GradScaler`는 손실에 큰 수를 곱해 그래디언트를 통째로 키운 뒤, 가중치를 고치기 직전에 같은 수로 나눈다. 처음 곱하는 수는 65,536이다. 1억분의 1짜리 그래디언트는 그대로면 0이 되지만 이만큼 키우면 0.00066이 되어 넉넉히 살아남는다. 너무 키워 무한대가 나오면 그 스텝을 건너뛰고 배율을 반으로 줄이며, 한참 무사하면 다시 두 배로 올린다. 그래디언트를 자르는 코드가 있으면 자르기 전에 `unscale_`로 되돌려야 한다. 안 그러면 6만 배로 부푼 값을 1.0에서 자른다.
+
+### bf16
+
+또 하나의 16비트인 **bf16**은 크기를 적는 데 8비트를 쓴다. 32비트와 같은 폭이라 작은 값이 사라지지 않고, 스케일러도 필요 없다. 대신 유효숫자가 줄어 1과 1.003을 구별하지 못한다. 학습은 이 거친 정도를 대개 견딘다. A100 이후의 카드라면 bf16부터 쓴다.
 
 ```python
-import torch
-from torch.cuda.amp import autocast, GradScaler
-
-model = MyModel().to('cuda')
-optimizer = torch.optim.AdamW(model.parameters(), lr=1e-4)
-scaler = GradScaler()  # FP16 그라디언트 언더플로우 방지
-
-for batch in dataloader:
-    inputs, labels = batch
-    inputs = inputs.to('cuda')
-    labels = labels.to('cuda')
-
-    optimizer.zero_grad()
-
-    # autocast 블록 내에서 FP16 사용
-    with autocast():
-        outputs = model(inputs)
-        loss = criterion(outputs, labels)
-
-    # scaled backward (FP16 그라디언트 스케일)
-    scaler.scale(loss).backward()
-    scaler.step(optimizer)
-    scaler.update()
-
-print("Mixed precision training 완료")
-```
-
-PyTorch 2.0 이상에서는 `torch.compile(model)`과 조합하면 추가 가속을 얻을 수 있다.
-
-## CUDA 프로그래밍 모델: Thread · Block · Grid
-
-CUDA 커널은 수많은 스레드를 3차원 그리드로 조직화한다. 딥러닝 프레임워크가 이 구조를 자동으로 다루지만 원리를 이해하면 커스텀 연산(Custom Op) 작성이나 성능 분석이 쉬워진다.
-
-```python
-# PyTorch Custom CUDA Kernel (간단 예시)
-# 실제로는 C++/CUDA 코드를 작성하고 torch.utils.cpp_extension으로 빌드
-
-# PyTorch 내장 연산의 스레드 구조는 아래처럼 생각할 수 있음
-# Grid = (ceil(N/256),) 개의 Block
-# Block = 256개의 Thread
-# 총 스레드 = N개 (각 원소 하나씩 처리)
-
-# 실전: Triton 라이브러리로 Python에서 커스텀 커널 작성
-# pip install triton
-import triton
-import triton.language as tl
-
-@triton.jit
-def add_kernel(x_ptr, y_ptr, output_ptr, n_elements, BLOCK_SIZE: tl.constexpr):
-    pid = tl.program_id(axis=0)
-    block_start = pid * BLOCK_SIZE
-    offsets = block_start + tl.arange(0, BLOCK_SIZE)
-    mask = offsets < n_elements
-    x = tl.load(x_ptr + offsets, mask=mask)
-    y = tl.load(y_ptr + offsets, mask=mask)
-    output = x + y
-    tl.store(output_ptr + offsets, output, mask=mask)
-```
-
-## GPU 활용률 모니터링
-
-```bash
-# nvidia-smi: 기본 GPU 상태 확인
-nvidia-smi
-
-# 1초마다 갱신 (훈련 중 모니터링)
-watch -n 1 nvidia-smi
-
-# 상세 정보
-nvidia-smi --query-gpu=name,temperature.gpu,utilization.gpu,\
-memory.used,memory.total --format=csv
-
-# dmon: 지속 스트리밍
-nvidia-smi dmon -s u -d 1
-```
-
-```python
-# Python에서 GPU 상태 확인
-import subprocess
-
-def gpu_stats():
-    result = subprocess.run(
-        ['nvidia-smi',
-         '--query-gpu=name,temperature.gpu,utilization.gpu,memory.used,memory.total',
-         '--format=csv,noheader,nounits'],
-        capture_output=True, text=True
-    )
-    for line in result.stdout.strip().split('\n'):
-        name, temp, util, mem_used, mem_total = line.split(', ')
-        print(f"{name} | {temp}°C | GPU {util}% | VRAM {mem_used}/{mem_total} MiB")
-
-gpu_stats()
-# → NVIDIA A100 | 42°C | GPU 78% | VRAM 38912/81920 MiB
-```
-
-## 흔한 CUDA 에러와 해결책
-
-**CUDA out of memory**: 가장 흔한 에러. 배치 크기를 줄이거나, `torch.cuda.empty_cache()`를 호출한다. `del` 후 `gc.collect()`도 유효하다. 훈련 루프 안에서 그라디언트 축적(gradient accumulation)을 사용하면 작은 배치 크기로 큰 유효 배치를 시뮬레이션할 수 있다.
-
-```python
-import gc
-import torch
-
-# 메모리 누수 방지 패턴
-for batch in dataloader:
-    optimizer.zero_grad()
-    with torch.cuda.amp.autocast():
-        loss = model(batch)
+for x, y in loader:
+    x, y = x.to("cuda", non_blocking=True), y.to("cuda", non_blocking=True)
+    optimizer.zero_grad(set_to_none=True)
+    with torch.autocast("cuda", dtype=torch.bfloat16):
+        loss = criterion(model(x), y)
     loss.backward()
     optimizer.step()
-
-    # 매 N 스텝마다 캐시 정리
-    if step % 100 == 0:
-        torch.cuda.empty_cache()
-        gc.collect()
 ```
 
-**RuntimeError: Expected all tensors to be on the same device**: 텐서와 모델이 서로 다른 디바이스(CPU/GPU)에 있을 때 발생. `.to(device)`로 통일한다.
+예전 코드에 보이는 `torch.cuda.amp.autocast()`는 이제 쓰지 말라는 경고가 뜬다. `torch.autocast("cuda")`로 바꾼다.
 
-**CUDA error: device-side assert triggered**: 보통 인덱스 범위 초과나 NaN/Inf 값이 원인. `CUDA_LAUNCH_BLOCKING=1` 환경변수를 설정하면 더 명확한 스택 트레이스를 얻을 수 있다.
+### 8의 배수
 
-```bash
-# 디버깅용: GPU 연산 동기화 강제 (느려지지만 에러 위치 정확)
-CUDA_LAUNCH_BLOCKING=1 python train.py
-```
+텐서 코어는 행렬을 정해진 크기의 조각으로 처리한다. 차원이 8의 배수로 떨어지지 않으면 남는 자리를 빈 값으로 채워 돌리거나 느린 길로 간다. 그래서 어휘 수나 은닉 차원, 배치 크기를 8이나 64의 배수로 맞춘다. 어휘가 50,257개인 모델의 표를 50,304개(64 × 786)로 늘려 잡는 것이 그 예다. 쓰지 않는 47줄이 늘었는데 오히려 빨라질 수 있다.
 
-**Warp Divergence 줄이기**: 커스텀 커널 작성 시 `if/else`를 최소화하거나, 마스크 연산으로 대체한다. PyTorch 기본 연산은 대부분 이미 최적화되어 있다.
+## GPU 메모리 지표
 
-## 멀티-GPU: DataParallel vs DistributedDataParallel
+### 할당과 예약
 
-단일 GPU 메모리를 초과하는 모델이나 훈련을 가속하려면 멀티-GPU를 활용한다.
+메모리를 보는 숫자는 셋이고 서로 다르다. PyTorch는 텐서를 지워도 그 자리를 GPU에 돌려주지 않고 쥐고 있다가 다음 텐서에 다시 쓴다. GPU에서 자리를 새로 얻고 돌려주는 일이 느려서다. 이렇게 쥐고 있는 장치를 **캐싱 할당자**라 한다.
 
-```python
-import torch
-import torch.nn as nn
+| 숫자 | 무엇을 세나 | 예 |
+| --- | --- | ---: |
+| `memory_allocated()` | 살아 있는 텐서가 쓰는 양 | 14GB |
+| `memory_reserved()` | 캐싱 할당자가 쥔 양 | 20GB |
+| `nvidia-smi` | 쥔 양에 CUDA 자체의 몫을 더한 양 | 20.5GB |
 
-# DataParallel: 간단하지만 비효율 (GIL, 언밸런싱)
-model = nn.DataParallel(model)  # 기본: 모든 GPU 사용
-model = nn.DataParallel(model, device_ids=[0, 1])
+텐서를 지웠는데 `nvidia-smi`의 숫자가 그대로인 것은 정상이다. 새는지 보려면 맨 윗줄을 스텝마다 적어 본다.
 
-# DistributedDataParallel: 권장 방식
-# torchrun 또는 torch.distributed.launch로 실행
-# torchrun --nproc_per_node=4 train.py
+### 파편화와 누수
 
-import torch.distributed as dist
-from torch.nn.parallel import DistributedDataParallel as DDP
+쥐고 있는 20GB 가운데 6GB가 비었는데 2GB를 못 잡는 일이 있다. 빈자리가 잘게 흩어져 있어서다. 이것이 파편화이고, 입력 길이가 매번 달라질 때 심해진다. `torch.cuda.empty_cache()`는 통째로 빈 덩어리를 GPU에 돌려주므로 이때 조금 듣는다. 환경 변수 `PYTORCH_ALLOC_CONF=expandable_segments:True`를 켜거나 길이를 몇 단계로 맞추는 쪽이 더 근본적이다.
 
-dist.init_process_group(backend='nccl')  # GPU간 통신 백엔드
-local_rank = int(os.environ['LOCAL_RANK'])
-model = model.to(local_rank)
-model = DDP(model, device_ids=[local_rank])
-```
+누수에는 듣지 않는다. 살아 있는 텐서는 못 건드리기 때문이다. 가장 흔한 누수는 `total_loss += loss`다. 숫자 하나를 더하는 것 같지만 그 손실에 이르기까지의 계산 기록이 통째로 매달려 스텝마다 쌓인다. `loss.detach()`를 더하면 멈춘다. 반복문에 `empty_cache()`를 습관처럼 넣는 것도 좋지 않다. 쥐고 있던 자리를 돌려주고 다시 얻느라 느려지기만 한다.
+
+### 그래디언트 누적
+
+정말로 모자랄 때 가장 먼저 줄이는 것은 배치 크기다. 배치 32가 안 들어가면 8씩 네 번 돌려 그래디언트를 더한 뒤 한 번만 가중치를 고친다. 이것이 **그래디언트 누적**이다. 손실을 4로 나눠야 32개짜리 평균과 같아진다. 나누지 않으면 학습률을 네 배로 올린 것이 된다. 시간은 거의 그대로 들고, 배치 안에서 통계를 내는 배치 정규화가 든 모델이라면 결과가 완전히 같지는 않다.
+
+### OOM 메시지
+
+메모리 부족 오류에는 답이 거의 다 적혀 있다. 이 순서로 읽는다.
+
+1. 얼마를 잡으려 했는가. 수십 GB라면 모양을 잘못 만든 텐서가 하나 있다
+2. 쥐었지만 안 쓰는 양(`reserved but unallocated`)이 큰가. 크면 파편화다
+3. 다른 프로세스가 쓰고 있는가. 끝난 줄 알았던 노트북이 붙잡고 있는 일이 잦다
+4. 첫 스텝에서 났는가, 백 번째에서 났는가. 첫 스텝이면 그냥 크기가 모자란 것이고, 뒤로 갈수록 늘다 났으면 누수, 갑자기 났으면 유난히 긴 입력이다
+
+## 오류와 점검
+
+### 장치 안의 단언 실패
+
+`device-side assert triggered`는 GPU 안에서 조건이 깨졌다는 말이다. 거의 언제나 범위를 벗어난 번호다. 분류가 열 가지인데 정답에 10이 들어 있거나, 어휘보다 큰 토큰 번호가 임베딩에 들어간 경우다.
+
+비동기 실행 때문에 오류가 가리키는 줄은 범인이 아닐 때가 많다. 쪽지를 넣고 한참 지나간 뒤에야 터진다. `CUDA_LAUNCH_BLOCKING=1`을 걸고 돌리면 쪽지마다 기다리므로 제자리를 가리킨다. 더 빠른 길은 그 배치 하나를 CPU에서 돌려 보는 것이다. CPU는 「10은 범위를 벗어났다」고 말로 알려 준다. 한 번 이 오류가 나면 그 프로세스의 GPU는 더 쓸 수 없으니, 노트북이라면 커널을 다시 띄운다.
+
+### 장치 불일치
+
+`Expected all tensors to be on the same device`는 한쪽은 CPU, 한쪽은 GPU에 있다는 말이다. 모델과 입력을 옮겼는데도 난다면 `forward` 안에서 새로 만든 텐서를 본다. `torch.arange(n)`은 CPU에 생긴다. `torch.arange(n, device=x.device)`로 입력을 따라가게 적는다. 위치 표처럼 학습하지 않는 텐서는 `register_buffer`로 등록해 두면 모델을 옮길 때 함께 간다.
+
+### 한쪽만 넘치는 카드
+
+카드 넉 장을 쓰는데 0번만 메모리가 넘친다면 `DataParallel`을 쓰고 있을 가능성이 크다. 프로세스 하나가 넉 장을 부리며 결과를 전부 0번 카드에 모으는 방식이다. 문장 32개, 길이 512, 어휘 32,000인 모델의 출력을 32비트로 모으면 그것만 2.1GB다.
+
+`DistributedDataParallel`은 카드마다 프로세스를 하나씩 둔다. 저마다 제 몫의 손실까지 계산하고 그래디언트만 주고받아 평균을 내므로 한 장에 몰리지 않는다. 카드가 한 대의 서버 안에 있어도 이쪽을 쓴다. `torchrun --nproc_per_node=4 train.py`로 띄우고 모델을 한 번 감싸면 된다.
+
+### 느릴 때의 점검
+
+GPU는 똑같은 계산을 한꺼번에 많이 시킬 때 빠르다. 계산이 충분히 크고, 데이터가 가까이 있고, CPU가 자꾸 불러 세우지 않아야 광고에 적힌 숫자에 다가간다. 느릴 때는 이 셋을 차례로 의심하면 된다. 사용률이 아니라 SM이 찼는지, HBM과 PCIe 가운데 어디서 밀리는지, `item()`이 반복문 안에 있는지다.
+
+당장 해 볼 일은 하나다. 지금 돌리는 학습 코드의 한 스텝을 `Event`로 재고, 배치를 두 배로 키워 다시 잰다. 시간이 거의 안 늘었다면 GPU가 놀고 있던 것이고, 두 배가 됐다면 이미 꽉 찬 것이다. 배치를 키우다 메모리에 막히면 다음 글의 차례다. 제한된 메모리로 더 큰 모델을 학습하는 방법을 다룬다.
 
 ---
 

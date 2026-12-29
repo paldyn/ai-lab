@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <defs></defs>
+  <rect x="0" y="0" width="880" height="430" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">70%가 같아도 대부분은 우연의 몫이다</text>
+  <text x="60" y="72" font-size="13" font-weight="400" fill="#888" text-anchor="start">두 사람이 같은 50건을 각자 「맞음」과 「틀림」으로 판정했다.</text>
+  <text x="330" y="112" font-size="13" font-weight="600" fill="#888" text-anchor="middle">B의 판정: 맞음</text>
+  <text x="490" y="112" font-size="13" font-weight="600" fill="#888" text-anchor="middle">B의 판정: 틀림</text>
+  <text x="236" y="174" font-size="13" font-weight="600" fill="#888" text-anchor="end">A의 판정: 맞음</text>
+  <text x="236" y="264" font-size="13" font-weight="600" fill="#888" text-anchor="end">A의 판정: 틀림</text>
+  <rect x="256" y="126" width="150" height="80" rx="6" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="331" y="165.94" font-size="24" font-weight="700" fill="#e8e8e8" text-anchor="middle">30</text>
+  <text x="331" y="187.72" font-size="12" font-weight="600" fill="#55c555" text-anchor="middle">같음</text>
+  <rect x="416" y="126" width="150" height="80" rx="6" fill="#3a1c1e" stroke="#e05555" stroke-width="1.5"/>
+  <text x="491" y="165.94" font-size="24" font-weight="700" fill="#e8e8e8" text-anchor="middle">9</text>
+  <text x="491" y="187.72" font-size="12" font-weight="600" fill="#e05555" text-anchor="middle">갈림</text>
+  <rect x="256" y="216" width="150" height="80" rx="6" fill="#3a1c1e" stroke="#e05555" stroke-width="1.5"/>
+  <text x="331" y="255.94" font-size="24" font-weight="700" fill="#e8e8e8" text-anchor="middle">6</text>
+  <text x="331" y="277.72" font-size="12" font-weight="600" fill="#e05555" text-anchor="middle">갈림</text>
+  <rect x="416" y="216" width="150" height="80" rx="6" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="491" y="255.94" font-size="24" font-weight="700" fill="#e8e8e8" text-anchor="middle">5</text>
+  <text x="491" y="277.72" font-size="12" font-weight="600" fill="#55c555" text-anchor="middle">같음</text>
+  <text x="610" y="140" font-size="13" font-weight="400" fill="#888" text-anchor="start">같은 판정</text>
+  <text x="610" y="164" font-size="17" font-weight="700" fill="#e8e8e8" text-anchor="start">35건 = 70%</text>
+  <text x="610" y="204" font-size="13" font-weight="400" fill="#888" text-anchor="start">찍어도 겹칠 몫</text>
+  <text x="610" y="228" font-size="17" font-weight="700" fill="#e8e8e8" text-anchor="start">62%</text>
+  <text x="610" y="268" font-size="13" font-weight="400" fill="#888" text-anchor="start">카파</text>
+  <text x="610" y="292" font-size="15" font-weight="700" fill="#c98a55" text-anchor="start">(70 − 62) ÷ (100 − 62) ≈ 0.2</text>
+  <text x="60" y="350" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">A는 39건, B는 36건을 「맞음」으로 봤다. 둘 다 후하면 읽지 않고 찍어도 많이 겹친다.</text>
+  <text x="60" y="376" font-size="13" font-weight="400" fill="#888" text-anchor="start">먼저 읽을 것은 갈린 15건이다. 고칠 것은 그 15건이 아니라 기준이다.</text>
+</svg>

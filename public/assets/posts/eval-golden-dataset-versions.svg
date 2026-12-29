@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <defs></defs>
+  <rect x="0" y="0" width="880" height="420" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">바꾸는 날 하루는 두 자로 함께 잰다</text>
+  <text x="60" y="72" font-size="13" font-weight="400" fill="#888" text-anchor="start">200문제짜리 세트에서 60문제를 갈아 끼웠다. 두 세트를 같은 모델로 돌린다.</text>
+  <text x="60" y="134" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="start">옛 버전</text>
+  <rect x="170" y="110" width="420" height="40" rx="6" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="380" y="134.68" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">함께 남는 140문제</text>
+  <rect x="594" y="110" width="116" height="40" rx="6" fill="#141414" stroke="#555" stroke-width="1.5"/>
+  <text x="652" y="134.68" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">빼는 60문제</text>
+  <text x="740" y="136" font-size="18" font-weight="700" fill="#e8e8e8" text-anchor="start">78점</text>
+  <text x="60" y="206" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="start">새 버전</text>
+  <rect x="170" y="182" width="420" height="40" rx="6" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="380" y="206.68" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">같은 140문제</text>
+  <rect x="594" y="182" width="116" height="40" rx="6" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="652" y="206.68" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">새 60문제</text>
+  <text x="740" y="208" font-size="18" font-weight="700" fill="#e8e8e8" text-anchor="start">74점</text>
+  <text x="740" y="240" font-size="13" font-weight="600" fill="#c98a55" text-anchor="start">세트의 몫 −4</text>
+  <line x1="60" y1="268" x2="820" y2="268" stroke="#333" stroke-width="1"/>
+  <text x="60" y="300" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">다음 달, 고친 모델이 새 버전에서 77점</text>
+  <rect x="60" y="318" width="350" height="44" rx="6" fill="#3a1c1e" stroke="#e05555" stroke-width="1.5"/>
+  <text x="235" y="344.68" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">옛 78점과 견주면 1점 하락. 틀린 읽기다</text>
+  <rect x="470" y="318" width="350" height="44" rx="6" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="645" y="344.68" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">새 74점과 견주면 3점 상승. 맞는 읽기다</text>
+  <text x="60" y="392" font-size="12" font-weight="400" fill="#888" text-anchor="start">점수 옆에 늘 버전을 적어 두어야 어느 쪽과 견줄지 알 수 있다.</text>
+</svg>

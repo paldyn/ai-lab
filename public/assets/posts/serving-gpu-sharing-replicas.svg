@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <defs></defs>
+  <rect x="0" y="0" width="880" height="420" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">넷이라고 알려도 메모리는 80GB 그대로다</text>
+  <text x="60" y="72" font-size="13" font-weight="400" fill="#888" text-anchor="start">카드 한 장을 replicas: 4로 알리고 서빙 파드 넷을 올렸다.</text>
+  <text x="60" y="112" font-size="15" font-weight="600" fill="#e05555" text-anchor="start">저마다 90%를 잡을 때</text>
+  <rect x="60" y="126" width="684" height="48" rx="6" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="402" y="155.04" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">파드 1 · 72GB</text>
+  <rect x="748" y="126" width="72" height="48" rx="6" fill="#141414" stroke="#555" stroke-width="1.5"/>
+  <text x="784" y="155" font-size="12" font-weight="400" fill="#888" text-anchor="middle">8GB</text>
+  <rect x="60" y="190" width="168" height="38" rx="6" fill="#141414" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="144" y="213.68" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">파드 2 · 자리 없음</text>
+  <rect x="240" y="190" width="168" height="38" rx="6" fill="#141414" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="324" y="213.68" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">파드 3 · 자리 없음</text>
+  <rect x="420" y="190" width="168" height="38" rx="6" fill="#141414" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="504" y="213.68" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">파드 4 · 자리 없음</text>
+  <text x="60" y="272" font-size="15" font-weight="600" fill="#55c555" text-anchor="start">0.22씩 적어 줄 때</text>
+  <rect x="60" y="286" width="162" height="48" rx="6" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="141" y="315.04" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">파드 1 · 17.6GB</text>
+  <rect x="228" y="286" width="162" height="48" rx="6" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="309" y="315.04" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">파드 2 · 17.6GB</text>
+  <rect x="396" y="286" width="162" height="48" rx="6" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="477" y="315.04" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">파드 3 · 17.6GB</text>
+  <rect x="564" y="286" width="162" height="48" rx="6" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="645" y="315.04" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">파드 4 · 17.6GB</text>
+  <rect x="732" y="286" width="88" height="48" rx="6" fill="#141414" stroke="#555" stroke-width="1.5"/>
+  <text x="776" y="315" font-size="12" font-weight="400" fill="#888" text-anchor="middle">여유</text>
+  <text x="60" y="374" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">가로 전체가 80GB다. 계산은 넷이 번갈아 쓰므로 넷 다 바쁘면 저마다 4분의 1만 받는다.</text>
+</svg>
