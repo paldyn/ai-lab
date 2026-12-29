@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="392" viewBox="0 0 880 392" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a55c555" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker><marker id="a9a9a9a" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#9a9a9a"/></marker><marker id="ae05555" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker></defs>
+<rect width="880" height="392" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">검증 손실과 서비스는 앞부분이 다르다</text>
+<text x="60" y="74" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">셋째 자리에서 틀렸을 때 넷째 자리가 보는 것</text>
+<text x="60" y="138" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="start">검증 손실</text>
+<text x="60" y="160" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">정답으로 고쳐 준다</text>
+<rect x="230" y="112" width="110" height="60" rx="6" fill="#141414" stroke="#555555" stroke-width="1.5"/>
+<text x="285.0" y="136.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">환불은</text>
+<text x="285.0" y="157.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">정답</text>
+<path d="M 340 142 L 360 142" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<rect x="360" y="112" width="110" height="60" rx="6" fill="#141414" stroke="#555555" stroke-width="1.5"/>
+<text x="415.0" y="136.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">접수 후</text>
+<text x="415.0" y="157.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">정답</text>
+<path d="M 470 142 L 490 142" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<rect x="490" y="112" width="110" height="60" rx="6" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="545.0" y="136.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">3일</text>
+<text x="545.0" y="157.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">정답</text>
+<path d="M 600 142 L 660 142" fill="none" stroke="#55c555" stroke-width="2" marker-end="url(#a55c555)"/>
+<rect x="660" y="112" width="160" height="60" rx="6" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="740.0" y="136.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">안에</text>
+<text x="740.0" y="157.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">다음 토큰은 맞음</text>
+<text x="60" y="254" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="start">서비스</text>
+<text x="60" y="276" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">틀린 채로 이어 쓴다</text>
+<rect x="230" y="228" width="110" height="60" rx="6" fill="#141414" stroke="#555555" stroke-width="1.5"/>
+<text x="285.0" y="252.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">환불은</text>
+<text x="285.0" y="273.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">자기 출력</text>
+<path d="M 340 258 L 360 258" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<rect x="360" y="228" width="110" height="60" rx="6" fill="#141414" stroke="#555555" stroke-width="1.5"/>
+<text x="415.0" y="252.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">접수 후</text>
+<text x="415.0" y="273.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">자기 출력</text>
+<path d="M 470 258 L 490 258" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<rect x="490" y="228" width="110" height="60" rx="6" fill="#1c1010" stroke="#e05555" stroke-width="1.5"/>
+<text x="545.0" y="252.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">3주</text>
+<text x="545.0" y="273.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">자기 출력</text>
+<path d="M 600 258 L 660 258" fill="none" stroke="#e05555" stroke-width="2" marker-end="url(#ae05555)"/>
+<rect x="660" y="228" width="160" height="60" rx="6" fill="#1c1010" stroke="#e05555" stroke-width="1.5"/>
+<text x="740.0" y="252.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">뒤에</text>
+<text x="740.0" y="273.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">틀린 문맥을 잇는다</text>
+<text x="230" y="196" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">모델은 「3주」라고 냈지만 정답인 「3일」을 넣고 다음을 묻는다</text>
+<text x="230" y="312" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">모델이 낸 「3주」가 그대로 다음 입력이 된다</text>
+<text x="60" y="364" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">검증 손실에서는 틀림 하나가 벌점 하나로 끝나고, 서비스에서는 그 뒤 전체로 번진다.</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="372" viewBox="0 0 880 372" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a9a9a9a" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#9a9a9a"/></marker></defs>
+<rect width="880" height="372" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">요청마다 나누면 한 사람의 경험이 섞인다</text>
+<text x="60" y="74" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">한 사용자가 한 대화에서 질문 네 개를 한다</text>
+<text x="60" y="140" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="start">요청 단위</text>
+<text x="60" y="162" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">질문마다 새로 배정</text>
+<rect x="230" y="110" width="80" height="64" rx="6" fill="#101820" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="270.0" y="136.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">A</text>
+<text x="270.0" y="157.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">질문 1</text>
+<path d="M 310 142 L 340 142" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<rect x="340" y="110" width="80" height="64" rx="6" fill="#1c1410" stroke="#e0a055" stroke-width="1.5"/>
+<text x="380.0" y="136.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">B</text>
+<text x="380.0" y="157.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">질문 2</text>
+<path d="M 420 142 L 450 142" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<rect x="450" y="110" width="80" height="64" rx="6" fill="#1c1410" stroke="#e0a055" stroke-width="1.5"/>
+<text x="490.0" y="136.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">B</text>
+<text x="490.0" y="157.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">질문 3</text>
+<path d="M 530 142 L 560 142" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<rect x="560" y="110" width="80" height="64" rx="6" fill="#101820" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="600.0" y="136.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">A</text>
+<text x="600.0" y="157.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">질문 4</text>
+<path d="M 640 142 L 680 142" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<rect x="680" y="110" width="140" height="64" rx="6" fill="#1c1010" stroke="#e05555" stroke-width="1.5"/>
+<text x="750.0" y="136.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">떠남</text>
+<text x="750.0" y="157.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">누구 탓인지 모름</text>
+<text x="60" y="244" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="start">사용자 단위</text>
+<text x="60" y="266" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">사람마다 한 번 배정</text>
+<rect x="230" y="214" width="80" height="64" rx="6" fill="#1c1410" stroke="#e0a055" stroke-width="1.5"/>
+<text x="270.0" y="240.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">B</text>
+<text x="270.0" y="261.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">질문 1</text>
+<path d="M 310 246 L 340 246" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<rect x="340" y="214" width="80" height="64" rx="6" fill="#1c1410" stroke="#e0a055" stroke-width="1.5"/>
+<text x="380.0" y="240.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">B</text>
+<text x="380.0" y="261.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">질문 2</text>
+<path d="M 420 246 L 450 246" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<rect x="450" y="214" width="80" height="64" rx="6" fill="#1c1410" stroke="#e0a055" stroke-width="1.5"/>
+<text x="490.0" y="240.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">B</text>
+<text x="490.0" y="261.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">질문 3</text>
+<path d="M 530 246 L 560 246" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<rect x="560" y="214" width="80" height="64" rx="6" fill="#1c1410" stroke="#e0a055" stroke-width="1.5"/>
+<text x="600.0" y="240.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">B</text>
+<text x="600.0" y="261.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">질문 4</text>
+<path d="M 640 246 L 680 246" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<rect x="680" y="214" width="140" height="64" rx="6" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="750.0" y="240.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">떠남</text>
+<text x="750.0" y="261.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">B의 결과로 기록</text>
+<text x="60" y="330" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">배정 단위가 커지면 표본도 그 단위로 센다. 팀으로 나누면 팀의 수가 표본 수다.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="414" viewBox="0 0 880 414" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs></defs>
+<rect width="880" height="414" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">학습 중에 들고 있는 모델의 수</text>
+<text x="60" y="74" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">넷이 모두 80억 파라미터, 파라미터당 2바이트일 때의 가중치 크기</text>
+<text x="60" y="136" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="start">RLHF(PPO)</text>
+<rect x="200" y="104" width="112" height="52" rx="6" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="256.0" y="135.0" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">정책</text>
+<rect x="320" y="104" width="112" height="52" rx="6" fill="#101820" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="376.0" y="135.0" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">참조</text>
+<rect x="440" y="104" width="112" height="52" rx="6" fill="#1c1410" stroke="#e0a055" stroke-width="1.5"/>
+<text x="496.0" y="135.0" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">보상</text>
+<rect x="560" y="104" width="112" height="52" rx="6" fill="#14141f" stroke="#7777cc" stroke-width="1.5"/>
+<text x="616.0" y="135.0" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">가치</text>
+<text x="692" y="136" font-size="16" font-weight="600" fill="#e05555" text-anchor="start">64GB</text>
+<text x="60" y="210" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="start">DPO</text>
+<rect x="200" y="178" width="112" height="52" rx="6" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="256.0" y="209.0" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">정책</text>
+<rect x="320" y="178" width="112" height="52" rx="6" fill="#101820" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="376.0" y="209.0" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">참조</text>
+<text x="452" y="210" font-size="16" font-weight="600" fill="#e0a055" text-anchor="start">32GB</text>
+<text x="60" y="284" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="start">DPO + LoRA</text>
+<rect x="200" y="252" width="112" height="52" rx="6" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="256.0" y="283.0" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">정책 = 참조</text>
+<text x="332" y="284" font-size="16" font-weight="600" fill="#55c555" text-anchor="start">16GB + 어댑터</text>
+<text x="60" y="346" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">LoRA는 어댑터를 켜면 정책, 끄면 참조가 되어 한 벌로 두 역할을 한다.</text>
+<text x="60" y="372" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">정책에는 기울기와 옵티마이저 상태가 더 붙는다. 여기에는 가중치만 그렸다.</text>
+</svg>

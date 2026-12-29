@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="404" viewBox="0 0 880 404" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a55c555" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker><marker id="ae05555" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker></defs>
+<rect width="880" height="404" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">두 답의 출처가 다르면 문체를 배운다</text>
+<text x="60" y="74" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">손실을 줄이는 가장 쉬운 차이를 모델이 먼저 찾는다</text>
+<text x="60" y="112" font-size="16" font-weight="600" fill="#e05555" text-anchor="start">출처가 섞인 쌍</text>
+<rect x="60" y="128" width="170" height="62" rx="6" fill="#141414" stroke="#555555" stroke-width="1.5"/>
+<text x="145.0" y="153.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">고른 답</text>
+<text x="145.0" y="174.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">큰 모델이 썼다</text>
+<rect x="250" y="128" width="170" height="62" rx="6" fill="#141414" stroke="#555555" stroke-width="1.5"/>
+<text x="335.0" y="153.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">버린 답</text>
+<text x="335.0" y="174.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">우리 모델이 썼다</text>
+<text x="240" y="222" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="middle">두 답에서 다른 것</text>
+<text x="240" y="246" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">말투 · 목록 버릇 · 길이 · 판단</text>
+<path d="M 240 260 L 240 292" fill="none" stroke="#e05555" stroke-width="2" marker-end="url(#ae05555)"/>
+<rect x="60" y="292" width="360" height="62" rx="6" fill="#1c1010" stroke="#e05555" stroke-width="1.5"/>
+<text x="240.0" y="317.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">말투만 따라간다</text>
+<text x="240.0" y="338.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">판단은 그대로다</text>
+<text x="460" y="112" font-size="16" font-weight="600" fill="#55c555" text-anchor="start">같은 모델의 쌍</text>
+<rect x="460" y="128" width="170" height="62" rx="6" fill="#141414" stroke="#555555" stroke-width="1.5"/>
+<text x="545.0" y="153.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">고른 답</text>
+<text x="545.0" y="174.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">우리 모델 · 3번 답</text>
+<rect x="650" y="128" width="170" height="62" rx="6" fill="#141414" stroke="#555555" stroke-width="1.5"/>
+<text x="735.0" y="153.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">버린 답</text>
+<text x="735.0" y="174.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">우리 모델 · 1번 답</text>
+<text x="640" y="222" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="middle">두 답에서 다른 것</text>
+<text x="640" y="246" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">판단</text>
+<path d="M 640 260 L 640 292" fill="none" stroke="#55c555" stroke-width="2" marker-end="url(#a55c555)"/>
+<rect x="460" y="292" width="360" height="62" rx="6" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="640.0" y="317.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">판단이 바뀐다</text>
+<text x="640.0" y="338.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">실제로 낼 법한 답이다</text>
+<text x="60" y="384" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">같은 프롬프트에 온도를 올려 네 개를 뽑고, 그 안에서 짝을 고른다.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs></defs>
+<rect width="880" height="400" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">들여다보는 횟수만큼 오탐이 쌓인다</text>
+<text x="60" y="74" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">A와 B가 똑같은 실험을 4만 번 흉내 내고, p값이 0.05 아래로 가면 바로 멈췄다</text>
+<line x1="100" y1="310" x2="820" y2="310" stroke="#888888" stroke-width="1.5"/>
+<line x1="100" y1="277.0" x2="820" y2="277.0" stroke="#e0a055" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="820" y="269.0" font-size="13" font-weight="600" fill="#e0a055" text-anchor="end">약속한 5%</text>
+<rect x="130" y="277.0" width="60" height="33.0" rx="3" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="160" y="267.0" font-size="16" font-weight="600" fill="#55c555" text-anchor="middle">5%</text>
+<text x="160" y="334" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">한 번</text>
+<rect x="238" y="257.2" width="60" height="52.8" rx="3" fill="#1c1010" stroke="#e05555" stroke-width="1.5"/>
+<text x="268" y="247.2" font-size="16" font-weight="600" fill="#e05555" text-anchor="middle">8%</text>
+<text x="268" y="334" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">2번</text>
+<rect x="346" y="217.6" width="60" height="92.4" rx="3" fill="#1c1010" stroke="#e05555" stroke-width="1.5"/>
+<text x="376" y="207.6" font-size="16" font-weight="600" fill="#e05555" text-anchor="middle">14%</text>
+<text x="376" y="334" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">5번</text>
+<rect x="454" y="197.8" width="60" height="112.2" rx="3" fill="#1c1010" stroke="#e05555" stroke-width="1.5"/>
+<text x="484" y="187.8" font-size="16" font-weight="600" fill="#e05555" text-anchor="middle">17%</text>
+<text x="484" y="334" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">7번</text>
+<rect x="562" y="164.8" width="60" height="145.2" rx="3" fill="#1c1010" stroke="#e05555" stroke-width="1.5"/>
+<text x="592" y="154.8" font-size="16" font-weight="600" fill="#e05555" text-anchor="middle">22%</text>
+<text x="592" y="334" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">14번</text>
+<rect x="670" y="125.2" width="60" height="184.8" rx="3" fill="#1c1010" stroke="#e05555" stroke-width="1.5"/>
+<text x="700" y="115.2" font-size="16" font-weight="600" fill="#e05555" text-anchor="middle">28%</text>
+<text x="700" y="334" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">28번</text>
+<text x="60" y="370" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">가로는 멈출지 말지를 확인한 횟수, 막대는 없는 차이를 있다고 한 비율이다.</text>
+</svg>

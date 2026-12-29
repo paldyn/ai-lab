@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="384" viewBox="0 0 880 384" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="a55c555" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker><marker id="a9a9a9a" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#9a9a9a"/></marker></defs>
+<rect width="880" height="384" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">보상 모델은 정책을 따라 다시 학습한다</text>
+<text x="60" y="74" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">한 바퀴마다 보상 모델이 아는 범위를 정책이 있는 곳으로 옮긴다</text>
+<rect x="60" y="110" width="220" height="68" rx="6" fill="#101820" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="170.0" y="138.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">선호 쌍</text>
+<text x="170.0" y="159.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">처음 1만 쌍</text>
+<rect x="320" y="110" width="220" height="68" rx="6" fill="#1c1410" stroke="#e0a055" stroke-width="1.5"/>
+<text x="430.0" y="138.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">보상 모델</text>
+<text x="430.0" y="159.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">일치도와 길이로 검증</text>
+<rect x="580" y="110" width="220" height="68" rx="6" fill="#101c10" stroke="#55c555" stroke-width="1.5"/>
+<text x="690.0" y="138.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">정책 학습</text>
+<text x="690.0" y="159.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">사람 점수가 꺾이면 멈춤</text>
+<path d="M 280 144 L 320 144" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<path d="M 540 144 L 580 144" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<rect x="580" y="250" width="220" height="68" rx="6" fill="#141414" stroke="#555555" stroke-width="1.5"/>
+<text x="690.0" y="278.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">새 정책의 답</text>
+<text x="690.0" y="299.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">프롬프트마다 여러 개</text>
+<rect x="320" y="250" width="220" height="68" rx="6" fill="#141414" stroke="#555555" stroke-width="1.5"/>
+<text x="430.0" y="278.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">이상한 답 고르기</text>
+<text x="430.0" y="299.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">점수가 갈린 것부터</text>
+<rect x="60" y="250" width="220" height="68" rx="6" fill="#141414" stroke="#555555" stroke-width="1.5"/>
+<text x="170.0" y="278.5" font-size="15" font-weight="600" fill="#e8e8e8" text-anchor="middle">사람이 비교</text>
+<text x="170.0" y="299.5" font-size="13" font-weight="400" fill="#a8a8a8" text-anchor="middle">새로 1천~2천 쌍</text>
+<path d="M 690 178 L 690 250" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<path d="M 580 284 L 540 284" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<path d="M 320 284 L 280 284" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#a9a9a9a)"/>
+<path d="M 170 250 L 170 178" fill="none" stroke="#55c555" stroke-width="2" marker-end="url(#a55c555)"/>
+<text x="186" y="219" font-size="13" font-weight="400" fill="#55c555" text-anchor="start">옛 쌍과 합친다</text>
+<text x="60" y="356" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">라벨 예산의 절반은 뒤에 올 바퀴를 위해 남겨 둔다.</text>
+</svg>

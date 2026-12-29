@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs></defs>
+<rect width="880" height="330" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">정확도는 바닥과 천장 사이에서 읽는다</text>
+<text x="60" y="74" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">사람 일치도가 0.80인 데이터에서 잰 검증 정확도</text>
+<rect x="100.0" y="170" width="299.2" height="28" fill="#1c1410"/>
+<rect x="399.2" y="170" width="231.2" height="28" fill="#122412"/>
+<rect x="630.4" y="170" width="149.6" height="28" fill="#2a1212"/>
+<text x="249.6" y="189" font-size="13" font-weight="400" fill="#e0a055" text-anchor="middle">글자 수만 세도 나온다</text>
+<text x="526.8" y="189" font-size="13" font-weight="400" fill="#55c555" text-anchor="middle">모델이 배운 몫</text>
+<text x="705.2" y="189" font-size="13" font-weight="400" fill="#e05555" text-anchor="middle">새고 있다</text>
+<line x1="100.0" y1="170" x2="100.0" y2="216" stroke="#9a9a9a" stroke-width="2"/>
+<text x="100.0" y="238" font-size="16" font-weight="600" fill="#9a9a9a" text-anchor="middle">0.50</text>
+<text x="100.0" y="258" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="middle">동전 던지기</text>
+<line x1="399.2" y1="170" x2="399.2" y2="216" stroke="#e0a055" stroke-width="2"/>
+<text x="399.2" y="238" font-size="16" font-weight="600" fill="#e0a055" text-anchor="middle">0.72</text>
+<text x="399.2" y="258" font-size="13" font-weight="400" fill="#e0a055" text-anchor="middle">긴 쪽 고르기</text>
+<line x1="426.4" y1="150" x2="426.4" y2="170" stroke="#e8e8e8" stroke-width="2"/>
+<text x="426.4" y="122" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">0.74</text>
+<text x="426.4" y="142" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">우리 모델</text>
+<line x1="630.4" y1="170" x2="630.4" y2="216" stroke="#55c555" stroke-width="2"/>
+<text x="630.4" y="238" font-size="16" font-weight="600" fill="#55c555" text-anchor="middle">0.89</text>
+<text x="630.4" y="258" font-size="13" font-weight="400" fill="#55c555" text-anchor="middle">라벨의 상한</text>
+<line x1="712.0" y1="150" x2="712.0" y2="170" stroke="#e05555" stroke-width="2"/>
+<text x="712.0" y="122" font-size="16" font-weight="600" fill="#e05555" text-anchor="middle">0.95</text>
+<text x="712.0" y="142" font-size="13" font-weight="400" fill="#e05555" text-anchor="middle">의심할 값</text>
+<text x="60" y="300" font-size="13" font-weight="400" fill="#9a9a9a" text-anchor="start">0.74라는 값만 보면 괜찮아 보인다. 길이 규칙과 나란히 놓으면 거의 배운 것이 없다.</text>
+</svg>
