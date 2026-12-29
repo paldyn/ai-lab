@@ -2160,8 +2160,8 @@ export const certPrepPlans: CertPrepPlan[] = [
   {
     certId: 'databricks-context-engineer-associate',
     mockExams: 5,
-    sourceUrl: 'https://www.databricks.com/sites/default/files/2026-07/databricks-certified-context-engineer-associate-exam-guide.pdf',
-    basis: '근거는 공식 시험 가이드(2026-07-29부터 시행하는 판) Exam outline의 7개 섹션 45개 출제목표(7+4+9+8+6+5+6, About the Exam은 채점 문항 약 45개)이고, 섹션별 비중은 같은 가이드의 16/9/20/18/13/11/13%다 — 인증 페이지에는 비중표가 없다. 25편을 비중대로 나눠 1섹션 4편, 2섹션 2편, 3섹션 5편, 4섹션 5편, 5·6·7섹션 3편씩 주었다(편수 비중 16/8/20/20/12/12/12%). 4섹션이 비중보다 한 칸 두꺼운 것은 출제목표가 여덟으로 같은 비중대 섹션보다 많고 Lakebase 체크포인터 구성처럼 코드를 읽는 목표가 끼어 있어서다. 2섹션은 넷 중 셋(시스템 프롬프트 수정·few-shot 선별·두 구성의 실험 비교)이 한 갈래라 한 편에 묶고 Genie 스페이스 구성을 따로 세웠다. GenAI Associate 계획처럼 도구 지도를 공통 편으로 따로 두지 않은 것은, 이 가이드에서는 그것이 1섹션 출제목표("Select the right tool in the Databricks product stack")이기 때문이다 — 1섹션 첫 편으로 세웠다. 출제목표 하나가 한 편이 된 자리 가운데 넷(Databricks AI Search 구성 진단, MLflow 3 실험 비교, Lakebase 영속 메모리 구성, 컴팩션 뒤 일관성 붕괴)은 가이드 예시 문항이 그 목표 하나로 시나리오를 길게 세운 자리이고, 장기 작업 전략 불일치는 예시 문항이 없지만 목표 한 줄이 불일치 진단·대체 전략 고르기·원래 전략이 모자란 특성 짚기 세 걸음을 담고 있어 따로 세웠다.',
+    sourceUrl: 'https://www.databricks.com/sites/default/files/2026-10/Databricks-Certified-Context-Engineer-Associate-Exam-Guide-August-2026.pdf',
+    basis: '근거는 공식 시험 가이드(2026-07-29부터 시행하는 판) Exam outline의 7개 섹션 45개 출제목표(7+4+9+8+6+5+6, About the Exam은 채점 문항 45개)이고, 섹션별 비중은 같은 가이드의 16/9/20/18/13/11/13%다 — 인증 페이지에는 비중표가 없다. 25편을 비중대로 나눠 1섹션 4편, 2섹션 2편, 3섹션 5편, 4섹션 5편, 5·6·7섹션 3편씩 주었다(편수 비중 16/8/20/20/12/12/12%). 4섹션이 비중보다 한 칸 두꺼운 것은 출제목표가 여덟으로 같은 비중대 섹션보다 많고 Lakebase 체크포인터 구성처럼 코드를 읽는 목표가 끼어 있어서다. 2섹션은 넷 중 셋(시스템 프롬프트 수정·few-shot 선별·두 구성의 실험 비교)이 한 갈래라 한 편에 묶고 Genie 스페이스 구성을 따로 세웠다. GenAI Associate 계획처럼 도구 지도를 공통 편으로 따로 두지 않은 것은, 이 가이드에서는 그것이 1섹션 출제목표("Select the right tool in the Databricks product stack")이기 때문이다 — 1섹션 첫 편으로 세웠다. 출제목표 하나가 한 편이 된 자리 가운데 넷(Databricks AI Search 구성 진단, MLflow 3 실험 비교, Lakebase 영속 메모리 구성, 컴팩션 뒤 일관성 붕괴)은 가이드 예시 문항이 그 목표 하나로 시나리오를 길게 세운 자리이고, 장기 작업 전략 불일치는 예시 문항이 없지만 목표 한 줄이 불일치 진단·대체 전략 고르기·원래 전략이 모자란 특성 짚기 세 걸음을 담고 있어 따로 세웠다.',
     topics: [
       {
         title: '컨텍스트 엔지니어링과 Databricks 도구 지도',

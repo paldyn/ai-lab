@@ -2719,9 +2719,10 @@ export const certs: Cert[] = [
       'engineering solutions tasks outlined in the exam guide").',
     format:
       '채점 문항 45개, 제한 시간 90분. 참고 자료 반입 불가(Test aides: None allowed). 감독형 시험이다(Type: Proctored certification). ' +
-      '문항 수와 유형은 두 문서의 표기가 조금 다르다 — 인증 페이지는 "Total number of scored questions: 45"와 "Question types: ' +
-      'Multiple choice"를 적고, 시험 가이드는 "approximately 45 multiple-choice or multiple-selection items"로 복수 선택을 함께 ' +
-      '든다. 통계 수집용 비채점 문항이 섞여 나올 수 있는데 문제지에 표시되지 않고 점수에 반영되지 않으며, 그만큼 시간이 더 배정되어 있다. 합격 기준 점수는 ' +
+      '문항 유형은 두 문서의 표기가 조금 다르다 — 인증 페이지는 "Question types: Multiple choice"만 적고, 시험 가이드는 "45 scored ' +
+      'multiple-choice and multiple-selection questions"로 복수 선택을 함께 든다. 통계 수집용 비채점 문항이 최대 10개까지 섞여 나올 수 ' +
+      '있는데("Up to 10 unscored items may be included") 시험 중에 표시되지 않고 점수에 반영되지 않으며, 제한 시간 90분에 그 몫이 이미 ' +
+      '들어 있다. 온라인 감독이나 시험센터 가운데 골라 본다("Online proctored or test center"). 합격 기준 점수는 ' +
       '통계 분석으로 정하고 문항이 바뀌면 함께 바뀌기 때문에 Databricks가 공개하지 않는다(공식 FAQ). 시험 직후 비공식 결과를 바로 알려 주고, 합격이면 ' +
       '프록터 녹화를 검토한 뒤 credentials.databricks.com에 디지털 배지가 게시되며 Accredible에서 공유용 배지 메일이 온다. 시험의 코드는 ' +
       '전부 Python이고, 머신러닝 과제에 한정되지 않는 워크플로나 코드에서는 데이터 조작 코드가 SQL로 나올 수 있다(인증 페이지). 언어는 영어 하나다("Languages: ' +
@@ -2740,7 +2741,8 @@ export const certs: Cert[] = [
       '한다("There is a 14-day wait between all attempts"). 응시자가 날짜를 골라 예약하는 방식이라 실제 응시 가능한 날짜·시간은 공식 예약 ' +
       '페이지(webassessor.com/databricks)에서 확인한다.',
     fee:
-      'US$200(인증 페이지·시험 가이드 "Registration fee: $200", 응시 1회 기준). 공식 FAQ가 "All Databricks Certification exams ' +
+      'US$200에 현지 법에 따른 세금이 더 붙는다(시험 가이드 "USD 200, plus applicable taxes as required per local law", 응시 1회 ' +
+      '기준). 공식 FAQ가 "All Databricks Certification exams ' +
       'cost 200 USD"로 모든 Databricks 인증 시험이 같은 금액이라고 적고, 재응시도 첫 응시와 같은 금액이며("Each attempt is charged at ' +
       'the same price as the original exam") 무료 재응시는 없다("there are no free retakes for any Databricks Certification ' +
       'exam"). 약관도 응시할 때마다 결제한다고 적는다("Payment is required each time you take an exam"). 바우처 코드가 있으면 결제 ' +
@@ -2751,20 +2753,17 @@ export const certs: Cert[] = [
       '불량으로 등록이 정지·취소되면 이미 낸 응시료를 잃을 수 있다고 적는다("any exam fees paid may be forfeited").',
     validity:
       '2년. 인증 페이지가 "Validity period: 2 years"로 적고, 자격을 유지하려면 2년마다 재인증해야 한다. 재인증은 그 시점의 현행 시험을 ' +
-      '다시 치르는 방식이다(인증 페이지 "you must take the current version of the exam", 시험 가이드 "you must take the full ' +
-      'exam that is currently live"). 공식 FAQ는 인증에 딸린 디지털 배지도 발급 2년 뒤 만료되고, 인증이 만료되기 전에 미리 알려 준다고 적는다. 부분 갱신이나 갱신 전용 ' +
+      '다시 치르는 방식이다(인증 페이지 "you must take the current version of the exam", 시험 가이드 "you must take the ' +
+      'current live exam"). 공식 FAQ는 인증에 딸린 디지털 배지도 발급 2년 뒤 만료되고, 인증이 만료되기 전에 미리 알려 준다고 적는다. 부분 갱신이나 갱신 전용 ' +
       '시험을 안내한 문장은 없다.',
     prerequisite:
-      '없음. 시험 가이드는 "Prerequisite: None is required; related course attendance and six months of hands-on ' +
-      'experience are highly recommended."로, 인증 페이지는 "Prerequisites: None, but related training highly ' +
-      'recommended"로 적는다. 가이드가 권하는 준비는 Databricks Academy 자기주도 과정 두 묶음 — Generative AI Engineering with ' +
-      'Databricks(Building RAG Agents with Agent Bricks, Building Agentic Applications on Databricks, Agent Evaluation on ' +
-      'Databricks, Deploying and Monitoring Agent Applications on Databricks, Building Reliable Conversational Agents with ' +
-      'Genie)와 Data Engineering with Databricks(Get started with Databricks for Data Engineering, Get Started with Data ' +
-      'Governance, Data Governance at Scale) — 그리고 LLM 컨텍스트 창과 길이가 성능에 주는 영향, 프롬프트 엔지니어링·시스템 프롬프트 설계·few-shot ' +
-      '예시 구성, 에이전트 프레임워크와 MCP, Agent Bricks·Semantic Search·임베딩 모델, 에이전트 메모리용 Lakebase와 평가용 MLflow 3, ' +
-      '에이전트 도구·검색 원천에 대한 Unity Catalog 거버넌스 지식이다. 공식 연습 시험은 제공하지 않는다(공식 FAQ). 시험 가이드 끝에 예시 문항 열 개와 ' +
-      '정답이 실려 있다.',
+      '없음. 시험 가이드는 "None required; but related training highly recommended"로, 인증 페이지는 "Prerequisites: None, but ' +
+      'related training highly recommended"로 적는다. 가이드는 시험 범위를 Databricks에서 6개월 이상 직접 해 본 경험을 강하게 권하고, 준비 과정으로 ' +
+      'Databricks Academy 자기주도 과정 여덟(Building RAG Agents with Agent Bricks, Building Agentic Applications on ' +
+      'Databricks, Agent Evaluation on Databricks, Deploying and Monitoring Agent Applications on Databricks, Building ' +
+      'Reliable Conversational Agents with Genie, Get Started with Databricks for Data Engineering, Get Started with Data ' +
+      'Governance on Databricks, Data Governance at Scale)을 든다. 공식 연습 시험은 제공하지 않는다(공식 FAQ). 시험 가이드 끝에 예시 문항 열 개와 ' +
+      '정답·해설이 실려 있다.',
     subjects: [
       {
         name: 'Foundations of Context Engineering (컨텍스트 엔지니어링 기초)',
@@ -2841,33 +2840,26 @@ export const certs: Cert[] = [
       '- 영어로만 응시할 수 있다(인증 페이지 "Languages: English"). 같은 회사의 ML·GenAI Associate가 한국어를 제공하는 것과 다르다.\n' +
       '- 2026년 5월 19일 Databricks 공식 블로그가 이 자격을 발표하면서 Data + AI Summit 참석자에게 베타 시험을 무료로 연다고 알렸다(참석자당 한 번, ' +
       '베타 결과는 6~8주 뒤).\n' +
-      '- 현행 시험 가이드는 2026년 7월 29일부터 시행하는 판을 다룬다("This version covers the version available beginning July ' +
-      '29, 2026"). 같은 문단이 그 날짜 2주 전에 다시 들러 최신판인지 확인하라고 안내하고("Please check back two weeks before this time"), ' +
-      '공식 FAQ는 시험 버전이 늘 하나만 운영되며 가이드가 출제 범위의 기준 ' +
+      '- 현행 시험 가이드는 파일 이름이 「August 2026」이지만 안에 적힌 시행일과 갱신일은 2026년 7월 29일이다("Exam Guide Updated July ' +
+      '29, 2026"). 앞서 공개된 판과 출제 목표 45개·영역 비중이 같다. 시험 2주 전에 최신판인지 다시 확인하라고 안내하고("Please check the exam ' +
+      'guide on our webpages two weeks before your exam date"), 공식 FAQ는 시험 버전이 늘 하나만 운영되며 가이드가 출제 범위의 기준 ' +
       '문서라고 적는다.\n' +
       '- 출제 영역 비중(16/9/20/18/13/11/13%)은 시험 가이드에만 있고 인증 페이지에는 없다.\n' +
-      '- 문서끼리 어긋나는 자리가 둘이다. 응시 방식은 인증 페이지가 \'Online or test center\', 가이드가 \'Online Proctored\'이고, ' +
-      '채점 문항 수는 페이지가 45, 가이드가 \'approximately 45\'다.\n' +
-      '- 시험 가이드의 예시 문항 10번은 가이드 안에서 어긋난다. 문항 머리의 Objective 줄은 근본 원인을 「sub-agents receiving individual task ' +
-      'messages rather than full agent traces at dispatch time」(보기 A에 해당)으로 적는데, 정답표는 B(벡터 검색 인덱스를 업데이트된 Delta 테이블에 ' +
+      '- 시험 가이드의 예시 문항 10번은 출제 목표와 정답이 어긋난다. 같은 출제 목표는 근본 원인의 예로 「sub-agents receiving individual task ' +
+      'messages rather than full agent traces at dispatch time」(보기 A에 해당)을 드는데, 정답은 B(벡터 검색 인덱스를 업데이트된 Delta 테이블에 ' +
       '동기화하지 않음)다. 이 문항 하나로 멀티에이전트 컨텍스트 전달을 정리하지 말고 7번 영역의 출제 목표 문장을 기준으로 삼는다.\n' +
-      '- 검색 도구 이름은 인증 페이지가 \'AI Search\', 가이드 출제 목표가 \'Databricks AI Search\'이고, 같은 가이드의 권장 준비 목록은 ' +
-      '\'Semantic Search\'라고 적는다.\n' +
-      '- 생성형 AI 계열 Associate인 Databricks Certified Generative AI Engineer Associate와 둘 다 현행이다. 두 가이드 모두 권장 준비로 ' +
-      'Generative AI Engineering with Databricks 묶음을 들고(묶음 안 과정 이름은 서로 다르다), 청킹 전략처럼 출제 목표가 겹치는 자리가 ' +
-      '있다.\n' +
+      '- 검색 도구 이름은 인증 페이지가 \'AI Search\', 가이드가 \'Databricks AI Search\'다.\n' +
+      '- 생성형 AI 계열 Associate인 Databricks Certified Generative AI Engineer Associate와 둘 다 현행이고, 청킹 전략처럼 ' +
+      '출제 목표가 겹치는 자리가 있다.\n' +
       '- 공식 연습 시험은 없다(공식 FAQ). 인증 페이지의 준비 단계(Getting Ready for the Exam)에는 어느 Databricks 인증에나 쓰는 AI Prep ' +
       'Guide(쓰던 AI 챗봇을 학습 도우미로 쓰는 방법을 적은 PDF)가 걸려 있다.',
     unknowns: [
       '기한 안에 취소했을 때의 환불 비율 — Databricks 약관·FAQ 어디에도 금액이나 비율이 없다(시행사 Kryterion 안내 페이지는 이번에 ' +
       '열리지 않아(403·404) 다시 보지 못했다)',
       '합격 기준 점수(합격선) — 공식 FAQ가 통계 분석으로 정하며 바뀔 수 있어 공개하지 않는다고 밝히고 있어 숫자를 확인할 수 없음',
-      '시험센터 응시 가능 여부 — 인증 페이지는 \'Delivery Method: Online or test center\', 시험 가이드는 \'Delivery method: ' +
-      'Online Proctored\'만 적어 확정하지 않았다',
       '회차·접수 기간·상시 시행 여부를 못 박은 문장 — 공식 페이지와 FAQ에 예약 링크(webassessor.com/databricks)만 있고 시행 주기를 적은 ' +
       '문장이 없음(미확인)',
       '한국어 등 영어 밖 언어의 추가 계획 — 인증 페이지는 지금 제공 언어를 English 하나로만 적는다(미확인)',
-      '응시료 200달러에 세금·부가 수수료가 포함되는지 여부(미확인)',
     ],
     studyPath: [
       {
