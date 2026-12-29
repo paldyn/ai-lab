@@ -331,3 +331,5 @@ arms=('bm25', 'dense', 'char2')  gold is top-1 in: any of bm25,dense 0.9363  any
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [재순위 점수로 「답 없음」을 가르면: 거짓 응답 5%에서 버리는 질의가 59%에서 28%로 줄었다](/articles/lab-rerank-score-abstention)
+
+**다음 글:** [질의가 불규칙하게 몰릴 때의 재순위 지연: p95 200ms를 지키는 도착률은 최대 처리량의 50%였고, MiniLM은 15%였다](/articles/lab-open-loop-rerank-latency)

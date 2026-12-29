@@ -258,3 +258,5 @@ KorQuAD 첫 질의 「임종석이 여의도 농민 폭력 시위를 주도한 �
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [BM25+의 하한 항: 긴 문서가 과하게 깎인다는 주장 — KorQuAD에서는 이득이 가장 긴 무리에 몰렸고, scifact에서는 어느 무리에서도 갈리지 않았다](/articles/paper-bm25-plus-long-docs)
+
+**다음 글:** [정답 없이 질의 난이도를 맞힐 수 있는가: 논문 설정의 NQC는 거의 못 맞혔고, 1·2위 점수 차가 모든 조건에서 앞섰다](/articles/paper-query-performance-prediction)

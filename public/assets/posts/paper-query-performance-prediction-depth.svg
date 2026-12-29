@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500">
+<rect width="880" height="500" fill="#0a0a0a" rx="12"/>
+<text x="60" y="50" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#e8e8e8">상위 몇 편의 퍼짐을 보느냐가 NQC를 살리고 죽인다</text>
+<text x="60" y="76" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#888">세로축은 NQC와 실제 nDCG@10의 켄달 타우 · 가로축은 퍼짐을 재는 상위 k편(로그)</text>
+<line x1="110" y1="400.0" x2="610" y2="400.0" stroke="#242424" stroke-width="1"/>
+<text x="98" y="404.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">0.0</text>
+<line x1="110" y1="335.6" x2="610" y2="335.6" stroke="#242424" stroke-width="1"/>
+<text x="98" y="339.6" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">0.1</text>
+<line x1="110" y1="271.1" x2="610" y2="271.1" stroke="#242424" stroke-width="1"/>
+<text x="98" y="275.1" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">0.2</text>
+<line x1="110" y1="206.7" x2="610" y2="206.7" stroke="#242424" stroke-width="1"/>
+<text x="98" y="210.7" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">0.3</text>
+<line x1="110" y1="142.2" x2="610" y2="142.2" stroke="#242424" stroke-width="1"/>
+<text x="98" y="146.2" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">0.4</text>
+<text x="110.0" y="424" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">2</text>
+<text x="161.8" y="424" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">3</text>
+<text x="227.1" y="424" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">5</text>
+<text x="315.7" y="424" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">10</text>
+<text x="404.3" y="424" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">20</text>
+<text x="521.4" y="424" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">50</text>
+<text x="610.0" y="424" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">100</text>
+<text x="360" y="452" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">상위 k편</text>
+<polyline fill="none" stroke="#7ec8e3" stroke-width="2.5" points="110.0,144.8 161.8,142.2 227.1,150.6 315.7,168.6 404.3,193.8 521.4,236.3 610.0,264.0"/>
+<circle cx="110.0" cy="144.8" r="4" fill="#7ec8e3"/>
+<circle cx="161.8" cy="142.2" r="4" fill="#7ec8e3"/>
+<circle cx="227.1" cy="150.6" r="4" fill="#7ec8e3"/>
+<circle cx="315.7" cy="168.6" r="4" fill="#7ec8e3"/>
+<circle cx="404.3" cy="193.8" r="4" fill="#7ec8e3"/>
+<circle cx="521.4" cy="236.3" r="4" fill="#7ec8e3"/>
+<circle cx="610.0" cy="264.0" r="4" fill="#7ec8e3"/>
+<text x="626" y="268.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#7ec8e3">scifact · BM25 +0.211</text>
+<polyline fill="none" stroke="#7777cc" stroke-width="2.5" points="110.0,151.9 161.8,151.2 227.1,184.1 315.7,234.4 404.3,275.0 521.4,324.6 610.0,348.4"/>
+<circle cx="110.0" cy="151.9" r="4" fill="#7777cc"/>
+<circle cx="161.8" cy="151.2" r="4" fill="#7777cc"/>
+<circle cx="227.1" cy="184.1" r="4" fill="#7777cc"/>
+<circle cx="315.7" cy="234.4" r="4" fill="#7777cc"/>
+<circle cx="404.3" cy="275.0" r="4" fill="#7777cc"/>
+<circle cx="521.4" cy="324.6" r="4" fill="#7777cc"/>
+<circle cx="610.0" cy="348.4" r="4" fill="#7777cc"/>
+<text x="626" y="352.4" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#7777cc">scifact · 임베딩 +0.080</text>
+<polyline fill="none" stroke="#55c555" stroke-width="2.5" points="110.0,189.3 161.8,218.3 227.1,243.4 315.7,276.9 404.3,313.0 521.4,357.5 610.0,392.3"/>
+<circle cx="110.0" cy="189.3" r="4" fill="#55c555"/>
+<circle cx="161.8" cy="218.3" r="4" fill="#55c555"/>
+<circle cx="227.1" cy="243.4" r="4" fill="#55c555"/>
+<circle cx="315.7" cy="276.9" r="4" fill="#55c555"/>
+<circle cx="404.3" cy="313.0" r="4" fill="#55c555"/>
+<circle cx="521.4" cy="357.5" r="4" fill="#55c555"/>
+<circle cx="610.0" cy="392.3" r="4" fill="#55c555"/>
+<text x="626" y="388.3" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#55c555">KorQuAD · BM25 +0.012</text>
+<polyline fill="none" stroke="#e05555" stroke-width="2.5" points="110.0,137.7 161.8,150.0 227.1,176.4 315.7,229.2 404.3,284.0 521.4,353.6 610.0,391.0"/>
+<circle cx="110.0" cy="137.7" r="4" fill="#e05555"/>
+<circle cx="161.8" cy="150.0" r="4" fill="#e05555"/>
+<circle cx="227.1" cy="176.4" r="4" fill="#e05555"/>
+<circle cx="315.7" cy="229.2" r="4" fill="#e05555"/>
+<circle cx="404.3" cy="284.0" r="4" fill="#e05555"/>
+<circle cx="521.4" cy="353.6" r="4" fill="#e05555"/>
+<circle cx="610.0" cy="391.0" r="4" fill="#e05555"/>
+<text x="626" y="405.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#e05555">KorQuAD · 임베딩 +0.014</text>
+</svg>
