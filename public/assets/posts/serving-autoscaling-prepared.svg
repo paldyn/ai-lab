@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="396" viewBox="0 0 880 396" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <defs><marker id="a" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+  <rect x="0" y="0" width="880" height="396" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">미리 준비해 둔 만큼 줄어드는 콜드 스타트</text>
+  <text x="60" y="72" font-size="13" font-weight="400" fill="#888" text-anchor="start">막대 길이가 걸리는 시간이다. 번호는 앞 그림의 여섯 조각과 같다.</text>
+  <text x="60" y="141" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">그대로</text>
+  <rect x="170" y="112" width="80.0" height="46" rx="3" fill="#3a1f1f" stroke="#e05555" stroke-width="1.5"/>
+  <text x="210.0" y="140" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">①</text>
+  <rect x="250.0" y="112" width="40.0" height="46" rx="3" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+  <text x="270.0" y="140" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">②</text>
+  <rect x="290.0" y="112" width="160.0" height="46" rx="3" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="370.0" y="140" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">③</text>
+  <rect x="450.0" y="112" width="120.0" height="46" rx="3" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="510.0" y="140" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">④</text>
+  <rect x="570.0" y="112" width="93.3" height="46" rx="3" fill="#241f3d" stroke="#7777cc" stroke-width="1.5"/>
+  <text x="616.7" y="140" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">⑤</text>
+  <rect x="663.3" y="112" width="66.7" height="46" rx="3" fill="#2a3320" stroke="#b5cea8" stroke-width="1.5"/>
+  <text x="696.7" y="140" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">⑥</text>
+  <text x="744.0" y="141" font-size="15" font-weight="700" fill="#e8e8e8" text-anchor="start">420초</text>
+  <text x="60" y="205" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">④⑤ 준비</text>
+  <rect x="170" y="176" width="80.0" height="46" rx="3" fill="#3a1f1f" stroke="#e05555" stroke-width="1.5"/>
+  <text x="210.0" y="204" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">①</text>
+  <rect x="250.0" y="176" width="40.0" height="46" rx="3" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+  <text x="270.0" y="204" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">②</text>
+  <rect x="290.0" y="176" width="160.0" height="46" rx="3" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="370.0" y="204" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">③</text>
+  <rect x="450.0" y="176" width="6.7" height="46" rx="3" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <rect x="456.7" y="176" width="33.3" height="46" rx="3" fill="#241f3d" stroke="#7777cc" stroke-width="1.5"/>
+  <text x="473.3" y="204" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">⑤</text>
+  <rect x="490.0" y="176" width="66.7" height="46" rx="3" fill="#2a3320" stroke="#b5cea8" stroke-width="1.5"/>
+  <text x="523.3" y="204" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">⑥</text>
+  <text x="570.7" y="205" font-size="15" font-weight="700" fill="#e8e8e8" text-anchor="start">290초</text>
+  <text x="60" y="269" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">③④⑤ 준비</text>
+  <rect x="170" y="240" width="80.0" height="46" rx="3" fill="#3a1f1f" stroke="#e05555" stroke-width="1.5"/>
+  <text x="210.0" y="268" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">①</text>
+  <rect x="250.0" y="240" width="40.0" height="46" rx="3" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+  <text x="270.0" y="268" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">②</text>
+  <rect x="290.0" y="240" width="6.7" height="46" rx="3" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <rect x="296.7" y="240" width="33.3" height="46" rx="3" fill="#241f3d" stroke="#7777cc" stroke-width="1.5"/>
+  <text x="313.3" y="268" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">⑤</text>
+  <rect x="330.0" y="240" width="66.7" height="46" rx="3" fill="#2a3320" stroke="#b5cea8" stroke-width="1.5"/>
+  <text x="363.3" y="268" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">⑥</text>
+  <text x="410.7" y="269" font-size="15" font-weight="700" fill="#e8e8e8" text-anchor="start">170초</text>
+  <text x="60" y="326" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">④ 이미지와 ⑤ 가중치는 노드에 넣어 두면 되니 거의 공짜다. ③은 노는 GPU의 요금을 낸다.</text>
+  <text x="60" y="352" font-size="13" font-weight="400" fill="#888" text-anchor="start">①②⑥은 더 줄이면 다른 문제가 생긴다. 그래서 170초쯤이 바닥이다.</text>
+</svg>

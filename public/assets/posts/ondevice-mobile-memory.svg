@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <defs><marker id="a" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+  <rect x="0" y="0" width="880" height="420" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">문맥이 길어지면 가중치보다 KV 캐시가 커진다</text>
+  <text x="60" y="72" font-size="13" font-weight="400" fill="#888" text-anchor="start">3B 모델을 4비트로 올린 앱의 메모리. 앱의 상한을 3GB로 놓았다.</text>
+  <text x="60" y="145" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">1,024토큰</text>
+  <rect x="170" y="118" width="233.3" height="42" rx="3" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="286.7" y="144" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">가중치 1.5GB</text>
+  <rect x="403.3" y="118" width="77.8" height="42" rx="3" fill="#141414" stroke="#555" stroke-width="1.5"/>
+  <text x="442.2" y="144" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">앱 0.5GB</text>
+  <rect x="481.1" y="118" width="17.1" height="42" rx="3" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+  <text x="508.2" y="144" font-size="13" font-weight="600" fill="#c58a55" text-anchor="start">KV 0.11GB</text>
+  <text x="60" y="205" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">4,096토큰</text>
+  <rect x="170" y="178" width="233.3" height="42" rx="3" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="286.7" y="204" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">가중치 1.5GB</text>
+  <rect x="403.3" y="178" width="77.8" height="42" rx="3" fill="#141414" stroke="#555" stroke-width="1.5"/>
+  <text x="442.2" y="204" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">앱 0.5GB</text>
+  <rect x="481.1" y="178" width="68.4" height="42" rx="3" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+  <text x="559.6" y="204" font-size="13" font-weight="600" fill="#c58a55" text-anchor="start">KV 0.44GB</text>
+  <text x="60" y="265" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">16,384토큰</text>
+  <rect x="170" y="238" width="233.3" height="42" rx="3" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="286.7" y="264" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">가중치 1.5GB</text>
+  <rect x="403.3" y="238" width="77.8" height="42" rx="3" fill="#141414" stroke="#555" stroke-width="1.5"/>
+  <text x="442.2" y="264" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">앱 0.5GB</text>
+  <rect x="481.1" y="238" width="280.0" height="42" rx="3" fill="#3a1f1f" stroke="#e05555" stroke-width="1.5"/>
+  <text x="694" y="264" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">KV 1.8GB</text>
+  <line x1="636.7" y1="104" x2="636.7" y2="296" stroke="#e05555" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="636.7" y="316" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">상한 3GB</text>
+  <text x="60" y="356" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">16,384토큰에서는 3.8GB라 상한을 넘고, 앱이 꺼진다.</text>
+  <text x="60" y="382" font-size="13" font-weight="400" fill="#888" text-anchor="start">가중치는 처음부터 끝까지 그대로다. 자라는 것은 KV 캐시뿐이라 문맥 길이에 상한을 둔다.</text>
+</svg>

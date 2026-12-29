@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <defs><marker id="a" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+  <rect x="0" y="0" width="880" height="440" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">초당 20건이 몰렸을 때 대기열이 풀리는 데 걸리는 시간</text>
+  <text x="60" y="72" font-size="13" font-weight="400" fill="#888" text-anchor="start">여섯 대가 초당 18건을 처리하던 중이다. 세로는 밀린 요청 수, 가로는 몰린 뒤 흐른 시간이다.</text>
+  <line x1="120" y1="350" x2="790" y2="350" stroke="#444" stroke-width="1.5"/>
+  <line x1="120" y1="130" x2="120" y2="350" stroke="#444" stroke-width="1.5"/>
+  <text x="108" y="354.0" font-size="12" font-weight="400" fill="#888" text-anchor="end">0</text>
+  <text x="108" y="253.2" font-size="12" font-weight="400" fill="#888" text-anchor="end">420</text>
+  <text x="108" y="152.4" font-size="12" font-weight="400" fill="#888" text-anchor="end">840</text>
+  <text x="120" y="372" font-size="12" font-weight="400" fill="#888" text-anchor="middle">0분</text>
+  <text x="330" y="372" font-size="12" font-weight="400" fill="#888" text-anchor="middle">7분</text>
+  <text x="540" y="372" font-size="12" font-weight="400" fill="#888" text-anchor="middle">14분</text>
+  <text x="750" y="372" font-size="12" font-weight="400" fill="#888" text-anchor="middle">21분</text>
+  <line x1="330" y1="130" x2="330" y2="350" stroke="#666" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="330" y="118" font-size="13" font-weight="400" fill="#aaa" text-anchor="middle">새 복제본이 도착</text>
+  <polyline points="120.0,350.0 330.0,148.4" fill="none" stroke="#e8e8e8" stroke-width="3"/>
+  <polyline points="330.0,148.4 750.0,350.0" fill="none" stroke="#e05555" stroke-width="3"/>
+  <polyline points="330.0,148.4 372.0,350.0" fill="none" stroke="#55c555" stroke-width="3"/>
+  <text x="570" y="208" font-size="14" font-weight="600" fill="#e05555" text-anchor="start">한 대만 더해 일곱 대</text>
+  <text x="570" y="228" font-size="12" font-weight="400" fill="#aaa" text-anchor="start">초당 1건씩 치워 14분 더</text>
+  <text x="390" y="318" font-size="14" font-weight="600" fill="#55c555" text-anchor="start">계산해서 열 대</text>
+  <text x="390" y="338" font-size="12" font-weight="400" fill="#aaa" text-anchor="start">84초</text>
+  <text x="135" y="196" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="start">7분 동안 840건</text>
+  <text x="60" y="412" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">앞의 7분은 어느 쪽도 못 줄인다. 그 시간을 견디는 것은 미리 둔 여유분뿐이다.</text>
+</svg>

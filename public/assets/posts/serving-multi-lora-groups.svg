@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="410" viewBox="0 0 880 410" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <defs><marker id="a" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+  <rect x="0" y="0" width="880" height="410" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">요청은 같은 64개인데 어댑터 종류가 묶음의 크기를 정한다</text>
+  <text x="60" y="72" font-size="13" font-weight="400" fill="#888" text-anchor="start">칸 하나가 요청 하나, 테두리 하나가 한 번에 곱하는 묶음이다.</text>
+  <text x="60" y="116" font-size="15" font-weight="600" fill="#55c555" text-anchor="start">어댑터 2종 · 32개씩 묶음 둘</text>
+  <rect x="60" y="136" width="328" height="48" rx="4" fill="#0f0f0f" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="66" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="86" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="106" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="126" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="146" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="166" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="186" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="206" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="226" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="246" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="266" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="286" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="306" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="326" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="346" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="366" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="66" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="86" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="106" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="126" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="146" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="166" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="186" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="206" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="226" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="246" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="266" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="286" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="306" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="326" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="346" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="366" y="162" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="60" y="192" width="328" height="48" rx="4" fill="#0f0f0f" stroke="#7ec8e3" stroke-width="1.5"/>
+  <rect x="66" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="86" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="106" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="126" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="146" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="166" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="186" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="206" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="226" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="246" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="266" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="286" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="306" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="326" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="346" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="366" y="198" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="66" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="86" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="106" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="126" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="146" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="166" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="186" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="206" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="226" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="246" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="266" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="286" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="306" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="326" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="346" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="366" y="218" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <text x="460" y="116" font-size="15" font-weight="600" fill="#e05555" text-anchor="start">어댑터 32종 · 2개씩 묶음 서른둘</text>
+  <rect x="460" y="136" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="466" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="486" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="516" y="136" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7ec8e3" stroke-width="1.5"/>
+  <rect x="522" y="142" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="542" y="142" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="572" y="136" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7777cc" stroke-width="1.5"/>
+  <rect x="578" y="142" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="598" y="142" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="628" y="136" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#c58a55" stroke-width="1.5"/>
+  <rect x="634" y="142" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <rect x="654" y="142" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <rect x="684" y="136" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="690" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="710" y="142" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="740" y="136" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7ec8e3" stroke-width="1.5"/>
+  <rect x="746" y="142" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="766" y="142" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="460" y="172" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7777cc" stroke-width="1.5"/>
+  <rect x="466" y="178" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="486" y="178" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="516" y="172" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#c58a55" stroke-width="1.5"/>
+  <rect x="522" y="178" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <rect x="542" y="178" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <rect x="572" y="172" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="578" y="178" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="598" y="178" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="628" y="172" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7ec8e3" stroke-width="1.5"/>
+  <rect x="634" y="178" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="654" y="178" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="684" y="172" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7777cc" stroke-width="1.5"/>
+  <rect x="690" y="178" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="710" y="178" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="740" y="172" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#c58a55" stroke-width="1.5"/>
+  <rect x="746" y="178" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <rect x="766" y="178" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <rect x="460" y="208" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="466" y="214" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="486" y="214" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="516" y="208" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7ec8e3" stroke-width="1.5"/>
+  <rect x="522" y="214" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="542" y="214" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="572" y="208" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7777cc" stroke-width="1.5"/>
+  <rect x="578" y="214" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="598" y="214" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="628" y="208" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#c58a55" stroke-width="1.5"/>
+  <rect x="634" y="214" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <rect x="654" y="214" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <rect x="684" y="208" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="690" y="214" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="710" y="214" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="740" y="208" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7ec8e3" stroke-width="1.5"/>
+  <rect x="746" y="214" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="766" y="214" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="460" y="244" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7777cc" stroke-width="1.5"/>
+  <rect x="466" y="250" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="486" y="250" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="516" y="244" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#c58a55" stroke-width="1.5"/>
+  <rect x="522" y="250" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <rect x="542" y="250" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <rect x="572" y="244" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="578" y="250" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="598" y="250" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="628" y="244" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7ec8e3" stroke-width="1.5"/>
+  <rect x="634" y="250" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="654" y="250" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="684" y="244" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7777cc" stroke-width="1.5"/>
+  <rect x="690" y="250" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="710" y="250" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="740" y="244" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#c58a55" stroke-width="1.5"/>
+  <rect x="746" y="250" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <rect x="766" y="250" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <rect x="460" y="280" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="466" y="286" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="486" y="286" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="516" y="280" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7ec8e3" stroke-width="1.5"/>
+  <rect x="522" y="286" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="542" y="286" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="572" y="280" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7777cc" stroke-width="1.5"/>
+  <rect x="578" y="286" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="598" y="286" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="628" y="280" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#c58a55" stroke-width="1.5"/>
+  <rect x="634" y="286" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <rect x="654" y="286" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <rect x="684" y="280" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="690" y="286" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="710" y="286" width="16" height="16" rx="2" fill="#55c555" fill-opacity="0.55"/>
+  <rect x="740" y="280" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7ec8e3" stroke-width="1.5"/>
+  <rect x="746" y="286" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="766" y="286" width="16" height="16" rx="2" fill="#7ec8e3" fill-opacity="0.55"/>
+  <rect x="460" y="316" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#7777cc" stroke-width="1.5"/>
+  <rect x="466" y="322" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="486" y="322" width="16" height="16" rx="2" fill="#7777cc" fill-opacity="0.55"/>
+  <rect x="516" y="316" width="48" height="28" rx="4" fill="#0f0f0f" stroke="#c58a55" stroke-width="1.5"/>
+  <rect x="522" y="322" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <rect x="542" y="322" width="16" height="16" rx="2" fill="#c58a55" fill-opacity="0.55"/>
+  <text x="60" y="276" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">큰 곱 두 번. GPU가 꽉 차서 돈다.</text>
+  <text x="60" y="380" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">어댑터를 몇 개 올렸느냐보다, 어댑터 하나에 요청이 몇 개 붙었느냐가 속도를 정한다.</text>
+</svg>

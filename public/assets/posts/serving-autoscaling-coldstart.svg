@@ -37,6 +37,6 @@
   <rect x="470" y="280" width="12" height="12" rx="3" fill="#2a3320" stroke="#b5cea8" stroke-width="1.5"/>
   <text x="492" y="291" font-size="13" fill="#e8e8e8">⑥ CUDA 그래프 캡처와 워밍업 · 50초</text>
 
-  <text x="60" y="340" font-size="13" fill="#e05555">줄일 수 있는 자리는 ③~⑥ 넷뿐이고, 셋은 미리 준비해 두는 것으로만 줄어든다.</text>
+  <text x="60" y="340" font-size="13" fill="#e05555">③~⑥이 330초로 5분의 4 가까이 된다. 설정으로는 안 줄고 미리 준비해 두어야 줄어든다.</text>
   <text x="60" y="366" font-size="12" fill="#888">①과 ②는 스케일러 설정값이라 공짜로 줄지만, 너무 줄이면 잠깐의 요동에도 복제본이 늘었다 줄었다 한다.</text>
 </svg>

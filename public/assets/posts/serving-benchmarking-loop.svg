@@ -34,7 +34,7 @@
   <rect x="690" y="236" width="130" height="20" rx="3" fill="#3a1f1f" stroke="#e05555" stroke-width="1.5"/>
   <rect x="690" y="260" width="130" height="20" rx="3" fill="#3a1f1f" stroke="#e05555" stroke-width="1.5"/>
   <line x1="755" y1="196" x2="755" y2="208" stroke="#e05555" stroke-width="2" marker-end="url(#lpred)"/>
-  <text x="645" y="292" font-size="12" fill="#888" text-anchor="middle">서버가 느려지면 밀린 것이 쌓인다</text>
+  <text x="645" y="302" font-size="12" fill="#888" text-anchor="middle">서버가 느려지면 밀린 것이 쌓인다</text>
 
   <text x="60" y="342" font-size="13" fill="#e05555">닫힌 루프는 서버가 느려지면 부하도 같이 줄어, 서버가 감당 못 하는 구간을 아예 재지 않는다.</text>
   <text x="60" y="368" font-size="12" fill="#888">실제 트래픽은 우리 서버 사정을 봐주지 않으므로 용량을 재려면 열린 루프여야 하고, 지연은 「보내려던 시각」부터 세야 한다.</text>

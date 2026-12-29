@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="396" viewBox="0 0 880 396" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <defs><marker id="a" viewBox="0 0 14 14" refX="13" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+  <rect x="0" y="0" width="880" height="396" rx="12" fill="#0a0a0a"/>
+  <text x="60" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">요청 하나에서 지표가 재는 구간</text>
+  <text x="60" y="72" font-size="13" font-weight="400" fill="#888" text-anchor="start">가로는 시간이다. 막대 하나가 화면에 나온 토큰 하나다.</text>
+  <line x1="100" y1="210" x2="800" y2="210" stroke="#444" stroke-width="1.5"/>
+  <line x1="100" y1="150" x2="100" y2="232" stroke="#e8e8e8" stroke-width="2"/>
+  <text x="100" y="140" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">요청을 보냄</text>
+  <rect x="325" y="172" width="10" height="38" rx="2" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="361" y="172" width="10" height="38" rx="2" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="397" y="172" width="10" height="38" rx="2" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="433" y="172" width="10" height="38" rx="2" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="469" y="172" width="10" height="38" rx="2" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="605" y="172" width="10" height="38" rx="2" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="641" y="172" width="10" height="38" rx="2" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="677" y="172" width="10" height="38" rx="2" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="713" y="172" width="10" height="38" rx="2" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <rect x="749" y="172" width="10" height="38" rx="2" fill="#1a331c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="330" y="140" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">첫 토큰</text>
+  <text x="754" y="140" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">마지막 토큰</text>
+  <line x1="100" y1="248" x2="330" y2="248" stroke="#7ec8e3" stroke-width="2"/>
+  <line x1="100" y1="242" x2="100" y2="254" stroke="#7ec8e3" stroke-width="2"/>
+  <line x1="330" y1="242" x2="330" y2="254" stroke="#7ec8e3" stroke-width="2"/>
+  <text x="215.0" y="272" font-size="13" font-weight="600" fill="#7ec8e3" text-anchor="middle">첫 토큰 지연(TTFT)</text>
+  <line x1="366" y1="248" x2="402" y2="248" stroke="#55c555" stroke-width="2"/>
+  <line x1="366" y1="242" x2="366" y2="254" stroke="#55c555" stroke-width="2"/>
+  <line x1="402" y1="242" x2="402" y2="254" stroke="#55c555" stroke-width="2"/>
+  <text x="384.0" y="272" font-size="13" font-weight="600" fill="#55c555" text-anchor="middle">토큰 간 지연</text>
+  <line x1="474" y1="248" x2="610" y2="248" stroke="#e05555" stroke-width="2"/>
+  <line x1="474" y1="242" x2="474" y2="254" stroke="#e05555" stroke-width="2"/>
+  <line x1="610" y1="242" x2="610" y2="254" stroke="#e05555" stroke-width="2"/>
+  <text x="542.0" y="272" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">한 번 멈춘 구간</text>
+  <line x1="100" y1="300" x2="754" y2="300" stroke="#c58a55" stroke-width="2"/>
+  <line x1="100" y1="294" x2="100" y2="306" stroke="#c58a55" stroke-width="2"/>
+  <line x1="754" y1="294" x2="754" y2="306" stroke="#c58a55" stroke-width="2"/>
+  <text x="427.0" y="324" font-size="13" font-weight="600" fill="#c58a55" text-anchor="middle">전체 응답 시간</text>
+  <text x="60" y="362" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="start">간격을 하나하나 재면 멈춘 구간이 남고, 요청마다 평균을 내면 나머지에 묻힌다.</text>
+</svg>
