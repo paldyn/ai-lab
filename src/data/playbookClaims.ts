@@ -1781,8 +1781,10 @@ export const playbookClaims: Claim[] = [
     topic: 'price',
     statement: '100만 토큰당 입력 / 출력 단가',
     /* 2026-11-30에 도입가가 끝나 표준가가 됐다 — Gemini API 변경 기록 2026-12-01 「Standard paid-tier rates are
-       now $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens)」. */
-    value: '$4 / $20',
+       now $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens)」.
+       2026-12-15에 요청이 Carbon으로 라우팅되기 시작했고 12-22부터 단가 페이지에 Argon 절이 없어, 2026-12-29에 값을
+       내렸다(사람이 정했다. 3.7 Flash와 같은 처리). */
+    value: null,
     tier: 'vendor',
     volatility: 'price',
     source: {

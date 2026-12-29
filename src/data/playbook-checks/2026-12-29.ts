@@ -6,12 +6,13 @@ import type { CheckEntry } from '../../types/playbook';
  * Hydrogen 행, Gemini 모델 페이지의 토큰 한도 칸, `learn.chatgpt.com/docs/pricing`의 GPT-6 Astra 행)은 그 행·칸의
  * 글자를 화면에 서는 대로 옮겼습니다.
  *
- * **100줄이고 바뀐 값은 없습니다.** 지난 로그(12-24)의 줄이 오늘 받은 페이지에 그대로 있는지 하나씩 대조했습니다.
+ * **101줄이고 바뀐 값은 하나입니다**(`gemini-4-argon-token-price`). 나머지 100줄은 그대로입니다 — 지난 로그(12-24)의 줄이 오늘 받은 페이지에 그대로 있는지 하나씩 대조했습니다.
  *
  * - `gemini-ai-plus-usage` · `gemini-ai-pro-usage` · `gemini-ai-ultra-usage` · `gemini-ai-ultra-20x-usage`를 **다시
  *   확인했습니다** — 12-24에 출처를 도움말 16275805로 옮긴 뒤 첫 로그입니다. 요금제마다 한 줄로 적혀 있습니다.
- * - `gemini-4-argon-token-price`는 **오늘도 로그를 안 씁니다** — 단가 표에 Argon 절이 없습니다. 모델 페이지는 요청이
- *   Carbon 단가로 라우팅된다고 적습니다. 값을 내릴지(`null`)·주장을 걷을지는 사람에게 넘깁니다.
+ * - `gemini-4-argon-token-price`를 **`null`로 내렸습니다** — 단가 표에 Argon 절이 없습니다(12-22부터). 모델 페이지는
+ *   요청이 Carbon 단가로 라우팅된다고 적습니다. 아침 확인에서는 사람에게 넘겼고, 같은 날 사람이 내리기로 정해
+ *   페이지를 다시 열어 보고 이 줄을 더했습니다.
  * - Gemini 가격 원고에 Gemini 3.7 Flash · 2.5 Pro · 2.5 Flash 절이 여전히 없습니다. 세 단가는 `null` 그대로입니다.
  * - Gemini 3.8 Flash · 3.6 Flash는 예고대로 2027-01-01에 $1.50 / $7.50이 됩니다. 그날부터 두 값을 갈아야 합니다.
  *
@@ -544,6 +545,12 @@ const entries: CheckEntry[] = [
     claimId: 'claude-haiku-4-5-token-price',
     result: '그대로',
     excerpt: '| Claude Haiku 4.5 | $1 / MTok | $1.25 / MTok | $2 / MTok | $0.10 / MTok | $5 / MTok |',
+  },
+  {
+    claimId: 'gemini-4-argon-token-price',
+    result: '바뀜',
+    changedTo: '문서에 없음(단가 페이지에서 Gemini 4 Argon 절이 빠졌다)',
+    excerpt: '## Gemini Neon {#gemini-4-neon}',
   },
 ];
 
