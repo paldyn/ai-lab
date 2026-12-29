@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="370" viewBox="0 0 880 370" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="mg" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker><marker id="mr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker><marker id="mb" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker></defs>
+<rect width="880" height="370" rx="12" fill="#0a0a0a"/>
+<text x="62" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">새 모델은 옛 모델을 지우지 않고 옆에 놓는다</text>
+<text x="62" y="74" font-size="13" font-weight="400" fill="#888" text-anchor="start">장비 안에 두 벌을 둘 자리가 있어야 원격으로 바꾸고 되돌릴 수 있다</text>
+<rect x="62" y="120" width="141" height="76" rx="6" fill="#101c2c" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="132.5" y="153" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">내려받기</text>
+<text x="132.5" y="175" font-size="12" font-weight="400" fill="#aaa" text-anchor="middle">빈 자리에 저장</text>
+<rect x="267" y="120" width="141" height="76" rx="6" fill="#101c2c" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="337.5" y="153" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">확인</text>
+<text x="337.5" y="175" font-size="12" font-weight="400" fill="#aaa" text-anchor="middle">해시, 질문 20개</text>
+<rect x="472" y="120" width="141" height="76" rx="6" fill="#12261a" stroke="#55c555" stroke-width="1.5"/>
+<text x="542.5" y="153" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">전환</text>
+<text x="542.5" y="175" font-size="12" font-weight="400" fill="#aaa" text-anchor="middle">새 모델로 답한다</text>
+<rect x="677" y="120" width="141" height="76" rx="6" fill="#12261a" stroke="#55c555" stroke-width="1.5"/>
+<text x="747.5" y="153" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">지켜보기</text>
+<text x="747.5" y="175" font-size="12" font-weight="400" fill="#aaa" text-anchor="middle">며칠 뒤 다음 매장</text>
+<line x1="203" y1="158" x2="267" y2="158" stroke="#7ec8e3" stroke-width="2" marker-end="url(#mb)"/>
+<line x1="408" y1="158" x2="472" y2="158" stroke="#7ec8e3" stroke-width="2" marker-end="url(#mb)"/>
+<line x1="613" y1="158" x2="677" y2="158" stroke="#7ec8e3" stroke-width="2" marker-end="url(#mb)"/>
+<rect x="267" y="264" width="551" height="60" rx="6" fill="#1a1a1a" stroke="#888" stroke-width="1.5"/>
+<text x="542.5" y="289" font-size="14" font-weight="600" fill="#e8e8e8" text-anchor="middle">옛 모델</text>
+<text x="542.5" y="311" font-size="12" font-weight="400" fill="#aaa" text-anchor="middle">지워지지 않고 그대로 남아 있다</text>
+<line x1="337" y1="196" x2="337" y2="264" stroke="#e05555" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#mr)"/>
+<text x="351" y="235" font-size="12" font-weight="400" fill="#e05555" text-anchor="start">답이 이상하면 전환 안 함</text>
+<line x1="747" y1="196" x2="747" y2="264" stroke="#e05555" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#mr)"/>
+<text x="733" y="235" font-size="12" font-weight="400" fill="#e05555" text-anchor="end">느려지거나 틀리면 1분 안에 복귀</text>
+</svg>

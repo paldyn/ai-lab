@@ -1,99 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" viewBox="0 0 880 440" style="background:#0a0a0a;" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
-  <rect width="880" height="440" fill="#0a0a0a" rx="12"/>
-
-  <!-- Title -->
-  <text x="440" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="middle">Learning Rate Schedule: 파인튜닝의 핵심</text>
-  <text x="440" y="70" font-size="15" fill="#888" text-anchor="middle">Warmup → Decay 전략이 안정적인 수렴을 결정한다</text>
-
-  <!-- Chart area background -->
-  <rect x="60" y="88" width="560" height="300" fill="#0d1117" rx="10" stroke="#3a4a6e" stroke-width="1.2"/>
-
-  <!-- Grid lines (horizontal) -->
-  <line x1="100" y1="108" x2="600" y2="108" stroke="#3a4a6e" stroke-width="2" stroke-dasharray="4,4"/>
-  <line x1="100" y1="158" x2="600" y2="158" stroke="#3a4a6e" stroke-width="2" stroke-dasharray="4,4"/>
-  <line x1="100" y1="208" x2="600" y2="208" stroke="#3a4a6e" stroke-width="2" stroke-dasharray="4,4"/>
-  <line x1="100" y1="258" x2="600" y2="258" stroke="#3a4a6e" stroke-width="2" stroke-dasharray="4,4"/>
-  <line x1="100" y1="308" x2="600" y2="308" stroke="#3a4a6e" stroke-width="2" stroke-dasharray="4,4"/>
-  <line x1="100" y1="358" x2="600" y2="358" stroke="#3a4a6e" stroke-width="2" stroke-dasharray="4,4"/>
-
-  <!-- Axes -->
-  <line x1="100" y1="98" x2="100" y2="368" stroke="#444" stroke-width="1.5"/>
-  <line x1="100" y1="368" x2="600" y2="368" stroke="#444" stroke-width="1.5"/>
-
-  <!-- Y-axis label -->
-  <text x="68" y="240" font-size="12" fill="#888" text-anchor="middle" transform="rotate(-90 68 240)">Learning Rate</text>
-  <!-- X-axis label -->
-  <text x="350" y="398" font-size="12" fill="#888" text-anchor="middle">훈련 스텝 (Training Steps)</text>
-
-  <!-- Y-axis ticks -->
-  <text x="94" y="112" font-size="10" fill="#555" text-anchor="end">높음</text>
-  <text x="94" y="212" font-size="10" fill="#555" text-anchor="end">중간</text>
-  <text x="94" y="362" font-size="10" fill="#555" text-anchor="end">0</text>
-
-  <!-- Warmup region shading -->
-  <rect x="100" y="98" width="100" height="270" fill="#7ec8e3" fill-opacity="0.06"/>
-  <line x1="200" y1="98" x2="200" y2="368" stroke="#7ec8e3" stroke-width="2" stroke-dasharray="5,3"/>
-  <text x="150" y="115" font-size="11" fill="#7ec8e3" text-anchor="middle">Warmup</text>
-  <text x="150" y="128" font-size="10" fill="#7ec8e3" text-anchor="middle">3~10% steps</text>
-
-  <!-- ── Curve 1: Linear Warmup + Linear Decay (green) ── -->
-  <!-- warmup: (100,368) → (200,118) -->
-  <!-- decay: (200,118) → (600,368) -->
-  <polyline points="100,368 200,118 600,368"
-    fill="none" stroke="#55c555" stroke-width="2.5" stroke-linejoin="round"/>
-  <circle cx="200" cy="118" r="5" fill="#55c555"/>
-
-  <!-- ── Curve 2: Cosine Decay (blue) ── -->
-  <!-- Approximated with a cubic bezier: warmup (100,368)→(200,118), then cosine to (600,348) -->
-  <path d="M 100,368 L 200,118 C 340,118 420,240 600,348"
-    fill="none" stroke="#7ec8e3" stroke-width="2.5" stroke-dasharray="4,4"/>
-  <circle cx="200" cy="118" r="5" fill="#7ec8e3"/>
-
-  <!-- ── Curve 3: Constant LR (purple) ── -->
-  <polyline points="100,368 200,178 600,178"
-    fill="none" stroke="#7777cc" stroke-width="2" stroke-dasharray="5,4"/>
-  <circle cx="200" cy="178" r="5" fill="#7777cc"/>
-
-  <!-- Warning: LR too high (발산) -->
-  <line x1="100" y1="98" x2="280" y2="108" stroke="#e05555" stroke-width="2" stroke-dasharray="3,3"/>
-  <text x="290" y="104" font-size="11" fill="#e05555">← LR 너무 큼: 발산 위험</text>
-
-  <!-- Warning: LR too low (수렴 느림) -->
-  <line x1="200" y1="340" x2="500" y2="338" stroke="#e05555" stroke-width="2" stroke-dasharray="3,3"/>
-  <text x="390" y="332" font-size="11" fill="#e05555">LR 너무 작음: 수렴 느림 →</text>
-
-  <!-- X-axis markers -->
-  <text x="100" y="382" font-size="10" fill="#555" text-anchor="middle">0</text>
-  <text x="200" y="382" font-size="10" fill="#7ec8e3" text-anchor="middle">warmup end</text>
-  <text x="600" y="382" font-size="10" fill="#555" text-anchor="middle">max steps</text>
-
-  <!-- Legend -->
-  <rect x="638" y="88" width="210" height="300" fill="#111520" rx="10" stroke="#3a4a6e" stroke-width="1.2"/>
-  <text x="743" y="114" font-size="14" font-weight="700" fill="#e8e8e8" text-anchor="middle">스케줄 종류</text>
-
-  <!-- Legend item 1 -->
-  <line x1="658" y1="142" x2="698" y2="142" stroke="#55c555" stroke-width="2.5"/>
-  <circle cx="678" cy="142" r="4" fill="#55c555"/>
-  <text x="708" y="146" font-size="12" fill="#e8e8e8">Linear Warmup</text>
-  <text x="708" y="160" font-size="11" fill="#888">+ Linear Decay</text>
-  <text x="708" y="175" font-size="10" fill="#55c555">안정적, 권장</text>
-
-  <!-- Legend item 2 -->
-  <line x1="658" y1="205" x2="698" y2="205" stroke="#7ec8e3" stroke-width="2.5" stroke-dasharray="4,4"/>
-  <circle cx="678" cy="205" r="4" fill="#7ec8e3"/>
-  <text x="708" y="209" font-size="12" fill="#e8e8e8">Cosine Decay</text>
-  <text x="708" y="224" font-size="11" fill="#888">부드러운 감소</text>
-  <text x="708" y="239" font-size="10" fill="#7ec8e3">최고 성능 경향</text>
-
-  <!-- Legend item 3 -->
-  <line x1="658" y1="268" x2="698" y2="268" stroke="#7777cc" stroke-width="2" stroke-dasharray="5,4"/>
-  <circle cx="678" cy="268" r="4" fill="#7777cc"/>
-  <text x="708" y="272" font-size="12" fill="#e8e8e8">Constant</text>
-  <text x="708" y="287" font-size="11" fill="#888">고정 학습률</text>
-  <text x="708" y="302" font-size="10" fill="#888">단순하지만 비효율</text>
-
-  <line x1="648" y1="325" x2="838" y2="325" stroke="#3a4a6e" stroke-width="1"/>
-  <text x="743" y="346" font-size="11" fill="#888" text-anchor="middle">권장 LR 범위</text>
-  <text x="743" y="364" font-size="12" fill="#7ec8e3" text-anchor="middle">1e-5 ~ 3e-4</text>
-  <text x="743" y="378" font-size="11" fill="#555" text-anchor="middle">(사전학습보다 낮게)</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="mg" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker><marker id="mr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker><marker id="mb" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker></defs>
+<rect width="880" height="420" rx="12" fill="#0a0a0a"/>
+<text x="62" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">워밍업 뒤에 어떻게 내려가느냐가 다르다</text>
+<text x="62" y="74" font-size="13" font-weight="400" fill="#888" text-anchor="start">282스텝 가운데 앞 14스텝을 워밍업에 쓴 경우</text>
+<line x1="130" y1="115" x2="130" y2="330" stroke="#555" stroke-width="1.5"/>
+<line x1="130" y1="330" x2="800" y2="330" stroke="#555" stroke-width="1.5"/>
+<text x="118" y="134" font-size="12" font-weight="400" fill="#888" text-anchor="end">2e-4</text>
+<text x="118" y="334" font-size="12" font-weight="400" fill="#888" text-anchor="end">0</text>
+<text x="62" y="104" font-size="13" font-weight="400" fill="#888" text-anchor="start">학습률</text>
+<rect x="130" y="116" width="32.2695" height="214" rx="0" fill="#101c2c" stroke="#101c2c" stroke-width="1.5"/>
+<path d="M 130.0 330.0 L 162.3 130.0 L 780.0 130.0" fill="none" stroke="#7777cc" stroke-width="2.5" stroke-dasharray="5,3"/>
+<path d="M 130.0 330.0 L 162.3 130.0 L 780.0 330.0" fill="none" stroke="#55c555" stroke-width="2.5"/>
+<path d="M 130.0 330.0 L 162.3 130.0 L 162.3 130.0 L 168.4 130.0 L 174.6 130.2 L 180.8 130.4 L 187.0 130.8 L 193.2 131.2 L 199.3 131.8 L 205.5 132.4 L 211.7 133.1 L 217.9 134.0 L 224.0 134.9 L 230.2 135.9 L 236.4 137.0 L 242.6 138.2 L 248.8 139.5 L 254.9 140.9 L 261.1 142.4 L 267.3 143.9 L 273.5 145.6 L 279.6 147.3 L 285.8 149.1 L 292.0 151.0 L 298.2 152.9 L 304.3 155.0 L 310.5 157.1 L 316.7 159.3 L 322.9 161.5 L 329.1 163.9 L 335.2 166.3 L 341.4 168.7 L 347.6 171.2 L 353.8 173.8 L 359.9 176.4 L 366.1 179.1 L 372.3 181.8 L 378.5 184.6 L 384.7 187.4 L 390.8 190.3 L 397.0 193.2 L 403.2 196.1 L 409.4 199.1 L 415.5 202.1 L 421.7 205.1 L 427.9 208.2 L 434.1 211.3 L 440.2 214.4 L 446.4 217.5 L 452.6 220.6 L 458.8 223.7 L 465.0 226.9 L 471.1 230.0 L 477.3 233.1 L 483.5 236.3 L 489.7 239.4 L 495.8 242.5 L 502.0 245.6 L 508.2 248.7 L 514.4 251.8 L 520.6 254.9 L 526.7 257.9 L 532.9 260.9 L 539.1 263.9 L 545.3 266.8 L 551.4 269.7 L 557.6 272.6 L 563.8 275.4 L 570.0 278.2 L 576.1 280.9 L 582.3 283.6 L 588.5 286.2 L 594.7 288.8 L 600.9 291.3 L 607.0 293.7 L 613.2 296.1 L 619.4 298.5 L 625.6 300.7 L 631.7 302.9 L 637.9 305.0 L 644.1 307.1 L 650.3 309.0 L 656.5 310.9 L 662.6 312.7 L 668.8 314.4 L 675.0 316.1 L 681.2 317.6 L 687.3 319.1 L 693.5 320.5 L 699.7 321.8 L 705.9 323.0 L 712.0 324.1 L 718.2 325.1 L 724.4 326.0 L 730.6 326.9 L 736.8 327.6 L 742.9 328.2 L 749.1 328.8 L 755.3 329.2 L 761.5 329.6 L 767.6 329.8 L 773.8 330.0 L 780.0 330.0" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<text x="590.993" y="118" font-size="13" font-weight="400" fill="#9a9ae0" text-anchor="middle">일정하게 유지</text>
+<text x="418.121" y="162" font-size="14" font-weight="600" fill="#7ec8e3" text-anchor="start">코사인</text>
+<text x="249.858" y="206" font-size="14" font-weight="600" fill="#55c555" text-anchor="start">직선</text>
+<line x1="316.702" y1="138" x2="316.702" y2="330" stroke="#444" stroke-width="1.5" stroke-dasharray="4,4"/>
+<circle cx="316.702" cy="159.289" r="6" fill="#7ec8e3"/>
+<circle cx="316.702" cy="180" r="6" fill="#55c555"/>
+<line x1="625.567" y1="138" x2="625.567" y2="330" stroke="#444" stroke-width="1.5" stroke-dasharray="4,4"/>
+<circle cx="625.567" cy="300.711" r="6" fill="#7ec8e3"/>
+<circle cx="625.567" cy="280" r="6" fill="#55c555"/>
+<text x="328.702" y="151.4" font-size="12" font-weight="400" fill="#7ec8e3" text-anchor="start">85%</text>
+<text x="328.702" y="200" font-size="12" font-weight="400" fill="#55c555" text-anchor="start">75%</text>
+<text x="613.567" y="306.8" font-size="12" font-weight="400" fill="#7ec8e3" text-anchor="end">15%</text>
+<text x="637.567" y="274" font-size="12" font-weight="400" fill="#55c555" text-anchor="start">25%</text>
+<text x="130" y="352" font-size="12" font-weight="400" fill="#888" text-anchor="middle">0</text>
+<text x="162.27" y="352" font-size="12" font-weight="400" fill="#888" text-anchor="middle">14</text>
+<text x="316.702" y="352" font-size="12" font-weight="400" fill="#888" text-anchor="middle">4분의 1</text>
+<text x="625.567" y="352" font-size="12" font-weight="400" fill="#888" text-anchor="middle">4분의 3</text>
+<text x="780" y="352" font-size="12" font-weight="400" fill="#888" text-anchor="middle">282</text>
+<text x="465" y="384" font-size="13" font-weight="400" fill="#888" text-anchor="middle">스텝</text>
 </svg>

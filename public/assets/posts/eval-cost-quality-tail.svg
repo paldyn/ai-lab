@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="410" viewBox="0 0 880 410" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="mg" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker><marker id="mr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker><marker id="mb" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker></defs>
+<rect width="880" height="410" rx="12" fill="#0a0a0a"/>
+<text x="62" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">평균이 같아도 무너진 답의 수는 여섯 배 다르다</text>
+<text x="62" y="74" font-size="13" font-weight="400" fill="#888" text-anchor="start">두 구성 모두 100건 평균 82점. 막대 위 숫자는 그 점수대의 건수</text>
+<text x="70" y="116" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="start">구성 A</text>
+<text x="400" y="116" font-size="14" font-weight="600" fill="#e05555" text-anchor="end">60점 미만 2건</text>
+<text x="93" y="332" font-size="12" font-weight="400" fill="#e8e8e8" text-anchor="middle">0</text>
+<text x="93" y="360" font-size="11" font-weight="400" fill="#888" text-anchor="middle">40대</text>
+<rect x="125" y="333.4" width="46" height="6.6" rx="0" fill="#2a1414" stroke="#e05555" stroke-width="1.5"/>
+<text x="148" y="325.4" font-size="12" font-weight="400" fill="#e8e8e8" text-anchor="middle">2</text>
+<text x="148" y="360" font-size="11" font-weight="400" fill="#888" text-anchor="middle">50대</text>
+<rect x="180" y="313.6" width="46" height="26.4" rx="0" fill="#101c2c" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="203" y="305.6" font-size="12" font-weight="400" fill="#e8e8e8" text-anchor="middle">8</text>
+<text x="203" y="360" font-size="11" font-weight="400" fill="#888" text-anchor="middle">60대</text>
+<rect x="235" y="267.4" width="46" height="72.6" rx="0" fill="#101c2c" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="258" y="259.4" font-size="12" font-weight="400" fill="#e8e8e8" text-anchor="middle">22</text>
+<text x="258" y="360" font-size="11" font-weight="400" fill="#888" text-anchor="middle">70대</text>
+<rect x="290" y="161.8" width="46" height="178.2" rx="0" fill="#101c2c" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="313" y="153.8" font-size="12" font-weight="400" fill="#e8e8e8" text-anchor="middle">54</text>
+<text x="313" y="360" font-size="11" font-weight="400" fill="#888" text-anchor="middle">80대</text>
+<rect x="345" y="293.8" width="46" height="46.2" rx="0" fill="#101c2c" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="368" y="285.8" font-size="12" font-weight="400" fill="#e8e8e8" text-anchor="middle">14</text>
+<text x="368" y="360" font-size="11" font-weight="400" fill="#888" text-anchor="middle">90 이상</text>
+<line x1="64" y1="340" x2="406" y2="340" stroke="#555" stroke-width="1.5"/>
+<text x="480" y="116" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="start">구성 B</text>
+<text x="810" y="116" font-size="14" font-weight="600" fill="#e05555" text-anchor="end">60점 미만 12건</text>
+<rect x="480" y="323.5" width="46" height="16.5" rx="0" fill="#2a1414" stroke="#e05555" stroke-width="1.5"/>
+<text x="503" y="315.5" font-size="12" font-weight="400" fill="#e8e8e8" text-anchor="middle">5</text>
+<text x="503" y="360" font-size="11" font-weight="400" fill="#888" text-anchor="middle">40대</text>
+<rect x="535" y="316.9" width="46" height="23.1" rx="0" fill="#2a1414" stroke="#e05555" stroke-width="1.5"/>
+<text x="558" y="308.9" font-size="12" font-weight="400" fill="#e8e8e8" text-anchor="middle">7</text>
+<text x="558" y="360" font-size="11" font-weight="400" fill="#888" text-anchor="middle">50대</text>
+<rect x="590" y="320.2" width="46" height="19.8" rx="0" fill="#101c2c" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="613" y="312.2" font-size="12" font-weight="400" fill="#e8e8e8" text-anchor="middle">6</text>
+<text x="613" y="360" font-size="11" font-weight="400" fill="#888" text-anchor="middle">60대</text>
+<rect x="645" y="300.4" width="46" height="39.6" rx="0" fill="#101c2c" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="668" y="292.4" font-size="12" font-weight="400" fill="#e8e8e8" text-anchor="middle">12</text>
+<text x="668" y="360" font-size="11" font-weight="400" fill="#888" text-anchor="middle">70대</text>
+<rect x="700" y="224.5" width="46" height="115.5" rx="0" fill="#101c2c" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="723" y="216.5" font-size="12" font-weight="400" fill="#e8e8e8" text-anchor="middle">35</text>
+<text x="723" y="360" font-size="11" font-weight="400" fill="#888" text-anchor="middle">80대</text>
+<rect x="755" y="224.5" width="46" height="115.5" rx="0" fill="#101c2c" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="778" y="216.5" font-size="12" font-weight="400" fill="#e8e8e8" text-anchor="middle">35</text>
+<text x="778" y="360" font-size="11" font-weight="400" fill="#888" text-anchor="middle">90 이상</text>
+<line x1="474" y1="340" x2="816" y2="340" stroke="#555" stroke-width="1.5"/>
+<text x="62" y="392" font-size="13" font-weight="400" fill="#aaa" text-anchor="start">B는 90점 이상이 두 배 넘게 많다. 평균만 적은 표에서는 둘이 같은 구성으로 보인다.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="410" viewBox="0 0 880 410" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="mg" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker><marker id="mr" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#e05555"/></marker><marker id="mb" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker></defs>
+<rect width="880" height="410" rx="12" fill="#0a0a0a"/>
+<text x="62" y="46" font-size="22" font-weight="700" fill="#e8e8e8" text-anchor="start">한쪽 계수를 올리면 다른 쪽이 어느 순간 무너진다</text>
+<text x="62" y="74" font-size="13" font-weight="400" fill="#888" text-anchor="start">상담 어댑터에 λ, 양식 추출 어댑터에 1 − λ를 준 모델의 과제별 점수 (예시)</text>
+<line x1="130" y1="120" x2="130" y2="330" stroke="#555" stroke-width="1.5"/>
+<line x1="130" y1="330" x2="740" y2="330" stroke="#555" stroke-width="1.5"/>
+<text x="118" y="334" font-size="12" font-weight="400" fill="#888" text-anchor="end">50</text>
+<text x="118" y="284" font-size="12" font-weight="400" fill="#888" text-anchor="end">60</text>
+<text x="118" y="234" font-size="12" font-weight="400" fill="#888" text-anchor="end">70</text>
+<text x="118" y="184" font-size="12" font-weight="400" fill="#888" text-anchor="end">80</text>
+<text x="118" y="134" font-size="12" font-weight="400" fill="#888" text-anchor="end">90</text>
+<rect x="382" y="122" width="108" height="208" rx="0" fill="#101a12" stroke="#101a12" stroke-width="1.5"/>
+<path d="M 130.0 299.5 L 142.0 299.3 L 154.0 299.0 L 166.0 298.7 L 178.0 298.2 L 190.0 297.5 L 202.0 296.6 L 214.0 295.4 L 226.0 293.7 L 238.0 291.5 L 250.0 288.5 L 262.0 284.6 L 274.0 279.5 L 286.0 273.1 L 298.0 265.2 L 310.0 255.7 L 322.0 244.8 L 334.0 232.7 L 346.0 220.0 L 358.0 207.3 L 370.0 195.2 L 382.0 184.3 L 394.0 174.8 L 406.0 166.9 L 418.0 160.5 L 430.0 155.4 L 442.0 151.5 L 454.0 148.5 L 466.0 146.3 L 478.0 144.6 L 490.0 143.4 L 502.0 142.5 L 514.0 141.8 L 526.0 141.3 L 538.0 141.0 L 550.0 140.7 L 562.0 140.5 L 574.0 140.4 L 586.0 140.3 L 598.0 140.2 L 610.0 140.1 L 622.0 140.1 L 634.0 140.1 L 646.0 140.1 L 658.0 140.0 L 670.0 140.0 L 682.0 140.0 L 694.0 140.0 L 706.0 140.0 L 718.0 140.0 L 730.0 140.0" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<path d="M 130.0 125.0 L 142.0 125.0 L 154.0 125.0 L 166.0 125.0 L 178.0 125.0 L 190.0 125.0 L 202.0 125.0 L 214.0 125.1 L 226.0 125.1 L 238.0 125.1 L 250.0 125.1 L 262.0 125.2 L 274.0 125.3 L 286.0 125.4 L 298.0 125.5 L 310.0 125.7 L 322.0 126.0 L 334.0 126.3 L 346.0 126.8 L 358.0 127.5 L 370.0 128.4 L 382.0 129.6 L 394.0 131.3 L 406.0 133.5 L 418.0 136.5 L 430.0 140.4 L 442.0 145.5 L 454.0 151.9 L 466.0 159.8 L 478.0 169.3 L 490.0 180.2 L 502.0 192.3 L 514.0 205.0 L 526.0 217.7 L 538.0 229.8 L 550.0 240.7 L 562.0 250.2 L 574.0 258.1 L 586.0 264.5 L 598.0 269.6 L 610.0 273.5 L 622.0 276.5 L 634.0 278.7 L 646.0 280.4 L 658.0 281.6 L 670.0 282.5 L 682.0 283.2 L 694.0 283.7 L 706.0 284.0 L 718.0 284.3 L 730.0 284.5" fill="none" stroke="#55c555" stroke-width="2.5"/>
+<circle cx="310" cy="255.699" r="6" fill="#7ec8e3"/>
+<circle cx="310" cy="125.691" r="6" fill="#55c555"/>
+<circle cx="430" cy="155.394" r="6" fill="#7ec8e3"/>
+<circle cx="430" cy="140.394" r="6" fill="#55c555"/>
+<circle cx="550" cy="140.691" r="6" fill="#7ec8e3"/>
+<circle cx="550" cy="240.699" r="6" fill="#55c555"/>
+<text x="130" y="352" font-size="12" font-weight="400" fill="#888" text-anchor="middle">0</text>
+<text x="310" y="352" font-size="12" font-weight="400" fill="#888" text-anchor="middle">0.3</text>
+<text x="430" y="352" font-size="12" font-weight="400" fill="#888" text-anchor="middle">0.5</text>
+<text x="550" y="352" font-size="12" font-weight="400" fill="#888" text-anchor="middle">0.7</text>
+<text x="730" y="352" font-size="12" font-weight="400" fill="#888" text-anchor="middle">1</text>
+<text x="430" y="384" font-size="13" font-weight="400" fill="#888" text-anchor="middle">상담 어댑터의 계수 λ</text>
+<text x="742" y="144" font-size="13" font-weight="400" fill="#7ec8e3" text-anchor="start">상담 말투</text>
+<text x="742" y="288.497" font-size="13" font-weight="400" fill="#55c555" text-anchor="start">양식 추출</text>
+<text x="436" y="316" font-size="12" font-weight="400" fill="#aaa" text-anchor="middle">둘 다 서는 구간</text>
+</svg>
