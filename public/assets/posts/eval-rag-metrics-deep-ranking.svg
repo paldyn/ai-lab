@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="ag" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker></defs>
+<rect x="0" y="0" width="880" height="440" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" fill="#e8e8e8" font-weight="700">같은 문서를 가져와도 순서를 보는 지표는 하나뿐이다</text>
+<text x="60" y="72" font-size="13" fill="#888">정답 문서는 셋이다. 답이 적힌 문서 하나(2등급)와 관련만 있는 문서 둘(1등급).</text>
+<text x="60" y="112" font-size="16" fill="#e8e8e8" font-weight="600">검색기 A</text>
+<rect x="60" y="126" width="360" height="32" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="76" y="147" font-size="13" fill="#aaa">1등</text>
+<text x="130" y="147" font-size="13" fill="#e8e8e8">관련은 있지만 답은 없다</text>
+<text x="404" y="147" font-size="13" fill="#aaa" text-anchor="end">1등급</text>
+<rect x="60" y="164" width="360" height="32" rx="4" fill="#1a1a1a" stroke="#555" stroke-width="1.5"/>
+<text x="76" y="185" font-size="13" fill="#aaa">2등</text>
+<text x="130" y="185" font-size="13" fill="#888">상관없는 문서</text>
+<text x="404" y="185" font-size="13" fill="#aaa" text-anchor="end">0등급</text>
+<rect x="60" y="202" width="360" height="32" rx="4" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<text x="76" y="223" font-size="13" fill="#aaa">3등</text>
+<text x="130" y="223" font-size="13" fill="#e8e8e8">답이 적힌 문서</text>
+<text x="404" y="223" font-size="13" fill="#aaa" text-anchor="end">2등급</text>
+<rect x="60" y="240" width="360" height="32" rx="4" fill="#1a1a1a" stroke="#555" stroke-width="1.5"/>
+<text x="76" y="261" font-size="13" fill="#aaa">4등</text>
+<text x="130" y="261" font-size="13" fill="#888">상관없는 문서</text>
+<text x="404" y="261" font-size="13" fill="#aaa" text-anchor="end">0등급</text>
+<rect x="60" y="278" width="360" height="32" rx="4" fill="#1a1a1a" stroke="#555" stroke-width="1.5"/>
+<text x="76" y="299" font-size="13" fill="#aaa">5등</text>
+<text x="130" y="299" font-size="13" fill="#888">상관없는 문서</text>
+<text x="404" y="299" font-size="13" fill="#aaa" text-anchor="end">0등급</text>
+<text x="60" y="350" font-size="13" fill="#888">Recall 0.67 · Precision 0.40 · 첫 정답 1등</text>
+<text x="60" y="378" font-size="16" fill="#c58a55" font-weight="600">nDCG@5 = 0.64</text>
+<text x="460" y="112" font-size="16" fill="#e8e8e8" font-weight="600">검색기 B</text>
+<rect x="460" y="126" width="360" height="32" rx="4" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<text x="476" y="147" font-size="13" fill="#aaa">1등</text>
+<text x="530" y="147" font-size="13" fill="#e8e8e8">답이 적힌 문서</text>
+<text x="804" y="147" font-size="13" fill="#aaa" text-anchor="end">2등급</text>
+<rect x="460" y="164" width="360" height="32" rx="4" fill="#1a1a1a" stroke="#555" stroke-width="1.5"/>
+<text x="476" y="185" font-size="13" fill="#aaa">2등</text>
+<text x="530" y="185" font-size="13" fill="#888">상관없는 문서</text>
+<text x="804" y="185" font-size="13" fill="#aaa" text-anchor="end">0등급</text>
+<rect x="460" y="202" width="360" height="32" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="476" y="223" font-size="13" fill="#aaa">3등</text>
+<text x="530" y="223" font-size="13" fill="#e8e8e8">관련은 있지만 답은 없다</text>
+<text x="804" y="223" font-size="13" fill="#aaa" text-anchor="end">1등급</text>
+<rect x="460" y="240" width="360" height="32" rx="4" fill="#1a1a1a" stroke="#555" stroke-width="1.5"/>
+<text x="476" y="261" font-size="13" fill="#aaa">4등</text>
+<text x="530" y="261" font-size="13" fill="#888">상관없는 문서</text>
+<text x="804" y="261" font-size="13" fill="#aaa" text-anchor="end">0등급</text>
+<rect x="460" y="278" width="360" height="32" rx="4" fill="#1a1a1a" stroke="#555" stroke-width="1.5"/>
+<text x="476" y="299" font-size="13" fill="#aaa">5등</text>
+<text x="530" y="299" font-size="13" fill="#888">상관없는 문서</text>
+<text x="804" y="299" font-size="13" fill="#aaa" text-anchor="end">0등급</text>
+<text x="460" y="350" font-size="13" fill="#888">Recall 0.67 · Precision 0.40 · 첫 정답 1등</text>
+<text x="460" y="378" font-size="16" fill="#55c555" font-weight="600">nDCG@5 = 0.80</text>
+<text x="60" y="416" font-size="13" fill="#aaa">앞의 셋은 두 검색기를 똑같이 본다. 등급과 순서를 함께 넣어야 갈린다.</text>
+</svg>

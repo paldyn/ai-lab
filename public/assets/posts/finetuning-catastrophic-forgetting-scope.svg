@@ -20,10 +20,10 @@
   <text x="86" y="258" font-size="13" font-weight="600" fill="#e8e8e8">3 · LoRA · 높은 랭크, 넓은 적용</text>
   <text x="86" y="278" font-size="11" fill="#aaaaaa">랭크 64 이상, MLP 층까지 붙인다</text>
   <text x="86" y="296" font-size="11" fill="#aaaaaa">표현력이 늘고 망각도 같이 늘어난다</text>
-  <text x="86" y="314" font-size="11" fill="#aaaaaa">전체 미세조정 쪽으로 성질이 옮겨 간다</text>
+  <text x="86" y="314" font-size="11" fill="#aaaaaa">전체 파인튜닝 쪽으로 성질이 옮겨 간다</text>
 
   <rect x="458" y="234" width="340" height="92" rx="6" fill="#2a1414" stroke="#e05555" stroke-width="1.5"/>
-  <text x="482" y="258" font-size="13" font-weight="600" fill="#e8e8e8">4 · 전체 미세조정</text>
+  <text x="482" y="258" font-size="13" font-weight="600" fill="#e8e8e8">4 · 전체 파인튜닝</text>
   <text x="482" y="278" font-size="11" fill="#aaaaaa">모든 가중치가 함께 움직인다</text>
   <text x="482" y="296" font-size="11" fill="#aaaaaa">가장 잘 배우고 가장 많이 잊는다</text>
   <text x="482" y="314" font-size="11" fill="#aaaaaa">리허설과 낮은 학습률이 필수가 된다</text>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="ag" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker></defs>
+<rect x="0" y="0" width="880" height="400" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" fill="#e8e8e8" font-weight="700">긴 프리필을 통째로 넣을 때와 잘라 넣을 때</text>
+<text x="60" y="72" font-size="13" fill="#888">디코드 한 걸음 10밀리초, 4,000토큰 프리필 400밀리초. 가로가 시간이다.</text>
+<text x="60" y="112" font-size="16" fill="#e05555" font-weight="600">통째로 — 64명의 화면이 0.4초 멈춘다</text>
+<rect x="60" y="128" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="74" y="128" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="88" y="128" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="102" y="128" width="558" height="40" rx="4" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="382" y="153" font-size="13" fill="#e8e8e8" text-anchor="middle">새 요청의 프리필 4,000토큰</text>
+<rect x="662" y="128" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="676" y="128" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="690" y="128" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="704" y="128" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="718" y="128" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="732" y="128" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<text x="60" y="192" font-size="13" fill="#888">초록은 디코드 걸음, 주황은 프리필</text>
+<text x="746" y="192" font-size="13" fill="#e05555" text-anchor="end">가장 긴 간격 410밀리초</text>
+<text x="60" y="246" font-size="16" fill="#55c555" font-weight="600">잘라서 — 한 걸음에 512토큰까지만</text>
+<rect x="60" y="262" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="74" y="262" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="88" y="262" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="102" y="262" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="116" y="262" width="61" height="40" rx="2" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="146.5" y="287" font-size="12" fill="#e8e8e8" text-anchor="middle">1</text>
+<rect x="179" y="262" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="193" y="262" width="61" height="40" rx="2" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="223.5" y="287" font-size="12" fill="#e8e8e8" text-anchor="middle">2</text>
+<rect x="256" y="262" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="270" y="262" width="61" height="40" rx="2" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="300.5" y="287" font-size="12" fill="#e8e8e8" text-anchor="middle">3</text>
+<rect x="333" y="262" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="347" y="262" width="61" height="40" rx="2" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="377.5" y="287" font-size="12" fill="#e8e8e8" text-anchor="middle">4</text>
+<rect x="410" y="262" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="424" y="262" width="61" height="40" rx="2" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="454.5" y="287" font-size="12" fill="#e8e8e8" text-anchor="middle">5</text>
+<rect x="487" y="262" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="501" y="262" width="61" height="40" rx="2" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="531.5" y="287" font-size="12" fill="#e8e8e8" text-anchor="middle">6</text>
+<rect x="564" y="262" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="578" y="262" width="61" height="40" rx="2" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="608.5" y="287" font-size="12" fill="#e8e8e8" text-anchor="middle">7</text>
+<rect x="641" y="262" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="655" y="262" width="61" height="40" rx="2" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="685.5" y="287" font-size="12" fill="#e8e8e8" text-anchor="middle">8</text>
+<rect x="718" y="262" width="12" height="40" rx="2" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<rect x="732" y="262" width="56.8" height="40" rx="2" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="760.4" y="287" font-size="12" fill="#e8e8e8" text-anchor="middle">9</text>
+<text x="60" y="326" font-size="13" fill="#888">프리필이 아홉 조각으로 나뉘어 디코드 사이에 들어간다</text>
+<text x="790.8" y="326" font-size="13" fill="#55c555" text-anchor="end">가장 긴 간격 55밀리초</text>
+<text x="60" y="368" font-size="13" fill="#aaa">새 요청의 첫 토큰은 410밀리초에서 490밀리초쯤으로 늦어진다.</text>
+</svg>

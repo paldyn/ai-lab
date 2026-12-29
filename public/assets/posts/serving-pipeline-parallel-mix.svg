@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="ag" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker></defs>
+<rect x="0" y="0" width="880" height="360" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" fill="#e8e8e8" font-weight="700">서버 안은 텐서 병렬, 서버 사이는 파이프라인 병렬</text>
+<text x="60" y="72" font-size="13" fill="#888">카드 8장짜리 서버 두 대에 80층을 나눴다.</text>
+<rect x="60" y="100" width="320" height="180" rx="8" fill="#1a1a1a" stroke="#555" stroke-width="1.5"/>
+<text x="84" y="130" font-size="16" fill="#e8e8e8" font-weight="600">서버 1 · 스테이지 1</text>
+<text x="84" y="152" font-size="13" fill="#888">1층부터 40층</text>
+<rect x="84" y="170" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="115" y="193" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 0</text>
+<rect x="154" y="170" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="185" y="193" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 1</text>
+<rect x="224" y="170" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="255" y="193" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 2</text>
+<rect x="294" y="170" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="325" y="193" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 3</text>
+<rect x="84" y="216" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="115" y="239" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 4</text>
+<rect x="154" y="216" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="185" y="239" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 5</text>
+<rect x="224" y="216" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="255" y="239" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 6</text>
+<rect x="294" y="216" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="325" y="239" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 7</text>
+<rect x="500" y="100" width="320" height="180" rx="8" fill="#1a1a1a" stroke="#555" stroke-width="1.5"/>
+<text x="524" y="130" font-size="16" fill="#e8e8e8" font-weight="600">서버 2 · 스테이지 2</text>
+<text x="524" y="152" font-size="13" fill="#888">41층부터 80층</text>
+<rect x="524" y="170" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="555" y="193" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 0</text>
+<rect x="594" y="170" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="625" y="193" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 1</text>
+<rect x="664" y="170" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="695" y="193" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 2</text>
+<rect x="734" y="170" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="765" y="193" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 3</text>
+<rect x="524" y="216" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="555" y="239" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 4</text>
+<rect x="594" y="216" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="625" y="239" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 5</text>
+<rect x="664" y="216" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="695" y="239" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 6</text>
+<rect x="734" y="216" width="62" height="36" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="765" y="239" font-size="12" fill="#e8e8e8" text-anchor="middle">GPU 7</text>
+<line x1="380" y1="190" x2="500" y2="190" stroke="#7ec8e3" stroke-width="2" marker-end="url(#ab)"/>
+<text x="440" y="172" font-size="13" fill="#7ec8e3" text-anchor="middle">걸음마다 1번</text>
+<text x="440" y="214" font-size="13" fill="#888" text-anchor="middle">이더넷</text>
+<text x="60" y="316" font-size="13" fill="#aaa">서버 안에서는 여덟 장이 층마다 두 번씩 값을 맞춘다. 잦은 통신은 빠른 NVLink가 맡는다.</text>
+</svg>

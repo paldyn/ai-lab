@@ -53,5 +53,5 @@
   <text x="476" y="330" font-size="12" font-weight="600" fill="#e8e8e8">Context recall</text>
   <text x="610" y="330" font-size="12" fill="#888">필요한 근거가 다 왔나</text>
 
-  <text x="62" y="384" font-size="13" fill="#e8e8e8">앞 넷은 정답 문서 라벨이 있어야 재고, 뒤 넷은 답과 근거만 있으면 잰다.</text>
+  <text x="62" y="384" font-size="13" fill="#e8e8e8">앞 넷은 정답 문서 라벨이 있어야 잰다. 뒤 넷은 라벨 없이 재되 Context recall은 모범 답안이 필요하다.</text>
 </svg>

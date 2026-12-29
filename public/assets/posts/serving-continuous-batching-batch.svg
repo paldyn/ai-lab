@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="ag" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker></defs>
+<rect x="0" y="0" width="880" height="400" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" fill="#e8e8e8" font-weight="700">요청을 함께 돌릴수록 총량은 늘고 간격은 벌어진다</text>
+<text x="60" y="72" font-size="13" fill="#888">8B 모델, 요청마다 2,000토큰이 쌓인 상태. 메모리를 읽는 시간으로 어림한 값이다.</text>
+<text x="60" y="114" font-size="13" fill="#888">함께 도는 요청</text>
+<text x="190" y="114" font-size="13" fill="#55c555">초당 총 토큰</text>
+<text x="640" y="114" font-size="13" fill="#c58a55">토큰 사이의 간격</text>
+<text x="60" y="156" font-size="16" fill="#e8e8e8" font-weight="600">1개</text>
+<rect x="190" y="134" width="7.82714" height="32" rx="4" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<text x="207.827" y="155" font-size="13" fill="#e8e8e8">205</text>
+<rect x="640" y="134" width="33.1081" height="32" rx="4" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="683.108" y="155" font-size="13" fill="#e8e8e8">4.9ms</text>
+<text x="60" y="214" font-size="16" fill="#e8e8e8" font-weight="600">16개</text>
+<rect x="190" y="192" width="101.027" height="32" rx="4" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<text x="301.027" y="213" font-size="13" fill="#e8e8e8">2,600</text>
+<rect x="640" y="192" width="41.2162" height="32" rx="4" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="691.216" y="213" font-size="13" fill="#e8e8e8">6.1ms</text>
+<text x="60" y="272" font-size="16" fill="#e8e8e8" font-weight="600">64개</text>
+<rect x="190" y="250" width="249.285" height="32" rx="4" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<text x="449.285" y="271" font-size="13" fill="#e8e8e8">6,500</text>
+<rect x="640" y="250" width="66.2162" height="32" rx="4" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="716.216" y="271" font-size="13" fill="#e8e8e8">9.8ms</text>
+<text x="60" y="330" font-size="16" fill="#e8e8e8" font-weight="600">128개</text>
+<rect x="190" y="308" width="330" height="32" rx="4" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<text x="530" y="329" font-size="13" fill="#e8e8e8">8,600</text>
+<rect x="640" y="308" width="100" height="32" rx="4" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="750" y="329" font-size="13" fill="#e8e8e8">14.8ms</text>
+<text x="60" y="378" font-size="13" fill="#aaa">64개에서 128개로 늘리면 총량은 1.3배, 간격은 1.5배가 된다.</text>
+</svg>

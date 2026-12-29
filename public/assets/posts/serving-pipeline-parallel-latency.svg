@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="410" viewBox="0 0 880 410" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<defs><marker id="ab" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#7ec8e3"/></marker><marker id="ag" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#55c555"/></marker></defs>
+<rect x="0" y="0" width="880" height="410" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" fill="#e8e8e8" font-weight="700">요청 하나의 토큰 하나가 나오기까지</text>
+<text x="60" y="72" font-size="13" fill="#888">140GB 모델을 카드 넷에 나눴을 때. 가중치를 읽는 시간으로 어림했고 가로가 시간이다.</text>
+<text x="60" y="112" font-size="16" fill="#7ec8e3" font-weight="600">텐서 병렬 — 넷이 동시에 읽는다</text>
+<text x="60" y="141" font-size="12" fill="#888">GPU 0</text>
+<rect x="140" y="126" width="150.8" height="20" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="60" y="167" font-size="12" fill="#888">GPU 1</text>
+<rect x="140" y="152" width="150.8" height="20" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="60" y="193" font-size="12" fill="#888">GPU 2</text>
+<rect x="140" y="178" width="150.8" height="20" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="60" y="219" font-size="12" fill="#888">GPU 3</text>
+<rect x="140" y="204" width="150.8" height="20" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<rect x="293.8" y="126" width="23.2" height="98" rx="4" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="332" y="170" font-size="16" fill="#7ec8e3" font-weight="600">12밀리초</text>
+<text x="332" y="190" font-size="13" fill="#888">주황은 통신 160번, 1.6밀리초</text>
+<text x="60" y="262" font-size="16" fill="#55c555" font-weight="600">파이프라인 병렬 — 넷이 차례로 읽는다</text>
+<text x="60" y="291" font-size="12" fill="#888">GPU 0</text>
+<rect x="140" y="276" width="150.8" height="20" rx="4" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<text x="60" y="317" font-size="12" fill="#888">GPU 1</text>
+<rect x="290.8" y="302" width="150.8" height="20" rx="4" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<text x="60" y="343" font-size="12" fill="#888">GPU 2</text>
+<rect x="441.6" y="328" width="150.8" height="20" rx="4" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<text x="60" y="369" font-size="12" fill="#888">GPU 3</text>
+<rect x="592.4" y="354" width="150.8" height="20" rx="4" fill="#22401f" stroke="#55c555" stroke-width="1.5"/>
+<text x="743.2" y="290" font-size="16" fill="#55c555" text-anchor="end" font-weight="600">42밀리초</text>
+</svg>
