@@ -260,3 +260,5 @@ split=title  10 seeds, mean (std)
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [질의가 문단을 안 닮은 한국어 코퍼스: BM25와 임베딩의 순위가 뒤집혔고, 둘을 합쳐도 임베딩 하나를 넘지 못했다](/articles/lab-low-overlap-korean-queries)
+
+**다음 글:** [재순위 점수로 「답 없음」을 가르면: 거짓 응답 5%에서 버리는 질의가 59%에서 28%로 줄었다](/articles/lab-rerank-score-abstention)
