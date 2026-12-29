@@ -1392,7 +1392,7 @@ viewBox를 덜 채우면 `contain`이 그만큼 작게 그린다 — 「Codex �
   | 회사 | 줄(싼 것부터) | 사용량 칸의 잣대 |
   | --- | --- | --- |
   | Anthropic | Pro $20 · Max $100 · Ultra $200 | Free 대비 세션당 · Pro 대비 배수(Ultra는 주간, 5시간 한도 없음) |
-  | OpenAI | Go $8 · Plus $20 · Pro 100 $100 · Pro 200 $200 · Pro 500 $500 | Work·Codex의 GPT-6 Astra 5시간당 추정치(Pro는 「5시간 한도 없음」) |
+  | OpenAI | Go $8 · Plus $20 · Pro 100 $100 · Pro 200 $200 · Pro 500 $500 | Work·Codex의 GPT-6.3 Astra 5시간당 추정치(Pro는 「5시간 한도 없음」) |
   | Google | AI Plus $4.99 · AI Pro $19.99 · AI Ultra 5x $99.99 · AI Ultra 20x $199.99 | Gemini 앱 한도 배수(Free 대비 · Pro 대비) |
 
   - **Claude Max 20x는 Ultra가 됐다**(2026-11-04) — 값은 그대로이고 사용량이 주간 Pro의 10배 · 5시간
@@ -1406,6 +1406,8 @@ viewBox를 덜 채우면 `contain`이 그만큼 작게 그린다 — 「Codex �
     회사가 쓰는 이름으로 옮겼다(주장 id는 지난 로그가 가리켜 그대로다). 같은 날 Pro 200의 신규 가입이
     다시 열려 한정어 「신규 가입 일시 중단」을 걷었고, 표에서 Pro 열이 빠지며 「Pro plans currently have
     no five-hour limit.」가 섰다 — Pro 세 줄의 사용량 칸이 「5시간 한도 없음」이다.
+  - **OpenAI 사용량의 잣대는 GPT-6.3 Astra다**(2026-12-29에 GPT-6 Astra에서 옮겼다, 사람이 정했다). 대표 모델이
+    바뀌어도 루틴이 잣대를 옮기지 않는다 — 수가 커진 것이 한도가 는 것으로 읽히므로 보고하고 사람이 정한다.
   - 달러가 한 줄에 적힌 곳을 출처로 삼는다 — 요금 페이지는 한국에서 원화로 그려진다(Go 발표 글 ·
     Plus 도움말 · ChatGPT 릴리스 노트 · Gemini 구독 미국 경로). Google의 사용량 배수만 Gemini 앱 도움말이다.
 

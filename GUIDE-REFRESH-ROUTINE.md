@@ -77,7 +77,7 @@ ls src/data/playbook-checks/
 | | `developers.openai.com/api/docs/pricing.md` | 모델 단가 표 행(Standard 표만) |
 | | `developers.openai.com/api/docs/models/<apiId>` | REASONING · SPEED 등급, 컨텍스트 창, 272K 규칙 줄 |
 | | `learn.chatgpt.com/docs/models` · `learn.chatgpt.com/docs/changelog` | Codex · Work 목록, 폐기·신규 |
-| | `learn.chatgpt.com/docs/pricing` | Work·Codex 사용량 표(GPT-6 Astra 행) |
+| | `learn.chatgpt.com/docs/pricing` | Work·Codex 사용량 표(GPT-6.3 Astra 행) |
 | | `help.openai.com/en/articles/6950777` · `…/9793128` · `…/11989085` · `…/6825453` | Plus · Pro 두 단 · Go · 릴리스 노트(달러 한 줄, 판매 상태) |
 | Google | `ai.google.dev/gemini-api/docs/models` · `…/pricing` | 모델 목록 · 소개 구절 · 단가 |
 | | `gemini.google/us/subscriptions/?hl=en` | AI Plus · Pro · Ultra 5x · 20x 구독료 · 한도 초기화 기준 |
