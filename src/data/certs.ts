@@ -2503,10 +2503,9 @@ export const certs: Cert[] = [
     officialUrl: 'https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/',
     verifiedAt: '2026-10-13',
     notes:
-      '- NVIDIA 자격증 체계의 Associate(입문) 등급이다. 현재 Associate 4종(NCA-AIIO, NCA-ADS, NCA-GENL, ' +
-      'NCA-GENM) 중 하나로 정상 운영 중이고 넷 다 상세 페이지가 응시료를 $125로 적는다. 폐지·대체·명칭 변경 안내는 공식 페이지에서 확인되지 않았다. ' +
-      '인증 인덱스 페이지가 웨비나 안내에서 새 Associate 시험 둘(NCA AI Model & App Development, AI Power & Cooling)을 예고하지만 아직 자격 목록에는 ' +
-      '없다.\n' +
+      '- NVIDIA 자격증 체계의 Associate(입문) 등급이다. 현재 인증 인덱스 페이지에 오른 Associate 일곱(NCA-AIIO, NCA-APC, ' +
+      'NCA-ADS, NCA-GENL, NCA-GENM, NCA-AMAD, NCA-OFW) 중 하나로 정상 운영 중이고 일곱 모두 응시료 $125, 1시간으로 적혀 있다. 폐지·대체·명칭 변경 안내는 공식 ' +
+      '페이지에서 확인되지 않았다.\n' +
       '- 과목마다 세부 출제 항목(Exam Topics)과 권장 교육·읽을거리가 상세 페이지에 공개돼 있다.\n' +
       '- 같은 주제의 상위 등급으로 NVIDIA-Certified Professional: Generative AI LLMs(NCP-GENL, $200, 120분, ' +
       '60~70문항)가 따로 있으나, 그 페이지 어디에도 NCA-GENL을 선행 조건으로 요구한다는 문구는 없다 — 선행 자격증 대신 "AI/ML 실무 2~3년"을 ' +
