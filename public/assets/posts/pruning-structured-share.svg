@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="390" viewBox="0 0 880 390" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="390" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" fill="#e8e8e8" font-weight="700">무엇을 덜어 내면 전체에서 몇 %가 빠지나</text>
+<text x="60" y="72" font-size="13" fill="#888">Llama 3.1 8B 기준. 위 막대는 파라미터가 어디에 있는지, 아래는 덜어 냈을 때 빠지는 몫.</text>
+<rect x="60" y="100" width="533.52" height="44" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="326.76" y="127" font-size="13" fill="#e8e8e8" text-anchor="middle">피드포워드 70%</text>
+<rect x="593.52" y="100" width="126.92" height="44" rx="4" fill="#22223f" stroke="#7777cc" stroke-width="1.5"/>
+<text x="656.98" y="127" font-size="13" fill="#e8e8e8" text-anchor="middle">어텐션 17%</text>
+<rect x="720.44" y="100" width="99.56" height="44" rx="4" fill="#1a1a1a" stroke="#888" stroke-width="1.5"/>
+<text x="770.22" y="127" font-size="13" fill="#e8e8e8" text-anchor="middle">임베딩 13%</text>
+<text x="60" y="202" font-size="13" fill="#e8e8e8">피드포워드 폭 4분의 1</text>
+<rect x="250" y="182" width="457.6" height="30" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="719.6" y="202" font-size="16" fill="#e8e8e8" font-weight="600">17.6%</text>
+<text x="60" y="248" font-size="13" fill="#e8e8e8">층 4개</text>
+<rect x="250" y="228" width="283.4" height="30" rx="4" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="545.4" y="248" font-size="16" fill="#e8e8e8" font-weight="600">10.9%</text>
+<text x="60" y="294" font-size="13" fill="#e8e8e8">어텐션 헤드 4분의 1</text>
+<rect x="250" y="274" width="109.2" height="30" rx="4" fill="#22223f" stroke="#7777cc" stroke-width="1.5"/>
+<text x="371.2" y="294" font-size="16" fill="#e8e8e8" font-weight="600">4.2%</text>
+<text x="60" y="340" font-size="13" fill="#e8e8e8">층 1개</text>
+<rect x="250" y="320" width="70.2" height="30" rx="4" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="332.2" y="340" font-size="16" fill="#e8e8e8" font-weight="600">2.7%</text>
+</svg>

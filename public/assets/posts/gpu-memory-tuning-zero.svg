@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="370" viewBox="0 0 880 370" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="370" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" fill="#e8e8e8" font-weight="700">카드 네 장으로 7B를 학습할 때 한 장이 드는 몫</text>
+<text x="60" y="72" font-size="13" fill="#888">2바이트 가중치에 FP32 원본을 두는 구성. 활성값은 뺐다. 단위 GB.</text>
+<text x="60" y="129" font-size="13" fill="#e8e8e8">나누지 않음</text>
+<rect x="220" y="108" width="72.8" height="32" rx="3" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="256.4" y="129" font-size="12" fill="#e8e8e8" text-anchor="middle">14</text>
+<rect x="292.8" y="108" width="72.8" height="32" rx="3" fill="#3a1a1a" stroke="#e05555" stroke-width="1.5"/>
+<text x="329.2" y="129" font-size="12" fill="#e8e8e8" text-anchor="middle">14</text>
+<rect x="365.6" y="108" width="436.8" height="32" rx="3" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="584" y="129" font-size="12" fill="#e8e8e8" text-anchor="middle">84</text>
+<text x="794.4" y="101" font-size="12" fill="#e05555" font-weight="600" text-anchor="end">합 112GB</text>
+<text x="60" y="179" font-size="13" fill="#e8e8e8">1단계 — 상태</text>
+<rect x="220" y="158" width="72.8" height="32" rx="3" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="256.4" y="179" font-size="12" fill="#e8e8e8" text-anchor="middle">14</text>
+<rect x="292.8" y="158" width="72.8" height="32" rx="3" fill="#3a1a1a" stroke="#e05555" stroke-width="1.5"/>
+<text x="329.2" y="179" font-size="12" fill="#e8e8e8" text-anchor="middle">14</text>
+<rect x="365.6" y="158" width="109.2" height="32" rx="3" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="420.2" y="179" font-size="12" fill="#e8e8e8" text-anchor="middle">21</text>
+<text x="486.8" y="179" font-size="16" fill="#e8e8e8" font-weight="600">49GB</text>
+<text x="60" y="229" font-size="13" fill="#e8e8e8">2단계 — 기울기까지</text>
+<rect x="220" y="208" width="72.8" height="32" rx="3" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="256.4" y="229" font-size="12" fill="#e8e8e8" text-anchor="middle">14</text>
+<rect x="292.8" y="208" width="18.2" height="32" rx="3" fill="#3a1a1a" stroke="#e05555" stroke-width="1.5"/>
+<rect x="311" y="208" width="109.2" height="32" rx="3" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="365.6" y="229" font-size="12" fill="#e8e8e8" text-anchor="middle">21</text>
+<text x="432.2" y="229" font-size="16" fill="#e8e8e8" font-weight="600">38.5GB</text>
+<text x="60" y="279" font-size="13" fill="#e8e8e8">3단계 — 파라미터까지</text>
+<rect x="220" y="258" width="18.2" height="32" rx="3" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<rect x="238.2" y="258" width="18.2" height="32" rx="3" fill="#3a1a1a" stroke="#e05555" stroke-width="1.5"/>
+<rect x="256.4" y="258" width="109.2" height="32" rx="3" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="311" y="279" font-size="12" fill="#e8e8e8" text-anchor="middle">21</text>
+<text x="377.6" y="279" font-size="16" fill="#55c555" font-weight="600">28GB</text>
+<rect x="220" y="326" width="14" height="14" rx="3" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="242" y="338" font-size="12" fill="#a8a8a8">파라미터</text>
+<rect x="340" y="326" width="14" height="14" rx="3" fill="#3a1a1a" stroke="#e05555" stroke-width="1.5"/>
+<text x="362" y="338" font-size="12" fill="#a8a8a8">기울기</text>
+<rect x="460" y="326" width="14" height="14" rx="3" fill="#3a2a1a" stroke="#c58a55" stroke-width="1.5"/>
+<text x="482" y="338" font-size="12" fill="#a8a8a8">옵티마이저 상태 + FP32 원본</text>
+</svg>

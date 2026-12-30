@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="420" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" fill="#e8e8e8" font-weight="700">층마다 점수의 크기가 다를 때</text>
+<text x="60" y="72" font-size="13" fill="#888">층 둘에서 덩어리 여덟 개 중 넷을 지운다. 흐린 칸이 지워지는 덩어리다.</text>
+<text x="60" y="112" font-size="16" fill="#e05555" font-weight="600">그대로 한 줄로 세우면</text>
+<text x="480" y="112" font-size="16" fill="#55c555" font-weight="600">층 안에서 평균으로 나누면</text>
+<text x="60" y="166" font-size="13" fill="#e8e8e8" font-weight="600">층 A</text>
+<rect x="110" y="134" width="64" height="52" rx="6" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="142" y="166" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="middle">9</text>
+<rect x="186" y="134" width="64" height="52" rx="6" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="218" y="166" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="middle">8</text>
+<rect x="262" y="134" width="64" height="52" rx="6" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="294" y="166" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="middle">7</text>
+<rect x="338" y="134" width="64" height="52" rx="6" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="370" y="166" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="middle">6</text>
+<text x="60" y="238" font-size="13" fill="#e8e8e8" font-weight="600">층 B</text>
+<rect x="110" y="206" width="64" height="52" rx="6" fill="#141414" stroke="#444" stroke-width="1.5"/>
+<text x="142" y="238" font-size="16" fill="#777" font-weight="600" text-anchor="middle">0.9</text>
+<rect x="186" y="206" width="64" height="52" rx="6" fill="#141414" stroke="#444" stroke-width="1.5"/>
+<text x="218" y="238" font-size="16" fill="#777" font-weight="600" text-anchor="middle">0.8</text>
+<rect x="262" y="206" width="64" height="52" rx="6" fill="#141414" stroke="#444" stroke-width="1.5"/>
+<text x="294" y="238" font-size="16" fill="#777" font-weight="600" text-anchor="middle">0.7</text>
+<rect x="338" y="206" width="64" height="52" rx="6" fill="#141414" stroke="#444" stroke-width="1.5"/>
+<text x="370" y="238" font-size="16" fill="#777" font-weight="600" text-anchor="middle">0.6</text>
+<text x="480" y="166" font-size="13" fill="#e8e8e8" font-weight="600">층 A</text>
+<rect x="530" y="134" width="64" height="52" rx="6" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="562" y="166" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="middle">1.20</text>
+<rect x="606" y="134" width="64" height="52" rx="6" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="638" y="166" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="middle">1.07</text>
+<rect x="682" y="134" width="64" height="52" rx="6" fill="#141414" stroke="#444" stroke-width="1.5"/>
+<text x="714" y="166" font-size="16" fill="#777" font-weight="600" text-anchor="middle">0.93</text>
+<rect x="758" y="134" width="64" height="52" rx="6" fill="#141414" stroke="#444" stroke-width="1.5"/>
+<text x="790" y="166" font-size="16" fill="#777" font-weight="600" text-anchor="middle">0.80</text>
+<text x="480" y="238" font-size="13" fill="#e8e8e8" font-weight="600">층 B</text>
+<rect x="530" y="206" width="64" height="52" rx="6" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="562" y="238" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="middle">1.20</text>
+<rect x="606" y="206" width="64" height="52" rx="6" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="638" y="238" font-size="16" fill="#e8e8e8" font-weight="600" text-anchor="middle">1.07</text>
+<rect x="682" y="206" width="64" height="52" rx="6" fill="#141414" stroke="#444" stroke-width="1.5"/>
+<text x="714" y="238" font-size="16" fill="#777" font-weight="600" text-anchor="middle">0.93</text>
+<rect x="758" y="206" width="64" height="52" rx="6" fill="#141414" stroke="#444" stroke-width="1.5"/>
+<text x="790" y="238" font-size="16" fill="#777" font-weight="600" text-anchor="middle">0.80</text>
+<text x="60" y="300" font-size="13" fill="#c8c8c8">층 B가 통째로 사라진다. 모델이 끊긴다.</text>
+<text x="480" y="300" font-size="13" fill="#c8c8c8">두 층에서 가장 낮은 둘씩 빠진다.</text>
+<text x="60" y="350" font-size="13" fill="#888">A의 평균은 7.5, B의 평균은 0.75다. 나누고 나면 두 층의 점수가 같아진다.</text>
+<text x="60" y="376" font-size="13" fill="#888">B는 덜 중요한 층이 아니라 숫자가 작은 층이었다.</text>
+</svg>

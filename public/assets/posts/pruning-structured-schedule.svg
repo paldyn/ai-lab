@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="420" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" fill="#e8e8e8" font-weight="700">다섯 단계로 50%에 다가가기</text>
+<text x="60" y="72" font-size="13" fill="#888">단계마다 지운 누적 비율. 점선은 같은 폭으로 나눠 지울 때.</text>
+<line x1="130" y1="350" x2="800" y2="350" stroke="#888" stroke-width="1"/>
+<text x="118" y="354" font-size="12" fill="#888" text-anchor="end">0%</text>
+<line x1="130" y1="306" x2="800" y2="306" stroke="#222" stroke-width="1"/>
+<text x="118" y="310" font-size="12" fill="#888" text-anchor="end">10%</text>
+<line x1="130" y1="262" x2="800" y2="262" stroke="#222" stroke-width="1"/>
+<text x="118" y="266" font-size="12" fill="#888" text-anchor="end">20%</text>
+<line x1="130" y1="218" x2="800" y2="218" stroke="#222" stroke-width="1"/>
+<text x="118" y="222" font-size="12" fill="#888" text-anchor="end">30%</text>
+<line x1="130" y1="174" x2="800" y2="174" stroke="#222" stroke-width="1"/>
+<text x="118" y="178" font-size="12" fill="#888" text-anchor="end">40%</text>
+<line x1="130" y1="130" x2="800" y2="130" stroke="#222" stroke-width="1"/>
+<text x="118" y="134" font-size="12" fill="#888" text-anchor="end">50%</text>
+<text x="130" y="374" font-size="12" fill="#888" text-anchor="middle">시작</text>
+<text x="260" y="374" font-size="12" fill="#888" text-anchor="middle">1단계</text>
+<text x="390" y="374" font-size="12" fill="#888" text-anchor="middle">2단계</text>
+<text x="520" y="374" font-size="12" fill="#888" text-anchor="middle">3단계</text>
+<text x="650" y="374" font-size="12" fill="#888" text-anchor="middle">4단계</text>
+<text x="780" y="374" font-size="12" fill="#888" text-anchor="middle">5단계</text>
+<line x1="130" y1="350" x2="780" y2="130" stroke="#7777cc" stroke-width="2" stroke-dasharray="4,4"/>
+<path d="M 130.0 350.0 L 136.5 343.5 L 143.0 337.1 L 149.5 330.8 L 156.0 324.6 L 162.5 318.6 L 169.0 312.7 L 175.5 307.0 L 182.0 301.3 L 188.5 295.8 L 195.0 290.4 L 201.5 285.1 L 208.0 279.9 L 214.5 274.9 L 221.0 269.9 L 227.5 265.1 L 234.0 260.4 L 240.5 255.8 L 247.0 251.3 L 253.5 246.9 L 260.0 242.6 L 266.5 238.5 L 273.0 234.4 L 279.5 230.4 L 286.0 226.6 L 292.5 222.8 L 299.0 219.1 L 305.5 215.6 L 312.0 212.1 L 318.5 208.7 L 325.0 205.5 L 331.5 202.3 L 338.0 199.2 L 344.5 196.2 L 351.0 193.2 L 357.5 190.4 L 364.0 187.7 L 370.5 185.0 L 377.0 182.4 L 383.5 179.9 L 390.0 177.5 L 396.5 175.2 L 403.0 172.9 L 409.5 170.7 L 416.0 168.6 L 422.5 166.6 L 429.0 164.6 L 435.5 162.8 L 442.0 160.9 L 448.5 159.2 L 455.0 157.5 L 461.5 155.9 L 468.0 154.3 L 474.5 152.8 L 481.0 151.4 L 487.5 150.0 L 494.0 148.7 L 500.5 147.5 L 507.0 146.3 L 513.5 145.2 L 520.0 144.1 L 526.5 143.1 L 533.0 142.1 L 539.5 141.1 L 546.0 140.3 L 552.5 139.4 L 559.0 138.6 L 565.5 137.9 L 572.0 137.2 L 578.5 136.6 L 585.0 135.9 L 591.5 135.4 L 598.0 134.8 L 604.5 134.3 L 611.0 133.9 L 617.5 133.4 L 624.0 133.0 L 630.5 132.7 L 637.0 132.3 L 643.5 132.0 L 650.0 131.8 L 656.5 131.5 L 663.0 131.3 L 669.5 131.1 L 676.0 130.9 L 682.5 130.7 L 689.0 130.6 L 695.5 130.5 L 702.0 130.4 L 708.5 130.3 L 715.0 130.2 L 721.5 130.2 L 728.0 130.1 L 734.5 130.1 L 741.0 130.0 L 747.5 130.0 L 754.0 130.0 L 760.5 130.0 L 767.0 130.0 L 773.5 130.0 L 780.0 130.0" fill="none" stroke="#7ec8e3" stroke-width="2.5"/>
+<circle cx="260" cy="242.64" r="5" fill="#e8e8e8"/>
+<text x="260" y="228.64" font-size="13" fill="#e8e8e8" font-weight="600" text-anchor="middle">24.4%</text>
+<circle cx="390" cy="177.52" r="5" fill="#e8e8e8"/>
+<text x="390" y="163.52" font-size="13" fill="#e8e8e8" font-weight="600" text-anchor="middle">39.2%</text>
+<circle cx="520" cy="144.08" r="5" fill="#e8e8e8"/>
+<text x="520" y="130.08" font-size="13" fill="#e8e8e8" font-weight="600" text-anchor="middle">46.8%</text>
+<circle cx="650" cy="131.76" r="5" fill="#e8e8e8"/>
+<text x="650" y="117.76" font-size="13" fill="#e8e8e8" font-weight="600" text-anchor="middle">49.6%</text>
+<circle cx="780" cy="130" r="5" fill="#e8e8e8"/>
+<text x="780" y="116" font-size="13" fill="#e8e8e8" font-weight="600" text-anchor="middle">50%</text>
+</svg>

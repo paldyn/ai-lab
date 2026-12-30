@@ -1,6 +1,6 @@
 ---
 title: "모델 레지스트리: 모델 생애주기 관리"
-description: "모델 레지스트리의 역할, Staging·Production·Archived 전환 워크플로, MLflow Model Registry 실전 사용법을 다룹니다."
+description: "모델 레지스트리에 무엇을 함께 적어야 재현과 롤백이 되는지, 검증을 통과한 모델만 승격시키는 절차, 별칭으로 부르는 서빙과 섀도 모드의 표본 계산까지 MLflow 예제로 정리합니다."
 author: "PALDYN Team"
 pubDate: "2026-05-23"
 category: "ml-ops"
@@ -9,366 +9,246 @@ tags: ["모델레지스트리", "MLflow", "모델버전관리", "Staging", "Prod
 featured: false
 draft: false
 ---
-[지난 글](/articles/mlops-feature-store)에서 피처 스토어로 학습과 서빙 사이의 데이터 일관성을 확보하는 방법을 살펴보았다. 이제 학습 완료된 모델을 어떻게 버전 관리하고 배포까지 이어지게 하는지, **모델 레지스트리**를 살펴보자.
+[지난 글](/articles/mlops-feature-store)에서 피처 스토어로 학습과 서빙이 같은 데이터를 보게 만들었다. 이번에는 학습이 끝난 모델 쪽이다. 만들어진 모델에 번호를 붙이고, 검증하고, 서비스에 올리고, 문제가 생기면 되돌리는 일을 어디에서 관리할지 다룬다.
 
----
+**모델 레지스트리**(Model Registry)는 학습이 끝난 모델의 버전과 출처, 배포 상태를 한곳에 기록하는 시스템이다. 파일 보관함에 장부가 붙은 것이라고 생각하면 된다. 이 글의 예는 가장 널리 쓰이는 오픈소스인 MLflow로 들지만, 다른 제품을 써도 결정할 것은 같다.
 
-## 모델 레지스트리란 무엇인가
+## 레지스트리가 없는 팀
 
-코드에 Git이 있다면, 모델에는 **모델 레지스트리**(Model Registry)가 있다. 모델 레지스트리는 학습 완료된 ML 모델의 버전, 메타데이터, 배포 상태를 중앙에서 관리하는 시스템이다.
+### 파일 이름의 버전
 
-### 모델 레지스트리가 없을 때 생기는 문제
+레지스트리 없이 모델을 관리하는 저장소는 대개 비슷한 모습이 된다. `model_final.pkl` 옆에 `model_final_v2.pkl`이 있고, 그 옆에 `model_final_v2_use_this.pkl`이 있다. 이름을 붙인 사람은 그날의 사정을 알았겠지만 석 달 뒤에는 본인도 모른다. 지금 서비스 중인 것이 셋 중 무엇이냐고 물으면 서버에 들어가 파일 크기를 견줘 보게 된다.
 
-레지스트리 없이 모델을 관리하면 이런 일들이 벌어진다.
+### 같은 원인의 세 증상
 
-**버전 혼란**: `model_final.pkl`, `model_final_v2.pkl`, `model_final_v2_use_this.pkl` 같은 파일들이 S3에 쌓인다. 어떤 모델이 실제 서비스 중인지 아무도 확신하지 못한다.
+여기서 문제 셋이 나온다. 새 모델이 나쁠 때 돌아갈 이전 모델이 무엇인지 모르니 롤백을 못 한다. 이상한 예측이 나왔을 때 어떤 데이터로 학습한 누구의 모델인지 추적이 안 된다. 파일을 덮어쓰기만 하면 배포가 되니 검증을 안 거친 모델이 올라간다.
 
-**롤백 불가**: 새 모델 배포 후 성능이 떨어졌을 때 이전 모델로 돌아가려 해도, 어떤 파라미터로 학습했는지 추적이 되지 않는다.
+셋은 따로 생긴 문제가 아니다. 모델 파일과 그 파일에 대한 사실이 떨어져 있는 것이 공통의 원인이다. 사실은 누군가의 노트북과 메신저 대화에 있고, 파일은 저장소에 있다. 레지스트리는 둘을 한 줄로 묶는다.
 
-**책임 추적 불가**: 모델이 편향된 예측을 내놓았을 때, 누가 어떤 버전을 언제 배포했는지 감사 기록이 없다.
+### Git과의 차이
 
-**무단 배포**: 데이터 과학자가 직접 S3에 모델을 업로드하고 엔지니어에게 슬랙 메시지를 보내는 식의 수동 배포 프로세스는 실수를 낳는다.
+코드에 Git이 하는 일을 모델에는 레지스트리가 한다고들 말한다. 버전과 이력을 남긴다는 점은 맞지만, 대응이 안 되는 곳이 더 중요하다. 코드는 두 버전의 차이를 줄 단위로 읽을 수 있고, 리뷰어가 읽고 승인할 수 있다. 가중치는 그렇지 않다. 두 버전의 차이는 숫자 수억 개가 조금씩 다르다는 것뿐이고, 사람이 읽어서 좋은지 나쁜지 알 방법이 없다.
 
-모델 레지스트리는 이 모든 문제를 해결한다. 모델은 명확한 이름과 버전 번호를 갖고, 각 상태 전환에는 승인 프로세스가 있으며, 모든 이력이 감사 가능하게 기록된다.
+그래서 모델의 리뷰는 읽기가 아니라 재기다. 파일을 들여다보는 대신 어떤 데이터와 코드로 만들었는지를 확인하고, 정해 둔 시험을 돌려 결과를 본다. 레지스트리에 무엇을 함께 적느냐가 그 리뷰의 재료를 정한다.
 
-### 모델 레지스트리의 핵심 기능
+저장 방식도 다르다. 코드는 텍스트라 작은 저장소 하나에 십 년 치가 들어가지만 모델은 버전 하나가 수백 MB에서 수십 GB다. 그래서 레지스트리는 기록과 파일을 나눠 둔다. 장부는 데이터베이스에 있고 파일은 S3 같은 저장소에 있으며, 장부가 파일의 위치를 가리킨다. 이 구조를 알아 두면 뒤에서 볼 보관 정책이 쉽게 풀린다. 파일을 옮기거나 지워도 장부는 남길 수 있다.
 
-- **버전 관리**: 같은 모델 이름 아래 여러 버전을 관리한다 (v1, v2, v3 ...)
-- **메타데이터 저장**: 학습에 사용된 실험 ID, 메트릭, 파라미터, 데이터셋 버전을 함께 저장한다
-- **상태 관리**: None → Staging → Production → Archived 전환을 명시적으로 추적한다
-- **아티팩트 저장**: 모델 파일, 전처리 파이프라인, 스키마 등을 패키지로 저장한다
-- **감사 로그**: 누가, 언제, 무슨 이유로 상태를 변경했는지 기록한다
+## 등록의 내용
 
----
+### 여섯 항목
 
-## 모델 생애주기 4단계
+모델을 레지스트리에 올리는 일을 등록이라 한다. 같은 이름으로 다시 등록하면 번호가 하나씩 오르고, 한 번 매긴 번호의 내용은 바꾸지 않는다. 등록할 때 파일과 함께 남길 것은 여섯이다.
 
-![모델 생애주기](/assets/posts/mlops-model-registry-lifecycle.svg)
+- 버전 번호 — 레지스트리가 매긴다
+- 실험 실행 번호 — 하이퍼파라미터와 학습 곡선이 있는 곳으로 이어진다
+- 데이터셋 버전 — 어느 시점의 어떤 데이터로 학습했는가
+- 평가 지표 — 어떤 평가 셋에서 잰 몇 점인가
+- 아티팩트 — 가중치만이 아니라 전처리 코드, 입력 스키마, 라이브러리 버전까지다
+- 변경 이력 — 누가 언제 왜 상태를 바꿨는가
 
-모델은 네 가지 상태를 거친다.
+가장 자주 빠지는 것이 전처리다. 가중치만 올려 두면 서빙 쪽에서 전처리를 다시 짜게 되고, 결측값을 0으로 채우느냐 평균으로 채우느냐 같은 작은 차이가 조용히 예측을 바꾼다.
 
-### 1단계: None (등록 전)
+### 재현에 필요한 짝
 
-학습이 완료되었지만 레지스트리에 아직 등록되지 않은 상태다. 실험 트래킹 시스템(MLflow Runs)에는 기록되어 있지만, 공식 이름이나 버전 번호가 없다.
+모델을 다시 만들려면 데이터와 코드가 둘 다 있어야 한다. 데이터 버전만 있으면 어떤 전처리를 거쳤는지 모르고, 코드 커밋만 있으면 그날 테이블에 무엇이 들어 있었는지 모른다.
 
-데이터 과학자가 여러 실험을 돌려보고, 그중 배포할 가치가 있다고 판단되는 모델을 레지스트리에 **등록**(Register)하면 버전 1이 부여된다.
-
-### 2단계: Staging
-
-등록된 모델이 검증을 받는 단계다. Staging에서는 다음이 수행된다.
-
-- **단위 테스트**: 모델이 예상한 입력/출력 형식을 갖는지 확인
-- **통합 테스트**: 실제 서빙 파이프라인과 함께 동작하는지 확인
-- **성능 비교**: 현재 Production 모델 대비 성능 지표(정확도, 지연시간, 메모리 사용량) 비교
-- **A/B 트래픽**: 전체 트래픽의 5~10%를 Staging 모델에 라우팅해 실제 사용자 반응 측정
-
-Staging은 "프로덕션에 배포할 준비가 됐는지"를 검증하는 안전망이다. 문제가 발견되면 데이터 과학자에게 알림을 보내고, 모델은 Staging 상태를 유지하거나 폐기된다.
-
-### 3단계: Production
-
-모든 검증을 통과한 모델이 실제 서비스 트래픽을 받는 상태다. Production 상태에서는 다음이 지속적으로 수행된다.
-
-- **100% 트래픽 수신**: 모든 추론 요청이 이 모델로 라우팅된다
-- **실시간 모니터링**: 예측 분포, 입력 데이터 분포, 지연시간, 오류율 추적
-- **SLA 보장**: 응답 시간 p99 < 100ms 같은 서비스 수준 협약 유지
-
-Production 상태의 모델에서 심각한 문제가 발견되면 이전 버전으로 **롤백**(Demote)할 수 있다.
-
-### 4단계: Archived
-
-더 좋은 모델이 Production에 올라가거나, 모델이 수명을 다하면 Archived 상태가 된다. 삭제되지 않고 보관되는 이유는 두 가지다.
-
-첫째, 감사 및 규제 요건이다. "언제, 어떤 모델이 어떤 예측을 했는가"를 사후에 재현해야 할 수 있다.
-
-둘째, 비상 롤백이다. 새 모델에서 치명적 문제가 발생했을 때 Archived 모델을 즉시 Production으로 복구할 수 있다.
-
----
-
-## MLflow Model Registry 실전
-
-MLflow는 가장 많이 사용되는 오픈소스 MLOps 플랫폼으로, 모델 레지스트리를 내장한다.
-
-### 모델 등록
+난수 시드와 라이브러리 버전도 적어 두면 좋지만, 그것까지 맞춰도 GPU 학습은 비트 단위로 똑같은 모델을 내주지 않는 일이 많다. 여기서 말하는 재현은 같은 파일을 얻는 것이 아니라 같은 절차로 비슷한 점수의 모델을 다시 얻는 것이다. 똑같은 예측이 필요하면 다시 학습하지 말고 보관해 둔 파일을 쓴다. 그래서 등록 스크립트가 커밋 해시와 데이터 버전 가운데 하나라도 비어 있으면 등록을 거절하게 만든다. 커밋하지 않은 수정이 남은 상태로 학습한 모델도 같은 이유로 거절한다.
 
 ```python
 import mlflow
-from mlflow.tracking import MlflowClient
+from mlflow import MlflowClient
 
 client = MlflowClient()
+NAME = "fraud-realtime-xgb"
 
-# 모델 등록
-result = mlflow.register_model(
-    model_uri=f"runs:/{run_id}/model",
-    name="fraud-detector",
-)
-version = result.version
+version = mlflow.register_model(f"runs:/{run_id}/model", NAME).version
 
-# Staging으로 전환
-client.transition_model_version_stage(
-    name="fraud-detector",
-    version=version,
-    stage="Staging",
-)
+for key, value in {
+    "git_commit": commit,
+    "dataset_version": "2026-12-01",
+    "eval_set": "holdout-2026-11",
+    "validation_status": "pending",
+}.items():
+    client.set_model_version_tag(NAME, version, key, value)
 
-# 테스트 통과 후 Production 승격
-client.transition_model_version_stage(
-    name="fraud-detector",
-    version=version,
-    stage="Production",
-    archive_existing_versions=True,
-)
-```
-
-`archive_existing_versions=True`는 이전 Production 버전을 자동으로 Archived 상태로 변경한다. 항상 하나의 버전만 Production 상태를 유지하게 한다.
-
-### 등록 시 메타데이터 첨부
-
-```python
-# 모델 등록과 함께 설명 추가
 client.update_model_version(
-    name="fraud-detector",
-    version=version,
-    description=(
-        "XGBoost 기반 사기 탐지 모델. "
-        "학습 데이터: 2025-01 ~ 2025-12. "
-        "AUC-ROC: 0.94, F1: 0.87"
-    ),
-)
-
-# 태그 추가
-client.set_model_version_tag(
-    name="fraud-detector",
-    version=version,
-    key="validated_by",
-    value="ml-engineer-team",
-)
-client.set_model_version_tag(
-    name="fraud-detector",
-    version=version,
-    key="training_dataset_version",
-    value="v2025-12",
+    NAME, version,
+    description="해외 결제 특징 추가. 카드 도용 유형의 재현율 개선이 목적",
 )
 ```
 
-태그와 설명은 이후 감사 시에 "이 모델이 왜 배포됐는가"를 추적하는 데 중요하다.
+### 설명과 이름
 
-### 서빙 코드에서 Production 모델 로드
+태그는 기계가 읽고 설명은 사람이 읽는다. 설명에 「성능 개선」이라고 적으면 반년 뒤에 아무 도움이 안 된다. 무엇을 바꿨고 무엇이 나아지기를 바랐는지를 한 문장으로 적는다. 사고가 났을 때 되돌아보는 사람이 묻는 것은 「몇 점이었나」보다 「왜 이걸 올렸나」다.
 
-```python
-import mlflow.pyfunc
+이름은 `팀-용도-알고리즘`처럼 틀을 하나 정해 굳힌다. `fraud-realtime-xgb`, `churn-batch-lgbm` 같은 식이다. 모델이 다섯일 때는 아무 이름이나 괜찮지만 쉰이 되면 이름이 곧 검색이다. 버전이나 날짜는 이름에 넣지 않는다. 그것을 넣는 순간 파일 이름으로 관리하던 때로 돌아간다.
 
-# 항상 현재 Production 모델 로드
-model = mlflow.pyfunc.load_model(
-    model_uri="models:/fraud-detector/Production"
-)
+## 네 가지 상태
 
-# 예측
-predictions = model.predict(input_df)
-```
+### 상태의 뜻
 
-서빙 코드에 버전 번호를 하드코딩하지 않는다. `"models:/fraud-detector/Production"`이라는 별칭으로 항상 현재 Production 모델을 자동으로 가져온다.
+모델 버전은 살면서 네 상태를 지난다.
 
-### 버전 목록 조회 및 비교
+![모델 버전이 지나는 네 상태](/assets/posts/mlops-model-registry-lifecycle.svg)
 
-```python
-# 모든 버전 조회
-versions = client.search_model_versions("name='fraud-detector'")
-for v in versions:
-    print(f"Version {v.version}: {v.current_stage} | {v.last_updated_timestamp}")
+| 상태 | 보장하는 것 |
+| --- | --- |
+| 등록됨 | 출처가 적혀 있다. 좋은지는 아직 모른다 |
+| 스테이징 | 서비스 후보로 뽑혀 시험을 받는 중이다 |
+| 프로덕션 | 시험을 통과했고 실제 요청에 답한다 |
+| 보관 | 쓰이지 않지만 언제든 되살릴 수 있다 |
 
-# 특정 버전의 메트릭 확인
-run = mlflow.get_run(versions[0].run_id)
-print(run.data.metrics)  # {'auc': 0.94, 'f1': 0.87}
-```
+실험을 백 번 돌렸다고 백 개를 다 등록하지는 않는다. 실험 기록은 실험 추적 도구에 남기고, 배포할 뜻이 있는 것만 등록한다. 레지스트리에 있는 버전은 모두 후보라는 약속이 있어야 목록이 읽힌다.
 
----
+상태 이름은 자리가 아니라 약속으로 읽어야 한다. 「프로덕션」이 붙은 버전은 모두 같은 시험을 통과했다고 믿을 수 있어야 하고, 예외가 한 번 생기면 그 이름은 아무것도 보장하지 않게 된다.
 
-## 자동화된 프로모션 파이프라인
+### 스테이징의 시험
 
-![팀 워크플로: 모델 등록 → 배포](/assets/posts/mlops-model-registry-workflow.svg)
+스테이징에서 돌리는 것은 넷이다. 입출력의 모양이 약속대로인지, 실제 서빙 파이프라인에 끼웠을 때 도는지, 지금 프로덕션인 버전보다 지표·지연·메모리가 나은지, 그리고 실제 요청의 일부에서도 그런지다. 앞의 둘은 몇 분이면 끝나는 기계적인 확인이고 뒤의 둘이 시간을 쓴다.
 
-수동으로 상태를 전환하는 방식은 실수가 많고 느리다. 자동화된 프로모션 파이프라인을 구축하면 검증이 통과하는 즉시 자동으로 Production에 승격된다.
+지표를 견줄 때는 두 버전을 같은 평가 셋에서 새로 잰다. 등록할 때 적힌 점수끼리 견주면 석 달 전 데이터에서 잰 0.94와 지난주 데이터에서 잰 0.92를 나란히 놓는 일이 생긴다. 새 모델이 나쁜 것인지 문제가 어려워진 것인지 알 수 없다.
 
-### CI/CD 파이프라인 연동 예시 (GitHub Actions)
+### 보관의 이유
 
-```yaml
-# .github/workflows/model-promotion.yml
-name: Model Promotion Pipeline
+보관으로 넘어간 버전을 지우지 않는 이유는 둘이다. 하나는 재현이다. 대출 심사나 사기 탐지처럼 결정의 근거를 나중에 설명해야 하는 분야에서는 작년 3월의 예측을 낸 그 모델을 다시 돌릴 수 있어야 한다. 다른 하나는 롤백이다. 새 버전에서 문제가 터졌을 때 가장 빠른 대응은 고치는 것이 아니라 어제까지 돌던 것으로 돌아가는 것이다.
 
-on:
-  workflow_dispatch:
-    inputs:
-      model_name:
-        description: "Registry에 등록된 모델 이름"
-        required: true
-      model_version:
-        description: "승격할 버전 번호"
-        required: true
+### 별칭과 태그
 
-jobs:
-  validate-and-promote:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
+예전 MLflow에는 이 네 상태가 스테이지라는 고정된 값으로 들어 있었다. 2.9부터는 사용을 권하지 않고 앞으로 없앤다고 문서에 적혀 있다. 네 칸이 고정돼 있어 팀마다 다른 절차를 못 담고, 상태마다 권한을 따로 줄 수도 없었기 때문이다. `transition_model_version_stage`가 나오는 예제는 옛날 것이다.
 
-      - name: 모델 검증 테스트 실행
-        run: |
-          python scripts/validate_model.py \
-            --model-name ${{ inputs.model_name }} \
-            --model-version ${{ inputs.model_version }}
+지금은 둘로 나눠 적는다. 검증이 어디까지 왔는지는 `validation_status` 같은 태그로, 지금 무엇이 서비스 중인지는 별칭으로 적는다. **별칭**은 특정 버전을 가리키는 이름표이고, 다른 버전으로 옮겨 붙일 수 있다. `champion`이라는 별칭을 7번에서 8번으로 옮기면 그것이 배포다. 이름표는 하나뿐이라 프로덕션이 둘이 되는 일도 없다.
 
-      - name: 성능 임계값 확인
-        run: |
-          python scripts/check_performance_gate.py \
-            --model-name ${{ inputs.model_name }} \
-            --model-version ${{ inputs.model_version }} \
-            --min-auc 0.90 \
-            --max-latency-p99-ms 80
+권한까지 갈라야 하면 등록 이름을 환경별로 나눈다. `dev.fraud-realtime-xgb`에는 누구나 올리고, `prod.fraud-realtime-xgb`에는 파이프라인만 쓸 수 있게 한 뒤 `copy_model_version`으로 검증된 버전을 옮긴다.
 
-      - name: Production 승격
-        if: success()
-        run: |
-          python scripts/promote_model.py \
-            --model-name ${{ inputs.model_name }} \
-            --model-version ${{ inputs.model_version }} \
-            --target-stage Production
-```
+## 자동 승격
 
-### 검증 스크립트 예시
+### 검증 스크립트
+
+![등록에서 승격까지](/assets/posts/mlops-model-registry-workflow.svg)
+
+어떤 버전을 프로덕션으로 올리는 일을 승격이라 한다. 사람이 화면에서 단추를 누르는 대신 스크립트가 시험을 돌리고 통과했을 때만 별칭을 옮긴다.
 
 ```python
-# scripts/validate_model.py
-import mlflow
-import mlflow.pyfunc
-import pandas as pd
-import argparse
+import time
+import numpy as np
 
-def validate_model(model_name: str, version: str):
-    client = mlflow.MlflowClient()
+def validate(version, sample, X, y):
+    new = mlflow.pyfunc.load_model(f"models:/{NAME}/{version}")
+    old = mlflow.pyfunc.load_model(f"models:/{NAME}@champion")
 
-    # 1. 모델 로드 테스트
-    model_uri = f"models:/{model_name}/{version}"
-    model = mlflow.pyfunc.load_model(model_uri)
-    print(f"[OK] 모델 로드 성공: {model_uri}")
+    assert len(new.predict(sample)) == len(sample)          # 모양
 
-    # 2. 입력 스키마 테스트
-    test_input = pd.DataFrame({
-        "purchase_count_30d": [5],
-        "avg_order_value": [45000.0],
-        "churn_probability": [0.3],
-    })
-    predictions = model.predict(test_input)
-    assert len(predictions) == 1, "예측 결과 수 불일치"
-    print(f"[OK] 입력 스키마 검증 통과: {predictions}")
+    for _ in range(50):                                     # 준비 운동
+        new.predict(sample)
+    ms = []
+    for _ in range(2000):                                   # 지연
+        t = time.perf_counter()
+        new.predict(sample)
+        ms.append((time.perf_counter() - t) * 1000)
+    assert np.percentile(ms, 99) < 80, "p99 지연 초과"
 
-    # 3. 레이턴시 테스트
-    import time
-    latencies = []
-    for _ in range(100):
-        start = time.perf_counter()
-        model.predict(test_input)
-        latencies.append((time.perf_counter() - start) * 1000)
+    assert recall(new, X, y) >= recall(old, X, y) - 0.005   # 지금 모델 대비
 
-    p99 = sorted(latencies)[98]
-    print(f"[OK] 지연시간 p99: {p99:.1f}ms")
-    assert p99 < 100, f"지연시간 초과: {p99:.1f}ms > 100ms"
-
-    # 4. Staging으로 전환
-    client.transition_model_version_stage(
-        name=model_name,
-        version=version,
-        stage="Staging",
-    )
-    print(f"[OK] {model_name} v{version} → Staging 전환 완료")
-
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--model-name", required=True)
-    parser.add_argument("--model-version", required=True)
-    args = parser.parse_args()
-    validate_model(args.model_name, args.model_version)
+def promote(version):
+    previous = client.get_model_version_by_alias(NAME, "champion").version
+    client.set_model_version_tag(NAME, version, "validation_status", "passed")
+    client.set_model_version_tag(NAME, version, "previous_champion", previous)
+    client.set_registered_model_alias(NAME, "champion", version)
 ```
 
----
+### 지연의 측정
 
-## 멀티모델·챔피언-챌린저 패턴
+반복 횟수가 2,000인 데는 까닭이 있다. **p99**는 요청 백 건 중 아흔아홉 건이 그 안에 끝나는 시간이다. 백 번만 재면 p99는 두 번째로 느린 값 하나로 정해진다. 그때 우연히 다른 작업이 끼어들었으면 멀쩡한 모델이 떨어지고, 다시 돌리면 붙는다. 이천 번이면 느린 쪽 스무 개가 받쳐 주어 돌릴 때마다 답이 달라지지 않는다. 처음 몇 번은 메모리를 잡고 캐시를 채우느라 느리므로 버린다.
 
-실제 서비스에서는 하나의 Production 모델만 있는 것이 아니라, 여러 모델이 동시에 경쟁하거나 협력한다.
+재는 곳도 맞춘다. CI 서버의 CPU에서 잰 80밀리초는 서빙 장비의 80밀리초가 아니다. 서빙과 같은 장비와 같은 배치 크기에서 재고, 그럴 수 없으면 절대값 대신 지금 모델과의 비율을 본다. 두 모델을 같은 기계에서 번갈아 재면 기계가 느린 것은 양쪽에 똑같이 걸린다.
 
-### 챔피언-챌린저 (Champion-Challenger)
+### 코드로 적은 기준
 
-현재 Production 모델(챔피언)과 새 모델(챌린저)을 동시에 운영하며 성능을 비교한다.
+「재현율이 떨어지면 안 된다」를 문서에 적어 두면 배포 날마다 협상이 된다. 0.3%포인트는 떨어진 것인가, 이번만 봐줄 수 있는가. 기준이 스크립트에 `- 0.005`로 적혀 있으면 논쟁이 배포하는 날이 아니라 그 줄을 고치는 날로 옮겨 간다. 고친 사람과 이유가 코드 이력에 남는 것도 덤이다.
+
+0.90 이상 같은 절대 기준은 지금 모델과의 비교와 함께 둔다. 비교만 있으면 매번 0.5%포인트씩 열 번 양보해 5%포인트를 잃는다.
+
+맨 처음 배포에는 견줄 상대가 없다. 위 스크립트도 `champion`이 아직 없으면 오류로 멈춘다. 그때는 모델 대신 지금 쓰는 규칙이나 가장 흔한 값만 답하는 단순한 기준선을 상대로 세운다. 그것도 못 이기는 모델이면 올릴 이유가 없다.
+
+### 사람의 승인
+
+시험이 다 자동이어도 별칭을 옮기기 직전에 사람의 승인을 한 번 둔다. 스크립트가 못 보는 것이 있어서다. 오늘이 결제가 몰리는 명절 전날인지, 어제 피처 스토어에 장애가 있었는지는 모델 점수에 안 나온다. 승인하는 사람에게는 합격 여부만이 아니라 직전 버전과의 차이, 유형별 점수, 되돌리는 명령을 한 화면에 모아 준다. 읽을 것이 없는 승인은 열 번째부터 습관적인 클릭이 된다.
+
+## 서빙의 참조
+
+### 별칭으로 부르기
+
+서빙 코드는 버전 번호를 적지 않고 `models:/fraud-realtime-xgb@champion`을 부른다. 번호를 적어 두면 모델을 바꿀 때마다 코드를 고치고 다시 배포해야 하고, 레지스트리의 기록과 실제로 도는 것이 갈리기 시작한다.
+
+### 재적재 시점
+
+별칭을 옮겼다고 이미 떠 있는 서버의 모델이 바뀌지는 않는다. 서버는 켜질 때 별칭이 가리키는 버전을 한 번 읽어 메모리에 올렸을 뿐이다. 이 사실을 잊으면 묘한 일이 생긴다.
+
+![별칭을 옮긴 뒤 서버 네 대가 보는 버전](/assets/posts/mlops-model-registry-reload.svg)
+
+10시에 별칭을 8번으로 옮겼다. 서버 셋은 그대로 7번이고, 밤에 메모리 문제로 재시작한 서버 하나만 8번을 올린다. 같은 고객이 새로 고침을 할 때마다 다른 답을 받고, 지표에는 넷 중 하나만 이상한 값이 섞인다. 아무도 배포하지 않은 시각에 배포가 일어난 셈이라 원인을 찾기도 어렵다.
+
+그래서 언제 다시 읽을지를 정해 둔다. 승격 파이프라인이 별칭을 옮긴 직후 서버를 차례로 재시작시키거나, 서버가 1분마다 별칭을 확인하게 한다. 어느 쪽이든 서버는 지금 올린 버전 번호를 지표와 예측 로그에 함께 남긴다. 그래야 서버마다 다른 버전을 돌고 있는지가 그래프 하나로 보인다.
+
+### 점진 전환
+
+별칭 하나로만 배포하면 전환이 0 아니면 100이다. 되돌리는 것도 전체 전환이다. 위험이 큰 모델이면 별칭을 둘 둔다. `champion`이 요청의 95%를 받고 `candidate`가 5%를 받게 하고, 비율은 레지스트리가 아니라 요청을 나누는 라우터가 쥔다. 5%에서 문제가 없으면 25%, 50%로 올리고 마지막에 `champion`을 옮긴다. 이렇게 일부에게 먼저 내보내는 방식을 **카나리 배포**라 한다. 같은 고객이 두 모델 사이를 오가지 않도록 고객 번호로 나눈다.
+
+## 챔피언과 챌린저
+
+### 섀도 모드
+
+지금 서비스 중인 모델을 챔피언, 자리를 노리는 모델을 챌린저라 부른다. 카나리는 일부 고객이 챌린저의 답을 실제로 받는다. 그것조차 부담스러우면 **섀도 모드**로 시작한다. 요청을 챌린저에게도 보내되 답은 기록만 하고, 고객에게는 챔피언의 답만 준다.
 
 ```python
-import mlflow.pyfunc
-import random
+from concurrent.futures import ThreadPoolExecutor
 
-# 두 모델 로드
-champion = mlflow.pyfunc.load_model("models:/fraud-detector/Production")
-challenger = mlflow.pyfunc.load_model("models:/fraud-detector/Staging")
+pool = ThreadPoolExecutor(max_workers=4)
 
-def predict_with_shadow(user_features, challenger_ratio=0.1):
-    """챔피언-챌린저 라우팅"""
-    champion_pred = champion.predict(user_features)
-
-    # 챌린저에게 10% 트래픽 라우팅 (Shadow Mode)
-    if random.random() < challenger_ratio:
-        challenger_pred = challenger.predict(user_features)
-        # 챌린저 예측은 로깅만 하고 반환하지 않음
-        log_shadow_prediction(
-            champion=champion_pred,
-            challenger=challenger_pred,
-            features=user_features,
-        )
-
-    # 사용자에게는 챔피언 예측만 반환
-    return champion_pred
+def predict(request_id, features):
+    answer = champion.predict(features)
+    if in_sample(request_id, ratio=0.1):              # 요청 번호로 고른다
+        pool.submit(log_shadow, request_id, features, answer)
+    return answer                                     # 챌린저를 기다리지 않는다
 ```
 
-Shadow Mode에서 챌린저는 실제 결과에 영향을 주지 않으면서 실제 트래픽에 대한 예측을 기록한다. 충분한 데이터가 쌓이면 챔피언과 챌린저의 성능을 통계적으로 비교한다.
+챌린저를 부르는 일은 응답과 떼어 놓는다. 같은 줄에서 차례로 부르면 챌린저가 느리거나 죽었을 때 고객이 함께 기다린다. 답을 안 쓰는 모델 때문에 서비스가 느려지는 것이 섀도 모드에서 가장 흔한 사고다.
 
-### 멀티모델 앙상블
+떼어 놓아도 끝이 아니다. 챌린저가 요청이 들어오는 속도보다 느리면 밀린 일이 메모리에 쌓여 결국 서버가 죽는다. 밀린 개수에 상한을 두고 넘치면 버린다. 버린 건수는 적어 둔다. 바쁜 시간대의 요청만 골라 버려졌다면 남은 표본이 한가한 시간 쪽으로 치우친다. 챌린저가 바깥에 무언가를 쓰는 모델이면 그 쓰기도 막아야 한다. 알림이 두 번 나가는 사고가 여기서 난다.
 
-여러 모델의 예측을 조합해 최종 예측을 만드는 패턴이다.
+### 판정에 드는 표본
 
-```python
-models = {
-    "xgboost": mlflow.pyfunc.load_model("models:/fraud-xgb/Production"),
-    "lightgbm": mlflow.pyfunc.load_model("models:/fraud-lgbm/Production"),
-    "neural_net": mlflow.pyfunc.load_model("models:/fraud-nn/Production"),
-}
+얼마나 오래 돌려야 하는지는 드문 쪽의 개수가 정한다. 하루 요청이 100만 건이고 그중 0.2%가 사기라고 하자. 10%만 섀도로 보내면 하루 10만 건, 사기는 200건이다.
 
-weights = {"xgboost": 0.4, "lightgbm": 0.4, "neural_net": 0.2}
+사기 200건으로 잰 재현율이 80%라면 95% 신뢰구간이 위아래로 5.5%포인트다. 챔피언보다 2%포인트 나은 챌린저를 이 표본으로는 가려낼 수 없다. 열흘을 모아 2,000건이 되어야 1.8%포인트로 좁아진다. 두 모델이 같은 요청에 답하므로, 전체 재현율끼리 견주는 대신 둘의 답이 갈린 건만 모아 어느 쪽이 맞았는지 세면 더 적은 표본으로도 가를 수 있다.
 
-def ensemble_predict(features):
-    weighted_sum = sum(
-        weights[name] * model.predict(features)
-        for name, model in models.items()
-    )
-    return weighted_sum
-```
+무엇으로 판정할지는 시작하기 전에 적어 둔다. 재현율인지, 잘못 막은 결제의 수인지, 며칠 동안인지다. 돌려 놓고 나중에 고르면 이긴 지표를 고르게 된다. 사기처럼 정답이 몇 주 뒤에 확정되는 문제에서는 그 시간까지 일정에 넣는다.
 
-각 모델이 레지스트리에서 독립적으로 버전 관리되므로, `xgboost` 모델만 업데이트해도 나머지 모델에 영향을 주지 않는다.
+### 챌린저의 비용
 
----
+섀도로 전부를 보내면 추론 자원이 두 배가 든다. 비율은 판정에 필요한 표본에서 거꾸로 계산한다. 위의 예에서 이틀 안에 2,000건이 필요하면 하루 1,000건, 곧 요청의 50%를 보내야 한다. 열흘을 기다릴 수 있으면 10%로 충분하다. 급하지 않은 교체에 100%를 거는 것은 낭비다.
 
-## 모델 레지스트리 운영 베스트 프랙티스
+모델 여럿의 예측을 섞는 앙상블이라면 모델마다 이름을 따로 등록한다. 그래야 셋 중 하나만 바꿔 섀도로 돌려 볼 수 있다. 다만 섞는 비율도 함께 버전을 매겨야 한다. 하나를 새로 학습하면 점수의 분포가 달라져, 예전 비율이 더는 맞지 않을 수 있다.
 
-**명명 규칙을 표준화하라**: `{팀}-{용도}-{알고리즘}` 형태로 이름을 정한다. 예: `fraud-realtime-xgb`, `churn-batch-lgbm`. 레지스트리가 커질수록 이름이 중요해진다.
+## 운영의 규칙
 
-**모든 Staging 전환에 승인을 요구하라**: 자동화된 파이프라인이더라도 Production 승격에는 사람의 최종 승인 단계를 두는 것이 안전하다.
+### 롤백 연습
 
-**롤백 계획을 사전에 수립하라**: "Production에 문제가 생기면 어떻게 이전 버전으로 돌아가는가"를 배포 전에 문서화하고, 롤백 스크립트를 미리 준비한다.
+롤백은 별칭을 이전 버전으로 되돌리는 한 줄이다. 승격할 때 `previous_champion`을 태그로 남겨 둔 것이 이때 쓰인다. 어려운 것은 명령이 아니라 새벽 3시에 그 명령을 아무나 찾아 칠 수 있느냐다. 스크립트로 만들어 두고, 평온한 날에 한 번 실제로 되돌려 본다. 새 모델이 새 피처를 요구하면 이전 모델이 쓰던 피처가 아직 채워지고 있는지도 그때 드러난다.
 
-**삭제하지 말고 Archive하라**: 오래된 모델을 삭제하면 감사 기록이 사라진다. 스토리지 비용이 걱정된다면 Archived 모델의 아티팩트를 콜드 스토리지로 이전하는 정책을 만든다.
+언제 되돌릴지도 미리 적는다. 오류율이 1%를 넘으면, 막은 결제의 비율이 평소의 두 배가 되면, 하는 식으로 숫자를 정해 두고 그 숫자에 닿으면 원인을 찾기 전에 먼저 되돌린다. 원인 분석은 보관된 버전과 로그로 다음 날에도 할 수 있다. 반대 순서로 하면 분석하는 동안 고객이 나쁜 답을 계속 받는다.
 
-**메트릭 임계값을 코드로 관리하라**: "AUC 0.90 이상이어야 한다"는 기준을 슬랙 메시지나 문서가 아닌 코드와 CI/CD 파이프라인으로 강제한다.
+### 보관 정책
 
----
+버전은 쌓인다. 매주 재학습하는 모델 열 개면 한 해에 520개다. 기록은 전부 남기고 파일만 옮긴다. 최근에 프로덕션이었던 몇 개는 바로 되돌릴 수 있게 빠른 저장소에 두고, 나머지 프로덕션 이력은 값싼 콜드 스토리지로 내린다. 한 번도 프로덕션에 못 간 버전은 정해 둔 기간이 지나면 파일을 지우되 등록 정보와 지표는 남긴다. 규제를 받는 분야라면 보관 기간은 법무팀이 정한다.
 
-실험 트래킹이 "어떤 모델을 만들었는가"를 추적한다면, 모델 레지스트리는 "어떤 모델이 지금 서비스 중이며, 어떻게 거기까지 왔는가"를 추적한다. 두 시스템이 함께 작동할 때 ML 팀은 자신감을 갖고 모델을 배포하고, 문제 발생 시 빠르게 진단하고 복구할 수 있다.
+### 마지막 관문
 
-다음 글에서는 모델 레지스트리와 연동해 실제 배포까지 자동화하는 **ML CI/CD 파이프라인**을 살펴본다.
+규칙이 다 있어도 우회로가 하나 있으면 소용이 없다. 서버가 저장소의 아무 파일이나 읽을 수 있으면 급한 날에 누군가 파일을 직접 올린다. 그래서 서빙 서버에는 레지스트리에서 온 모델만 읽을 권한을 주고, 켜질 때 버전 번호와 `validation_status`를 확인해 `passed`가 아니면 뜨지 않게 한다.
+
+작은 팀이 이것을 한꺼번에 세울 필요는 없다. 등록할 때 커밋과 데이터 버전을 강제하고, 서빙이 별칭을 부르고, 되돌리는 스크립트가 있으면 앞에서 본 세 증상은 거의 사라진다. 자동 승격과 섀도는 모델이 늘어난 다음에 얹는다.
+
+[실험 추적](/articles/mlops-experiment-tracking)이 어떤 모델들을 만들어 봤는지를 남긴다면, 레지스트리는 그중 무엇이 지금 서비스 중이고 어떻게 거기까지 왔는지를 남긴다. 다음 글에서는 이 승격 과정을 코드 배포와 한 줄로 잇는 ML CI/CD 파이프라인을 다룬다.
 
 ---
 

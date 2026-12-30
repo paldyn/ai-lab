@@ -1,6 +1,6 @@
 ---
 title: "GPU 메모리 최적화: OOM 없이 더 크게 훈련하는 법"
-description: "GPU OOM 에러 원인 분석부터 gradient checkpointing, mixed precision, gradient accumulation, 메모리 프로파일링까지 — 제한된 VRAM으로 더 큰 모델을 훈련하는 실전 기법 완전 정복."
+description: "GPU 메모리를 채우는 다섯 항목을 7B 모델로 직접 세고, 그래디언트 체크포인팅·혼합 정밀도·누적·ZeRO·오프로딩이 각각 무엇을 줄이고 무엇을 못 줄이는지, OOM이 났을 때 어떤 순서로 대응하는지 정리합니다."
 author: "PALDYN Team"
 pubDate: "2026-05-29"
 category: "ml-ops"
@@ -9,283 +9,238 @@ tags: ["GPU메모리", "OOM", "GradientCheckpointing", "MixedPrecision", "VRAM",
 featured: false
 draft: false
 ---
-[지난 글](/articles/gpu-cuda)에서 CUDA 프로그래밍 모델과 GPU 병렬 연산의 기초를 살펴봤다. 이번에는 그 위에서 실제 딥러닝 모델을 훈련할 때 가장 자주 마주치는 장벽인 **GPU 메모리(VRAM) 부족** 문제를 다룬다. "CUDA out of memory"라는 메시지를 한 번도 본 적 없는 딥러닝 실무자는 거의 없을 것이다. 이 글에서는 OOM의 원인을 정확히 진단하고, gradient checkpointing·mixed precision·gradient accumulation·CPU offload 등 실전에서 검증된 최적화 기법을 코드와 함께 정복한다.
+[지난 글](/articles/gpu-cuda)에서 CUDA의 병렬 연산을 살펴봤다. 이번에는 그 위에서 모델을 학습할 때 가장 자주 만나는 벽, 메모리 부족을 다룬다. 화면에 `CUDA out of memory`가 찍히고 학습이 멈추는 그 오류이고, 줄여서 **OOM**(Out Of Memory)이라 부른다.
 
-## GPU OOM의 원인: 무엇이 VRAM을 잡아먹는가
+줄이는 기법은 많고 대개 한두 줄로 켜진다. 문제는 기법마다 줄이는 대상이 다르다는 것이다. 메모리를 차지한 것이 옵티마이저인데 배치를 줄이면 아무 일도 안 일어난다. 그래서 무엇이 얼마를 쓰는지 먼저 세고, 재고, 그다음에 줄인다.
 
-훈련 중 GPU 메모리는 크게 다섯 가지 구성 요소로 채워진다.
+## VRAM의 구성
 
-1. **Model Parameters**: 모델 가중치 그 자체. 7B 파라미터 모델을 FP32로 올리면 7 × 4 bytes = 28 GB.
-2. **Gradients**: 역전파 과정에서 파라미터마다 하나씩 생성. 파라미터와 동일한 크기.
-3. **Optimizer States**: AdamW는 파라미터마다 m(1차 모멘트)과 v(2차 모멘트)를 FP32로 유지 → 파라미터의 2배 크기 추가.
-4. **Activations**: 순전파 시 역전파를 위해 저장해 두는 중간 결과값. 배치 크기와 시퀀스 길이에 비례해 폭발적으로 증가.
-5. **Batch Data**: 입력 텐서 자체. 배치 크기 × 시퀀스 길이 × hidden dim.
+### 다섯 항목
 
-FP32 기준으로 7B 파라미터 모델 하나를 훈련하려면 파라미터(28 GB) + 그래디언트(28 GB) + AdamW 상태(56 GB) = 최소 112 GB. 단일 A100(80 GB)으로도 부족하다.
+GPU에 붙은 메모리를 **VRAM**이라 한다. 학습하는 동안 VRAM에는 다섯 가지가 올라간다.
 
-![GPU 메모리 구성 요소 & 최적화 효과](/assets/posts/gpu-memory-tuning-breakdown.svg)
+- 파라미터 — 모델의 가중치 자체다
+- 기울기 — 역전파가 파라미터마다 하나씩 만든다. 개수가 파라미터와 같다
+- 옵티마이저 상태 — AdamW는 파라미터마다 기울기의 평균과 제곱의 평균, 두 값을 들고 다닌다
+- 활성값 — 순전파의 중간 결과다. 역전파가 기울기를 계산할 때 다시 쓰므로 그때까지 못 버린다
+- 배치 데이터 — 입력 토큰 번호와 정답이다. 토큰마다 정수 하나라 언어 모델에서는 무시할 만하다
 
-## 메모리 프로파일링: 먼저 병목을 측정하라
+추론에는 이 가운데 기울기와 옵티마이저 상태가 없고 활성값도 바로 버려진다. 돌아가던 모델이 학습을 시작하자마자 터지는 까닭이 이것이다.
 
-최적화 전에 반드시 현재 상태를 측정해야 한다. PyTorch는 `torch.cuda.memory_summary()`를 비롯해 강력한 프로파일링 도구를 제공한다.
+### 7B의 산수
+
+파라미터가 70억 개인 7B 모델을 값마다 4바이트인 FP32로 학습한다고 하자. 파라미터가 28GB, 기울기가 28GB, 옵티마이저 상태가 두 값이라 56GB다. 합이 112GB다. 데이터를 하나도 안 넣었는데 80GB짜리 A100 한 장을 이미 넘었다.
+
+![7B를 학습할 때 파라미터 수가 정하는 메모리](/assets/posts/gpu-memory-tuning-breakdown.svg)
+
+파라미터 하나에 4 + 4 + 8, 모두 16바이트다. 파라미터 수에 16을 곱하는 이 어림은 외워 둘 만하다. 1B면 16GB, 13B면 208GB다. 그림의 나머지 세 줄은 뒤의 혼합 정밀도 절에서 다시 본다.
+
+### 고정된 몫과 늘어나는 몫
+
+앞의 셋은 파라미터 수만으로 정해진다. 배치를 1로 줄여도 112GB는 그대로다. 반대로 활성값은 배치 크기와 시퀀스 길이에 정비례한다.
+
+활성값도 어림해 보자. 층 32개, 은닉 폭 4,096인 모델에 2,048토큰짜리 글 하나를 넣는다. 토큰마다 벡터 하나를 2바이트 값으로 저장하면 2,048 × 4,096 × 2바이트, 16MB다. 층 안에서는 정규화·어텐션·피드포워드의 중간 결과가 여럿 남는데, 이것을 벡터 열여섯 개 분량이라고 하면 층 하나에 256MB, 32층에 8GB다. 배치가 8이면 64GB다.
+
+그래서 OOM이 나면 먼저 갈라야 한다. 배치를 1로 놓고도 터지면 고정된 몫이 넘친 것이고, 배치를 줄여서 돌아가면 활성값이 넘친 것이다. 이 한 번의 시험이 다음에 무엇을 켤지를 정한다.
+
+시퀀스 길이도 같은 방법으로 시험할 수 있다. 활성값은 길이에 정비례하므로 2,048토큰을 1,024토큰으로 자르면 8GB가 4GB가 된다. 데이터를 열어 보면 긴 글은 몇 %뿐인데 전부 그 길이에 맞춰 빈칸을 채우고 있는 일이 많다. 이럴 때는 기법을 켜기 전에 상한부터 낮춘다. 빈칸을 위해 계산하고 저장하던 몫이 통째로 사라지니 속도도 함께 빨라진다.
+
+## 메모리 프로파일링
+
+### 할당과 예약
+
+PyTorch는 메모리를 두 숫자로 알려 준다. `memory_allocated`는 지금 살아 있는 텐서가 쓰는 양이고, `memory_reserved`는 PyTorch가 GPU에서 받아 와 쥐고 있는 양이다. 텐서가 지워져도 PyTorch는 그 자리를 GPU에 돌려주지 않고 다음에 쓰려고 갖고 있는다. 매번 받고 돌려주는 일이 느리기 때문이다.
+
+그래서 `nvidia-smi`에 뜨는 사용량은 실제로 쓰는 양보다 크다. 거기에 78GB가 찍혀 있어도 살아 있는 텐서는 50GB일 수 있다. 두 숫자의 차이가 크면 그 자체가 단서다. 빈자리는 많은데 잘게 흩어져 큰 텐서가 못 들어가는 상황일 수 있다.
+
+### 단계별 피크
+
+터지는 것은 평균이 아니라 최고점이다. 단계마다 최고점을 초기화하고 다시 읽으면 어느 단계가 범인인지 갈린다.
 
 ```python
 import torch
 
-# 기본 메모리 현황
-def print_gpu_memory(tag=""):
-    allocated = torch.cuda.memory_allocated() / 1024**3
-    reserved  = torch.cuda.memory_reserved()  / 1024**3
-    print(f"[{tag}] allocated={allocated:.2f}GB  reserved={reserved:.2f}GB")
+def peak(tag):
+    gb = torch.cuda.max_memory_allocated() / 1e9
+    print(f"{tag:10s} 최고 {gb:.1f} GB")
+    torch.cuda.reset_peak_memory_stats()
 
-# 훈련 루프 안에서 호출
-print_gpu_memory("before forward")
-outputs = model(inputs)
-print_gpu_memory("after forward")
-loss = criterion(outputs, labels)
-loss.backward()
-print_gpu_memory("after backward")
-```
-
-더 상세한 분석이 필요하면 `memory_summary()`를 사용한다.
-
-```python
-# 상세 요약 출력
-print(torch.cuda.memory_summary(device="cuda:0", abbreviated=False))
-
-# 피크 메모리 추적
 torch.cuda.reset_peak_memory_stats()
-# ... 훈련 코드 ...
-peak = torch.cuda.max_memory_allocated() / 1024**3
-print(f"Peak VRAM: {peak:.2f} GB")
-```
-
-PyTorch Profiler를 이용하면 연산 단위까지 메모리 타임라인을 확인할 수 있다.
-
-```python
-from torch.profiler import profile, ProfilerActivity, record_function
-
-with profile(
-    activities=[ProfilerActivity.CPU, ProfilerActivity.CUDA],
-    profile_memory=True,
-    record_shapes=True,
-) as prof:
-    with record_function("training_step"):
-        outputs = model(inputs)
-        loss = criterion(outputs, labels)
-        loss.backward()
-
-print(prof.key_averages().table(
-    sort_by="cuda_memory_usage", row_limit=10
-))
-```
-
-## Gradient Checkpointing: 컴퓨트로 메모리를 산다
-
-가장 효과적인 메모리 절감 기법 중 하나다. 순전파 시 **모든 중간 활성화값을 저장하지 않고** 역전파 때 필요한 구간만 재계산한다. 메모리는 O(√N)으로 줄고, 연산은 약 20–30% 증가한다.
-
-```python
-import torch
-from torch.utils.checkpoint import checkpoint, checkpoint_sequential
-
-# 방법 1: Sequential 모델 전체에 적용
-model = torch.nn.Sequential(*layers)
-# segments=4 → 4 구간으로 나눠 재계산
-output = checkpoint_sequential(model, segments=4, input=x)
-
-# 방법 2: 개별 서브모듈에 적용
-class MyTransformerLayer(torch.nn.Module):
-    def forward(self, x):
-        # checkpoint로 감싸면 활성화값 저장 안 함
-        return checkpoint(self._forward, x, use_reentrant=False)
-
-    def _forward(self, x):
-        x = self.attention(x)
-        x = self.ffn(x)
-        return x
-```
-
-HuggingFace Transformers를 사용하면 한 줄로 끝난다.
-
-```python
-from transformers import AutoModelForCausalLM
-
-model = AutoModelForCausalLM.from_pretrained("meta-llama/Llama-2-7b-hf")
-model.gradient_checkpointing_enable()  # 끝!
-```
-
-## Mixed Precision Training: FP16/BF16으로 절반을 줄인다
-
-FP32(32-bit float) 대신 FP16(16-bit float)으로 순전파·역전파를 수행하면 파라미터와 그래디언트가 절반으로 줄어든다. 동시에 NVIDIA Tensor Core를 활성화해 연산 속도도 1.5–2배 향상된다.
-
-다만 FP16은 수치 범위가 좁아 underflow/overflow 위험이 있다. PyTorch AMP(Automatic Mixed Precision)는 이를 **GradScaler**로 자동 처리한다.
-
-```python
-from torch.cuda.amp import autocast, GradScaler
-
-scaler = GradScaler()
-
-for batch in dataloader:
-    optimizer.zero_grad()
-
-    # autocast 안에서 FP16으로 연산
-    with autocast(dtype=torch.float16):
-        outputs = model(batch["input_ids"])
-        loss = criterion(outputs.logits, batch["labels"])
-
-    # scaler: 손실을 스케일업 → 역전파 → 스케일다운
-    scaler.scale(loss).backward()
-    scaler.unscale_(optimizer)
-    # gradient clipping (선택)
-    torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)
-    scaler.step(optimizer)
-    scaler.update()
-```
-
-BF16(Brain Float 16)은 FP32와 동일한 지수 범위를 가져 수치 안정성이 FP16보다 높다. Ampere 이상(A100, 3090 등) GPU에서는 BF16을 권장한다.
-
-```python
-# BF16은 GradScaler 불필요
-with autocast(dtype=torch.bfloat16):
-    outputs = model(inputs)
-    loss = criterion(outputs, labels)
+loss = model(**batch).loss
+peak("순전파")
 loss.backward()
+peak("역전파")
 optimizer.step()
+peak("갱신")
 ```
 
-## Gradient Accumulation: 가상 배치로 메모리를 절약한다
+순전파 끝이 가장 높으면 활성값이 문제다. 갱신에서 튀면 옵티마이저다. AdamW의 상태는 처음 `step()`을 부를 때 만들어지므로, 첫 스텝의 순전파와 역전파를 무사히 지나고 갱신에서 죽는 일이 흔하다. 그래서 재는 일도 두 번째 스텝까지 돌려 보고 한다. 첫 스텝의 숫자에는 옵티마이저 상태가 빠져 있다.
 
-배치 크기를 늘리면 학습이 안정화되지만 메모리가 폭증한다. Gradient Accumulation은 소배치(micro-batch)를 여러 번 순전파해 그래디언트를 누적한 후 한 번만 파라미터를 업데이트한다. 실제 배치 크기(effective batch size) = micro_batch × accumulation_steps.
+### 시간순 기록
+
+층 하나하나까지 봐야 하면 할당 기록을 뜬다. `torch.cuda.memory._record_memory_history()`를 켜고 몇 스텝을 돌린 뒤 `_dump_snapshot("mem.pickle")`로 저장하면, PyTorch가 제공하는 뷰어에서 시간에 따라 어떤 텐서가 어느 코드 줄에서 생겼는지 볼 수 있다. 스텝마다 조금씩 높아지는 계단이 보이면 어딘가가 텐서를 붙들고 있는 것이다. 손실을 `loss.item()`으로 바꾸지 않고 리스트에 모아 두면 그 손실에 딸린 계산 기록이 통째로 살아남는다.
+
+최적화는 하나씩 켜고 그때마다 다시 잰다. 셋을 한꺼번에 켜서 돌아가면 어느 것이 효과였는지 모르고, 속도만 깎고 메모리는 안 줄이는 기법을 계속 달고 다니게 된다.
+
+## 활성값 재계산
+
+### 버리고 다시 계산하기
+
+**그래디언트 체크포인팅**은 활성값을 저장하지 않고 버렸다가 역전파 때 다시 계산하는 기법이다. 모델을 구간으로 나누고 구간의 입력만 남긴다. 역전파가 어떤 구간에 이르면 남겨 둔 입력으로 그 구간의 순전파를 한 번 더 돌려 활성값을 되살린다. 이름은 체크포인트지만 학습 도중 모델을 저장하는 파일과는 관계가 없다.
+
+앞의 어림을 이어 가자. 층마다 감싸면 층 경계의 벡터만 남으니 16MB × 32층, 512MB다. 여기에 지금 되살린 층 하나의 256MB가 더 있으면 된다. 8GB이던 것이 0.75GB로 준다. 배치 8이면 64GB가 6GB다.
+
+![몇 층씩 묶어 감쌀 것인가](/assets/posts/gpu-memory-tuning-segments.svg)
+
+### 구간의 길이
+
+구간을 길게 잡으면 남기는 경계는 줄지만 되살릴 때 한꺼번에 올라오는 양이 커진다. 이론에서는 층 $$N$$ 개를 $$\sqrt{N}$$ 개 구간으로 나눌 때 가장 적게 들고, 필요한 메모리가 $$O(\sqrt{N})$$ 이 된다. 다만 그 계산은 경계에 남기는 것과 층 안에서 생기는 것의 크기가 같다고 본 것이다. 트랜스포머는 층 안이 훨씬 무거워서, 그림처럼 한두 층씩 감싸는 것이 가장 낫고 네 층부터는 도로 늘어난다. 라이브러리들이 층 하나를 단위로 감싸는 이유가 이것이다.
 
 ```python
-accumulation_steps = 8
-optimizer.zero_grad()
+from torch.utils.checkpoint import checkpoint
 
-for step, batch in enumerate(dataloader):
-    with autocast(dtype=torch.bfloat16):
-        outputs = model(batch["input_ids"])
-        # accumulation_steps로 나눠 스케일 조정
-        loss = criterion(outputs.logits, batch["labels"])
-        loss = loss / accumulation_steps
+class Block(torch.nn.Module):
+    def forward(self, x):
+        return checkpoint(self._inner, x, use_reentrant=False)
 
-    loss.backward()  # 그래디언트 누적
+    def _inner(self, x):
+        x = x + self.attn(self.norm1(x))
+        return x + self.ffn(self.norm2(x))
+```
 
-    if (step + 1) % accumulation_steps == 0:
+Hugging Face 모델은 `model.gradient_checkpointing_enable()` 한 줄이면 된다.
+
+### 값과 조건
+
+대가는 계산이다. 역전파는 순전파의 두 배쯤 걸리므로 한 스텝이 셋이라면 순전파를 한 번 더 해서 넷이 된다. 최대 3분의 1이 느려지고, 이 방법을 정리한 2016년 논문은 1,000층짜리 망에서 48GB를 7GB로 줄이며 30%가 더 걸렸다고 적었다.
+
+드롭아웃이 든 구간은 두 번 돌 때 같은 난수를 써야 한다. 처음에 끈 뉴런과 다시 계산할 때 끈 뉴런이 다르면 기울기가 틀린다. PyTorch는 난수 상태를 저장했다가 되돌리는 `preserve_rng_state`를 기본으로 켜 둔다. 드롭아웃이 없으면 꺼서 조금 빠르게 할 수 있지만, 모델에 난수가 없는지 확신할 때만이다.
+
+그리고 이 기법은 활성값만 줄인다. 배치 1에서 터지던 모델은 체크포인팅을 켜도 거의 그대로 터진다.
+
+## FP16과 BF16
+
+### 줄어드는 것
+
+**혼합 정밀도**는 계산은 2바이트 값으로 하고, 갱신처럼 정밀해야 하는 자리에는 4바이트 값을 쓰는 방식이다. 흔히 메모리가 절반이 된다고 하지만 어느 몫이 절반인지는 방식마다 다르다.
+
+PyTorch의 `autocast`는 파라미터를 FP32로 둔 채 연산에 들어갈 때만 2바이트로 바꾼다. 그래서 파라미터·기울기·옵티마이저 상태는 하나도 안 줄고 활성값만 절반이 된다. DeepSpeed처럼 가중치를 2바이트로 들고 다니는 방식은 파라미터와 기울기가 2바이트씩이지만, 갱신용으로 FP32 원본을 하나 더 둔다. 2 + 2 + 4 + 8, 역시 16바이트다. 앞 그림에서 위쪽 세 막대의 길이가 같은 까닭이다. 어느 쪽이든 혼합 정밀도만으로 7B의 고정된 112GB는 줄지 않는다.
+
+원본까지 없애고 전부 2바이트로 두면 8바이트, 56GB가 된다. 대신 작은 갱신이 사라진다. BF16은 유효 자릿수가 8비트라 1 근처에서 0.4%보다 작은 변화는 반올림되어 없어지는데, 학습 후반의 갱신은 대개 그보다 작다.
+
+### 손실 스케일링
+
+FP16은 표현할 수 있는 가장 작은 수가 약 0.00000006이다. 역전파에서는 이보다 작은 기울기가 예사로 나오고, 그러면 0이 되어 그 파라미터는 배우지 못한다. 그래서 손실에 큰 수를 곱해 기울기를 통째로 키운 뒤 역전파하고, 갱신하기 전에 같은 수로 나눠 되돌린다. PyTorch에서는 `GradScaler`가 이 일을 한다. 곱하는 수도 스스로 조절해서, 무한대가 나오면 그 스텝을 건너뛰고 수를 줄인다.
+
+```python
+scaler = torch.amp.GradScaler("cuda")
+
+with torch.autocast("cuda", dtype=torch.float16):
+    loss = model(**batch).loss
+scaler.scale(loss).backward()
+scaler.unscale_(optimizer)                 # 자르기 전에 원래 크기로
+torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
+scaler.step(optimizer)
+scaler.update()
+```
+
+`unscale_`이 클리핑보다 먼저여야 한다. 6만 5천 배로 키워 둔 기울기를 1.0에서 자르면 원래 크기로는 거의 0이 된 기울기로 갱신하게 된다. 오류가 안 나고 학습만 안 되므로 찾기 어렵다. 예전 코드의 `torch.cuda.amp.GradScaler`는 지금 쓰면 경고가 뜨고, 위처럼 `torch.amp` 쪽을 쓰라고 한다.
+
+### BF16
+
+BF16은 같은 2바이트를 다르게 나눠 쓴다. 지수에 FP32와 똑같이 8비트를 주어 아주 작은 수도 그대로 담고, 대신 자릿수를 줄였다. 그래서 스케일러가 필요 없고 위 코드에서 `scaler`가 든 줄은 전부 빠지거나 평범한 `backward()`와 `step()`으로 돌아간다. A100 이후의 GPU라면 BF16부터 켠다. FP16은 BF16을 지원하지 않는 이전 세대 카드의 몫이다.
+
+## 그래디언트 누적
+
+### 가상 배치
+
+배치 256으로 학습하고 싶은데 VRAM이 32까지만 받는다면, 32개씩 여덟 번 역전파해 기울기를 쌓고 한 번만 갱신한다. 이것이 **그래디언트 누적**이고, 실제로 갱신에 쓰인 256을 유효 배치라 부른다. 역전파를 부를 때마다 PyTorch가 기울기를 지우지 않고 더하므로 갱신을 미루기만 하면 된다.
+
+```python
+steps = 8
+for i, batch in enumerate(loader, start=1):
+    with torch.autocast("cuda", dtype=torch.bfloat16):
+        loss = model(**batch).loss / steps
+    loss.backward()
+    if i % steps == 0:
+        torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
         optimizer.step()
-        optimizer.zero_grad()
         scheduler.step()
+        optimizer.zero_grad(set_to_none=True)
 ```
 
-배치 크기 256이 필요하지만 VRAM이 32만 허용한다면, `micro_batch=32`, `accumulation_steps=8`로 동일 효과를 낼 수 있다.
+### 나누기와 스케줄러
 
-## CPU Offloading: DeepSpeed ZeRO-3 개념
+손실을 누적 횟수로 나누는 것이 빠지면 기울기가 여덟 배가 된다. 클리핑이 걸려 있으면 폭발하지는 않지만 거의 매번 잘려, 학습률을 바꿔도 반응이 없는 이상한 학습이 된다.
 
-DeepSpeed의 ZeRO(Zero Redundancy Optimizer) 최적화는 모델 상태를 GPU 간에, 그리고 CPU RAM으로 분산한다.
+스케줄러는 배치가 아니라 갱신에 맞춰 부른다. 배치마다 부르면 학습률이 여덟 배 빨리 떨어져, 전체 학습의 8분의 1 지점에서 이미 바닥에 닿는다.
 
-- **ZeRO-1**: Optimizer States를 GPU 간 분산
-- **ZeRO-2**: + Gradients 분산
-- **ZeRO-3**: + Parameters 분산
-- **ZeRO-Infinity**: + CPU/NVMe Offload
+문장 길이가 제각각이면 한 가지를 더 본다. 손실은 보통 배치 안 토큰의 평균인데, 토큰이 100개인 묶음과 1,000개인 묶음의 평균을 똑같이 8로 나누면 짧은 묶음의 토큰이 열 배 무겁게 계산된다. 정확히 하려면 손실의 합을 쌓고 여덟 묶음의 전체 토큰 수로 나눈다.
 
-ZeRO-3 + CPU Offload를 사용하면 단일 GPU VRAM을 최대 90%까지 절감할 수 있다. 단, CPU↔GPU 간 데이터 이동(PCIe 대역폭)으로 인해 훈련 속도는 30–60% 감소한다.
+### 안 줄어드는 메모리
 
-```python
-# ds_config.json
-{
-  "zero_optimization": {
-    "stage": 3,
-    "offload_optimizer": {
-      "device": "cpu",
-      "pin_memory": true
-    },
-    "offload_param": {
-      "device": "cpu",
-      "pin_memory": true
-    }
-  },
-  "bf16": {"enabled": true}
-}
-```
+배치를 반으로 줄였는데 메모리가 그대로라면 병목이 활성값이 아니다. 누적 횟수를 더 늘려도 소용이 없다. 배치가 이미 1이라면 더 줄일 것도 없으니, 활성값 쪽은 체크포인팅으로, 고정된 몫은 다음 절의 방법으로 간다.
 
-HuggingFace Trainer와의 통합은 간단하다.
+누적은 공짜에 가깝지만 시간은 정직하게 든다. 배치 32를 여덟 번 도는 시간은 여덟 번만큼이고, 큰 배치 한 번보다 GPU를 덜 채워 조금 더 느리다.
 
-```python
-from transformers import TrainingArguments, Trainer
+배치 정규화를 쓰는 모델은 결과도 달라진다. 정규화에 쓰는 평균을 256개가 아니라 묶음 32개에서 구하기 때문이다. 트랜스포머가 쓰는 층 정규화는 샘플마다 따로 계산하므로 이 문제가 없다.
 
-args = TrainingArguments(
-    output_dir="./output",
-    deepspeed="ds_config.json",
-    per_device_train_batch_size=1,
-    gradient_accumulation_steps=16,
-    bf16=True,
-)
-trainer = Trainer(model=model, args=args, ...)
-trainer.train()
-```
+## 샤딩과 오프로딩
 
-## Model Parallelism vs Data Parallelism
+### ZeRO의 세 단계
 
-모델 자체가 단일 GPU에 올라가지 않을 때는 **모델 병렬화**(Model Parallelism)를 사용한다.
+카드 넷으로 데이터를 나눠 학습하면 보통은 카드마다 모델 전체를 한 벌씩 든다. 파라미터도 기울기도 옵티마이저 상태도 네 벌이다. **ZeRO**(Zero Redundancy Optimizer)는 이 중복을 없앤다. 카드마다 4분의 1씩만 들고, 필요할 때 서로 받아 쓴다.
 
-| 방식 | 분산 단위 | 사용 상황 |
-|---|---|---|
-| Data Parallel (DDP) | 배치 | 모델은 GPU에 다 올라가지만 속도를 높이고 싶을 때 |
-| Tensor Parallel | 레이어 내 행렬 연산 | 단일 레이어가 너무 클 때 (Megatron-LM) |
-| Pipeline Parallel | 레이어 단위 | 깊은 모델을 GPU 여러 장에 순차 배치 |
-| ZeRO (FSDP) | 파라미터 샤딩 | 단일 노드 멀티 GPU (PyTorch FSDP) |
+![카드 네 장으로 7B를 학습할 때 한 장이 드는 몫](/assets/posts/gpu-memory-tuning-zero.svg)
 
-PyTorch FSDP(Fully Sharded Data Parallel)는 ZeRO-3에 해당하는 기능을 PyTorch 기본 라이브러리로 제공한다.
+1단계는 옵티마이저 상태와 FP32 원본을 나눈다. 파라미터당 12바이트로 가장 큰 덩어리라 이것만으로 112GB가 49GB로 떨어진다. 2단계는 기울기까지, 3단계는 파라미터까지 나눠 28GB가 된다. PyTorch에 든 FSDP가 3단계에 해당한다. 단계가 오를수록 통신이 는다. 3단계에서는 층을 계산할 때마다 흩어진 가중치를 모아야 하므로, 모자라지 않으면 2단계에서 멈추는 편이 빠르다.
 
-```python
-from torch.distributed.fsdp import FullyShardedDataParallel as FSDP
-from torch.distributed.fsdp import MixedPrecision
-import torch.distributed as dist
+중요한 전제가 하나 있다. 나눌 카드가 있어야 한다. GPU 한 장에서 ZeRO 3단계를 켜도 나눠 줄 곳이 없어 메모리는 그대로다. 한 장에서 줄어드는 것은 함께 켠 오프로딩 덕분이다.
 
-dist.init_process_group("nccl")
-mp_policy = MixedPrecision(
-    param_dtype=torch.bfloat16,
-    reduce_dtype=torch.bfloat16,
-    buffer_dtype=torch.bfloat16,
-)
-model = FSDP(model, mixed_precision=mp_policy)
-```
+### CPU 오프로딩
 
-## 실전 메모리 예산 계획
+**오프로딩**은 당장 안 쓰는 것을 CPU 메모리로 내보내는 일이다. 첫 후보는 옵티마이저 상태다. 갱신할 때 한 번만 쓰이므로 내보내도 덜 아프다. 상태와 FP32 원본을 내보내면 GPU에는 파라미터와 기울기, 4바이트 몫인 28GB만 남아 7B를 A100 한 장에서 학습할 수 있다.
 
-![GPU 메모리 최적화 기법 비교](/assets/posts/gpu-memory-tuning-techniques.svg)
+대가는 왕복이다. 갱신마다 기울기 14GB가 내려가고 새 파라미터 14GB가 올라온다. PCIe 4.0의 실제 속도를 초당 25GB로 잡으면 1.1초다. 갱신 하나가 2초이던 학습이면 절반이 더 느려지지만, 누적을 써서 갱신 하나가 20초이면 5% 남짓이다. 느려지는 폭은 정해진 값이 아니라 갱신 사이가 얼마나 긴지에 달렸다. 파라미터까지 내보내면 층마다 왕복이 생겨 훨씬 느려지므로 마지막에 쓴다.
 
-실무에서는 다음 순서로 최적화를 적용한다.
+### 병렬화의 선택
 
-1. **Mixed Precision(BF16) 먼저** — 코드 변경이 가장 적고 속도도 빨라진다.
-2. **Gradient Checkpointing 추가** — Activations 폭발을 억제.
-3. **Batch size + Gradient Accumulation 조합** — 안정적인 학습 + 메모리 절감.
-4. **FSDP / DeepSpeed ZeRO-3** — 단일 GPU로 감당 안 될 때.
-5. **CPU Offload** — 최후의 수단. 속도 희생을 감수.
+| 방식 | 나누는 것 | 고르는 때 |
+| --- | --- | --- |
+| 데이터 병렬 | 배치 | 모델이 한 장에 들어가고 속도가 필요하다 |
+| ZeRO·FSDP | 학습 상태 | 모델은 들어가는데 상태가 넘친다 |
+| 텐서 병렬 | 층 안의 행렬 | 층 하나의 계산도 나눠야 하고 카드 사이가 빠르다 |
+| 파이프라인 병렬 | 층의 묶음 | 서버 여러 대에 걸친다 |
 
-빠른 예산 계산 공식 (FP16 Mixed Precision 기준):
+수십 B 이하를 서버 한 대에서 파인튜닝한다면 거의 언제나 둘째 줄이다. 텐서 병렬은 [추론에서의 쓰임](/articles/serving-tensor-parallel)을 따로 다뤘다.
 
-```
-GPU VRAM 필요량 ≈
-  params × 2 bytes (FP16)          # 파라미터
-+ params × 2 bytes (FP16 grads)    # 그래디언트
-+ params × 12 bytes (AdamW FP32)   # 옵티마이저 상태
-+ activations (배치·시퀀스 의존)
-```
+## OOM 대응 순서
 
-예: 7B 파라미터 모델, Mixed Precision = 7B × 16 bytes ≈ 112 GB. Gradient Checkpointing + ZeRO-3를 적용하면 단일 A100(80 GB)에서도 훈련 가능하다.
+### 싼 것부터
 
-## 정리: OOM 대응 체크리스트
+앞의 기법을 비용이 낮은 순서로 세우면 이렇게 된다. 각 단계에서 돌아가면 거기서 멈춘다.
 
-OOM이 발생했을 때 순서대로 시도하자.
+1. BF16 — 활성값이 절반이 되고 속도도 빨라진다. 안 켤 이유가 없다
+2. 배치 축소와 누적 — 결과를 거의 안 바꾼다. 배치 1에서도 터지면 활성값이 아니라 고정된 몫이 문제이니 4번으로 건너뛴다
+3. 체크포인팅 — 활성값을 열 배쯤 줄이고 최대 3분의 1이 느려진다
+4. ZeRO·FSDP — 카드가 여러 장일 때 고정된 몫을 나눈다
+5. 오프로딩 — 카드가 한 장이거나 4번으로도 모자랄 때 쓴다
 
-1. `torch.cuda.memory_summary()`로 어떤 컴포넌트가 메모리를 잡고 있는지 확인
-2. `model.gradient_checkpointing_enable()` + BF16 `autocast` 적용
-3. Batch size 줄이고 `gradient_accumulation_steps` 늘리기
-4. 불필요한 텐서 즉시 del + `torch.cuda.empty_cache()`
-5. FSDP 또는 DeepSpeed ZeRO-3으로 전환
-6. CPU/NVMe Offload 고려
+파인튜닝이라면 이 순서 앞에 물을 것이 하나 있다. 파라미터를 전부 학습해야 하는가. [LoRA](/articles/finetuning-lora)는 원래 가중치를 얼려 두고 작은 행렬만 학습한다. 얼린 가중치에는 기울기도 옵티마이저 상태도 없으니 7B의 고정된 몫이 112GB에서 14GB 남짓으로 준다. 위의 다섯 가운데 무엇을 켜는 것보다 이 결정 하나가 크다. 학습할 파라미터를 줄여도 품질이 충분한지 먼저 시험해 보고, 모자랄 때 전체 학습으로 올라간다.
 
-메모리 최적화는 한 번에 하나씩 적용하고 프로파일링으로 효과를 측정하는 습관이 중요하다. 다음 글에서는 이러한 기법들을 바탕으로 **파인튜닝 파이프라인을 처음부터 끝까지 만드는 프로젝트**를 진행한다. 데이터 준비부터 학습, 평가, 배포까지다.
+![증상에서 처방까지](/assets/posts/gpu-memory-tuning-techniques.svg)
+
+### empty_cache의 오해
+
+OOM이 나면 `torch.cuda.empty_cache()`를 루프에 넣어 보는 사람이 많다. 이 함수는 PyTorch가 쥐고만 있던 빈자리를 GPU에 돌려준다. 다른 프로세스에게는 도움이 되지만 내 학습이 쓸 수 있는 양은 늘지 않는다. 살아 있는 텐서는 건드리지 않고, PyTorch는 원래 그 빈자리를 쓸 수 있었기 때문이다. 스텝마다 부르면 받아 오는 일을 되풀이해 느려지기만 한다.
+
+### 단편화
+
+총량은 남는데 못 잡는 경우가 있다. 오류 문구를 보면 갈린다. 예약했지만 할당하지 않은 메모리가 몇 GB나 되는데 그보다 작은 요청이 실패했다면 빈자리가 조각나 있는 것이다. 이것을 **단편화**라 한다. 길이가 들쭉날쭉한 배치에서 잘 생긴다. 짧은 문장에 맞춰 잡아 둔 자리에 조금 긴 문장이 못 들어가, 새 자리를 받고 예전 자리는 부스러기로 남는다.
+
+대응은 둘이다. `PYTORCH_ALLOC_CONF=expandable_segments:True`를 환경 변수로 주면 잡아 둔 자리를 나중에 늘릴 수 있어 부스러기가 준다. 예전 이름인 `PYTORCH_CUDA_ALLOC_CONF`도 별칭으로 남아 있다. 다른 하나는 길이가 비슷한 문장끼리 묶고, 가장 긴 배치를 맨 처음에 한 번 돌려 큰 자리를 먼저 잡게 하는 것이다. 이렇게 하면 터질 학습이 세 시간 뒤가 아니라 첫 1분에 터지는 덤도 있다.
+
+메모리를 셀 줄 알게 되면 OOM은 시행착오가 아니라 산수가 된다. 다음 글에서는 이 기법들을 써서 파인튜닝 파이프라인을 데이터 준비부터 배포까지 만들어 본다.
 
 ---
 

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+<rect x="0" y="0" width="880" height="360" rx="12" fill="#0a0a0a"/>
+<text x="60" y="46" font-size="22" fill="#e8e8e8" font-weight="700">별칭을 옮긴 뒤 서버 네 대가 보는 버전</text>
+<text x="60" y="72" font-size="13" fill="#888">10시에 champion을 7번에서 8번으로 옮겼다. 다시 읽는 규칙은 없다.</text>
+<text x="60" y="142" font-size="13" fill="#e8e8e8">서버 1</text>
+<rect x="150" y="122" width="660" height="30" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="418.125" y="142" font-size="13" fill="#e8e8e8" text-anchor="middle">7번</text>
+<text x="60" y="184" font-size="13" fill="#e8e8e8">서버 2</text>
+<rect x="150" y="164" width="660" height="30" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="418.125" y="184" font-size="13" fill="#e8e8e8" text-anchor="middle">7번</text>
+<text x="60" y="226" font-size="13" fill="#e8e8e8">서버 3</text>
+<rect x="150" y="206" width="536.25" height="30" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="418.125" y="226" font-size="13" fill="#e8e8e8" text-anchor="middle">7번</text>
+<rect x="686.25" y="206" width="123.75" height="30" rx="4" fill="#14301a" stroke="#55c555" stroke-width="1.5"/>
+<text x="748.125" y="226" font-size="13" fill="#e8e8e8" font-weight="600" text-anchor="middle">8번</text>
+<text x="60" y="268" font-size="13" fill="#e8e8e8">서버 4</text>
+<rect x="150" y="248" width="660" height="30" rx="4" fill="#16303d" stroke="#7ec8e3" stroke-width="1.5"/>
+<text x="418.125" y="268" font-size="13" fill="#e8e8e8" text-anchor="middle">7번</text>
+<line x1="232.5" y1="106" x2="232.5" y2="296" stroke="#e05555" stroke-width="2" stroke-dasharray="4,4"/>
+<text x="232.5" y="100" font-size="12" fill="#e05555" font-weight="600" text-anchor="middle">별칭 이동</text>
+<text x="686.25" y="100" font-size="12" fill="#55c555" font-weight="600" text-anchor="middle">서버 3 재시작</text>
+<text x="150" y="312" font-size="12" fill="#888" text-anchor="middle">8시</text>
+<text x="232.5" y="312" font-size="12" fill="#888" text-anchor="middle">10시</text>
+<text x="315" y="312" font-size="12" fill="#888" text-anchor="middle">12시</text>
+<text x="438.75" y="312" font-size="12" fill="#888" text-anchor="middle">15시</text>
+<text x="562.5" y="312" font-size="12" fill="#888" text-anchor="middle">18시</text>
+<text x="686.25" y="312" font-size="12" fill="#888" text-anchor="middle">21시</text>
+<text x="810" y="312" font-size="12" fill="#888" text-anchor="middle">24시</text>
+<text x="60" y="342" font-size="13" fill="#c8c8c8">21시부터 요청 넷 중 하나만 새 모델이 답한다. 아무도 배포하지 않은 시각이다.</text>
+</svg>
