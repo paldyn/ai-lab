@@ -3418,7 +3418,7 @@ export const certs: Cert[] = [
       'Microsoft Foundry 기반으로 생성형 AI 앱과 에이전트를 만드는 Azure AI 엔지니어·개발자. Python 앱 개발 경험자, ' +
       'RAG·에이전트·멀티모달 파이프라인을 Azure에서 구현하거나 운영하는 실무자, 기존 AI-102 보유자 중 후속 자격증으로 넘어가려는 사람이 대상이다.',
     format:
-      '시험 시간은 120분이다. 감독(proctored) 시험이며 상호작용형(interactive) 구성 요소가 포함될 수 있다. 문항 수는 시험별로 공개하지 않고, ' +
+      '시험 시간은 100분이다. 감독(proctored) 시험이며 상호작용형(interactive) 구성 요소가 포함될 수 있다. 문항 수는 시험별로 공개하지 않고, ' +
       '대부분의 Microsoft 인증 시험이 40~60문항이라고만 안내한다. 합격선은 700점 이상이다. 역할 기반 시험이라 시험 중 learn.microsoft.com ' +
       '열람이 허용된다(Q&A·연습 평가·프로필 제외, 추가 시간은 없고 타이머는 계속 간다). 사전 신청 없이 비정기 휴식을 쓸 수 있으나 시험 시계는 멈추지 않고 ' +
       '휴식 전에 본 문항으로는 돌아갈 수 없다. 대부분 문항은 GA 기능을 다루며 널리 쓰이는 프리뷰 기능이 나올 수 있다. 제공 언어는 English, ' +
@@ -3521,7 +3521,7 @@ export const certs: Cert[] = [
       },
     ],
     officialUrl: 'https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/',
-    verifiedAt: '2026-09-27',
+    verifiedAt: '2026-12-30',
     notes:
       '- 시험 예약·감독은 Pearson VUE가 맡는다.\n' +
       '- 이전 자격증 AI-102(Azure AI Engineer Associate)는 2026년 6월 30일 은퇴했고 같은 날 AI-900도 은퇴했다. ' +
@@ -3530,9 +3530,9 @@ export const certs: Cert[] = [
       'AI-103)를 적고, 같은 글의 전환 안내 표도 \'Exam AI-102 → Exam AI-103\'으로 짝짓는다.\n' +
       '- 이 자격증을 얻는 데 필요한 시험은 AI-103 하나뿐이다 — 시행처 발표 글이 "To earn this new Certification, you need ' +
       'to pass Exam AI-103"이라고 적는다.\n' +
-      '- 랩(lab) 문항이 실제로 나오는지는 여전히 공개되지 않지만, 시험 시간 120분은 시행처 시험 시간 표에서 \'랩이 포함될 수 있는 어소시에이트·엑스퍼트 ' +
-      '역할 기반 시험\' 칸의 값이다(랩이 없는 같은 등급은 100분이고 은퇴한 AI-102가 100분이었다). 즉 랩이 들어갈 수 있는 유형에 속한다 — ' +
-      'Microsoft는 Azure 장애 등으로 랩을 언제든 뺄 수 있어 랩 포함 시험 목록을 공개하지 않는다고 밝힌다.\n' +
+      '- 시험 시간이 120분에서 100분으로 줄었다. 시행처 시험 시간 표에서 100분은 \'랩이 없는 어소시에이트·엑스퍼트 역할 기반 시험\' 칸의 값이고(좌석 시간 ' +
+      '120분), 랩이 포함될 수 있는 같은 등급은 120분이다. 다만 Microsoft는 랩 포함 시험 목록을 공개하지 않으므로 랩 문항이 빠졌다고 단정하지는 않는다 ' +
+      '— 자격증 페이지에는 상호작용형 구성 요소가 나올 수 있다는 문구가 그대로 있다.\n' +
       '- 스킬 개편 폭이 크다. AI-102의 여섯 영역이 다섯으로 재편되며 에이전트가 생성형 AI와 합쳐져 30–35%로 최대 영역이 됐다(AI-102에서는 ' +
       '5–10%로 가장 작았다). NLP는 \'text analysis\'로 이름이 바뀌며 줄었고 LUIS·custom question answering·custom ' +
       'translation이 빠졌다. C# 언급이 사라지고 Python만 명시한다.\n' +
@@ -3540,7 +3540,7 @@ export const certs: Cert[] = [
       '기록).\n' +
       '- 연습 평가가 Microsoft Learn이 아니라 별도 사이트 AI Skills ' +
       'Navigator(aiskillsnavigator.microsoft.com)로 옮겼고 로그인해야 실행된다.\n' +
-      '- 학습 가이드의 스킬 기준일은 2026년 4월 16일이다(문서 갱신 2026-07-07, 자격증 페이지 갱신 2026-08-11). change log 표가 ' +
+      '- 학습 가이드의 스킬 기준일은 2026년 4월 16일이다(문서 갱신 2026-10-31, 자격증 페이지 갱신 2026-12-15). change log 표가 ' +
       '아직 없는 첫 판이라 글에 기준일을 함께 적는 편이 안전하다.',
     unknowns: [
       '시험 24시간 전 이전에 취소했을 때의 환불 비율 — 공식 페이지가 몰수만 적고 환급은 적지 않는다',
