@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="318" viewBox="0 0 880 318" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="318" rx="12" fill="#0a0a0a"/>
+  <text x="62" y="46" font-size="22" font-weight="700" fill="#e8e8e8">두 주 가운데 학습은 40분이다</text>
+  <text x="62" y="72" font-size="13" font-weight="400" fill="#888">한 바퀴 14일을 단계별로 나눈 길이. 막대의 폭이 걸리는 날수다.</text>
+  <rect x="62" y="110" width="270" height="60" rx="6" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="197.0" y="136" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">로그 모으기</text>
+  <text x="197.0" y="156" font-size="13" font-weight="400" fill="#aaaaaa" text-anchor="middle">5일</text>
+  <rect x="332" y="110" width="54" height="60" rx="6" fill="#161616" stroke="#888" stroke-width="1.5"/>
+  <text x="359.0" y="136" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">선별</text>
+  <text x="359.0" y="156" font-size="13" font-weight="400" fill="#aaaaaa" text-anchor="middle">1일</text>
+  <rect x="386" y="110" width="270" height="60" rx="6" fill="#241414" stroke="#e05555" stroke-width="1.5"/>
+  <text x="521.0" y="136" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">라벨과 검수</text>
+  <text x="521.0" y="156" font-size="13" font-weight="400" fill="#aaaaaa" text-anchor="middle">5일</text>
+  <rect x="654.5" y="102" width="3" height="76" fill="#ffffff"/>
+  <line x1="656" y1="178" x2="656" y2="206" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="656" y="224" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">학습 40분</text>
+  <rect x="656" y="110" width="108" height="60" rx="6" fill="#191930" stroke="#7777cc" stroke-width="1.5"/>
+  <text x="710.0" y="136" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">평가</text>
+  <text x="710.0" y="156" font-size="13" font-weight="400" fill="#aaaaaa" text-anchor="middle">2일</text>
+  <rect x="764" y="110" width="54" height="60" rx="6" fill="#142114" stroke="#55c555" stroke-width="1.5"/>
+  <text x="791.0" y="136" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">배포</text>
+  <text x="791.0" y="156" font-size="13" font-weight="400" fill="#aaaaaa" text-anchor="middle">1일</text>
+  <text x="62" y="258" font-size="13" font-weight="400" fill="#888">GPU를 두 배로</text>
+  <text x="200" y="258" font-size="13" font-weight="400" fill="#e8e8e8">40분 → 20분, 한 바퀴는 그대로 14일</text>
+  <text x="62" y="284" font-size="13" font-weight="400" fill="#888">검수를 절반으로</text>
+  <text x="200" y="284" font-size="13" font-weight="600" fill="#55c555">5일 → 2.5일, 한 바퀴가 11.5일</text>
+</svg>

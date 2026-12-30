@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="300" rx="12" fill="#0a0a0a"/>
+  <text x="62" y="46" font-size="22" font-weight="700" fill="#e8e8e8">손실은 답 토큰에만 건다</text>
+  <text x="62" y="72" font-size="13" font-weight="400" fill="#888">시스템 프롬프트와 문의 1,500토큰, 답 100토큰인 사례 하나.</text>
+  <text x="62" y="116" font-size="13" font-weight="600" fill="#e8e8e8">마스킹 없음</text>
+  <rect x="180" y="96" width="598" height="34" rx="6" fill="#241414" stroke="#e05555" stroke-width="1.5"/>
+  <rect x="778" y="96" width="40" height="34" rx="6" fill="#2c5c2c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="479" y="118" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">질문 1,500토큰에도 손실 — 전체의 94%</text>
+  <text x="62" y="186" font-size="13" font-weight="600" fill="#e8e8e8">마스킹 있음</text>
+  <rect x="180" y="166" width="598" height="34" rx="6" fill="#161616" stroke="#888" stroke-width="1.5"/>
+  <rect x="778" y="166" width="40" height="34" rx="6" fill="#2c5c2c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="479" y="188" font-size="13" font-weight="400" fill="#aaaaaa" text-anchor="middle">정답 자리에 -100 — 계산에서 빠진다</text>
+  <line x1="798" y1="200" x2="798" y2="222" stroke="#55c555" stroke-width="1.5"/>
+  <text x="818" y="240" font-size="13" font-weight="600" fill="#55c555" text-anchor="end">답 100토큰과 종료 토큰</text>
+  <text x="62" y="274" font-size="13" font-weight="400" fill="#888">위쪽 막대에서는 손실이 내려가도 대부분은 늘 같은 시스템 프롬프트를 외운 몫이다.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="352" viewBox="0 0 880 352" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="352" rx="12" fill="#0a0a0a"/>
+  <text x="62" y="46" font-size="22" font-weight="700" fill="#e8e8e8">번역 어댑터가 무너져도 평균은 1% 아래다</text>
+  <text x="62" y="72" font-size="13" font-weight="400" fill="#888">한 서버의 세 어댑터. 막대는 오류율이다.</text>
+  <text x="62" y="112" font-size="12" font-weight="400" fill="#888">어댑터</text>
+  <text x="200" y="112" font-size="12" font-weight="400" fill="#888">요청</text>
+  <text x="290" y="112" font-size="12" font-weight="400" fill="#888">실패</text>
+  <text x="370" y="112" font-size="12" font-weight="400" fill="#888">오류율</text>
+  <text x="62" y="148" font-size="13" font-weight="600" fill="#e8e8e8">상담용</text>
+  <text x="200" y="148" font-size="13" font-weight="400" fill="#e8e8e8">9,000</text>
+  <text x="290" y="148" font-size="13" font-weight="400" fill="#e8e8e8">45</text>
+  <rect x="370" y="132" width="4.5" height="22" rx="3" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="386.5" y="148" font-size="13" font-weight="600" fill="#e8e8e8">0.5%</text>
+  <text x="62" y="192" font-size="13" font-weight="600" fill="#e8e8e8">요약용</text>
+  <text x="200" y="192" font-size="13" font-weight="400" fill="#e8e8e8">900</text>
+  <text x="290" y="192" font-size="13" font-weight="400" fill="#e8e8e8">9</text>
+  <rect x="370" y="176" width="9" height="22" rx="3" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="391" y="192" font-size="13" font-weight="600" fill="#e8e8e8">1%</text>
+  <text x="62" y="236" font-size="13" font-weight="600" fill="#e8e8e8">번역용</text>
+  <text x="200" y="236" font-size="13" font-weight="400" fill="#e8e8e8">100</text>
+  <text x="290" y="236" font-size="13" font-weight="400" fill="#e8e8e8">40</text>
+  <rect x="370" y="220" width="360" height="22" rx="3" fill="#241414" stroke="#e05555" stroke-width="1.5"/>
+  <text x="742" y="236" font-size="13" font-weight="600" fill="#e05555">40%</text>
+  <line x1="62" y1="264" x2="818" y2="264" stroke="#333333" stroke-width="1"/>
+  <text x="62" y="292" font-size="13" font-weight="600" fill="#e8e8e8">전체</text>
+  <text x="200" y="292" font-size="13" font-weight="400" fill="#e8e8e8">10,000</text>
+  <text x="290" y="292" font-size="13" font-weight="400" fill="#e8e8e8">94</text>
+  <rect x="370" y="276" width="8.5" height="22" rx="3" fill="#142114" stroke="#55c555" stroke-width="1.5"/>
+  <text x="390.5" y="292" font-size="13" font-weight="600" fill="#e8e8e8">0.94%</text>
+  <text x="62" y="332" font-size="13" font-weight="400" fill="#888">「전체 1% 초과」 알림은 울리지 않는다. 알림은 어댑터마다 건다.</text>
+</svg>

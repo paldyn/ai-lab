@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="300" rx="12" fill="#0a0a0a"/>
+  <text x="62" y="46" font-size="22" font-weight="700" fill="#e8e8e8">100문제의 구성</text>
+  <text x="62" y="72" font-size="13" font-weight="400" fill="#888">절반은 평소 요청에서 그냥 뽑고, 나머지 절반은 일부러 고른다.</text>
+  <rect x="62" y="108" width="378.0" height="76" rx="6" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="251.0" y="134" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">평소 요청</text>
+  <text x="251.0" y="153" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">50문제</text>
+  <text x="251.0" y="172" font-size="12" font-weight="400" fill="#aaaaaa" text-anchor="middle">실제 비율 그대로</text>
+  <rect x="440.0" y="108" width="151.2" height="76" rx="6" fill="#191930" stroke="#7777cc" stroke-width="1.5"/>
+  <text x="515.6" y="134" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">어려운 요청</text>
+  <text x="515.6" y="153" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">20문제</text>
+  <text x="515.6" y="172" font-size="12" font-weight="400" fill="#aaaaaa" text-anchor="middle">두 갈래에 걸친 글</text>
+  <rect x="591.2" y="108" width="151.2" height="76" rx="6" fill="#241414" stroke="#e05555" stroke-width="1.5"/>
+  <text x="666.8" y="134" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">사고 난 요청</text>
+  <text x="666.8" y="153" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">20문제</text>
+  <text x="666.8" y="172" font-size="12" font-weight="400" fill="#aaaaaa" text-anchor="middle">점수가 갈리는 곳</text>
+  <rect x="742.4" y="108" width="75.6" height="76" rx="6" fill="#142114" stroke="#55c555" stroke-width="1.5"/>
+  <text x="780.2" y="151" font-size="13" font-weight="400" fill="#e8e8e8" text-anchor="middle">10문제</text>
+  <line x1="780.2" y1="184" x2="780.2" y2="206" stroke="#55c555" stroke-width="1.5"/>
+  <text x="818" y="224" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="end">거절할 요청 — 「해당 없음」이 정답</text>
+  <text x="62" y="264" font-size="13" font-weight="400" fill="#888">평소 요청에서는 후보들이 거의 다 맞힌다. 차이는 오른쪽 절반에서 벌어진다.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="400" rx="12" fill="#0a0a0a"/>
+  <text x="62" y="46" font-size="22" font-weight="700" fill="#e8e8e8">두 세트를 나란히 보면 원인이 갈린다</text>
+  <text x="62" y="72" font-size="13" font-weight="400" fill="#888">같은 「점수가 떨어졌다」도 어느 세트에서 떨어졌는지에 따라 할 일이 다르다.</text>
+  <text x="345" y="116" font-size="13" font-weight="600" fill="#888" text-anchor="middle">현행 세트가 좋다</text>
+  <text x="653" y="116" font-size="13" font-weight="600" fill="#888" text-anchor="middle">현행 세트가 낮다</text>
+  <text x="62" y="186" font-size="13" font-weight="600" fill="#888">고정 세트가</text>
+  <text x="62" y="204" font-size="13" font-weight="600" fill="#888">그대로다</text>
+  <text x="62" y="298" font-size="13" font-weight="600" fill="#888">고정 세트가</text>
+  <text x="62" y="316" font-size="13" font-weight="600" fill="#888">떨어졌다</text>
+  <rect x="200" y="136" width="290" height="96" rx="6" fill="#142114" stroke="#55c555" stroke-width="1.5"/>
+  <text x="345" y="180" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">잘 되고 있다</text>
+  <text x="345" y="204" font-size="13" font-weight="400" fill="#aaaaaa" text-anchor="middle">내보낸다</text>
+  <rect x="508" y="136" width="290" height="96" rx="6" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="653" y="180" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">요청의 분포가 옮겨 갔다</text>
+  <text x="653" y="204" font-size="13" font-weight="400" fill="#aaaaaa" text-anchor="middle">새 유형의 데이터를 모은다</text>
+  <rect x="200" y="248" width="290" height="96" rx="6" fill="#191930" stroke="#7777cc" stroke-width="1.5"/>
+  <text x="345" y="292" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">새 데이터에 치우쳤다</text>
+  <text x="345" y="316" font-size="13" font-weight="400" fill="#aaaaaa" text-anchor="middle">옛 표본의 비율을 올린다</text>
+  <rect x="508" y="248" width="290" height="96" rx="6" fill="#241414" stroke="#e05555" stroke-width="1.5"/>
+  <text x="653" y="292" font-size="16" font-weight="600" fill="#e8e8e8" text-anchor="middle">이번 학습이 잘못됐다</text>
+  <text x="653" y="316" font-size="13" font-weight="400" fill="#aaaaaa" text-anchor="middle">라벨·설정·템플릿을 본다</text>
+  <text x="62" y="376" font-size="13" font-weight="400" fill="#888">고정 세트가 떨어진 아래 줄에서는 현행이 아무리 좋아도 내보내지 않는다.</text>
+</svg>

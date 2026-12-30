@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="430" rx="12" fill="#0a0a0a"/>
+  <text x="62" y="46" font-size="22" font-weight="700" fill="#e8e8e8">단가 순위와 청구 순위는 다르다</text>
+  <text x="62" y="72" font-size="13" font-weight="400" fill="#888">하루 5만 건. 입력 1,800토큰 중 1,500토큰은 늘 같은 시스템 프롬프트다.</text>
+  <text x="62" y="112" font-size="14" font-weight="600" fill="#e8e8e8">캐시를 쓰지 않을 때</text>
+  <text x="74" y="143" font-size="14" font-weight="400" fill="#e8e8e8">가</text>
+  <rect x="104" y="126" width="294.0" height="24" rx="4" fill="#1a2030" stroke="#5b6b8c" stroke-width="1.5"/>
+  <text x="410.0" y="143" font-size="13" font-weight="600" fill="#e8e8e8">$98</text>
+  <text x="74" y="177" font-size="14" font-weight="400" fill="#e8e8e8">나</text>
+  <rect x="104" y="160" width="417.0" height="24" rx="4" fill="#1a2030" stroke="#5b6b8c" stroke-width="1.5"/>
+  <text x="533.0" y="177" font-size="13" font-weight="600" fill="#e8e8e8">$139</text>
+  <text x="74" y="211" font-size="14" font-weight="400" fill="#e8e8e8">다</text>
+  <rect x="104" y="194" width="177.0" height="24" rx="4" fill="#142114" stroke="#55c555" stroke-width="1.5"/>
+  <text x="293.0" y="211" font-size="13" font-weight="600" fill="#55c555">$59 — 가장 싸다</text>
+  <text x="62" y="254" font-size="14" font-weight="600" fill="#e8e8e8">1,500토큰이 캐시에 적중할 때</text>
+  <text x="74" y="285" font-size="14" font-weight="400" fill="#e8e8e8">가</text>
+  <rect x="104" y="268" width="90.0" height="24" rx="4" fill="#142114" stroke="#55c555" stroke-width="1.5"/>
+  <text x="206.0" y="285" font-size="13" font-weight="600" fill="#55c555">$30 — 가장 싸다</text>
+  <text x="74" y="319" font-size="14" font-weight="400" fill="#e8e8e8">나</text>
+  <rect x="104" y="302" width="360.0" height="24" rx="4" fill="#1a2030" stroke="#5b6b8c" stroke-width="1.5"/>
+  <text x="476.0" y="319" font-size="13" font-weight="600" fill="#e8e8e8">$120</text>
+  <text x="74" y="353" font-size="14" font-weight="400" fill="#e8e8e8">다</text>
+  <rect x="104" y="336" width="177.0" height="24" rx="4" fill="#1a2030" stroke="#5b6b8c" stroke-width="1.5"/>
+  <text x="293.0" y="353" font-size="13" font-weight="600" fill="#e8e8e8">$59</text>
+  <text x="640" y="143" font-size="12" font-weight="400" fill="#888">단가표에서는 「나」가 최저가</text>
+  <text x="640" y="163" font-size="12" font-weight="400" fill="#888">생각에 쓴 900토큰이</text>
+  <text x="640" y="181" font-size="12" font-weight="400" fill="#888">출력으로 청구된다</text>
+  <text x="62" y="404" font-size="13" font-weight="400" fill="#888">같은 단가표에서 가장 싼 후보가 두 번 바뀐다. 청구 토큰과 적중률을 넣고 나서 줄을 세운다.</text>
+</svg>

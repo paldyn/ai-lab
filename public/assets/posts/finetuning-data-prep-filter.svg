@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="446" viewBox="0 0 880 446" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="446" rx="12" fill="#0a0a0a"/>
+  <defs><marker id="a888" viewBox="0 0 14 14" refX="12" refY="7" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M 0 0 L 13 7 L 0 14 z" fill="#888"/></marker></defs>
+  <text x="62" y="46" font-size="22" font-weight="700" fill="#e8e8e8">값싼 검사부터 다섯 단계</text>
+  <text x="62" y="72" font-size="13" font-weight="400" fill="#888">앞에서 많이 버릴수록 뒤의 비싼 검사가 볼 것이 준다.</text>
+  <rect x="62" y="100" width="520" height="46" rx="6" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="322" y="120" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">중복</text>
+  <text x="322" y="137" font-size="12" font-weight="400" fill="#aaaaaa" text-anchor="middle">글자가 같은 것은 해시, 거의 같은 것은 MinHash</text>
+  <line x1="322" y1="146" x2="322" y2="166" stroke="#888" stroke-width="1.5" marker-end="url(#a888)"/>
+  <text x="620" y="128" font-size="13" font-weight="400" fill="#888">한 번 훑기</text>
+  <rect x="84" y="166" width="476" height="46" rx="6" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="322" y="186" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">길이</text>
+  <text x="322" y="203" font-size="12" font-weight="400" fill="#aaaaaa" text-anchor="middle">배울 것이 없는 답, 학습 길이를 넘는 사례</text>
+  <line x1="322" y1="212" x2="322" y2="232" stroke="#888" stroke-width="1.5" marker-end="url(#a888)"/>
+  <text x="620" y="194" font-size="13" font-weight="400" fill="#888">토큰 세기</text>
+  <rect x="106" y="232" width="432" height="46" rx="6" fill="#191930" stroke="#7777cc" stroke-width="1.5"/>
+  <text x="322" y="252" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">언어</text>
+  <text x="322" y="269" font-size="12" font-weight="400" fill="#aaaaaa" text-anchor="middle">한국어 문의에 영어 답이 붙은 사례</text>
+  <line x1="322" y1="278" x2="322" y2="298" stroke="#888" stroke-width="1.5" marker-end="url(#a888)"/>
+  <text x="620" y="260" font-size="13" font-weight="400" fill="#888">작은 분류기</text>
+  <rect x="128" y="298" width="388" height="46" rx="6" fill="#191930" stroke="#7777cc" stroke-width="1.5"/>
+  <text x="322" y="318" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">독성과 개인정보</text>
+  <text x="322" y="335" font-size="12" font-weight="400" fill="#aaaaaa" text-anchor="middle">욕설은 분류기, 전화번호는 정규식, 표본은 사람</text>
+  <line x1="322" y1="344" x2="322" y2="364" stroke="#888" stroke-width="1.5" marker-end="url(#a888)"/>
+  <text x="620" y="326" font-size="13" font-weight="400" fill="#888">분류기와 사람</text>
+  <rect x="150" y="364" width="344" height="46" rx="6" fill="#241414" stroke="#e05555" stroke-width="1.5"/>
+  <text x="322" y="384" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">퍼플렉시티</text>
+  <text x="322" y="401" font-size="12" font-weight="400" fill="#aaaaaa" text-anchor="middle">양 끝을 읽고 깨진 글만 자르기</text>
+  <text x="620" y="392" font-size="13" font-weight="400" fill="#888">베이스 모델로 전부 읽기</text>
+</svg>

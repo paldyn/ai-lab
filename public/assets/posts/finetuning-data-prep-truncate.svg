@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="300" rx="12" fill="#0a0a0a"/>
+  <text x="62" y="46" font-size="22" font-weight="700" fill="#e8e8e8">넘치면 뒤부터 잘린다</text>
+  <text x="62" y="72" font-size="13" font-weight="400" fill="#888">길이 제한 1,024토큰에 1,600토큰짜리 사례를 넣었을 때.</text>
+  <rect x="62" y="122" width="708.8" height="44" rx="6" fill="#161616" stroke="#888" stroke-width="1.5"/>
+  <rect x="770.8" y="122" width="47.2" height="44" rx="6" fill="#2c5c2c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="304" y="149" font-size="13" font-weight="400" fill="#aaaaaa" text-anchor="middle">질문 1,500토큰</text>
+  <rect x="545.8" y="116" width="272.2" height="56" fill="#0a0a0a" fill-opacity="0.62"/>
+  <line x1="545.8" y1="102" x2="545.8" y2="190" stroke="#e05555" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="545.8" y="208" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">1,024에서 자른다</text>
+  <text x="818" y="108" font-size="13" font-weight="600" fill="#55c555" text-anchor="end">답 100토큰</text>
+  <text x="62" y="246" font-size="13" font-weight="400" fill="#e8e8e8">남은 1,024토큰은 전부 질문이라 마스킹된다. 배우는 토큰이 0개인 사례가 된다.</text>
+  <text x="62" y="270" font-size="13" font-weight="400" fill="#888">오류는 나지 않는다. 길이가 넘는 사례는 자르게 두지 말고 미리 뺀다.</text>
+</svg>

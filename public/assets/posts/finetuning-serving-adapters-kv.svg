@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="330" rx="12" fill="#0a0a0a"/>
+  <text x="62" y="46" font-size="22" font-weight="700" fill="#e8e8e8">어댑터 자리는 KV 캐시에서 나온다</text>
+  <text x="62" y="72" font-size="13" font-weight="400" fill="#888">24GB 카드에서 엔진이 쓰는 21.6GB. 베이스는 Llama 3.1 8B, 어댑터는 27MB짜리다.</text>
+  <text x="62" y="142" font-size="13" font-weight="600" fill="#e8e8e8">어댑터 없음</text>
+  <rect x="180" y="112" width="472.6" height="50" rx="6" fill="#161616" stroke="#888" stroke-width="1.5"/>
+  <text x="416" y="142" font-size="13" font-weight="400" fill="#aaaaaa" text-anchor="middle">베이스 16GB</text>
+  <rect x="652.6" y="112" width="165.4" height="50" rx="6" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="735.3" y="134" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">KV 캐시 5.6GB</text>
+  <text x="735.3" y="152" font-size="12" font-weight="400" fill="#aaaaaa" text-anchor="middle">동시 요청 21개</text>
+  <text x="62" y="228" font-size="13" font-weight="600" fill="#e8e8e8">서른 개</text>
+  <rect x="180" y="198" width="472.6" height="50" rx="6" fill="#161616" stroke="#888" stroke-width="1.5"/>
+  <text x="416" y="228" font-size="13" font-weight="400" fill="#aaaaaa" text-anchor="middle">베이스 16GB</text>
+  <rect x="652.6" y="198" width="23.6" height="50" rx="3" fill="#5c2c2c" stroke="#e05555" stroke-width="1.5"/>
+  <line x1="664.4" y1="248" x2="664.4" y2="264" stroke="#e05555" stroke-width="1.5"/>
+  <text x="664.4" y="280" font-size="13" font-weight="600" fill="#e05555" text-anchor="middle">어댑터 0.8GB</text>
+  <rect x="676.2" y="198" width="141.8" height="50" rx="6" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="747.1" y="220" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">KV 캐시 4.8GB</text>
+  <text x="747.1" y="238" font-size="12" font-weight="400" fill="#aaaaaa" text-anchor="middle">동시 요청 18개</text>
+  <text x="62" y="308" font-size="13" font-weight="400" fill="#888">요청 하나가 2,000토큰을 들고 있다고 할 때. 지표에는 처리량 하락으로만 보인다.</text>
+</svg>

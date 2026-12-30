@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="340" viewBox="0 0 880 340" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif">
+  <rect x="0" y="0" width="880" height="340" rx="12" fill="#0a0a0a"/>
+  <text x="62" y="46" font-size="22" font-weight="700" fill="#e8e8e8">사례가 아니라 고객 단위로 나눈다</text>
+  <text x="62" y="72" font-size="13" font-weight="400" fill="#888">같은 글자는 같은 고객이 같은 일로 남긴 문의다. 파란 칸이 학습, 초록 칸이 검증.</text>
+  <text x="62" y="142" font-size="13" font-weight="600" fill="#e8e8e8">무작위 20%</text>
+  <rect x="170" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="184" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">A</text>
+  <rect x="200" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="214" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">A</text>
+  <rect x="230" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="244" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">A</text>
+  <rect x="260" y="120" width="28" height="34" rx="4" fill="#2c5c2c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="274" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">A</text>
+  <rect x="290" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="304" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">A</text>
+  <rect x="332" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="346" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">B</text>
+  <rect x="362" y="120" width="28" height="34" rx="4" fill="#2c5c2c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="376" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">B</text>
+  <rect x="392" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="406" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">B</text>
+  <rect x="434" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="448" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">C</text>
+  <rect x="464" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="478" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">C</text>
+  <rect x="494" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="508" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">C</text>
+  <rect x="524" y="120" width="28" height="34" rx="4" fill="#2c5c2c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="538" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">C</text>
+  <rect x="554" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="568" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">C</text>
+  <rect x="596" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="610" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">D</text>
+  <rect x="626" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="640" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">D</text>
+  <rect x="668" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="682" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">E</text>
+  <rect x="698" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="712" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">E</text>
+  <rect x="728" y="120" width="28" height="34" rx="4" fill="#2c5c2c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="742" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">E</text>
+  <rect x="758" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="772" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">E</text>
+  <rect x="788" y="120" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="802" y="142" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">E</text>
+  <text x="170" y="180" font-size="13" font-weight="400" fill="#e05555">네 고객이 양쪽에 다 있다 — 외운 것을 다시 묻는다</text>
+  <text x="62" y="248" font-size="13" font-weight="600" fill="#e8e8e8">고객 단위</text>
+  <rect x="170" y="226" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="184" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">A</text>
+  <rect x="200" y="226" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="214" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">A</text>
+  <rect x="230" y="226" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="244" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">A</text>
+  <rect x="260" y="226" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="274" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">A</text>
+  <rect x="290" y="226" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="304" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">A</text>
+  <rect x="332" y="226" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="346" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">B</text>
+  <rect x="362" y="226" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="376" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">B</text>
+  <rect x="392" y="226" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="406" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">B</text>
+  <rect x="434" y="226" width="28" height="34" rx="4" fill="#2c5c2c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="448" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">C</text>
+  <rect x="464" y="226" width="28" height="34" rx="4" fill="#2c5c2c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="478" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">C</text>
+  <rect x="494" y="226" width="28" height="34" rx="4" fill="#2c5c2c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="508" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">C</text>
+  <rect x="524" y="226" width="28" height="34" rx="4" fill="#2c5c2c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="538" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">C</text>
+  <rect x="554" y="226" width="28" height="34" rx="4" fill="#2c5c2c" stroke="#55c555" stroke-width="1.5"/>
+  <text x="568" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">C</text>
+  <rect x="596" y="226" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="610" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">D</text>
+  <rect x="626" y="226" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="640" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">D</text>
+  <rect x="668" y="226" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="682" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">E</text>
+  <rect x="698" y="226" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="712" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">E</text>
+  <rect x="728" y="226" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="742" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">E</text>
+  <rect x="758" y="226" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="772" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">E</text>
+  <rect x="788" y="226" width="28" height="34" rx="4" fill="#11202a" stroke="#7ec8e3" stroke-width="1.5"/>
+  <text x="802" y="248" font-size="13" font-weight="600" fill="#e8e8e8" text-anchor="middle">E</text>
+  <text x="170" y="286" font-size="13" font-weight="400" fill="#55c555">C의 문의는 전부 검증으로 — 처음 보는 고객으로 잰다</text>
+</svg>
