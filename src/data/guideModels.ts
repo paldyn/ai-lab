@@ -715,11 +715,16 @@ const models: ModelInfo[] = [
     reasoning model, built for complex software engineering, mathematical and scientific problem solving,
     high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.」입니다.
     Antigravity 표 맨 위에 섭니다(Google AI Ultra · 엔터프라이즈 ✅).
+
+    **2026-12-30에 이름에서 「4」를 뗐습니다**(사람이 정했습니다). 모델 목록 · 단가표 · Antigravity 표가 「Gemini
+    Carbon」·「Gemini Neon」·「Gemini Hydrogen」으로 적습니다(`apiId`는 `gemini-4-…` 그대로입니다). Argon은 API 모델
+    페이지가 아직 「Gemini 4 Argon」이지만, 이 모델이 서는 제품인 Antigravity 표가 「Gemini Argon」이라 함께 맞췄습니다.
+    이 파일 주석의 「Gemini 4 …」는 그날의 원문이라 고치지 않습니다.
   */
   {
     id: 'gemini-4-carbon',
     vendorId: 'google',
-    name: 'Gemini 4 Carbon',
+    name: 'Gemini Carbon',
     apiId: 'gemini-4-carbon',
     useWhen: {
       text: '복잡한 소프트웨어 엔지니어링과 수학·과학 문제 풀이에',
@@ -738,7 +743,7 @@ const models: ModelInfo[] = [
   {
     id: 'gemini-4-neon',
     vendorId: 'google',
-    name: 'Gemini 4 Neon',
+    name: 'Gemini Neon',
     apiId: 'gemini-4-neon',
     useWhen: {
       text: '복잡한 소프트웨어 엔지니어링과 지식 업무, 과학 워크플로에',
@@ -750,7 +755,7 @@ const models: ModelInfo[] = [
   {
     id: 'gemini-4-argon',
     vendorId: 'google',
-    name: 'Gemini 4 Argon',
+    name: 'Gemini Argon',
     apiId: 'gemini-4-argon',
     /*
       2026-10-14에 더했습니다(10-13 일반 공개). 모델 목록 카드는 「Our flagship reasoning model with a
@@ -806,7 +811,7 @@ const models: ModelInfo[] = [
   {
     id: 'gemini-4-hydrogen',
     vendorId: 'google',
-    name: 'Gemini 4 Hydrogen',
+    name: 'Gemini Hydrogen',
     apiId: 'gemini-4-hydrogen',
     useWhen: {
       text: '일상 코딩과 에이전트 워크플로를 빠르고 효율적으로 돌릴 때에',

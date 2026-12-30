@@ -289,22 +289,22 @@ export const playbookClaims: Claim[] = [
     subject: { kind: 'model', id: 'gemini-4-carbon' },
     topic: 'context',
     /* 입력과 출력을 합친 한도다 — 「Context window (unified input and output token limit)」. Argon과 같다. */
-    statement: 'Gemini 4 Carbon의 컨텍스트 창(입력·출력 합산)',
+    statement: 'Gemini Carbon의 컨텍스트 창(입력·출력 합산)',
     value: '1M 토큰',
     tier: 'vendor',
     volatility: 'model',
-    source: { label: 'Gemini 4 Carbon 모델 문서', url: 'https://ai.google.dev/gemini-api/docs/models/gemini-4-carbon' },
+    source: { label: 'Gemini Carbon 모델 문서', url: 'https://ai.google.dev/gemini-api/docs/models/gemini-4-carbon' },
   },
   {
     id: 'gemini-4-neon-context',
     subject: { kind: 'model', id: 'gemini-4-neon' },
     topic: 'context',
     /* 입력과 출력을 합친 한도다 — 「Context window (unified input and output token limit)」. Antigravity 안에서는 「Up to 512K tokens」다. */
-    statement: 'Gemini 4 Neon의 컨텍스트 창(입력·출력 합산)',
+    statement: 'Gemini Neon의 컨텍스트 창(입력·출력 합산)',
     value: '1M 토큰',
     tier: 'vendor',
     volatility: 'model',
-    source: { label: 'Gemini 4 Neon 모델 문서', url: 'https://ai.google.dev/gemini-api/docs/models/gemini-4-neon' },
+    source: { label: 'Gemini Neon 모델 문서', url: 'https://ai.google.dev/gemini-api/docs/models/gemini-4-neon' },
   },
   {
     id: 'gemini-4-argon-context',
@@ -314,11 +314,11 @@ export const playbookClaims: Claim[] = [
       입력과 출력을 합친 한도다 — 「Context window (unified input and output token limit)」.
       2026-10-16에 출처를 모델 목록에서 모델 페이지로 옮겼다 — 목록에서 Argon 카드가 빠졌다.
     */
-    statement: 'Gemini 4 Argon의 컨텍스트 창(입력·출력 합산)',
+    statement: 'Gemini Argon의 컨텍스트 창(입력·출력 합산)',
     value: '1M 토큰',
     tier: 'vendor',
     volatility: 'model',
-    source: { label: 'Gemini 4 Argon 모델 문서', url: 'https://ai.google.dev/gemini-api/docs/models/gemini-4-argon' },
+    source: { label: 'Gemini Argon 모델 문서', url: 'https://ai.google.dev/gemini-api/docs/models/gemini-4-argon' },
   },
   {
     id: 'gemini-helium-context',
@@ -336,11 +336,11 @@ export const playbookClaims: Claim[] = [
     subject: { kind: 'model', id: 'gemini-4-hydrogen' },
     topic: 'context',
     /* 입력과 출력을 합친 한도다 — 「Context window (unified input and output token limit)」. */
-    statement: 'Gemini 4 Hydrogen의 컨텍스트 창(입력·출력 합산)',
+    statement: 'Gemini Hydrogen의 컨텍스트 창(입력·출력 합산)',
     value: '1M 토큰',
     tier: 'vendor',
     volatility: 'model',
-    source: { label: 'Gemini 4 Hydrogen 모델 문서', url: 'https://ai.google.dev/gemini-api/docs/models/gemini-4-hydrogen' },
+    source: { label: 'Gemini Hydrogen 모델 문서', url: 'https://ai.google.dev/gemini-api/docs/models/gemini-4-hydrogen' },
   },
   {
     id: 'gemini-3-8-flash-context',
