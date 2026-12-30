@@ -1774,6 +1774,159 @@ export const certPrepPlans: CertPrepPlan[] = [
     ],
   },
   {
+    certId: 'gcp-agentic-architect',
+    mockExams: 5,
+    sourceUrl: 'https://services.google.com/fh/files/misc/professional_agentic_architect_exam_guide_english.pdf',
+    basis: '공식 시험 가이드 PDF의 다섯 섹션 비중 13/17/33/22/15%에 맞춰 4/5/9/6/4편을 두고, 객관식과 실습 랩으로 나뉜 구조와 제품 지도를 묶은 공통 1편을 앞에 세워 29편으로 짰다 — 공통을 뺀 28편으로 재면 14.3/17.9/32.1/21.4/14.3%다. 1·2섹션은 가이드의 불릿을 그대로 한 편씩 세웠다. 3섹션은 RAG 불릿 하나가 파이프라인·벡터 검색·재순위를 함께 담아 둘로 갈랐고 권한 불릿은 Agent Registry·MCP 서버 편에 붙였다. 4섹션은 평가 넷 가운데 도구 선택과 골든 데이터셋 평가를 한 편으로 묶었고, 5섹션은 여섯 불릿을 인증·신원 전파, 권한 경계, 거버넌스, 가드레일 넷으로 묶었다. 제품 이름은 가이드 끝의 범위 내 도구 목록을 따른다.',
+    topics: [
+      {
+        title: '객관식·실습 랩 구조와 에이전트 제품 지도',
+        subject: '전 과목 공통 (시험 개요·제품 지도)',
+        keywords: ['객관식 50~60문항 2시간과 실습 랩 둘', '다섯 섹션 비중 13/17/33/22/15', '가이드의 범위 내 도구 목록', 'Agent Runtime(옛 Agent Engine)·Agent Search(옛 Vertex AI Search)', 'Workflow Builder(옛 Agent Designer)', '만들기·실행·통제로 나눈 제품의 자리'],
+      },
+      {
+        title: '로우코드 상태 기반 워크플로 구성',
+        subject: 'Building agents using low-code tools (로우코드 도구로 에이전트 구축)',
+        keywords: ['Workflow Builder와 CX Agent Studio의 용도 구분', '상태 기반 워크플로', '페이지와 전환 경로', '이벤트 핸들러', '로우코드와 코드 중 고르는 기준'],
+      },
+      {
+        title: '시스템 지시와 콘솔 프롬프트 템플릿',
+        subject: 'Building agents using low-code tools (로우코드 도구로 에이전트 구축)',
+        keywords: ['시스템 지시로 행동 정하기', 'few-shot 예시', 'chain-of-thought 지시', '콘솔 안 프롬프트 템플릿', '지시와 워크플로 상태의 역할 나누기'],
+      },
+      {
+        title: 'Agent Search로 기업 데이터 연결',
+        subject: 'Building agents using low-code tools (로우코드 도구로 에이전트 구축)',
+        keywords: ['Gemini Enterprise에 기업 데이터 소스 연결', 'Agent Search로 사내 자료 질의', '접근 권한을 지키는 검색', 'Cloud Storage·BigQuery 데이터 소스', '연결 방식 고르는 기준'],
+      },
+      {
+        title: '비디오·오디오·이미지의 워크플로 수집',
+        subject: 'Building agents using low-code tools (로우코드 도구로 에이전트 구축)',
+        keywords: ['비정형 멀티모달 데이터', '수집과 전처리 단계', 'Gemini의 멀티모달 입력', 'Cloud Storage 적재', '추출 결과를 에이전트에 넘기기'],
+      },
+      {
+        title: '코딩 에이전트의 MCP 서버·스킬·도구 설정',
+        subject: 'Using coding agents for application development (코딩 에이전트로 애플리케이션 개발)',
+        keywords: ['MCP 서버 연결', '커스텀 스킬', '도구 접근 범위', 'Antigravity', 'Google Cloud의 Claude Code'],
+      },
+      {
+        title: '코딩 에이전트를 가두는 샌드박스',
+        subject: 'Using coding agents for application development (코딩 에이전트로 애플리케이션 개발)',
+        keywords: ['GKE 샌드박스', 'Cloud Workstations', 'Antigravity의 실행 격리', '파일·네트워크·자격 증명 범위', '환경별로 고르는 기준'],
+      },
+      {
+        title: '리팩터링과 런타임 최적화, 취약점 패치',
+        subject: 'Using coding agents for application development (코딩 에이전트로 애플리케이션 개발)',
+        keywords: ['소스 코드 리팩터링', '실행 런타임 최적화', '애플리케이션 계층 취약점 패치', '테스트로 변경 검증', '사람의 검토 지점'],
+      },
+      {
+        title: 'Antigravity 스킬·훅·규칙·서브에이전트',
+        subject: 'Using coding agents for application development (코딩 에이전트로 애플리케이션 개발)',
+        keywords: ['스킬과 플러그인', '확장과 훅', '규칙', '서브에이전트', '무엇을 어디에 적을지 가르는 기준'],
+      },
+      {
+        title: 'Agents CLI로 배포된 에이전트 다루기',
+        subject: 'Using coding agents for application development (코딩 에이전트로 애플리케이션 개발)',
+        keywords: ['Agents CLI in Agent Platform', 'Antigravity와 함께 쓰기', '구축·확장', '거버넌스와 최적화', '배포된 에이전트에 적용하는 흐름'],
+      },
+      {
+        title: '에이전트용 언어 모델 고르기',
+        subject: 'Developing custom agents (커스텀 에이전트 개발)',
+        keywords: ['LLM과 SLM', '자체 호스팅과 SaaS', '오픈소스와 상용 모델', 'Model Garden', '비용·보안·에이전트 구조에 따른 선택'],
+      },
+      {
+        title: 'ADK로 커스텀 에이전트 만들기',
+        subject: 'Developing custom agents (커스텀 에이전트 개발)',
+        keywords: ['Agent Development Kit', '에이전트 정의와 지시', '함수 도구', '실행기와 이벤트 흐름', '로컬 실행과 테스트'],
+      },
+      {
+        title: '관리형 세션과 Memory Bank',
+        subject: 'Developing custom agents (커스텀 에이전트 개발)',
+        keywords: ['세션과 상태', '관리형 세션', 'Agent Platform Memory Bank', '세션 안 기억과 세션을 넘는 기억', 'Firestore·Memorystore for Redis의 자리'],
+      },
+      {
+        title: 'Agents CLI 스킬과 에이전트·사람 모드',
+        subject: 'Developing custom agents (커스텀 에이전트 개발)',
+        keywords: ['Agents CLI의 스킬 설정', '플러그인', '에이전트 모드와 사람 모드', 'Skill Registry', '모드를 고르는 기준'],
+      },
+      {
+        title: 'RAG Engine과 벡터 검색 파이프라인',
+        subject: 'Developing custom agents (커스텀 에이전트 개발)',
+        keywords: ['RAG Engine', '임베딩 모델 선택', '유사도 점수', 'Vector Search와 Agent Retrieval', '청킹과 색인 갱신'],
+      },
+      {
+        title: '재순위와 검색 품질 조정',
+        subject: 'Developing custom agents (커스텀 에이전트 개발)',
+        keywords: ['재순위(reranking)', '후보 수와 지연의 균형', '메타데이터 필터', '하이브리드 검색', '검색 실패와 생성 실패 구별'],
+      },
+      {
+        title: 'Agent Registry와 MCP 서버 연결',
+        subject: 'Developing custom agents (커스텀 에이전트 개발)',
+        keywords: ['Agent Registry', 'Google Cloud MCP 서버', '관리형 데이터베이스 통합 계층', 'API 통합', '서드파티 SaaS를 잇는 MCP 서버', 'Agent Identity로 권한 주기'],
+      },
+      {
+        title: 'MCP와 A2A 프로토콜의 역할 구분',
+        subject: 'Developing custom agents (커스텀 에이전트 개발)',
+        keywords: ['Model Context Protocol', 'Agent2Agent(A2A)', '에이전트와 도구 사이', '에이전트와 에이전트 사이', '두 프로토콜을 함께 쓰는 구조'],
+      },
+      {
+        title: '병렬·순차·그래프 워크플로와 핸드오프',
+        subject: 'Developing custom agents (커스텀 에이전트 개발)',
+        keywords: ['병렬 에이전트', '순차 에이전트', '그래프 워크플로', '멀티 에이전트 핸드오프', 'Agent Runtime과 에이전트 정책'],
+      },
+      {
+        title: '골든 데이터와 경계 사례 테스트 세트',
+        subject: 'Evaluating and deploying agentic workflows (에이전트 워크플로 평가·배포)',
+        keywords: ['골든 데이터', '평가용 프롬프트', '경계 사례', '응답 품질과 검색 품질 기준', '테스트 세트 버전 관리'],
+      },
+      {
+        title: 'evalset과 Gen AI 평가 서비스 고르기',
+        subject: 'Evaluating and deploying agentic workflows (에이전트 워크플로 평가·배포)',
+        keywords: ['ADK evalset', 'Gen AI evaluation service', '커스텀 오토레이터', '평가 프레임워크 선택 기준', '골든 데이터셋으로 응답·검색 평가'],
+      },
+      {
+        title: '도구 실행을 보는 지속 평가 파이프라인',
+        subject: 'Evaluating and deploying agentic workflows (에이전트 워크플로 평가·배포)',
+        keywords: ['성공 기준 정하기', '도구 호출 궤적 평가', '개발 단계와 프로덕션 평가', '지속 평가 자동화', '회귀가 났을 때의 배포 차단'],
+      },
+      {
+        title: '에이전트 배포 런타임 고르기',
+        subject: 'Evaluating and deploying agentic workflows (에이전트 워크플로 평가·배포)',
+        keywords: ['Agent Runtime', 'Cloud Run', 'Google Kubernetes Engine', '사용 사례·요구 사항·비용 기준', '확장 방식과 운영 부담'],
+      },
+      {
+        title: '드리프트·도구 지연·추론 루프 해결',
+        subject: 'Evaluating and deploying agentic workflows (에이전트 워크플로 평가·배포)',
+        keywords: ['드리프트', '도구 호출 지연', '에이전트 추론 루프', '시스템 장애', '증상에서 원인을 좁히는 순서'],
+      },
+      {
+        title: '트레이스와 로그로 성능·비용 최적화',
+        subject: 'Evaluating and deploying agentic workflows (에이전트 워크플로 평가·배포)',
+        keywords: ['Google Cloud Observability', 'Cloud Logging과 Cloud Trace', '논리 오류 찾기', '지연 병목', '환각 감시', '토큰 비용 최적화'],
+      },
+      {
+        title: 'OAuth 2.0 도구 호출과 신원 전파',
+        subject: 'Securing and governing agentic workflows (에이전트 워크플로 보안·거버넌스)',
+        keywords: ['에이전트가 도구 API를 부를 때의 인증', 'OAuth 2.0', '사용자 신원 전파', '에이전트 자신의 신원과 사용자 위임', '안전한 데이터 접근'],
+      },
+      {
+        title: 'Agent Identity와 PAB 정책',
+        subject: 'Securing and governing agentic workflows (에이전트 워크플로 보안·거버넌스)',
+        keywords: ['Agent Identity', 'Principal Access Boundary(PAB) 정책', '최소 권한', '허용 정책과 경계 정책의 차이', '접근 거부 원인 찾기'],
+      },
+      {
+        title: 'Agent Gateway와 Registry 거버넌스',
+        subject: 'Securing and governing agentic workflows (에이전트 워크플로 보안·거버넌스)',
+        keywords: ['Agent Gateway의 트래픽 감시', '에이전트 추적', 'Agent Registry로 정책 집행', '조직 단위 거버넌스 설계', 'Agent Gateway와 Agent Registry로 데이터 접근 통제'],
+      },
+      {
+        title: 'Model Armor 가드레일과 사람 승인',
+        subject: 'Securing and governing agentic workflows (에이전트 워크플로 보안·거버넌스)',
+        keywords: ['Model Armor', '프롬프트 인젝션·민감정보 차단', 'Sensitive Data Protection', 'human-in-the-loop(HITL) 승인 지점', '안전 프레임워크 설계'],
+      },
+    ],
+  },
+  {
     certId: 'nvidia-genai-llm',
     mockExams: 4,
     sourceUrl: 'https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/',

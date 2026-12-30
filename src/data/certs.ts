@@ -2394,6 +2394,158 @@ export const certs: Cert[] = [
     ],
   },
   {
+    id: 'gcp-agentic-architect',
+    nameKo: 'GCP Agentic Architect',
+    nameEn: 'Google Cloud Professional Agentic Architect',
+    issuer: 'Google Cloud',
+    region: '해외',
+    status: '해외 벤더 자격',
+    level: '고급',
+    difficulty: 4.5,
+    difficultyBasis: '경력 3년을 권장하는 프로페셔널 등급이고 객관식에 붙은 뒤 실습 랩 둘까지 통과해야 합니다.',
+    employment: 2.5,
+    employmentBasis: '구글 클라우드 프로페셔널 등급이지만 갓 생긴 시험이라 국내에서 쓰이는 자리를 아직 확인하지 못했습니다.',
+    whatItMeasures:
+      'Google Cloud에서 자율적인 AI 에이전트 워크플로를 설계하고 운영하는 능력을 잰다. 공식 설명은 다섯 가지를 든다 — 로우코드 도구로 에이전트 만들기, 코딩 ' +
+      '에이전트로 애플리케이션 개발하기, 커스텀 에이전트 개발하기, 에이전트 워크플로를 평가·배포하기, 보안과 거버넌스 갖추기. 신뢰성·성능·비용·보안·확장성을 함께 ' +
+      '따지는 설계 판단은 객관식으로, 실제로 만들고 코드를 쓰는 능력은 실습 랩으로 본다.',
+    audience:
+      '에이전트 솔루션을 만드는 숙련된 개발자·클라우드 아키텍트·엔지니어. 시행처는 클라우드 솔루션을 만들고 테스트·배포·관리한 실무 3년 이상에 그중 Google Cloud로 ' +
+      '에이전트 솔루션을 만든 경력 1년 이상을 권장한다. 만 18세 이상이어야 응시할 수 있다.',
+    format:
+      '두 부분을 모두 통과해야 취득한다. 1부는 감독 시험으로 객관식 50~60문항, 2시간이고 온라인 감독과 시험센터 감독 중 고른다. 2부는 1부에 붙은 사람에게만 열리는 실습 ' +
+      '랩 둘이고 Google Skills에서 치른다. 객관식의 공식 결과는 7~10영업일 뒤에 나오고, 붙으면 두 달 안에 랩을 마쳐야 한다 — 기한을 넘기거나 랩을 통과하지 ' +
+      '못하면 객관식부터 다시 본다. 합격 커트라인은 공개하지 않고 합격·불합격만 알린다. 응시 언어는 영어와 일본어이고 한국어는 없다.',
+    cadence:
+      '정해진 회차가 없는 상시 시험이다. CM Connect 계정에서 응시 방식과 언어, 날짜, 시간을 직접 골라 예약하고 시험은 Pearson이 맡는다. 재응시 규정은 ' +
+      'Associate·Professional 공통이다 — 2년에 최대 네 번이고, 불합격하면 14일, 두 번째는 60일, 세 번째는 365일을 기다린다. 랩을 기한 안에 끝내지 못해도 ' +
+      '같은 규정을 따른다. 응시 언어와 응시 방식이 달라도 같은 횟수에 합산된다.',
+    fee:
+      'US$200 (해당 지역 세금 별도). 접수할 때마다 응시료를 낸다. 취득하면 갱신에 쓰는 50% 할인을 받는다.',
+    refund: [
+      {
+        when: '시험 시작 24시간 전까지 취소',
+        rate: '전액',
+        note: '「전액 환불」이라 못 박은 문장은 응시 방식을 센터↔온라인으로 바꾸는 안내에 실려 있다. 센터와 온라인 모두 기준은 24시간이다',
+      },
+      {
+        when: '예약해 두고 응시하지 않은 경우',
+        rate: '불가',
+      },
+      {
+        when: '온라인 감독 시험에서 예약 시각 10분 전부터 20분 뒤까지 시험을 시작하지 않은 경우',
+        rate: '불가',
+        note: '세션이 자동 취소되고 다시 접수해 응시료를 낸다',
+      },
+      {
+        when: '온라인 감독 중 환경 위반으로 시험이 무효 처리된 경우',
+        rate: '불가',
+      },
+    ],
+    refundNote:
+      '24시간 안쪽에 취소하거나 일정을 바꾸면 수수료가 붙는데 공식 페이지는 금액을 적지 않는다. 불가피한 사유는 증빙을 내면 Google Cloud의 판단으로 전부 또는 일부를 환불한다.',
+    validity:
+      '1년. 다른 Professional 자격은 2년인데, 기술 변화가 빨라 이 자격만 1년으로 정했다고 시행처가 밝힌다. 갱신 창은 만료 60일 전에 열리고 정규 시험을 다시 봐야 ' +
+      '하며, 시험일부터 1년이 더해진다. Google Skills 학습으로 갱신하는 길은 아직 열리지 않았다(갱신 안내 표의 표기가 「Not Yet Available」이다).',
+    prerequisite:
+      '없음. 공식 페이지가 "Prerequisites: None"으로 적는다. 권장 경력은 응시 제한이 아니고, Google Skills의 학습 경로도 필수가 아니다.',
+    subjects: [
+      {
+        name: 'Building agents using low-code tools (로우코드 도구로 에이전트 구축)',
+        weight: '~13% of the exam',
+        note:
+          'Gemini Enterprise Workflow Builder와 CX Agent Studio로 상태 기반 워크플로(페이지·전환 경로·이벤트 핸들러) 구성, 시스템 지시와 콘솔 프롬프트 템플릿, 기업 데이터 연결(Gemini Enterprise·Agent Search), 비디오·오디오·이미지 같은 비정형 데이터 수집',
+      },
+      {
+        name: 'Using coding agents for application development (코딩 에이전트로 애플리케이션 개발)',
+        weight: '~17% of the exam',
+        note:
+          '코딩 에이전트에 MCP 서버·커스텀 스킬·도구 연결(Antigravity, Google Cloud의 Claude Code), 안전한 샌드박스(GKE·Cloud Workstations·Antigravity), 리팩터링·실행 최적화·취약점 패치, 스킬·플러그인·훅·규칙·서브에이전트 만들기, Agents CLI',
+      },
+      {
+        name: 'Developing custom agents (커스텀 에이전트 개발)',
+        weight: '~33% of the exam',
+        note:
+          '언어 모델 선택(LLM·SLM, 자체 호스팅·SaaS, 오픈소스·상용), ADK로 커스텀 에이전트 구축, 세션과 Memory Bank, RAG 파이프라인과 벡터 검색, Agent Identity 권한, Agent Registry와 MCP 서버, MCP·A2A 프로토콜, 멀티 에이전트 핸드오프와 병렬·순차·그래프 워크플로',
+      },
+      {
+        name: 'Evaluating and deploying agentic workflows (에이전트 워크플로 평가·배포)',
+        weight: '~22% of the exam',
+        note:
+          '평가용 테스트 세트와 골든 데이터셋, 도구 실행을 보는 지속 평가 파이프라인, 평가 도구 선택(ADK evalset·Gen AI evaluation service·커스텀 오토레이터), 배포 런타임 선택(Agent Runtime·Cloud Run·GKE), 드리프트·도구 지연·추론 루프 문제 해결, 성능·신뢰성·비용 모니터링',
+      },
+      {
+        name: 'Securing and governing agentic workflows (에이전트 워크플로 보안·거버넌스)',
+        weight: '~15% of the exam',
+        note:
+          'OAuth 2.0을 쓰는 도구 호출 인증, Agent Identity와 Principal Access Boundary 정책, Agent Gateway의 트래픽 감시, Agent Registry·Model Armor로 정책 집행, 가드레일과 사람 승인(HITL), 데이터 접근과 신원 전파',
+      },
+    ],
+    officialUrl: 'https://cloud.google.com/learn/certification/agentic-architect/',
+    verifiedAt: '2026-12-30',
+    notes:
+      '- 섹션 비중은 시험 가이드 PDF에만 있고 자격증 페이지는 다섯 역량을 비중 없이 나열한다.\n' +
+      '- 시험 가이드가 범위에 드는 도구를 따로 목록으로 싣는다. 이름이 바뀐 것이 셋이다 — Agent Runtime(옛 Agent Engine), Agent Search(옛 Vertex AI ' +
+      'Search), Workflow Builder(옛 Agent Designer).\n' +
+      '- 객관식만 붙어서는 자격도 배지도 나오지 않는다. 랩은 학습 경로에 있는 연습용 랩과 다른 별도의 랩이다.\n' +
+      '- 객관식 시험과 랩의 진행이 이어지려면 CM Connect에 쓴 것과 같은 Google Skills 계정으로 로그인해야 한다.\n' +
+      '- 베타(2026년 9월)는 3시간·120달러·영어 전용이었다. 정식판은 2시간·200달러이고 일본어가 더해졌다.\n' +
+      '- 같은 시행처의 ML Engineer는 모델 학습·서빙과 ML 파이프라인을 재고, 이 시험은 에이전트의 설계·평가·거버넌스를 잰다.',
+    unknowns: [
+      '합격 커트라인 점수 (시행처가 비공개 — 합격·불합격만 통보)',
+      '정식판 실습 랩의 제한 시간과 채점 기준 (FAQ는 베타의 랩 예상 소요를 5시간 미만으로만 적는다)',
+      '실습 랩에 따로 드는 비용이 있는지',
+      '갱신할 때 실습 랩도 다시 통과해야 하는지 (갱신 안내는 정규 시험만 적는다)',
+      '늦은 변경·취소 수수료의 금액',
+      '한국 원화 결제 금액 및 부가세 포함가',
+    ],
+    studyPath: [
+      {
+        subject: 'Building agents using low-code tools (로우코드 도구로 에이전트 구축)',
+        items: [
+          { site: 'ailab', slug: 'prompt-system-message' },
+          { site: 'ailab', slug: 'prompt-zero-few-shot' },
+        ],
+      },
+      {
+        subject: 'Using coding agents for application development (코딩 에이전트로 애플리케이션 개발)',
+        items: [
+          { site: 'ailab', slug: 'ai-coding-claude-code' },
+          { site: 'ailab', slug: 'ai-coding-best-practices' },
+          { site: 'ailab', slug: 'agent-sandboxing' },
+        ],
+      },
+      {
+        subject: 'Developing custom agents (커스텀 에이전트 개발)',
+        items: [
+          { site: 'ailab', slug: 'ai-agents-and-mcp' },
+          { site: 'ailab', slug: 'agent-memory' },
+          { site: 'ailab', slug: 'agent-multi-agent-patterns' },
+          { site: 'ailab', slug: 'agent-handoff-protocols' },
+          { site: 'ailab', slug: 'slm-vs-llm-tradeoff' },
+          { site: 'ailab', slug: 'rag-reranking' },
+        ],
+      },
+      {
+        subject: 'Evaluating and deploying agentic workflows (에이전트 워크플로 평가·배포)',
+        items: [
+          { site: 'ailab', slug: 'eval-agent-trajectories' },
+          { site: 'ailab', slug: 'eval-golden-dataset' },
+          { site: 'ailab', slug: 'agent-observability' },
+          { site: 'ailab', slug: 'agent-failure-modes' },
+        ],
+      },
+      {
+        subject: 'Securing and governing agentic workflows (에이전트 워크플로 보안·거버넌스)',
+        items: [
+          { site: 'ailab', slug: 'guardrails-overview' },
+          { site: 'ailab', slug: 'agent-human-in-the-loop' },
+          { site: 'ailab', slug: 'prompt-injection-defense' },
+        ],
+      },
+    ],
+  },
+  {
     id: 'nvidia-genai-llm',
     nameKo: 'NVIDIA NCA-GENL',
     nameEn: 'NVIDIA-Certified Associate: Generative AI LLMs (NCA-GENL)',
