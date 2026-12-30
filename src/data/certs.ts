@@ -974,7 +974,7 @@ export const certs: Cert[] = [
       },
     ],
     officialUrl: 'https://www.dataq.or.kr/www/sub/a_04.do',
-    verifiedAt: '2026-09-27',
+    verifiedAt: '2026-12-30',
     notes:
       '- 국가공인 민간자격이다 — 시행처 소개 페이지가 「관련 근거」 칸에 「공인자격 제2022-04호」와 「자격기본법 제17조(민간자격의 신설 및 등록 등)」를 ' +
       '나란히 적어 두었다.\n' +
@@ -3347,7 +3347,7 @@ export const certs: Cert[] = [
       },
     ],
     officialUrl: 'https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-901/',
-    verifiedAt: '2026-10-06',
+    verifiedAt: '2026-12-30',
     notes:
       '- 시험 전달은 Pearson VUE가 맡고, 학생·교육기관 및 MOS 경로는 Certiport다.\n' +
       '- AI-900은 2026년 6월 30일에 사용 중지되고 AI-901로 대체됐다. 2026년 7월 1일 이후 Microsoft Certified: Azure ' +
