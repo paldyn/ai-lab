@@ -60,8 +60,9 @@
   */
   --text-nav-icon: #666666;
   --text-nav-hint: #767676;
-  --brand: #e95d00;
-  --brand-text: #bd4c00;
+  --brand: #f17222;
+  --brand-ink: #101010;
+  --brand-text: #bf4100;
   --header-bg: rgba(255, 255, 255, 0.9);
 
   /*
@@ -120,8 +121,9 @@
      검은 배경에서 AA를 넘는 가장 어두운 회색 #757575(4.56:1)를 씁니다. */
   --text-nav-icon: #888888;
   --text-nav-hint: #757575;
-  --brand: #ff6400;
-  --brand-text: #ff6400;
+  --brand: #f17222;
+  --brand-ink: #101010;
+  --brand-text: #f17222;
   --header-bg: rgba(0, 0, 0, 0.88);
 
   --star: #ffc53d;
@@ -278,7 +280,7 @@ input:focus-visible {
 
 ::selection {
   background: var(--brand);
-  color: #ffffff;
+  color: var(--brand-ink);
 }
 
 /* 키보드 사용자가 헤더를 지나 본문으로 바로 이동합니다. 포커스를 받을 때만 나타납니다. */
@@ -349,7 +351,7 @@ input:focus-visible {
 }
 
 .card-trigger:focus-visible::after {
-  outline: 2px solid var(--brand);
+  outline: 2px solid var(--brand-text);
   outline-offset: -3px;
 }
 
@@ -1356,7 +1358,7 @@ input:focus-visible {
 }
 
 .news-feed-row:hover h3 {
-  color: var(--brand);
+  color: var(--brand-text);
 }
 
 .news-feed-row p {
@@ -1718,7 +1720,7 @@ input:focus-visible {
 
 .news-preview-release b {
   flex-shrink: 0;
-  color: var(--preview-accent, var(--brand));
+  color: var(--preview-accent, var(--brand-text));
   font-family: 'JetBrains Mono', ui-monospace, monospace;
   font-size: 9px;
   font-weight: 400;
@@ -2014,7 +2016,7 @@ input:focus-visible {
 
 .section-link:hover,
 .back-link:hover {
-  color: var(--brand);
+  color: var(--brand-text);
 }
 
 .article-visual {
@@ -2795,12 +2797,12 @@ input:focus-visible {
 }
 
 .article-prose .answer-all:focus-visible {
-  outline: 2px solid var(--brand);
+  outline: 2px solid var(--brand-text);
   outline-offset: 3px;
 }
 
 .article-prose details.answer > summary:focus-visible {
-  outline: 2px solid var(--brand);
+  outline: 2px solid var(--brand-text);
   outline-offset: 3px;
   border-radius: 2px;
 }
@@ -4167,7 +4169,7 @@ input:focus-visible {
   border: 1px solid color-mix(in srgb, var(--brand) 42%, transparent);
   border-radius: 999px;
   padding: 7px 12px;
-  background: color-mix(in srgb, var(--brand) 9%, transparent);
+  background: color-mix(in srgb, var(--brand) 9%, var(--bg));
   color: var(--brand-text);
   font-size: 11px;
   line-height: 1;
@@ -4178,11 +4180,10 @@ input:focus-visible {
 .section-tabs-aside:hover,
 .section-tabs-aside.is-active {
   border-color: var(--brand);
-  background: color-mix(in srgb, var(--brand) 18%, transparent);
+  background: color-mix(in srgb, var(--brand) 12%, var(--bg));
 }
 
 .section-tabs-aside b {
-  color: color-mix(in srgb, var(--brand-text) 75%, transparent);
   font-family: 'JetBrains Mono', ui-monospace, monospace;
   font-size: 10px;
   font-weight: 400;
@@ -4342,7 +4343,7 @@ input:focus-visible {
 }
 
 .footer-link:hover {
-  color: var(--brand);
+  color: var(--brand-text);
 }
 
 /* Korean editorial refinement: calm surfaces, strong hierarchy, restrained color. */
@@ -4395,7 +4396,7 @@ input:focus-visible {
 
 .news-lead:hover .news-lead-copy h3,
 .news-feed-row:hover h3 {
-  color: var(--brand);
+  color: var(--brand-text);
 }
 
 .news-lead-copy > div > p:last-child,
@@ -4428,7 +4429,7 @@ input:focus-visible {
 
 .simple-home-actions a:hover,
 .simple-section-heading > a:hover {
-  color: var(--brand);
+  color: var(--brand-text);
 }
 
 .simple-section-heading {
@@ -5092,9 +5093,9 @@ input:focus-visible {
 }
 
 .hero-action.is-primary:hover {
-  border-color: var(--brand-text);
-  background: var(--brand-text);
-  color: #ffffff;
+  border-color: var(--brand);
+  background: var(--brand);
+  color: var(--brand-ink);
 }
 
 /* 최신 발표 패널 ------------------------------------------------ */
