@@ -318,3 +318,5 @@ WIG는 얕게 봐도 +0.35를 넘지 못했고 깊어지면 KorQuAD에서 음수
 읽어주셔서 감사합니다. 😊
 
 **지난 글:** [RM3 질의 확장: BM25에서는 recall을 사는가 — scifact에서는 확장어 20개로 상위 100개 recall을 2%p 샀고 상위 10개 순위로 그보다 많이 냈다, KorQuAD에서는 모든 칸이 깎였다](/articles/paper-rm3-bm25-expansion)
+
+**다음 글:** [곱 양자화(PQ): 같은 바이트면 int8과 1비트보다 나은가 — 48바이트에서 1비트를 크게 이긴 것은 KorQuAD뿐이었고, 평균을 빼 주자 그 차이의 9할이 사라졌다](/articles/paper-product-quantization)

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500">
+<rect width="880" height="500" fill="#0a0a0a" rx="12"/>
+<text x="60.0" y="50.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#e8e8e8">코드 96바이트까지는 1%p 안팎, 48바이트부터 갈라진다</text>
+<text x="60.0" y="76.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#888">세로축은 원본(fp32) 대비 nDCG@10 차이(%p)와 95% 구간 · 가로축은 PQ 토막 수 = 벡터당 코드 바이트</text>
+<line x1="110" y1="130" x2="690" y2="130" stroke="#242424" stroke-width="1"/>
+<text x="98.0" y="134.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">+2</text>
+<line x1="110" y1="178" x2="690" y2="178" stroke="#666" stroke-width="1"/>
+<text x="98.0" y="182.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">0</text>
+<line x1="110" y1="226" x2="690" y2="226" stroke="#242424" stroke-width="1"/>
+<text x="98.0" y="230.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">−2</text>
+<line x1="110" y1="274" x2="690" y2="274" stroke="#242424" stroke-width="1"/>
+<text x="98.0" y="278.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">−4</text>
+<line x1="110" y1="322" x2="690" y2="322" stroke="#242424" stroke-width="1"/>
+<text x="98.0" y="326.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">−6</text>
+<line x1="110" y1="370" x2="690" y2="370" stroke="#242424" stroke-width="1"/>
+<text x="98.0" y="374.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">−8</text>
+<line x1="110" y1="418" x2="690" y2="418" stroke="#242424" stroke-width="1"/>
+<text x="98.0" y="422.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">−10</text>
+<text x="170.0" y="448.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">24바이트</text>
+<text x="330.0" y="448.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">48바이트</text>
+<text x="490.0" y="448.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">96바이트</text>
+<text x="650.0" y="448.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">192바이트</text>
+<polyline fill="none" stroke="#7ec8e3" stroke-width="2.5" points="164,368.3 324,220.5 484,181.4 644,170.8"/>
+<line x1="164" y1="429.3" x2="164" y2="310.5" stroke="#7ec8e3" stroke-width="2"/>
+<circle cx="164" cy="368.3" r="4.5" fill="#7ec8e3"/>
+<text x="178.0" y="388.3" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#7ec8e3">−7.93</text>
+<line x1="324" y1="261.0" x2="324" y2="180.6" stroke="#7ec8e3" stroke-width="2"/>
+<circle cx="324" cy="220.5" r="4.5" fill="#7ec8e3"/>
+<text x="312.0" y="210.5" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#7ec8e3">−1.77</text>
+<line x1="484" y1="207.3" x2="484" y2="155.2" stroke="#7ec8e3" stroke-width="2"/>
+<circle cx="484" cy="181.4" r="4.5" fill="#7ec8e3"/>
+<text x="472.0" y="171.4" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#7ec8e3">−0.14</text>
+<line x1="644" y1="185.0" x2="644" y2="156.2" stroke="#7ec8e3" stroke-width="2"/>
+<circle cx="644" cy="170.8" r="4.5" fill="#7ec8e3"/>
+<text x="708.0" y="164.8" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#7ec8e3">scifact +0.30</text>
+<polyline fill="none" stroke="#e0a555" stroke-width="2.5" points="176,334.7 336,251.2 496,194.3 656,178.0"/>
+<line x1="176" y1="346.5" x2="176" y2="322.2" stroke="#e0a555" stroke-width="2"/>
+<circle cx="176" cy="334.7" r="4.5" fill="#e0a555"/>
+<text x="188.0" y="316.2" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#e0a555">−6.53</text>
+<line x1="336" y1="260.8" x2="336" y2="241.6" stroke="#e0a555" stroke-width="2"/>
+<circle cx="336" cy="251.2" r="4.5" fill="#e0a555"/>
+<text x="348.0" y="271.2" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#e0a555">−3.05</text>
+<line x1="496" y1="200.3" x2="496" y2="188.1" stroke="#e0a555" stroke-width="2"/>
+<circle cx="496" cy="194.3" r="4.5" fill="#e0a555"/>
+<text x="508.0" y="214.3" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#e0a555">−0.68</text>
+<line x1="656" y1="181.4" x2="656" y2="174.6" stroke="#e0a555" stroke-width="2"/>
+<circle cx="656" cy="178.0" r="4.5" fill="#e0a555"/>
+<text x="708.0" y="194.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#e0a555">KorQuAD 0.00</text>
+</svg>

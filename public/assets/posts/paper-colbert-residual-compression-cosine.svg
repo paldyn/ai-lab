@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500">
+<rect width="880" height="500" fill="#0a0a0a" rx="12"/>
+<text x="60.0" y="50.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#e8e8e8">벡터를 더 닮게 되살려도 순위를 더 지키지는 않았다</text>
+<text x="60.0" y="76.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#888">가로축은 되살린 벡터와 원본의 코사인 · 세로축은 원본 상위 10편 유지율 · scifact 1,000편 · 선마다 오른쪽 끝이 2비트</text>
+<line x1="120" y1="410.0" x2="760" y2="410.0" stroke="#242424" stroke-width="1"/>
+<text x="108.0" y="414.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">0.2</text>
+<line x1="120" y1="337.5" x2="760" y2="337.5" stroke="#242424" stroke-width="1"/>
+<text x="108.0" y="341.5" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">0.4</text>
+<line x1="120" y1="265.0" x2="760" y2="265.0" stroke="#242424" stroke-width="1"/>
+<text x="108.0" y="269.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">0.6</text>
+<line x1="120" y1="192.5" x2="760" y2="192.5" stroke="#242424" stroke-width="1"/>
+<text x="108.0" y="196.5" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">0.8</text>
+<line x1="120" y1="120.0" x2="760" y2="120.0" stroke="#242424" stroke-width="1"/>
+<text x="108.0" y="124.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#888">1.0</text>
+<text x="211.4" y="436.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">0.7</text>
+<text x="394.3" y="436.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">0.8</text>
+<text x="577.1" y="436.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">0.9</text>
+<text x="760.0" y="436.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">1.0</text>
+<text x="440.0" y="464.0" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#888">코사인</text>
+<polyline fill="none" stroke="#7777cc" stroke-width="2" points="185.8,391.3 513.5,214.9 656.3,167.6"/>
+<circle cx="185.8" cy="391.3" r="5" fill="#7777cc"/>
+<circle cx="513.5" cy="214.9" r="5" fill="#7777cc"/>
+<circle cx="656.3" cy="167.6" r="5" fill="#7777cc"/>
+<polyline fill="none" stroke="#7ec8e3" stroke-width="2" points="507.1,253.3 645.0,192.6 706.8,161.8"/>
+<circle cx="507.1" cy="253.3" r="5" fill="#7ec8e3"/>
+<circle cx="645.0" cy="192.6" r="5" fill="#7ec8e3"/>
+<circle cx="706.8" cy="161.8" r="5" fill="#7ec8e3"/>
+<polyline fill="none" stroke="#e0a555" stroke-width="2" points="393.0,190.1 630.2,156.9"/>
+<circle cx="393.0" cy="190.1" r="5" fill="#e0a555"/>
+<circle cx="630.2" cy="156.9" r="5" fill="#e0a555"/>
+<text x="381.0" y="178.1" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#e0a555">중심 없이 1비트</text>
+<text x="521.1" y="269.3" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#7ec8e3">중심 4,096개만</text>
+<text x="201.8" y="399.3" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#7777cc">중심 256개만</text>
+<text x="501.5" y="208.9" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#7777cc">256개 + 1비트</text>
+<text x="653.0" y="216.6" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#7ec8e3">4,096개 + 1비트</text>
+<text x="626.2" y="140.9" font-family="'Wanted Sans Variable','Wanted Sans',-apple-system,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#e0a555">중심 없이 2비트</text>
+</svg>
